@@ -1165,6 +1165,7 @@ DATA_OVERLAYS = {
     "rendering/effects/render_queued_rotated_sprites": (0x189300, 0x8A280, 196),
     "camera/backup_current_cam": (0x1893D0, 0x8A350, 2112),
     "rendering/effects/append_billboard_batch": (0x18ED00, 0x8FC80, 512),
+    "camera/update_camera_environment_from_regions": (0x19ABC0, 0x9BB40, 4608),  # bounds and fog regions
     "ui/map/map_filters": (0x1A03B0, 0xA1330, 20),
     "game/initialize_level_runtime": (0x1CAAC0, 0xCBA40, 4096),
     "world/select_world_object_resource_tables": (0x1CBBE0, 0xCCB60, 1152),

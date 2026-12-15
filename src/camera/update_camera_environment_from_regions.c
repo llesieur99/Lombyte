@@ -1,27 +1,31 @@
 #include "types.h"
-#include "asm.h"
-
-#include "types.h"
+#include "rnc/math/vector.h"
 #include "rnc/data_labels.h"
 #include "rnc/rendering/render_globals.h"
 
 struct CameraEnvironmentRegion {
-    u8  pad0[0x50];
-    s32 flags;
-    s32 negative_color;
-    s32 positive_color;
-    f32 negative_depth_start;
-    f32 negative_value_start;
-    f32 negative_depth_end;
-    f32 negative_value_end;
-    f32 positive_depth_start;
-    f32 positive_value_start;
-    f32 positive_depth_end;
-    f32 positive_value_end;
-    u8  pad7C[4];
+    Vec4f world_to_region[4]; /* 0x00: transform before the clip test */
+    u8    pad40[0x10];
+    s32   flags;
+    s32   negative_color;
+    s32   positive_color;
+    f32   negative_depth_start;
+    f32   negative_value_start;
+    f32   negative_depth_end;
+    f32   negative_value_end;
+    f32   positive_depth_start;
+    f32   positive_value_start;
+    f32   positive_depth_end;
+    f32   positive_value_end;
+    u8    pad7C[4];
 };
 
-extern struct CameraEnvironmentRegion camera_environment_regions[] __asm__("D_0019ADC0");
+/* The search advances both tables together, 0x10 bytes per sphere and 0x80
+   per region. The spheres end at the first region, the regions at dir_lights. */
+Vec4f camera_environment_spheres[32] __asm__("D_0019ABC0") = {0};
+
+struct CameraEnvironmentRegion camera_environment_regions[32] __asm__("D_0019ADC0") = {0};
+
 extern s32 find_camera_environment_region(void *, f32 *, s32 *) __asm__("func_00212C28");
 extern s32 truncate_float_to_s32(f32) __asm__("func_001FA6D0");
 
