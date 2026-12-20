@@ -512,23 +512,23 @@ u32 D_L13_00161378[1] = {0};
 
 u32 D_L13_00161384[1] = {0};
 
-u32 D_L13_00161388[1] = {
+float blarg_turret_launch_displacement_scale __asm__("D_L13_00161388") = {
 #include "data_inc/l13/D_L13_00161388.inc"
 };
 
-u32 D_L13_00161390[1] = {
+float robosquawker_damage_knockback_vertical_speed __asm__("D_L13_00161390") = {
 #include "data_inc/l13/D_L13_00161390.inc"
 };
 
-u32 D_L13_00161394[1] = {
+float robosquawker_damage_knockback_horizontal_speed __asm__("D_L13_00161394") = {
 #include "data_inc/l13/D_L13_00161394.inc"
 };
 
-u32 D_L13_00161398[1] = {
+float robosquawker_home_hop_horizontal_speed __asm__("D_L13_00161398") = {
 #include "data_inc/l13/D_L13_00161398.inc"
 };
 
-u32 D_L13_0016139C[1] = {
+float robosquawker_home_hop_gravity __asm__("D_L13_0016139C") = {
 #include "data_inc/l13/D_L13_0016139C.inc"
 };
 
@@ -626,7 +626,7 @@ u32 D_L13_00161490[3] = {
 #include "data_inc/l13/D_L13_00161490.inc"
 };
 
-u32 D_L13_0016149C[1] = {
+float hovering_rocket_attacker_launch_vector_speed __asm__("D_L13_0016149C") = {
 #include "data_inc/l13/D_L13_0016149C.inc"
 };
 
@@ -1353,35 +1353,35 @@ f32 D_L13_00161E58[2] = {
 #include "data_inc/l13/D_L13_00161E58.inc"
 };
 
-u32 D_L13_00161E60[1] = {
+f32 blarg_space_commando_stun_horizontal_knockback_speed __asm__("D_L13_00161E60") = {
 #include "data_inc/l13/D_L13_00161E60.inc"
 };
 
-u32 D_L13_00161E64[1] = {
+f32 blarg_space_commando_stun_vertical_knockback_speed __asm__("D_L13_00161E64") = {
 #include "data_inc/l13/D_L13_00161E64.inc"
 };
 
-u32 D_L13_00161E68[1] = {
+f32 blarg_space_commando_dying_horizontal_knockback_speed __asm__("D_L13_00161E68") = {
 #include "data_inc/l13/D_L13_00161E68.inc"
 };
 
-u32 D_L13_00161E6C[1] = {
+f32 blarg_space_commando_dying_vertical_knockback_speed __asm__("D_L13_00161E6C") = {
 #include "data_inc/l13/D_L13_00161E6C.inc"
 };
 
-u32 D_L13_00161E74[1] = {
+float l13_blarg_space_commando_probe_trigger_distance_xy __asm__("D_L13_00161E74") = {
 #include "data_inc/l13/D_L13_00161E74.inc"
 };
 
-u32 D_L13_00161E78[1] = {
+float l13_blarg_space_commando_horizontal_speed_limit_base __asm__("D_L13_00161E78") = {
 #include "data_inc/l13/D_L13_00161E78.inc"
 };
 
-u32 D_L13_00161E7C[1] = {
+float gemlik_trail_point_radial_speed __asm__("D_L13_00161E7C") = {
 #include "data_inc/l13/D_L13_00161E7C.inc"
 };
 
-u32 D_L13_00161E80[1] = {
+float gemlik_trail_spread_degrees __asm__("D_L13_00161E80") = {
 #include "data_inc/l13/D_L13_00161E80.inc"
 };
 
@@ -1445,15 +1445,15 @@ char D_L13_00161EF8[16] = {
 
 u32 D_L13_00161F18[1] = {0};
 
-u32 D_L13_00161F1C[1] = {
+float moby_spark_first_batch_second_frame_count_base __asm__("D_L13_00161F1C") = {
 #include "data_inc/l13/D_L13_00161F1C.inc"
 };
 
-u32 D_L13_00161F20[1] = {
+float moby_spark_first_batch_third_frame_count_base __asm__("D_L13_00161F20") = {
 #include "data_inc/l13/D_L13_00161F20.inc"
 };
 
-u32 D_L13_00161F24[1] = {
+float moby_spark_first_batch_horizontal_acceleration __asm__("D_L13_00161F24") = {
 #include "data_inc/l13/D_L13_00161F24.inc"
 };
 
@@ -1461,13 +1461,13 @@ f32 D_L13_00161F28[2] = {
 #include "data_inc/l13/D_L13_00161F28.inc"
 };
 
-u32 D_L13_00161F30[1] = {
+float moby_spark_first_batch_vertical_velocity_base __asm__("D_L13_00161F30") = {
 #include "data_inc/l13/D_L13_00161F30.inc"
 };
 
 u32 D_L13_00161F34[1] = {0};
 
-u32 D_L13_00161F38[1] = {
+float moby_spark_second_batch_second_frame_count_base __asm__("D_L13_00161F38") = {
 #include "data_inc/l13/D_L13_00161F38.inc"
 };
 
@@ -1475,43 +1475,43 @@ f32 D_L13_00161F3C[2] = {
 #include "data_inc/l13/D_L13_00161F3C.inc"
 };
 
-u32 D_L13_00161F44[1] = {
+float moby_spark_second_batch_vertical_velocity_base __asm__("D_L13_00161F44") = {
 #include "data_inc/l13/D_L13_00161F44.inc"
 };
 
-u32 D_L13_00161F48[1] = {
+float moby_spark_second_batch_horizontal_acceleration __asm__("D_L13_00161F48") = {
 #include "data_inc/l13/D_L13_00161F48.inc"
 };
 
-u32 D_L13_00161F4C[1] = {
+float moby_spark_second_batch_vertical_acceleration_base __asm__("D_L13_00161F4C") = {
 #include "data_inc/l13/D_L13_00161F4C.inc"
 };
 
-u32 D_L13_00161F50[1] = {
+float moby_spark_first_batch_spread_degrees __asm__("D_L13_00161F50") = {
 #include "data_inc/l13/D_L13_00161F50.inc"
 };
 
-u32 D_L13_00161F54[1] = {
+float moby_spark_second_batch_spread_degrees __asm__("D_L13_00161F54") = {
 #include "data_inc/l13/D_L13_00161F54.inc"
 };
 
-u32 D_L13_00161F58[1] = {
+float moby_spark_second_batch_discarded_random_bound __asm__("D_L13_00161F58") = {
 #include "data_inc/l13/D_L13_00161F58.inc"
 };
 
-u32 D_L13_00161F5C[1] = {
+float moby_spark_first_batch_discarded_velocity_w_initializer __asm__("D_L13_00161F5C") = {
 #include "data_inc/l13/D_L13_00161F5C.inc"
 };
 
-u32 D_L13_00161F60[1] = {
+float moby_spark_first_batch_acceleration_w_initializer __asm__("D_L13_00161F60") = {
 #include "data_inc/l13/D_L13_00161F60.inc"
 };
 
-u32 D_L13_00161F64[1] = {
+float moby_spark_second_batch_discarded_velocity_w_initializer __asm__("D_L13_00161F64") = {
 #include "data_inc/l13/D_L13_00161F64.inc"
 };
 
-u32 D_L13_00161F68[1] = {
+float moby_spark_second_batch_acceleration_w_initializer __asm__("D_L13_00161F68") = {
 #include "data_inc/l13/D_L13_00161F68.inc"
 };
 

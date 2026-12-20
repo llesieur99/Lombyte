@@ -445,10 +445,7 @@ struct {
 #include "data_inc/l09/D_L09_00208258.inc"
 };
 
-struct {
-    char m0[56];
-    u32  m38[2];
-} D_L09_002082A0 = {
+char airship_part_missing_parent_format[64] __asm__("D_L09_002082A0") = {
 #include "data_inc/l09/D_L09_002082A0.inc"
 };
 

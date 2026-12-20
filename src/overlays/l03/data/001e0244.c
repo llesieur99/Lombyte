@@ -452,10 +452,7 @@ u32 D_L03_001E2F68[2] = {0};
 
 u32 D_L03_001E2F94[3] = {0};
 
-struct {
-    char m0[60];
-    u32  m3C[1];
-} D_L03_001E2FA0 = {
+char spawner_spawn_failure_format[64] __asm__("D_L03_001E2FA0") = {
 #include "data_inc/l03/D_L03_001E2FA0.inc"
 };
 

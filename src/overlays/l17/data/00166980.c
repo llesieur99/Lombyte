@@ -425,7 +425,7 @@ u32 D_L17_0017C6C0[1] = {
 #include "data_inc/l17/D_L17_0017C6C0.inc"
 };
 
-f32 D_L17_0017C6C4[3] = {
+f32 l17_run_stick_turn_threshold[3] __asm__("D_L17_0017C6C4") = {
 #include "data_inc/l17/D_L17_0017C6C4.inc"
 };
 
@@ -437,7 +437,7 @@ u32 D_L17_0017C6D8[6] = {
 #include "data_inc/l17/D_L17_0017C6D8.inc"
 };
 
-f32 D_L17_0017C6F0[76] = {
+float level17_hero_animation_blend_curves[76] __asm__("D_L17_0017C6F0") = {
 #include "data_inc/l17/D_L17_0017C6F0.inc"
 };
 

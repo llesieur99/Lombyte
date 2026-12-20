@@ -51,11 +51,11 @@ u32 D_L14_001F6488[366] = {
 
 u32 D_L14_001F6A40[114] = {0};
 
-f32 D_L14_001F6C08[12] = {
+float path_key_camera_linked_moby_event_progress_thresholds[12] __asm__("D_L14_001F6C08") = {
 #include "data_inc/l14/D_L14_001F6C08.inc"
 };
 
-f32 D_L14_001F6C38[18] = {
+float path_key_camera_angle_override_progress_thresholds[18] __asm__("D_L14_001F6C38") = {
 #include "data_inc/l14/D_L14_001F6C38.inc"
 };
 
@@ -597,10 +597,7 @@ u32 D_L14_001FC808[2] = {
 #include "data_inc/l14/D_L14_001FC808.inc"
 };
 
-struct {
-    char m0[60];
-    u32  m3C[1];
-} D_L14_001FC840 = {
+char shuttle_missing_target_error_format[64] __asm__("D_L14_001FC840") = {
 #include "data_inc/l14/D_L14_001FC840.inc"
 };
 

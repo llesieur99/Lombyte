@@ -504,99 +504,99 @@ u32 D_L09_00161360[2] = {
 #include "data_inc/l09/D_L09_00161360.inc"
 };
 
-u32 D_L09_00161368[1] = {
+int airship_part_low_altitude_effect_count __asm__("D_L09_00161368") = {
 #include "data_inc/l09/D_L09_00161368.inc"
 };
 
-u32 D_L09_0016136C[1] = {
+int D_L09_0016136C = {
 #include "data_inc/l09/D_L09_0016136C.inc"
 };
 
-u32 D_L09_00161370[1] = {
+int D_L09_00161370 = {
 #include "data_inc/l09/D_L09_00161370.inc"
 };
 
-u32 D_L09_00161374[1] = {
+float D_L09_00161374 = {
 #include "data_inc/l09/D_L09_00161374.inc"
 };
 
-u32 D_L09_00161378[1] = {
+float D_L09_00161378 = {
 #include "data_inc/l09/D_L09_00161378.inc"
 };
 
-u32 D_L09_0016137C[1] = {
+float D_L09_0016137C = {
 #include "data_inc/l09/D_L09_0016137C.inc"
 };
 
-u32 D_L09_00161380[1] = {
+float D_L09_00161380 = {
 #include "data_inc/l09/D_L09_00161380.inc"
 };
 
-u32 D_L09_00161384[1] = {
+int D_L09_00161384 = {
 #include "data_inc/l09/D_L09_00161384.inc"
 };
 
-u32 D_L09_00161388[1] = {
+int D_L09_00161388 = {
 #include "data_inc/l09/D_L09_00161388.inc"
 };
 
-u32 D_L09_0016138C[1] = {
+int D_L09_0016138C = {
 #include "data_inc/l09/D_L09_0016138C.inc"
 };
 
-u32 D_L09_00161390[1] = {
+float D_L09_00161390 = {
 #include "data_inc/l09/D_L09_00161390.inc"
 };
 
-u32 D_L09_00161394[1] = {
+float D_L09_00161394 = {
 #include "data_inc/l09/D_L09_00161394.inc"
 };
 
-u32 D_L09_00161398[1] = {
+float airship_part_initial_downward_acceleration_range_start __asm__("D_L09_00161398") = {
 #include "data_inc/l09/D_L09_00161398.inc"
 };
 
-u32 D_L09_0016139C[1] = {
+float airship_part_initial_downward_acceleration_range_end __asm__("D_L09_0016139C") = {
 #include "data_inc/l09/D_L09_0016139C.inc"
 };
 
-u32 D_L09_001613A0[1] = {
+float airship_part_downward_acceleration_override_range_start __asm__("D_L09_001613A0") = {
 #include "data_inc/l09/D_L09_001613A0.inc"
 };
 
-u32 D_L09_001613A4[1] = {
+float airship_part_downward_acceleration_override_range_end __asm__("D_L09_001613A4") = {
 #include "data_inc/l09/D_L09_001613A4.inc"
 };
 
-u32 D_L09_001613A8[1] = {
+float airship_part_breakup_offset_velocity_scale __asm__("D_L09_001613A8") = {
 #include "data_inc/l09/D_L09_001613A8.inc"
 };
 
-u32 D_L09_001613AC[1] = {
+float airship_part_breakup_away_from_hero_speed __asm__("D_L09_001613AC") = {
 #include "data_inc/l09/D_L09_001613AC.inc"
 };
 
-u32 D_L09_001613B0[1] = {
+float airship_part_initial_tumble_x_speed_limit_degrees __asm__("D_L09_001613B0") = {
 #include "data_inc/l09/D_L09_001613B0.inc"
 };
 
-u32 D_L09_001613B4[1] = {
+float airship_part_initial_tumble_y_speed_limit_degrees __asm__("D_L09_001613B4") = {
 #include "data_inc/l09/D_L09_001613B4.inc"
 };
 
-u32 D_L09_001613B8[1] = {
+float airship_part_breakup_away_from_hero_speed_override __asm__("D_L09_001613B8") = {
 #include "data_inc/l09/D_L09_001613B8.inc"
 };
 
-u32 D_L09_001613BC[1] = {
+float airship_hull_breakup_wait_x_rotation_speed_degrees __asm__("D_L09_001613BC") = {
 #include "data_inc/l09/D_L09_001613BC.inc"
 };
 
-u32 D_L09_001613C0[1] = {
+int airship_part_breakup_delay_range_start __asm__("D_L09_001613C0") = {
 #include "data_inc/l09/D_L09_001613C0.inc"
 };
 
-u32 D_L09_001613C4[1] = {
+int airship_part_breakup_delay_range_end __asm__("D_L09_001613C4") = {
 #include "data_inc/l09/D_L09_001613C4.inc"
 };
 
@@ -614,15 +614,15 @@ f32 D_L09_001613F8[2] = {
 #include "data_inc/l09/D_L09_001613F8.inc"
 };
 
-u32 D_L09_00161400[1] = {
+float seeker_hurt_knockback_xy_scale __asm__("D_L09_00161400") = {
 #include "data_inc/l09/D_L09_00161400.inc"
 };
 
-u32 D_L09_00161404[1] = {
+float seeker_fatal_knockback_z_scale __asm__("D_L09_00161404") = {
 #include "data_inc/l09/D_L09_00161404.inc"
 };
 
-u32 D_L09_00161408[1] = {
+float seeker_fatal_knockback_xy_scale __asm__("D_L09_00161408") = {
 #include "data_inc/l09/D_L09_00161408.inc"
 };
 
@@ -1063,27 +1063,27 @@ u32 D_L09_00161A00[1] = {
 #include "data_inc/l09/D_L09_00161A00.inc"
 };
 
-u32 D_L09_00161A04[1] = {
+float platform_active_tilt_error_gain __asm__("D_L09_00161A04") = {
 #include "data_inc/l09/D_L09_00161A04.inc"
 };
 
-u32 D_L09_00161A08[1] = {
+float platform_active_tilt_velocity_damping __asm__("D_L09_00161A08") = {
 #include "data_inc/l09/D_L09_00161A08.inc"
 };
 
-u32 D_L09_00161A0C[1] = {
+float platform_active_tilt_velocity_limit __asm__("D_L09_00161A0C") = {
 #include "data_inc/l09/D_L09_00161A0C.inc"
 };
 
-u32 D_L09_00161A10[1] = {
+float platform_return_tilt_error_gain __asm__("D_L09_00161A10") = {
 #include "data_inc/l09/D_L09_00161A10.inc"
 };
 
-u32 D_L09_00161A14[1] = {
+float platform_return_tilt_velocity_damping __asm__("D_L09_00161A14") = {
 #include "data_inc/l09/D_L09_00161A14.inc"
 };
 
-u32 D_L09_00161A18[1] = {
+float platform_return_tilt_velocity_limit __asm__("D_L09_00161A18") = {
 #include "data_inc/l09/D_L09_00161A18.inc"
 };
 
@@ -1387,11 +1387,11 @@ u32 D_L09_00161DA0[9] = {
 #include "data_inc/l09/D_L09_00161DA0.inc"
 };
 
-u32 D_L09_00161DC4[1] = {
+float floating_ship_piece_hero_offset_tilt_gain __asm__("D_L09_00161DC4") = {
 #include "data_inc/l09/D_L09_00161DC4.inc"
 };
 
-u32 D_L09_00161DC8[1] = {
+float floating_ship_piece_sink_speed __asm__("D_L09_00161DC8") = {
 #include "data_inc/l09/D_L09_00161DC8.inc"
 };
 
@@ -1399,23 +1399,23 @@ f32 D_L09_00161DCC[2] = {
 #include "data_inc/l09/D_L09_00161DCC.inc"
 };
 
-u32 D_L09_00161DD4[1] = {
+float floating_ship_piece_loaded_tilt_time_squared_gain __asm__("D_L09_00161DD4") = {
 #include "data_inc/l09/D_L09_00161DD4.inc"
 };
 
-u32 D_L09_00161DD8[1] = {
+float floating_ship_piece_loaded_tilt_frame_scale_squared_gain __asm__("D_L09_00161DD8") = {
 #include "data_inc/l09/D_L09_00161DD8.inc"
 };
 
-u32 D_L09_00161DDC[1] = {
+float floating_ship_piece_loaded_tilt_snap_tolerance_scale __asm__("D_L09_00161DDC") = {
 #include "data_inc/l09/D_L09_00161DDC.inc"
 };
 
-u32 D_L09_00161DE0[1] = {
+float floating_ship_piece_return_tilt_time_squared_gain __asm__("D_L09_00161DE0") = {
 #include "data_inc/l09/D_L09_00161DE0.inc"
 };
 
-u32 D_L09_00161DE4[1] = {
+float floating_ship_piece_return_tilt_frame_scale_squared_gain __asm__("D_L09_00161DE4") = {
 #include "data_inc/l09/D_L09_00161DE4.inc"
 };
 

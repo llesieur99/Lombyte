@@ -530,87 +530,87 @@ u32 D_L15_001613D0[1] = {
 
 u32 D_L15_001613E8[1] = {0};
 
-u32 D_L15_001613F0[1] = {
+float sentrybot_knockback_gravity __asm__("D_L15_001613F0") = {
 #include "data_inc/l15/D_L15_001613F0.inc"
 };
 
-u32 D_L15_001613F4[1] = {
+float sentrybot_death_knockback_gravity __asm__("D_L15_001613F4") = {
 #include "data_inc/l15/D_L15_001613F4.inc"
 };
 
-u32 D_L15_001613F8[1] = {
+float sentrybot_recoverable_knockback_vertical_speed __asm__("D_L15_001613F8") = {
 #include "data_inc/l15/D_L15_001613F8.inc"
 };
 
-u32 D_L15_001613FC[1] = {
+float sentrybot_recoverable_knockback_horizontal_speed __asm__("D_L15_001613FC") = {
 #include "data_inc/l15/D_L15_001613FC.inc"
 };
 
 u32 D_L15_00161400[1] = {0};
 
-u32 D_L15_00161404[1] = {
+float sentrybot_death_knockback_vertical_speed __asm__("D_L15_00161404") = {
 #include "data_inc/l15/D_L15_00161404.inc"
 };
 
-u32 D_L15_00161408[1] = {
+float sentrybot_death_knockback_horizontal_speed __asm__("D_L15_00161408") = {
 #include "data_inc/l15/D_L15_00161408.inc"
 };
 
-u32 D_L15_0016140C[1] = {
+float sentrybot_death_knockback_horizontal_speed_approach_rate __asm__("D_L15_0016140C") = {
 #include "data_inc/l15/D_L15_0016140C.inc"
 };
 
-u32 D_L15_00161410[1] = {
+float sentrybot_emission_vector_speed __asm__("D_L15_00161410") = {
 #include "data_inc/l15/D_L15_00161410.inc"
 };
 
 u32 D_L15_00161414[1] = {0};
 
-u32 D_L15_00161418[1] = {
+int rocket_trail_spark_initial_configuration_word __asm__("D_L15_00161418") = {
 #include "data_inc/l15/D_L15_00161418.inc"
 };
 
-u32 D_L15_0016141C[1] = {
+int rocket_trail_spark_second_configuration_word __asm__("D_L15_0016141C") = {
 #include "data_inc/l15/D_L15_0016141C.inc"
 };
 
-u32 D_L15_00161420[1] = {
+float rocket_trail_spark_first_vector_fourth_component __asm__("D_L15_00161420") = {
 #include "data_inc/l15/D_L15_00161420.inc"
 };
 
-u32 D_L15_00161424[1] = {
+float rocket_trail_spark_second_vector_fourth_component __asm__("D_L15_00161424") = {
 #include "data_inc/l15/D_L15_00161424.inc"
 };
 
-u32 D_L15_00161428[1] = {
+float rocket_trail_spark_frame_count_range_start __asm__("D_L15_00161428") = {
 #include "data_inc/l15/D_L15_00161428.inc"
 };
 
-u32 D_L15_0016142C[1] = {
+float rocket_trail_spark_frame_count_range_end __asm__("D_L15_0016142C") = {
 #include "data_inc/l15/D_L15_0016142C.inc"
 };
 
-u32 D_L15_00161430[1] = {
+float rocket_trail_spark_second_frame_count_range_start __asm__("D_L15_00161430") = {
 #include "data_inc/l15/D_L15_00161430.inc"
 };
 
-u32 D_L15_00161434[1] = {
+float rocket_trail_spark_second_frame_count_range_end __asm__("D_L15_00161434") = {
 #include "data_inc/l15/D_L15_00161434.inc"
 };
 
-u32 D_L15_00161438[1] = {
+float rocket_trail_spark_third_frame_count_range_start __asm__("D_L15_00161438") = {
 #include "data_inc/l15/D_L15_00161438.inc"
 };
 
-u32 D_L15_0016143C[1] = {
+float rocket_trail_spark_third_frame_count_range_end __asm__("D_L15_0016143C") = {
 #include "data_inc/l15/D_L15_0016143C.inc"
 };
 
-u32 D_L15_00161440[1] = {
+float rocket_trail_spark_first_noise_radius_factor __asm__("D_L15_00161440") = {
 #include "data_inc/l15/D_L15_00161440.inc"
 };
 
-u32 D_L15_00161444[1] = {
+float rocket_trail_spark_second_noise_radius_factor __asm__("D_L15_00161444") = {
 #include "data_inc/l15/D_L15_00161444.inc"
 };
 
@@ -620,15 +620,15 @@ u32 D_L15_0016144C[2] = {
 #include "data_inc/l15/D_L15_0016144C.inc"
 };
 
-u32 D_L15_00161454[1] = {
+int rocket_trail_spark_lookup_index_and_flags __asm__("D_L15_00161454") = {
 #include "data_inc/l15/D_L15_00161454.inc"
 };
 
-u32 D_L15_00161458[1] = {
+float rocket_detonation_glow_scale __asm__("D_L15_00161458") = {
 #include "data_inc/l15/D_L15_00161458.inc"
 };
 
-u32 D_L15_0016145C[1] = {
+int rocket_detonation_glow_lifetime_frames __asm__("D_L15_0016145C") = {
 #include "data_inc/l15/D_L15_0016145C.inc"
 };
 
@@ -1057,11 +1057,11 @@ f32 D_L15_00161AE4[7] = {
 #include "data_inc/l15/D_L15_00161AE4.inc"
 };
 
-u32 D_L15_00161B00[1] = {
+float ultramech_knockback_gravity __asm__("D_L15_00161B00") = {
 #include "data_inc/l15/D_L15_00161B00.inc"
 };
 
-u32 D_L15_00161B04[1] = {
+float ultramech_knockback_vertical_speed __asm__("D_L15_00161B04") = {
 #include "data_inc/l15/D_L15_00161B04.inc"
 };
 
@@ -1089,11 +1089,11 @@ u32 D_L15_00161B28[1] = {
 #include "data_inc/l15/D_L15_00161B28.inc"
 };
 
-u32 D_L15_00161B2C[1] = {
+float ultramech_pre_hit_scale_multiplier __asm__("D_L15_00161B2C") = {
 #include "data_inc/l15/D_L15_00161B2C.inc"
 };
 
-u32 D_L15_00161B30[1] = {
+float ultramech_post_hit_scale_multiplier __asm__("D_L15_00161B30") = {
 #include "data_inc/l15/D_L15_00161B30.inc"
 };
 
@@ -1175,7 +1175,7 @@ u32 D_L15_00161BC4[1] = {
 #include "data_inc/l15/D_L15_00161BC4.inc"
 };
 
-u32 D_L15_00161BC8[1] = {
+float electric_water_on_duration_seconds __asm__("D_L15_00161BC8") = {
 #include "data_inc/l15/D_L15_00161BC8.inc"
 };
 
@@ -1219,7 +1219,7 @@ u32 D_L15_00161BF4[1] = {
 #include "data_inc/l15/D_L15_00161BF4.inc"
 };
 
-u32 D_L15_00161BF8[1] = {
+int electric_water_bolt_init_requested __asm__("D_L15_00161BF8") = {
 #include "data_inc/l15/D_L15_00161BF8.inc"
 };
 
@@ -1325,7 +1325,7 @@ u32 D_L15_00161C78[5] = {
 #include "data_inc/l15/D_L15_00161C78.inc"
 };
 
-u32 D_L15_00161C8C[1] = {
+int electric_water_bolt_initial_frame_count __asm__("D_L15_00161C8C") = {
 #include "data_inc/l15/D_L15_00161C8C.inc"
 };
 
@@ -1357,7 +1357,7 @@ u32 D_L15_00161CAC[2] = {
 #include "data_inc/l15/D_L15_00161CAC.inc"
 };
 
-u32 D_L15_00161CB4[1] = {
+float l15_electric_water_bolt_start_first_quad_base_scale __asm__("D_L15_00161CB4") = {
 #include "data_inc/l15/D_L15_00161CB4.inc"
 };
 
@@ -1605,11 +1605,11 @@ u32 D_L15_001620D8[5] = {
 #include "data_inc/l15/D_L15_001620D8.inc"
 };
 
-u32 D_L15_001620F8[1] = {
+float ripple_mesh_buffers_radial_wavelength __asm__("D_L15_001620F8") = {
 #include "data_inc/l15/D_L15_001620F8.inc"
 };
 
-u32 D_L15_001620FC[1] = {
+float ripple_mesh_buffers_phase_advance_divisor __asm__("D_L15_001620FC") = {
 #include "data_inc/l15/D_L15_001620FC.inc"
 };
 
@@ -1621,11 +1621,11 @@ u32 D_L15_00162128[6] = {
 #include "data_inc/l15/D_L15_00162128.inc"
 };
 
-u32 D_L15_00162164[1] = {
+float ripple_mesh_phase_advance_divisor __asm__("D_L15_00162164") = {
 #include "data_inc/l15/D_L15_00162164.inc"
 };
 
-u32 D_L15_00162190[2] = {
+char quartu_cutscene_message_format[8] __asm__("D_L15_00162190") = {
 #include "data_inc/l15/D_L15_00162190.inc"
 };
 
@@ -1645,7 +1645,7 @@ u32 D_L15_001621D4[1] = {0};
 
 u32 D_L15_001621DC[1] = {0};
 
-u32 D_L15_001621F4[1] = {
+float scaled_ripple_phase_advance_divisor __asm__("D_L15_001621F4") = {
 #include "data_inc/l15/D_L15_001621F4.inc"
 };
 
@@ -1667,7 +1667,7 @@ u32 D_L15_00162244[1] = {0};
 
 u32 D_L15_0016224C[1] = {0};
 
-u32 D_L15_00162264[1] = {
+float ripple_88_phase_advance_divisor __asm__("D_L15_00162264") = {
 #include "data_inc/l15/D_L15_00162264.inc"
 };
 

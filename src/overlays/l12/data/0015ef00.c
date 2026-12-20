@@ -846,75 +846,75 @@ u16 D_L12_0016183A[1] = {
 #include "data_inc/l12/D_L12_0016183A.inc"
 };
 
-u32 D_L12_00161844[1] = {
+float l12_anklebiter_spark_burst_origin_jitter __asm__("D_L12_00161844") = {
 #include "data_inc/l12/D_L12_00161844.inc"
 };
 
-u32 D_L12_00161848[1] = {
+float l12_anklebiter_spark_position_jitter __asm__("D_L12_00161848") = {
 #include "data_inc/l12/D_L12_00161848.inc"
 };
 
-u32 D_L12_0016184C[1] = {
+float l12_anklebiter_spark_velocity_jitter_scale __asm__("D_L12_0016184C") = {
 #include "data_inc/l12/D_L12_0016184C.inc"
 };
 
-u32 D_L12_00161850[1] = {
+float l12_anklebiter_spark_horizontal_speed_range_start __asm__("D_L12_00161850") = {
 #include "data_inc/l12/D_L12_00161850.inc"
 };
 
-u32 D_L12_00161854[1] = {
+float l12_anklebiter_spark_horizontal_speed_range_end __asm__("D_L12_00161854") = {
 #include "data_inc/l12/D_L12_00161854.inc"
 };
 
-u32 D_L12_00161858[1] = {
+float l12_anklebiter_spark_vertical_speed_range_start __asm__("D_L12_00161858") = {
 #include "data_inc/l12/D_L12_00161858.inc"
 };
 
-u32 D_L12_0016185C[1] = {
+float l12_anklebiter_spark_vertical_speed_range_end __asm__("D_L12_0016185C") = {
 #include "data_inc/l12/D_L12_0016185C.inc"
 };
 
-u32 D_L12_00161860[1] = {
+float l12_anklebiter_spark_downward_velocity_scale __asm__("D_L12_00161860") = {
 #include "data_inc/l12/D_L12_00161860.inc"
 };
 
-u32 D_L12_00161864[1] = {
+float D_L12_00161864 = {
 #include "data_inc/l12/D_L12_00161864.inc"
 };
 
-u32 D_L12_00161868[1] = {
+float D_L12_00161868 = {
 #include "data_inc/l12/D_L12_00161868.inc"
 };
 
-u32 D_L12_00161884[1] = {
+int l12_anklebiter_spark_random_time_base __asm__("D_L12_00161884") = {
 #include "data_inc/l12/D_L12_00161884.inc"
 };
 
-u32 D_L12_00161888[1] = {
+float spark_scatter_vertical_z_range_start __asm__("D_L12_00161888") = {
 #include "data_inc/l12/D_L12_00161888.inc"
 };
 
-u32 D_L12_0016188C[1] = {
+float spark_scatter_vertical_z_range_end __asm__("D_L12_0016188C") = {
 #include "data_inc/l12/D_L12_0016188C.inc"
 };
 
-u32 D_L12_00161890[1] = {
+float spark_scatter_radial_z_range_start __asm__("D_L12_00161890") = {
 #include "data_inc/l12/D_L12_00161890.inc"
 };
 
-u32 D_L12_00161894[1] = {
+float spark_scatter_radial_z_range_end __asm__("D_L12_00161894") = {
 #include "data_inc/l12/D_L12_00161894.inc"
 };
 
-u32 D_L12_00161898[1] = {
+float spark_scatter_radial_xy_scale_range_start __asm__("D_L12_00161898") = {
 #include "data_inc/l12/D_L12_00161898.inc"
 };
 
-u32 D_L12_0016189C[1] = {
+float spark_scatter_radial_xy_scale_range_end __asm__("D_L12_0016189C") = {
 #include "data_inc/l12/D_L12_0016189C.inc"
 };
 
-u32 D_L12_001618A0[1] = {
+float spark_scatter_vertical_vector_w __asm__("D_L12_001618A0") = {
 #include "data_inc/l12/D_L12_001618A0.inc"
 };
 
@@ -922,39 +922,39 @@ u32 D_L12_001618A4[2] = {
 #include "data_inc/l12/D_L12_001618A4.inc"
 };
 
-u32 D_L12_001618AC[1] = {
+int spark_scatter_frame_count_range_start __asm__("D_L12_001618AC") = {
 #include "data_inc/l12/D_L12_001618AC.inc"
 };
 
-u32 D_L12_001618B0[1] = {
+int spark_scatter_frame_count_range_end __asm__("D_L12_001618B0") = {
 #include "data_inc/l12/D_L12_001618B0.inc"
 };
 
-u32 D_L12_001618B4[1] = {
+int spark_scatter_second_frame_count_range_start __asm__("D_L12_001618B4") = {
 #include "data_inc/l12/D_L12_001618B4.inc"
 };
 
-u32 D_L12_001618B8[1] = {
+int spark_scatter_second_frame_count_range_end __asm__("D_L12_001618B8") = {
 #include "data_inc/l12/D_L12_001618B8.inc"
 };
 
-u32 D_L12_001618BC[1] = {
+int spark_scatter_third_frame_count_range_start __asm__("D_L12_001618BC") = {
 #include "data_inc/l12/D_L12_001618BC.inc"
 };
 
-u32 D_L12_001618C0[1] = {
+int spark_scatter_third_frame_count_range_end __asm__("D_L12_001618C0") = {
 #include "data_inc/l12/D_L12_001618C0.inc"
 };
 
-u32 D_L12_001618D0[1] = {
+f32 hoven_anklebiter_nonlethal_knockback_z_scale __asm__("D_L12_001618D0") = {
 #include "data_inc/l12/D_L12_001618D0.inc"
 };
 
-u32 D_L12_001618D4[1] = {
+f32 hoven_anklebiter_nonlethal_knockback_scale __asm__("D_L12_001618D4") = {
 #include "data_inc/l12/D_L12_001618D4.inc"
 };
 
-u32 D_L12_001618D8[1] = {
+float hoven_anklebiter_leap_launch_speed __asm__("D_L12_001618D8") = {
 #include "data_inc/l12/D_L12_001618D8.inc"
 };
 
@@ -1003,15 +1003,15 @@ u16 D_L12_001619A6[1] = {
 #include "data_inc/l12/D_L12_001619A6.inc"
 };
 
-u32 D_L12_001619A8[1] = {
+float helicopter_path_speed __asm__("D_L12_001619A8") = {
 #include "data_inc/l12/D_L12_001619A8.inc"
 };
 
-u32 D_L12_001619AC[1] = {
+float D_L12_001619AC = {
 #include "data_inc/l12/D_L12_001619AC.inc"
 };
 
-u32 D_L12_001619B0[1] = {
+float helicopter_rotation_smoothing_divisor __asm__("D_L12_001619B0") = {
 #include "data_inc/l12/D_L12_001619B0.inc"
 };
 
@@ -1041,27 +1041,27 @@ f32 D_L12_001619D8[2] = {
 #include "data_inc/l12/D_L12_001619D8.inc"
 };
 
-u32 D_L12_001619E0[1] = {
+float water_reservoir_effect_delta_fourth_component_range_start __asm__("D_L12_001619E0") = {
 #include "data_inc/l12/D_L12_001619E0.inc"
 };
 
-u32 D_L12_001619E4[1] = {
+float water_reservoir_effect_delta_fourth_component_range_end __asm__("D_L12_001619E4") = {
 #include "data_inc/l12/D_L12_001619E4.inc"
 };
 
-u32 D_L12_001619EC[1] = {
+int water_reservoir_effect_delta_scale_divisor __asm__("D_L12_001619EC") = {
 #include "data_inc/l12/D_L12_001619EC.inc"
 };
 
-u32 D_L12_001619FC[1] = {
+float water_reservoir_unmirrored_effect_spawn_z_offset __asm__("D_L12_001619FC") = {
 #include "data_inc/l12/D_L12_001619FC.inc"
 };
 
-u32 D_L12_00161A00[1] = {
+float water_reservoir_effect_delta_z_reference __asm__("D_L12_00161A00") = {
 #include "data_inc/l12/D_L12_00161A00.inc"
 };
 
-u32 D_L12_00161A04[1] = {
+float water_reservoir_mirrored_effect_spawn_z_offset __asm__("D_L12_00161A04") = {
 #include "data_inc/l12/D_L12_00161A04.inc"
 };
 
@@ -1313,7 +1313,7 @@ u32 D_L12_00161DC8[1] = {
 
 u32 D_L12_00161DCC[1] = {0};
 
-u32 D_L12_00161DD0[1] = {
+int oscillating_link_strip_blend_subtrahend_color_selector __asm__("D_L12_00161DD0") = {
 #include "data_inc/l12/D_L12_00161DD0.inc"
 };
 
@@ -1323,25 +1323,25 @@ u32 D_L12_00161DD8[5] = {
 #include "data_inc/l12/D_L12_00161DD8.inc"
 };
 
-u32 D_L12_00161DEC[1] = {
+int oscillating_link_strip_fade_source_color __asm__("D_L12_00161DEC") = {
 #include "data_inc/l12/D_L12_00161DEC.inc"
 };
 
-u32 D_L12_00161DF0[1] = {
+int oscillating_link_strip_fade_target_color __asm__("D_L12_00161DF0") = {
 #include "data_inc/l12/D_L12_00161DF0.inc"
 };
 
-u32 D_L12_00161DF4[1] = {
+float oscillating_link_strip_segment_u_step __asm__("D_L12_00161DF4") = {
 #include "data_inc/l12/D_L12_00161DF4.inc"
 };
 
 u32 D_L12_00161DF8[1] = {0};
 
-u32 D_L12_00161DFC[1] = {
+float oscillating_link_strip_scroll_rate __asm__("D_L12_00161DFC") = {
 #include "data_inc/l12/D_L12_00161DFC.inc"
 };
 
-u32 D_L12_00161E00[1] = {
+float oscillating_link_strip_random_delta_magnitude_rate __asm__("D_L12_00161E00") = {
 #include "data_inc/l12/D_L12_00161E00.inc"
 };
 
@@ -1375,25 +1375,25 @@ u32 D_L12_00161E28[1] = {
 #include "data_inc/l12/D_L12_00161E28.inc"
 };
 
-u32 D_L12_00161E2C[1] = {
+int hoven_turret_hud_health_dial_vertex_0_uv __asm__("D_L12_00161E2C") = {
 #include "data_inc/l12/D_L12_00161E2C.inc"
 };
 
-u32 D_L12_00161E30[1] = {
+int hoven_turret_hud_health_dial_vertex_1_uv __asm__("D_L12_00161E30") = {
 #include "data_inc/l12/D_L12_00161E30.inc"
 };
 
-u32 D_L12_00161E34[1] = {
+int hoven_turret_hud_health_dial_vertex_2_uv __asm__("D_L12_00161E34") = {
 #include "data_inc/l12/D_L12_00161E34.inc"
 };
 
 u32 D_L12_00161E38[1] = {0};
 
-u32 D_L12_00161E3C[1] = {
+int hoven_turret_hud_yaw_indicator_texture_index __asm__("D_L12_00161E3C") = {
 #include "data_inc/l12/D_L12_00161E3C.inc"
 };
 
-u32 D_L12_00161E40[1] = {
+int hoven_turret_hud_pitch_indicator_texture_index __asm__("D_L12_00161E40") = {
 #include "data_inc/l12/D_L12_00161E40.inc"
 };
 
@@ -1407,23 +1407,23 @@ u32 D_L12_00161E48[1] = {
 
 u32 D_L12_00161E4C[1] = {0};
 
-u32 D_L12_00161E50[1] = {
+int hoven_turret_hud_orientation_indicator_vertex_1_uv __asm__("D_L12_00161E50") = {
 #include "data_inc/l12/D_L12_00161E50.inc"
 };
 
-u32 D_L12_00161E54[1] = {
+int hoven_turret_hud_orientation_indicator_vertex_2_uv __asm__("D_L12_00161E54") = {
 #include "data_inc/l12/D_L12_00161E54.inc"
 };
 
-u32 D_L12_00161E58[1] = {
+int hoven_turret_hud_orientation_indicator_vertex_3_uv __asm__("D_L12_00161E58") = {
 #include "data_inc/l12/D_L12_00161E58.inc"
 };
 
-u32 D_L12_00161E5C[1] = {
+int hoven_turret_hud_frame_texture_index_offset __asm__("D_L12_00161E5C") = {
 #include "data_inc/l12/D_L12_00161E5C.inc"
 };
 
-u32 D_L12_00161E60[1] = {
+float hoven_turret_destruction_view_offset_distance_min __asm__("D_L12_00161E60") = {
 #include "data_inc/l12/D_L12_00161E60.inc"
 };
 
@@ -1431,11 +1431,11 @@ f32 D_L12_00161E64[17] = {
 #include "data_inc/l12/D_L12_00161E64.inc"
 };
 
-u32 D_L12_00161EA8[1] = {
+float hoven_turret_pitch_min __asm__("D_L12_00161EA8") = {
 #include "data_inc/l12/D_L12_00161EA8.inc"
 };
 
-u32 D_L12_00161EAC[1] = {
+float hoven_turret_pitch_max __asm__("D_L12_00161EAC") = {
 #include "data_inc/l12/D_L12_00161EAC.inc"
 };
 
@@ -1443,27 +1443,27 @@ u32 D_L12_00161EB0[8] = {
 #include "data_inc/l12/D_L12_00161EB0.inc"
 };
 
-u32 D_L12_00161ED0[1] = {
+float hoven_turret_yaw_input_rate __asm__("D_L12_00161ED0") = {
 #include "data_inc/l12/D_L12_00161ED0.inc"
 };
 
-u32 D_L12_00161ED4[1] = {
+float hoven_turret_pitch_input_rate __asm__("D_L12_00161ED4") = {
 #include "data_inc/l12/D_L12_00161ED4.inc"
 };
 
-u32 D_L12_00161ED8[1] = {
+float hoven_turret_yaw_acceleration_rate __asm__("D_L12_00161ED8") = {
 #include "data_inc/l12/D_L12_00161ED8.inc"
 };
 
-u32 D_L12_00161EDC[1] = {
+float hoven_turret_pitch_acceleration_rate __asm__("D_L12_00161EDC") = {
 #include "data_inc/l12/D_L12_00161EDC.inc"
 };
 
-u32 D_L12_00161EE0[1] = {
+float hoven_turret_yaw_braking_rate __asm__("D_L12_00161EE0") = {
 #include "data_inc/l12/D_L12_00161EE0.inc"
 };
 
-u32 D_L12_00161EE4[1] = {
+float hoven_turret_pitch_braking_rate __asm__("D_L12_00161EE4") = {
 #include "data_inc/l12/D_L12_00161EE4.inc"
 };
 
@@ -1481,11 +1481,11 @@ u32 D_L12_00161F04[1] = {0};
 
 u32 D_L12_00161F08[1] = {0};
 
-u32 D_L12_00161F0C[1] = {
+int hoven_turret_hud_frame_vertex_1_uv __asm__("D_L12_00161F0C") = {
 #include "data_inc/l12/D_L12_00161F0C.inc"
 };
 
-u32 D_L12_00161F10[1] = {
+int hoven_turret_hud_frame_vertex_2_uv __asm__("D_L12_00161F10") = {
 #include "data_inc/l12/D_L12_00161F10.inc"
 };
 
@@ -1497,15 +1497,15 @@ u32 D_L12_00161F20[1] = {0};
 
 u32 D_L12_00161F24[1] = {0};
 
-u32 D_L12_00161F28[1] = {
+float planetbuster_maximus_rotation_oscillation_common_factor_phase_rate_degrees __asm__("D_L12_00161F28") = {
 #include "data_inc/l12/D_L12_00161F28.inc"
 };
 
-u32 D_L12_00161F2C[1] = {
+float planetbuster_maximus_rotation_oscillation_component_mix_phase_rate_degrees __asm__("D_L12_00161F2C") = {
 #include "data_inc/l12/D_L12_00161F2C.inc"
 };
 
-u32 D_L12_00161F30[1] = {
+float planetbuster_maximus_rotation_oscillation_amplitude __asm__("D_L12_00161F30") = {
 #include "data_inc/l12/D_L12_00161F30.inc"
 };
 
@@ -1524,7 +1524,7 @@ struct {
 #include "data_inc/l12/D_L12_00161F74.inc"
 };
 
-u32 D_L12_00161F90[1] = {
+int hoven_jittered_first_packet_vertex_color __asm__("D_L12_00161F90") = {
 #include "data_inc/l12/D_L12_00161F90.inc"
 };
 
@@ -1534,19 +1534,19 @@ u32 D_L12_00161F94[10] = {
 
 u32 D_L12_00161FBC[1] = {0};
 
-u32 D_L12_00161FC0[1] = {
+int hoven_jittered_first_packet_blend_subtrahend_selector __asm__("D_L12_00161FC0") = {
 #include "data_inc/l12/D_L12_00161FC0.inc"
 };
 
 u32 D_L12_00161FC4[1] = {0};
 
-u32 D_L12_00161FC8[1] = {
+int hoven_jittered_first_packet_blend_addend_selector __asm__("D_L12_00161FC8") = {
 #include "data_inc/l12/D_L12_00161FC8.inc"
 };
 
 u32 D_L12_00161FCC[1] = {0};
 
-u32 D_L12_00161FD0[1] = {
+int hoven_jittered_second_packet_blend_subtrahend_selector __asm__("D_L12_00161FD0") = {
 #include "data_inc/l12/D_L12_00161FD0.inc"
 };
 
@@ -1626,7 +1626,7 @@ u32 D_L12_001620C4[4] = {
 #include "data_inc/l12/D_L12_001620C4.inc"
 };
 
-u32 D_L12_001620D4[1] = {
+int hoven_scrolling_second_layer_fixed_alpha __asm__("D_L12_001620D4") = {
 #include "data_inc/l12/D_L12_001620D4.inc"
 };
 
@@ -1636,7 +1636,7 @@ u32 D_L12_001620DC[1] = {
 #include "data_inc/l12/D_L12_001620DC.inc"
 };
 
-u32 D_L12_001620E0[1] = {
+float hoven_scrolling_layer_phase_rates[1] __asm__("D_L12_001620E0") = {
 #include "data_inc/l12/D_L12_001620E0.inc"
 };
 

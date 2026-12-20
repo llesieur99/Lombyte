@@ -528,7 +528,7 @@ u32 D_L11_001613C4[3] = {
 #include "data_inc/l11/D_L11_001613C4.inc"
 };
 
-u32 D_L11_001613D0[1] = {
+float resort_owner_follow_hero_speed __asm__("D_L11_001613D0") = {
 #include "data_inc/l11/D_L11_001613D0.inc"
 };
 
@@ -546,11 +546,11 @@ u32 D_L11_00161404[3] = {
 #include "data_inc/l11/D_L11_00161404.inc"
 };
 
-u32 D_L11_00161410[1] = {
+float resort_owner_gate_jump_target_local_z_offset __asm__("D_L11_00161410") = {
 #include "data_inc/l11/D_L11_00161410.inc"
 };
 
-u32 D_L11_00161414[1] = {
+float resort_owner_gate_jump_target_local_y_offset __asm__("D_L11_00161414") = {
 #include "data_inc/l11/D_L11_00161414.inc"
 };
 
@@ -1279,15 +1279,15 @@ u32 D_L11_00161DA4[3] = {0};
 
 u32 D_L11_00161DB8[2] = {0};
 
-u32 D_L11_00161DCC[1] = {
+int l11_projectile_trail_initial_particle_scalar __asm__("D_L11_00161DCC") = {
 #include "data_inc/l11/D_L11_00161DCC.inc"
 };
 
-u32 D_L11_00161DD4[1] = {
+float pokitaru_boat_path_speed __asm__("D_L11_00161DD4") = {
 #include "data_inc/l11/D_L11_00161DD4.inc"
 };
 
-u32 D_L11_00161DD8[1] = {
+float pokitaru_boat_turn_acceleration_degrees __asm__("D_L11_00161DD8") = {
 #include "data_inc/l11/D_L11_00161DD8.inc"
 };
 
@@ -1295,7 +1295,7 @@ f32 D_L11_00161DDC[4] = {
 #include "data_inc/l11/D_L11_00161DDC.inc"
 };
 
-u32 D_L11_00161DEC[1] = {
+float pokitaru_boat_camera_distance __asm__("D_L11_00161DEC") = {
 #include "data_inc/l11/D_L11_00161DEC.inc"
 };
 
@@ -1339,29 +1339,29 @@ u32 D_L11_00161E9C[4] = {
 #include "data_inc/l11/D_L11_00161E9C.inc"
 };
 
-u32 D_L11_00161EB0[1] = {
+float child_set_child_axis2_offset_length __asm__("D_L11_00161EB0") = {
 #include "data_inc/l11/D_L11_00161EB0.inc"
 };
 
-u32 D_L11_00161EB4[1] = {
+float D_L11_00161EB4 = {
 #include "data_inc/l11/D_L11_00161EB4.inc"
 };
 
-u32 D_L11_00161EB8[1] = {
+float child_set_fold_rotation_x_degrees __asm__("D_L11_00161EB8") = {
 #include "data_inc/l11/D_L11_00161EB8.inc"
 };
 
 u32 D_L11_00161EC0[1] = {0};
 
-u32 D_L11_00161EFC[1] = {
+float attached_child_source_axis2_offset_length __asm__("D_L11_00161EFC") = {
 #include "data_inc/l11/D_L11_00161EFC.inc"
 };
 
-u32 D_L11_00161F00[1] = {
+float attached_child_source_axis1_offset_length __asm__("D_L11_00161F00") = {
 #include "data_inc/l11/D_L11_00161F00.inc"
 };
 
-u32 D_L11_00161F04[1] = {
+float attached_child_rotation_y_degrees __asm__("D_L11_00161F04") = {
 #include "data_inc/l11/D_L11_00161F04.inc"
 };
 
@@ -1373,11 +1373,11 @@ u32 D_L11_00161F20[4] = {0};
 
 u32 D_L11_00161F30[4] = {0};
 
-u32 D_L11_00161F40[1] = {
+float child_grid_parent_axis0_offset_length __asm__("D_L11_00161F40") = {
 #include "data_inc/l11/D_L11_00161F40.inc"
 };
 
-u32 D_L11_00161F44[1] = {
+float child_grid_parent_axis1_offset_length __asm__("D_L11_00161F44") = {
 #include "data_inc/l11/D_L11_00161F44.inc"
 };
 
@@ -1385,67 +1385,67 @@ f32 D_L11_00161F48[3] = {
 #include "data_inc/l11/D_L11_00161F48.inc"
 };
 
-u32 D_L11_00161F58[1] = {
+float child_grid_pose_blend_acceleration __asm__("D_L11_00161F58") = {
 #include "data_inc/l11/D_L11_00161F58.inc"
 };
 
-u32 D_L11_00161F5C[1] = {
+float child_grid_pose_blend_deceleration __asm__("D_L11_00161F5C") = {
 #include "data_inc/l11/D_L11_00161F5C.inc"
 };
 
-u32 D_L11_00161F60[1] = {
+float child_grid_pose_blend_max_speed __asm__("D_L11_00161F60") = {
 #include "data_inc/l11/D_L11_00161F60.inc"
 };
 
-u32 D_L11_00161F68[1] = {
+float seesaw_hero_local_x_scale __asm__("D_L11_00161F68") = {
 #include "data_inc/l11/D_L11_00161F68.inc"
 };
 
-u32 D_L11_00161F6C[1] = {
+float seesaw_tilt_feedback_scale __asm__("D_L11_00161F6C") = {
 #include "data_inc/l11/D_L11_00161F6C.inc"
 };
 
-u32 D_L11_00161F70[1] = {
+float seesaw_spin_feedback_scale __asm__("D_L11_00161F70") = {
 #include "data_inc/l11/D_L11_00161F70.inc"
 };
 
-u32 D_L11_00161F74[1] = {
+float seesaw_rider_spin_change_bias_degrees __asm__("D_L11_00161F74") = {
 #include "data_inc/l11/D_L11_00161F74.inc"
 };
 
-u32 D_L11_00161F78[1] = {
+float seesaw_rider_spin_change_gain_degrees __asm__("D_L11_00161F78") = {
 #include "data_inc/l11/D_L11_00161F78.inc"
 };
 
-u32 D_L11_00161F7C[1] = {
+float seesaw_tilt_feedback_gain_degrees __asm__("D_L11_00161F7C") = {
 #include "data_inc/l11/D_L11_00161F7C.inc"
 };
 
-u32 D_L11_00161F80[1] = {
+float seesaw_spin_feedback_gain_degrees __asm__("D_L11_00161F80") = {
 #include "data_inc/l11/D_L11_00161F80.inc"
 };
 
-u32 D_L11_00161F84[1] = {
+float seesaw_fall_tilt_threshold_degrees __asm__("D_L11_00161F84") = {
 #include "data_inc/l11/D_L11_00161F84.inc"
 };
 
-u32 D_L11_00161F88[1] = {
+float psytcopus_knockback_base_gravity __asm__("D_L11_00161F88") = {
 #include "data_inc/l11/D_L11_00161F88.inc"
 };
 
-u32 D_L11_00161F8C[1] = {
+float psytcopus_hurt_knockback_base_vertical_speed __asm__("D_L11_00161F8C") = {
 #include "data_inc/l11/D_L11_00161F8C.inc"
 };
 
-u32 D_L11_00161F90[1] = {
+float psytcopus_hurt_knockback_base_horizontal_speed __asm__("D_L11_00161F90") = {
 #include "data_inc/l11/D_L11_00161F90.inc"
 };
 
-u32 D_L11_00161F94[1] = {
+float psytcopus_death_knockback_base_vertical_speed __asm__("D_L11_00161F94") = {
 #include "data_inc/l11/D_L11_00161F94.inc"
 };
 
-u32 D_L11_00161F98[1] = {
+float psytcopus_death_knockback_base_horizontal_speed __asm__("D_L11_00161F98") = {
 #include "data_inc/l11/D_L11_00161F98.inc"
 };
 
@@ -1459,11 +1459,11 @@ f32 D_L11_00161FD4[5] = {
 #include "data_inc/l11/D_L11_00161FD4.inc"
 };
 
-u32 D_L11_00161FE8[1] = {
+float jet_fighter_startup_speed_increment __asm__("D_L11_00161FE8") = {
 #include "data_inc/l11/D_L11_00161FE8.inc"
 };
 
-u32 D_L11_00161FEC[1] = {
+float jet_fighter_cruise_speed_increment __asm__("D_L11_00161FEC") = {
 #include "data_inc/l11/D_L11_00161FEC.inc"
 };
 
@@ -1471,19 +1471,19 @@ u32 D_L11_00161FF4[1] = {
 #include "data_inc/l11/D_L11_00161FF4.inc"
 };
 
-u32 D_L11_00161FF8[1] = {
+float jet_fighter_boost_speed_limit __asm__("D_L11_00161FF8") = {
 #include "data_inc/l11/D_L11_00161FF8.inc"
 };
 
-u32 D_L11_00161FFC[1] = {
+float jet_fighter_boost_speed_increment __asm__("D_L11_00161FFC") = {
 #include "data_inc/l11/D_L11_00161FFC.inc"
 };
 
-u32 D_L11_00162000[1] = {
+float jet_fighter_cruise_speed_relaxation_factor __asm__("D_L11_00162000") = {
 #include "data_inc/l11/D_L11_00162000.inc"
 };
 
-u32 D_L11_00162008[1] = {
+float jet_fighter_yaw_deflection_scale __asm__("D_L11_00162008") = {
 #include "data_inc/l11/D_L11_00162008.inc"
 };
 
@@ -1491,43 +1491,43 @@ f32 D_L11_0016200C[2] = {
 #include "data_inc/l11/D_L11_0016200C.inc"
 };
 
-u32 D_L11_00162014[1] = {
+float D_L11_00162014 = {
 #include "data_inc/l11/D_L11_00162014.inc"
 };
 
-u32 D_L11_00162018[1] = {
+float D_L11_00162018 = {
 #include "data_inc/l11/D_L11_00162018.inc"
 };
 
-u32 D_L11_0016201C[1] = {
+float D_L11_0016201C = {
 #include "data_inc/l11/D_L11_0016201C.inc"
 };
 
-u32 D_L11_00162020[1] = {
+float D_L11_00162020 = {
 #include "data_inc/l11/D_L11_00162020.inc"
 };
 
-u32 D_L11_00162024[1] = {
+float jet_fighter_camera_base_local_x_offset __asm__("D_L11_00162024") = {
 #include "data_inc/l11/D_L11_00162024.inc"
 };
 
-u32 D_L11_00162028[1] = {
+float jet_fighter_camera_base_local_z_offset __asm__("D_L11_00162028") = {
 #include "data_inc/l11/D_L11_00162028.inc"
 };
 
-u32 D_L11_0016202C[1] = {
+float jet_fighter_alternate_camera_local_x_offset __asm__("D_L11_0016202C") = {
 #include "data_inc/l11/D_L11_0016202C.inc"
 };
 
-u32 D_L11_00162030[1] = {
+float jet_fighter_alternate_camera_local_z_offset __asm__("D_L11_00162030") = {
 #include "data_inc/l11/D_L11_00162030.inc"
 };
 
-u32 D_L11_00162034[1] = {
+float D_L11_00162034 = {
 #include "data_inc/l11/D_L11_00162034.inc"
 };
 
-u32 D_L11_00162038[1] = {
+float D_L11_00162038 = {
 #include "data_inc/l11/D_L11_00162038.inc"
 };
 
@@ -1535,15 +1535,15 @@ u32 D_L11_0016203C[3] = {
 #include "data_inc/l11/D_L11_0016203C.inc"
 };
 
-u32 D_L11_00162048[1] = {
+float jet_fighter_initial_health __asm__("D_L11_00162048") = {
 #include "data_inc/l11/D_L11_00162048.inc"
 };
 
-u32 D_L11_0016204C[1] = {
+float D_L11_0016204C = {
 #include "data_inc/l11/D_L11_0016204C.inc"
 };
 
-u32 D_L11_00162050[1] = {
+float jet_fighter_collision_damage __asm__("D_L11_00162050") = {
 #include "data_inc/l11/D_L11_00162050.inc"
 };
 
@@ -1563,15 +1563,15 @@ f32 D_L11_0016206C[2] = {
 #include "data_inc/l11/D_L11_0016206C.inc"
 };
 
-u32 D_L11_00162074[1] = {
+float jet_fighter_max_health __asm__("D_L11_00162074") = {
 #include "data_inc/l11/D_L11_00162074.inc"
 };
 
-u32 D_L11_00162078[1] = {
+float D_L11_00162078 = {
 #include "data_inc/l11/D_L11_00162078.inc"
 };
 
-u32 D_L11_0016207C[1] = {
+float D_L11_0016207C = {
 #include "data_inc/l11/D_L11_0016207C.inc"
 };
 
@@ -1579,7 +1579,7 @@ f32 D_L11_00162080[3] = {
 #include "data_inc/l11/D_L11_00162080.inc"
 };
 
-u32 D_L11_0016208C[1] = {
+float D_L11_0016208C = {
 #include "data_inc/l11/D_L11_0016208C.inc"
 };
 
@@ -1587,43 +1587,43 @@ f32 D_L11_00162090[3] = {
 #include "data_inc/l11/D_L11_00162090.inc"
 };
 
-u32 D_L11_0016209C[1] = {
+float l11_jet_fighter_horizontal_steering_spring_error_gain __asm__("D_L11_0016209C") = {
 #include "data_inc/l11/D_L11_0016209C.inc"
 };
 
-u32 D_L11_001620A0[1] = {
+float l11_jet_fighter_horizontal_steering_spring_damping_coefficient __asm__("D_L11_001620A0") = {
 #include "data_inc/l11/D_L11_001620A0.inc"
 };
 
-u32 D_L11_001620A4[1] = {
+float jet_fighter_horizontal_steering_snap_threshold_scale __asm__("D_L11_001620A4") = {
 #include "data_inc/l11/D_L11_001620A4.inc"
 };
 
-u32 D_L11_001620A8[1] = {
+float jet_fighter_l3_horizontal_steering_snap_threshold_scale __asm__("D_L11_001620A8") = {
 #include "data_inc/l11/D_L11_001620A8.inc"
 };
 
-u32 D_L11_001620AC[1] = {
+float l11_jet_fighter_vertical_steering_spring_error_gain __asm__("D_L11_001620AC") = {
 #include "data_inc/l11/D_L11_001620AC.inc"
 };
 
-u32 D_L11_001620B0[1] = {
+float l11_jet_fighter_vertical_steering_spring_damping_coefficient __asm__("D_L11_001620B0") = {
 #include "data_inc/l11/D_L11_001620B0.inc"
 };
 
-u32 D_L11_001620B4[1] = {
+float jet_fighter_vertical_steering_snap_threshold_scale __asm__("D_L11_001620B4") = {
 #include "data_inc/l11/D_L11_001620B4.inc"
 };
 
-u32 D_L11_001620B8[1] = {
+float jet_fighter_l3_vertical_steering_snap_threshold_scale __asm__("D_L11_001620B8") = {
 #include "data_inc/l11/D_L11_001620B8.inc"
 };
 
-u32 D_L11_001620BC[1] = {
+float l11_jet_fighter_rotation_x_spring_error_gain __asm__("D_L11_001620BC") = {
 #include "data_inc/l11/D_L11_001620BC.inc"
 };
 
-u32 D_L11_001620C0[1] = {
+float l11_jet_fighter_rotation_x_spring_damping_coefficient __asm__("D_L11_001620C0") = {
 #include "data_inc/l11/D_L11_001620C0.inc"
 };
 
@@ -1631,91 +1631,91 @@ f32 D_L11_001620C4[7] = {
 #include "data_inc/l11/D_L11_001620C4.inc"
 };
 
-u32 D_L11_001620E0[1] = {
+float l11_jet_fighter_camera_rotation_x_spring_error_gain __asm__("D_L11_001620E0") = {
 #include "data_inc/l11/D_L11_001620E0.inc"
 };
 
-u32 D_L11_001620E4[1] = {
+float l11_jet_fighter_camera_rotation_x_spring_damping_coefficient __asm__("D_L11_001620E4") = {
 #include "data_inc/l11/D_L11_001620E4.inc"
 };
 
-u32 D_L11_001620E8[1] = {
+float jet_fighter_camera_rotation_x_snap_threshold_scale __asm__("D_L11_001620E8") = {
 #include "data_inc/l11/D_L11_001620E8.inc"
 };
 
-u32 D_L11_001620EC[1] = {
+float l11_jet_fighter_camera_rotation_y_spring_error_gain __asm__("D_L11_001620EC") = {
 #include "data_inc/l11/D_L11_001620EC.inc"
 };
 
-u32 D_L11_001620F0[1] = {
+float l11_jet_fighter_camera_rotation_y_spring_damping_coefficient __asm__("D_L11_001620F0") = {
 #include "data_inc/l11/D_L11_001620F0.inc"
 };
 
-u32 D_L11_001620F4[1] = {
+float jet_fighter_camera_rotation_y_snap_threshold_scale __asm__("D_L11_001620F4") = {
 #include "data_inc/l11/D_L11_001620F4.inc"
 };
 
-u32 D_L11_001620F8[1] = {
+float l11_jet_fighter_camera_rotation_z_spring_error_gain __asm__("D_L11_001620F8") = {
 #include "data_inc/l11/D_L11_001620F8.inc"
 };
 
-u32 D_L11_001620FC[1] = {
+float l11_jet_fighter_camera_rotation_z_spring_damping_coefficient __asm__("D_L11_001620FC") = {
 #include "data_inc/l11/D_L11_001620FC.inc"
 };
 
-u32 D_L11_00162100[1] = {
+float jet_fighter_camera_rotation_z_snap_threshold_scale __asm__("D_L11_00162100") = {
 #include "data_inc/l11/D_L11_00162100.inc"
 };
 
-u32 D_L11_00162104[1] = {
+float l11_jet_fighter_camera_local_x_spring_error_gain __asm__("D_L11_00162104") = {
 #include "data_inc/l11/D_L11_00162104.inc"
 };
 
-u32 D_L11_00162108[1] = {
+float l11_jet_fighter_camera_local_x_spring_damping_coefficient __asm__("D_L11_00162108") = {
 #include "data_inc/l11/D_L11_00162108.inc"
 };
 
-u32 D_L11_0016210C[1] = {
+float jet_fighter_camera_local_x_snap_threshold_scale __asm__("D_L11_0016210C") = {
 #include "data_inc/l11/D_L11_0016210C.inc"
 };
 
-u32 D_L11_00162110[1] = {
+float l11_jet_fighter_camera_local_y_spring_error_gain __asm__("D_L11_00162110") = {
 #include "data_inc/l11/D_L11_00162110.inc"
 };
 
-u32 D_L11_00162114[1] = {
+float l11_jet_fighter_camera_local_y_spring_damping_coefficient __asm__("D_L11_00162114") = {
 #include "data_inc/l11/D_L11_00162114.inc"
 };
 
-u32 D_L11_00162118[1] = {
+float jet_fighter_camera_local_y_snap_threshold_scale __asm__("D_L11_00162118") = {
 #include "data_inc/l11/D_L11_00162118.inc"
 };
 
-u32 D_L11_0016211C[1] = {
+float l11_jet_fighter_camera_local_z_spring_error_gain __asm__("D_L11_0016211C") = {
 #include "data_inc/l11/D_L11_0016211C.inc"
 };
 
-u32 D_L11_00162120[1] = {
+float l11_jet_fighter_camera_local_z_spring_damping_coefficient __asm__("D_L11_00162120") = {
 #include "data_inc/l11/D_L11_00162120.inc"
 };
 
-u32 D_L11_00162124[1] = {
+float jet_fighter_camera_local_z_snap_threshold_scale __asm__("D_L11_00162124") = {
 #include "data_inc/l11/D_L11_00162124.inc"
 };
 
-u32 D_L11_00162128[1] = {
+float D_L11_00162128 = {
 #include "data_inc/l11/D_L11_00162128.inc"
 };
 
-u32 D_L11_0016212C[1] = {
+float D_L11_0016212C = {
 #include "data_inc/l11/D_L11_0016212C.inc"
 };
 
-u32 D_L11_00162130[1] = {
+float D_L11_00162130 = {
 #include "data_inc/l11/D_L11_00162130.inc"
 };
 
-u32 D_L11_00162134[1] = {
+float jet_fighter_cruise_camera_fov_radians __asm__("D_L11_00162134") = {
 #include "data_inc/l11/D_L11_00162134.inc"
 };
 
@@ -1723,11 +1723,11 @@ u32 D_L11_00162138[5] = {
 #include "data_inc/l11/D_L11_00162138.inc"
 };
 
-u32 D_L11_00162150[1] = {
+float D_L11_00162150 = {
 #include "data_inc/l11/D_L11_00162150.inc"
 };
 
-u32 D_L11_00162154[1] = {
+float D_L11_00162154 = {
 #include "data_inc/l11/D_L11_00162154.inc"
 };
 
@@ -1781,39 +1781,39 @@ u32 D_L11_0016220C[45] = {
 
 u32 D_L11_001622C4[2] = {0};
 
-u32 D_L11_001622CC[1] = {
+float D_L11_001622CC = {
 #include "data_inc/l11/D_L11_001622CC.inc"
 };
 
-u32 D_L11_001622D0[1] = {
+float puffoid_hit_motion_time_squared_scale __asm__("D_L11_001622D0") = {
 #include "data_inc/l11/D_L11_001622D0.inc"
 };
 
-u32 D_L11_001622D4[1] = {
+float puffoid_hit_knockback_vertical_scale __asm__("D_L11_001622D4") = {
 #include "data_inc/l11/D_L11_001622D4.inc"
 };
 
-u32 D_L11_001622D8[1] = {
+float puffoid_hit_knockback_horizontal_scale __asm__("D_L11_001622D8") = {
 #include "data_inc/l11/D_L11_001622D8.inc"
 };
 
-u32 D_L11_001622DC[1] = {
+float puffoid_death_knockback_vertical_scale __asm__("D_L11_001622DC") = {
 #include "data_inc/l11/D_L11_001622DC.inc"
 };
 
-u32 D_L11_001622E0[1] = {
+float puffoid_death_knockback_horizontal_scale __asm__("D_L11_001622E0") = {
 #include "data_inc/l11/D_L11_001622E0.inc"
 };
 
-u32 D_L11_001622E4[1] = {
+float puffoid_spray_target_distance_metric_threshold __asm__("D_L11_001622E4") = {
 #include "data_inc/l11/D_L11_001622E4.inc"
 };
 
-u32 D_L11_001622E8[1] = {
+float puffoid_chase_heading_offset_limit_degrees __asm__("D_L11_001622E8") = {
 #include "data_inc/l11/D_L11_001622E8.inc"
 };
 
-u32 D_L11_001622EC[1] = {
+float puffoid_jump_horizontal_speed __asm__("D_L11_001622EC") = {
 #include "data_inc/l11/D_L11_001622EC.inc"
 };
 
@@ -1829,19 +1829,19 @@ u32 D_L11_00162318[2] = {
 #include "data_inc/l11/D_L11_00162318.inc"
 };
 
-u32 D_L11_00162320[1] = {
+float oil_tanker_path_progress_step __asm__("D_L11_00162320") = {
 #include "data_inc/l11/D_L11_00162320.inc"
 };
 
-u32 D_L11_00162324[1] = {
+float oil_tanker_link_spacing_threshold __asm__("D_L11_00162324") = {
 #include "data_inc/l11/D_L11_00162324.inc"
 };
 
-u32 D_L11_00162328[1] = {
+float oil_tanker_spacing_reference_offset __asm__("D_L11_00162328") = {
 #include "data_inc/l11/D_L11_00162328.inc"
 };
 
-u32 D_L11_0016232C[1] = {
+s32 oil_tanker_link_marker_cooldown_frames __asm__("D_L11_0016232C") = {
 #include "data_inc/l11/D_L11_0016232C.inc"
 };
 
@@ -2103,23 +2103,23 @@ u32 D_L11_001624DC[3] = {
 #include "data_inc/l11/D_L11_001624DC.inc"
 };
 
-u32 D_L11_001624E8[1] = {
+float layered_effect_position_x __asm__("D_L11_001624E8") = {
 #include "data_inc/l11/D_L11_001624E8.inc"
 };
 
-u32 D_L11_001624EC[1] = {
+float layered_effect_position_y __asm__("D_L11_001624EC") = {
 #include "data_inc/l11/D_L11_001624EC.inc"
 };
 
-u32 D_L11_001624F0[1] = {
+float layered_effect_position_z __asm__("D_L11_001624F0") = {
 #include "data_inc/l11/D_L11_001624F0.inc"
 };
 
-u32 D_L11_001624F4[1] = {
+float layered_effect_bounds_radius __asm__("D_L11_001624F4") = {
 #include "data_inc/l11/D_L11_001624F4.inc"
 };
 
-u32 D_L11_001624F8[1] = {
+int layered_effect_texture_2c_fixed_alpha __asm__("D_L11_001624F8") = {
 #include "data_inc/l11/D_L11_001624F8.inc"
 };
 
@@ -2135,11 +2135,11 @@ f32 D_L11_0016250C[3] = {
 #include "data_inc/l11/D_L11_0016250C.inc"
 };
 
-u32 D_L11_00162518[1] = {
+int layered_effect_texture_2a_pair_zero_fixed_alpha __asm__("D_L11_00162518") = {
 #include "data_inc/l11/D_L11_00162518.inc"
 };
 
-u32 D_L11_0016251C[1] = {
+int layered_effect_texture_2a_pair_one_fixed_alpha __asm__("D_L11_0016251C") = {
 #include "data_inc/l11/D_L11_0016251C.inc"
 };
 
@@ -2149,7 +2149,7 @@ u32 D_L11_00162524[1] = {
 #include "data_inc/l11/D_L11_00162524.inc"
 };
 
-u32 D_L11_00162528[1] = {
+int layered_effect_texture_2b_fixed_alpha __asm__("D_L11_00162528") = {
 #include "data_inc/l11/D_L11_00162528.inc"
 };
 
@@ -2187,23 +2187,23 @@ u32 D_L11_001625A8[1] = {0};
 
 u32 D_L11_001625AC[1] = {0};
 
-u32 D_L11_001625B8[1] = {
+float distance_faded_effect_position_x __asm__("D_L11_001625B8") = {
 #include "data_inc/l11/D_L11_001625B8.inc"
 };
 
-u32 D_L11_001625BC[1] = {
+float distance_faded_effect_position_y __asm__("D_L11_001625BC") = {
 #include "data_inc/l11/D_L11_001625BC.inc"
 };
 
-u32 D_L11_001625C0[1] = {
+float distance_faded_effect_position_z __asm__("D_L11_001625C0") = {
 #include "data_inc/l11/D_L11_001625C0.inc"
 };
 
-u32 D_L11_001625C4[1] = {
+float distance_faded_effect_bounds_radius __asm__("D_L11_001625C4") = {
 #include "data_inc/l11/D_L11_001625C4.inc"
 };
 
-u32 D_L11_001625C8[1] = {
+char distance_faded_effect_texture_2c_fixed_alpha[4] __asm__("D_L11_001625C8") = {
 #include "data_inc/l11/D_L11_001625C8.inc"
 };
 
@@ -2219,11 +2219,11 @@ f32 D_L11_001625DC[3] = {
 #include "data_inc/l11/D_L11_001625DC.inc"
 };
 
-u32 D_L11_001625E8[1] = {
+char distance_faded_effect_texture_2a_pair_zero_fixed_alpha[4] __asm__("D_L11_001625E8") = {
 #include "data_inc/l11/D_L11_001625E8.inc"
 };
 
-u32 D_L11_001625EC[1] = {
+int distance_faded_effect_texture_2a_pair_one_fixed_alpha __asm__("D_L11_001625EC") = {
 #include "data_inc/l11/D_L11_001625EC.inc"
 };
 
@@ -2233,7 +2233,7 @@ u32 D_L11_001625F4[1] = {
 #include "data_inc/l11/D_L11_001625F4.inc"
 };
 
-u32 D_L11_001625F8[1] = {
+char distance_faded_effect_texture_2b_fixed_alpha[4] __asm__("D_L11_001625F8") = {
 #include "data_inc/l11/D_L11_001625F8.inc"
 };
 

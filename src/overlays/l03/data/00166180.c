@@ -415,7 +415,7 @@ u32 D_L03_0017BED8[6] = {
 #include "data_inc/l03/D_L03_0017BED8.inc"
 };
 
-f32 D_L03_0017BEF0[76] = {
+float level03_hero_animation_blend_curves[76] __asm__("D_L03_0017BEF0") = {
 #include "data_inc/l03/D_L03_0017BEF0.inc"
 };
 

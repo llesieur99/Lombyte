@@ -417,7 +417,7 @@ u32 D_L16_0017C238[6] = {
 #include "data_inc/l16/D_L16_0017C238.inc"
 };
 
-f32 D_L16_0017C250[76] = {
+float level16_hero_animation_blend_curves[76] __asm__("D_L16_0017C250") = {
 #include "data_inc/l16/D_L16_0017C250.inc"
 };
 
@@ -711,7 +711,7 @@ u32 D_L16_001D2FE8[2] = {
 #include "data_inc/l16/D_L16_001D2FE8.inc"
 };
 
-u32 D_L16_001D2FF0[1] = {
+float D_L16_001D2FF0[1] = {
 #include "data_inc/l16/D_L16_001D2FF0.inc"
 };
 
@@ -755,11 +755,11 @@ f32 D_L16_001D30E0[20] = {
 #include "data_inc/l16/D_L16_001D30E0.inc"
 };
 
-f32 D_L16_001D3170[16] = {
+float linked_pair_ribbon_vertex_positions[16] __asm__("D_L16_001D3170") = {
 #include "data_inc/l16/D_L16_001D3170.inc"
 };
 
-f32 D_L16_001D31B0[8] = {
+float linked_pair_ribbon_uvs[8] __asm__("D_L16_001D31B0") = {
 #include "data_inc/l16/D_L16_001D31B0.inc"
 };
 
@@ -869,7 +869,7 @@ f32 D_L16_001D96E0[28] = {
 #include "data_inc/l16/D_L16_001D96E0.inc"
 };
 
-u32 D_L16_001D9750[1] = {
+float grindrail_gate_local_trigger_bounds[1] __asm__("D_L16_001D9750") = {
 #include "data_inc/l16/D_L16_001D9750.inc"
 };
 
@@ -893,7 +893,7 @@ u32 D_L16_001D9764[1] = {
 #include "data_inc/l16/D_L16_001D9764.inc"
 };
 
-u32 D_L16_001D9768[1] = {
+float D_L16_001D9768[1] = {
 #include "data_inc/l16/D_L16_001D9768.inc"
 };
 

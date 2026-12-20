@@ -183,7 +183,10 @@ edit fails at once.
   executable and level records; `make elf` and `make overlays` run it, and
   `include/data_inc/` is gitignored. Retail bytes are never committed. A
   block of zeros is plain C. `scripts/data_in_c.py check` (and `make check`)
-  proves that each row's source includes it.
+  proves that each row's source includes it. A block the code reads takes
+  the name and type of the code's extern (`float name __asm__("D_...")`), and
+  its row the matching element (`f32`; `s32`, `s16` and `s8` for signed
+  values).
 - **Never guess a size.** When `--emit` stops (no declaration, `T x[]` with no
   size, a type it cannot write), the data stays in assembly. Code or bytes
   written as a C array of numbers are not data in C; `check-cleanup.py` flags

@@ -415,7 +415,7 @@ f32 D_L02_0017C3C4[3] = {
 #include "data_inc/l02/D_L02_0017C3C4.inc"
 };
 
-f32 D_L02_0017C3D0[2] = {
+f32 hero_low_speed_threshold_basis[2] __asm__("D_L02_0017C3D0") = {
 #include "data_inc/l02/D_L02_0017C3D0.inc"
 };
 
@@ -423,7 +423,7 @@ u32 D_L02_0017C3D8[6] = {
 #include "data_inc/l02/D_L02_0017C3D8.inc"
 };
 
-f32 D_L02_0017C3F0[76] = {
+float hero_animation_blend_curve_samples[76] __asm__("D_L02_0017C3F0") = {
 #include "data_inc/l02/D_L02_0017C3F0.inc"
 };
 
@@ -717,7 +717,7 @@ f32 D_L02_001D31E0[20] = {
 #include "data_inc/l02/D_L02_001D31E0.inc"
 };
 
-f32 D_L02_001D3230[40] = {
+float D_L02_001D3230[40] = {
 #include "data_inc/l02/D_L02_001D3230.inc"
 };
 

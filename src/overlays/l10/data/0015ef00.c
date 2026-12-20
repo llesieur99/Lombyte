@@ -883,11 +883,11 @@ struct {
 
 u32 D_L10_0016189C[1] = {0};
 
-u32 D_L10_001618A0[1] = {
+int gadgebot_telepot_camera_effect_duration_frames __asm__("D_L10_001618A0") = {
 #include "data_inc/l10/D_L10_001618A0.inc"
 };
 
-u32 D_L10_001618A4[1] = {
+int gadgebot_telepot_camera_spring_decay_frames __asm__("D_L10_001618A4") = {
 #include "data_inc/l10/D_L10_001618A4.inc"
 };
 
@@ -1139,23 +1139,23 @@ u32 D_L10_00161BEC[1] = {
 #include "data_inc/l10/D_L10_00161BEC.inc"
 };
 
-u32 D_L10_00161BF8[1] = {
+float bombthrower_grass_yaw_offset_limit_degrees __asm__("D_L10_00161BF8") = {
 #include "data_inc/l10/D_L10_00161BF8.inc"
 };
 
-u32 D_L10_00161BFC[1] = {
+float bombthrower_grass_launch_elevation_min_degrees __asm__("D_L10_00161BFC") = {
 #include "data_inc/l10/D_L10_00161BFC.inc"
 };
 
-u32 D_L10_00161C00[1] = {
+float bombthrower_grass_launch_elevation_max_degrees __asm__("D_L10_00161C00") = {
 #include "data_inc/l10/D_L10_00161C00.inc"
 };
 
-u32 D_L10_00161C04[1] = {
+float bombthrower_grass_launch_speed_min __asm__("D_L10_00161C04") = {
 #include "data_inc/l10/D_L10_00161C04.inc"
 };
 
-u32 D_L10_00161C08[1] = {
+float bombthrower_grass_launch_speed_max __asm__("D_L10_00161C08") = {
 #include "data_inc/l10/D_L10_00161C08.inc"
 };
 
@@ -1175,7 +1175,7 @@ u32 D_L10_00161C6C[1] = {
 
 u32 D_L10_00161C70[1] = {0};
 
-u32 D_L10_00161C74[1] = {
+int data_processor_linked_effect_blend_subtrahend_selector __asm__("D_L10_00161C74") = {
 #include "data_inc/l10/D_L10_00161C74.inc"
 };
 
@@ -1185,11 +1185,11 @@ u32 D_L10_00161C7C[5] = {
 #include "data_inc/l10/D_L10_00161C7C.inc"
 };
 
-u32 D_L10_00161C90[1] = {
+int data_processor_linked_effect_color_at_zero_progress __asm__("D_L10_00161C90") = {
 #include "data_inc/l10/D_L10_00161C90.inc"
 };
 
-u32 D_L10_00161C94[1] = {
+int data_processor_linked_effect_color_at_full_progress __asm__("D_L10_00161C94") = {
 #include "data_inc/l10/D_L10_00161C94.inc"
 };
 
@@ -1253,11 +1253,11 @@ u32 D_L10_00161D50[1] = {
 #include "data_inc/l10/D_L10_00161D50.inc"
 };
 
-u32 D_L10_00161D54[1] = {
+float l10_jitter_strand_random_vector_time_scale __asm__("D_L10_00161D54") = {
 #include "data_inc/l10/D_L10_00161D54.inc"
 };
 
-u32 D_L10_00161D60[1] = {
+f32 data_processor_linked_effect_row_uv_phase_step __asm__("D_L10_00161D60") = {
 #include "data_inc/l10/D_L10_00161D60.inc"
 };
 
@@ -1287,47 +1287,47 @@ u32 D_L10_00161DEC[4] = {
 #include "data_inc/l10/D_L10_00161DEC.inc"
 };
 
-u32 D_L10_00161DFC[1] = {
+float l10_darter_attack_distance __asm__("D_L10_00161DFC") = {
 #include "data_inc/l10/D_L10_00161DFC.inc"
 };
 
-u32 D_L10_00161E04[1] = {
+float l10_darter_min_wander_height_offset __asm__("D_L10_00161E04") = {
 #include "data_inc/l10/D_L10_00161E04.inc"
 };
 
-u32 D_L10_00161E08[1] = {
+float l10_darter_max_wander_height_offset __asm__("D_L10_00161E08") = {
 #include "data_inc/l10/D_L10_00161E08.inc"
 };
 
-u32 D_L10_00161E0C[1] = {
+float l10_darter_bob_amplitude __asm__("D_L10_00161E0C") = {
 #include "data_inc/l10/D_L10_00161E0C.inc"
 };
 
-u32 D_L10_00161E10[1] = {
+float l10_darter_bob_period_seconds __asm__("D_L10_00161E10") = {
 #include "data_inc/l10/D_L10_00161E10.inc"
 };
 
-u32 D_L10_00161E14[1] = {
+float l10_darter_max_height_offset __asm__("D_L10_00161E14") = {
 #include "data_inc/l10/D_L10_00161E14.inc"
 };
 
-u32 D_L10_00161E18[1] = {
+float l10_darter_height_change_interval_seconds __asm__("D_L10_00161E18") = {
 #include "data_inc/l10/D_L10_00161E18.inc"
 };
 
-u32 D_L10_00161E1C[1] = {
+float D_L10_00161E1C = {
 #include "data_inc/l10/D_L10_00161E1C.inc"
 };
 
-u32 D_L10_00161E20[1] = {
+float D_L10_00161E20 = {
 #include "data_inc/l10/D_L10_00161E20.inc"
 };
 
-u32 D_L10_00161E24[1] = {
+float l10_toxic_crab_size_scale __asm__("D_L10_00161E24") = {
 #include "data_inc/l10/D_L10_00161E24.inc"
 };
 
-u32 D_L10_00161E28[1] = {
+float toxic_crab_death_knockback_gravity __asm__("D_L10_00161E28") = {
 #include "data_inc/l10/D_L10_00161E28.inc"
 };
 
@@ -1343,11 +1343,11 @@ u32 D_L10_00161E40[1] = {
 #include "data_inc/l10/D_L10_00161E40.inc"
 };
 
-u32 D_L10_00161E44[1] = {
+float toxic_crab_back_away_distance_limit __asm__("D_L10_00161E44") = {
 #include "data_inc/l10/D_L10_00161E44.inc"
 };
 
-u32 D_L10_00161E48[1] = {
+float toxic_crab_group_approach_angle_limit_degrees __asm__("D_L10_00161E48") = {
 #include "data_inc/l10/D_L10_00161E48.inc"
 };
 
@@ -1381,75 +1381,75 @@ u32 D_L10_00161E70[1] = {
 #include "data_inc/l10/D_L10_00161E70.inc"
 };
 
-u32 D_L10_00161E74[1] = {
+int l10_toxic_crab_particle_group_count __asm__("D_L10_00161E74") = {
 #include "data_inc/l10/D_L10_00161E74.inc"
 };
 
-u32 D_L10_00161E78[1] = {
+int l10_toxic_crab_particles_per_group __asm__("D_L10_00161E78") = {
 #include "data_inc/l10/D_L10_00161E78.inc"
 };
 
-u32 D_L10_00161E7C[1] = {
+float l10_toxic_crab_particle_group_position_jitter __asm__("D_L10_00161E7C") = {
 #include "data_inc/l10/D_L10_00161E7C.inc"
 };
 
-u32 D_L10_00161E80[1] = {
+float l10_toxic_crab_particle_position_jitter __asm__("D_L10_00161E80") = {
 #include "data_inc/l10/D_L10_00161E80.inc"
 };
 
-u32 D_L10_00161E84[1] = {
+float l10_toxic_crab_particle_adjusted_velocity_jitter __asm__("D_L10_00161E84") = {
 #include "data_inc/l10/D_L10_00161E84.inc"
 };
 
-u32 D_L10_00161E88[1] = {
+float l10_toxic_crab_particle_speed_lower_bound __asm__("D_L10_00161E88") = {
 #include "data_inc/l10/D_L10_00161E88.inc"
 };
 
-u32 D_L10_00161E8C[1] = {
+float l10_toxic_crab_particle_speed_upper_bound __asm__("D_L10_00161E8C") = {
 #include "data_inc/l10/D_L10_00161E8C.inc"
 };
 
-u32 D_L10_00161E90[1] = {
+float l10_toxic_crab_particle_rise_lower_bound __asm__("D_L10_00161E90") = {
 #include "data_inc/l10/D_L10_00161E90.inc"
 };
 
-u32 D_L10_00161E94[1] = {
+float l10_toxic_crab_particle_rise_upper_bound __asm__("D_L10_00161E94") = {
 #include "data_inc/l10/D_L10_00161E94.inc"
 };
 
-u32 D_L10_00161E98[1] = {
+float l10_toxic_crab_particle_vertical_velocity_drop_scale __asm__("D_L10_00161E98") = {
 #include "data_inc/l10/D_L10_00161E98.inc"
 };
 
-u32 D_L10_00161E9C[1] = {
+float D_L10_00161E9C = {
 #include "data_inc/l10/D_L10_00161E9C.inc"
 };
 
-u32 D_L10_00161EA0[1] = {
+float D_L10_00161EA0 = {
 #include "data_inc/l10/D_L10_00161EA0.inc"
 };
 
-u32 D_L10_00161EA4[1] = {
+int l10_toxic_crab_particle_start_color_a __asm__("D_L10_00161EA4") = {
 #include "data_inc/l10/D_L10_00161EA4.inc"
 };
 
-u32 D_L10_00161EA8[1] = {
+int l10_toxic_crab_particle_end_color_a __asm__("D_L10_00161EA8") = {
 #include "data_inc/l10/D_L10_00161EA8.inc"
 };
 
-u32 D_L10_00161EAC[1] = {
+int l10_toxic_crab_particle_start_color_b __asm__("D_L10_00161EAC") = {
 #include "data_inc/l10/D_L10_00161EAC.inc"
 };
 
-u32 D_L10_00161EB0[1] = {
+int l10_toxic_crab_particle_end_color_b __asm__("D_L10_00161EB0") = {
 #include "data_inc/l10/D_L10_00161EB0.inc"
 };
 
-u32 D_L10_00161EB4[1] = {
+int l10_toxic_crab_particle_life_frames __asm__("D_L10_00161EB4") = {
 #include "data_inc/l10/D_L10_00161EB4.inc"
 };
 
-u32 D_L10_00161EB8[1] = {
+int l10_toxic_crab_particle_fade_frames __asm__("D_L10_00161EB8") = {
 #include "data_inc/l10/D_L10_00161EB8.inc"
 };
 
@@ -1457,27 +1457,27 @@ u32 D_L10_00161EBC[10] = {
 #include "data_inc/l10/D_L10_00161EBC.inc"
 };
 
-u32 D_L10_00161EF0[1] = {
+s32 directional_particle_color_range_start __asm__("D_L10_00161EF0") = {
 #include "data_inc/l10/D_L10_00161EF0.inc"
 };
 
-u32 D_L10_00161EF4[1] = {
+s32 directional_particle_color_range_end __asm__("D_L10_00161EF4") = {
 #include "data_inc/l10/D_L10_00161EF4.inc"
 };
 
-u32 D_L10_00161EF8[1] = {
+f32 directional_particle_speed_range_end __asm__("D_L10_00161EF8") = {
 #include "data_inc/l10/D_L10_00161EF8.inc"
 };
 
-u32 D_L10_00161EFC[1] = {
+f32 directional_particle_speed_range_start __asm__("D_L10_00161EFC") = {
 #include "data_inc/l10/D_L10_00161EFC.inc"
 };
 
-u32 D_L10_00161F00[1] = {
+f32 directional_particle_gravity __asm__("D_L10_00161F00") = {
 #include "data_inc/l10/D_L10_00161F00.inc"
 };
 
-u32 D_L10_00161F04[1] = {
+s32 directional_particle_variant_threshold_percent __asm__("D_L10_00161F04") = {
 #include "data_inc/l10/D_L10_00161F04.inc"
 };
 
@@ -1496,121 +1496,121 @@ u32 D_L10_00161F38[2] = {
 
 u32 D_L10_00161F44[1] = {0};
 
-u32 D_L10_00161F68[1] = {
+float burst_spark_vertical_vector_z_scale __asm__("D_L10_00161F68") = {
 #include "data_inc/l10/D_L10_00161F68.inc"
 };
 
-u32 D_L10_00161F6C[1] = {
+float burst_spark_random_vector_z_bias_scale __asm__("D_L10_00161F6C") = {
 #include "data_inc/l10/D_L10_00161F6C.inc"
 };
 
-u32 D_L10_00161F70[1] = {
+float burst_spark_random_vector_radius_scale __asm__("D_L10_00161F70") = {
 #include "data_inc/l10/D_L10_00161F70.inc"
 };
 
-u32 D_L10_00161F74[1] = {
+float burst_spark_vertical_vector_fourth_component_min __asm__("D_L10_00161F74") = {
 #include "data_inc/l10/D_L10_00161F74.inc"
 };
 
-u32 D_L10_00161F78[1] = {
+float burst_spark_vertical_vector_fourth_component_max __asm__("D_L10_00161F78") = {
 #include "data_inc/l10/D_L10_00161F78.inc"
 };
 
-u32 D_L10_00161F7C[1] = {
+float burst_spark_random_vector_fourth_component_min __asm__("D_L10_00161F7C") = {
 #include "data_inc/l10/D_L10_00161F7C.inc"
 };
 
-u32 D_L10_00161F80[1] = {
+float burst_spark_random_vector_fourth_component_max __asm__("D_L10_00161F80") = {
 #include "data_inc/l10/D_L10_00161F80.inc"
 };
 
-u32 D_L10_00161F84[1] = {
+int burst_spark_base_frame_count __asm__("D_L10_00161F84") = {
 #include "data_inc/l10/D_L10_00161F84.inc"
 };
 
-u32 D_L10_00161F88[1] = {
+int burst_spark_base_second_frame_count __asm__("D_L10_00161F88") = {
 #include "data_inc/l10/D_L10_00161F88.inc"
 };
 
-u32 D_L10_00161F8C[1] = {
+int burst_spark_base_third_frame_count __asm__("D_L10_00161F8C") = {
 #include "data_inc/l10/D_L10_00161F8C.inc"
 };
 
-u32 D_L10_00161F90[1] = {
+float burst_spark_frame_count_scale_spread __asm__("D_L10_00161F90") = {
 #include "data_inc/l10/D_L10_00161F90.inc"
 };
 
-u32 D_L10_00161FA4[1] = {
+int burst_spark_timer_reset_min __asm__("D_L10_00161FA4") = {
 #include "data_inc/l10/D_L10_00161FA4.inc"
 };
 
-u32 D_L10_00161FA8[1] = {
+int burst_spark_timer_reset_max __asm__("D_L10_00161FA8") = {
 #include "data_inc/l10/D_L10_00161FA8.inc"
 };
 
-u32 D_L10_00161FAC[1] = {
+int burst_spark_active_duration_min __asm__("D_L10_00161FAC") = {
 #include "data_inc/l10/D_L10_00161FAC.inc"
 };
 
-u32 D_L10_00161FB0[1] = {
+int burst_spark_active_duration_max __asm__("D_L10_00161FB0") = {
 #include "data_inc/l10/D_L10_00161FB0.inc"
 };
 
-u32 D_L10_00161FB4[1] = {
+int burst_spark_pause_duration_min __asm__("D_L10_00161FB4") = {
 #include "data_inc/l10/D_L10_00161FB4.inc"
 };
 
-u32 D_L10_00161FB8[1] = {
+int burst_spark_pause_duration_max __asm__("D_L10_00161FB8") = {
 #include "data_inc/l10/D_L10_00161FB8.inc"
 };
 
-u32 D_L10_00161FBC[1] = {
+float timed_spark_vertical_vector_z_scale __asm__("D_L10_00161FBC") = {
 #include "data_inc/l10/D_L10_00161FBC.inc"
 };
 
 u32 D_L10_00161FC0[1] = {0};
 
-u32 D_L10_00161FC4[1] = {
+float timed_spark_random_vector_radius_scale __asm__("D_L10_00161FC4") = {
 #include "data_inc/l10/D_L10_00161FC4.inc"
 };
 
-u32 D_L10_00161FC8[1] = {
+float timed_spark_vertical_vector_fourth_component_min __asm__("D_L10_00161FC8") = {
 #include "data_inc/l10/D_L10_00161FC8.inc"
 };
 
-u32 D_L10_00161FCC[1] = {
+float timed_spark_vertical_vector_fourth_component_max __asm__("D_L10_00161FCC") = {
 #include "data_inc/l10/D_L10_00161FCC.inc"
 };
 
-u32 D_L10_00161FD0[1] = {
+float timed_spark_random_vector_fourth_component_min __asm__("D_L10_00161FD0") = {
 #include "data_inc/l10/D_L10_00161FD0.inc"
 };
 
-u32 D_L10_00161FD4[1] = {
+float timed_spark_random_vector_fourth_component_max __asm__("D_L10_00161FD4") = {
 #include "data_inc/l10/D_L10_00161FD4.inc"
 };
 
-u32 D_L10_00161FD8[1] = {
+int timed_spark_base_frame_count __asm__("D_L10_00161FD8") = {
 #include "data_inc/l10/D_L10_00161FD8.inc"
 };
 
-u32 D_L10_00161FDC[1] = {
+int timed_spark_base_second_frame_count __asm__("D_L10_00161FDC") = {
 #include "data_inc/l10/D_L10_00161FDC.inc"
 };
 
-u32 D_L10_00161FE0[1] = {
+int timed_spark_base_third_frame_count __asm__("D_L10_00161FE0") = {
 #include "data_inc/l10/D_L10_00161FE0.inc"
 };
 
-u32 D_L10_00161FE4[1] = {
+float timed_spark_frame_count_scale_spread __asm__("D_L10_00161FE4") = {
 #include "data_inc/l10/D_L10_00161FE4.inc"
 };
 
-u32 D_L10_00161FF8[1] = {
+int timed_spark_timer_reset_min __asm__("D_L10_00161FF8") = {
 #include "data_inc/l10/D_L10_00161FF8.inc"
 };
 
-u32 D_L10_00161FFC[1] = {
+int timed_spark_timer_reset_max __asm__("D_L10_00161FFC") = {
 #include "data_inc/l10/D_L10_00161FFC.inc"
 };
 

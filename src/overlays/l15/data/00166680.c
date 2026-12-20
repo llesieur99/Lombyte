@@ -369,11 +369,11 @@ u32 D_L15_0017BB8C[312] = {
 #include "data_inc/l15/D_L15_0017BB8C.inc"
 };
 
-u32 D_L15_0017C06C[88] = {
+float D_L15_0017C06C[88] = {
 #include "data_inc/l15/D_L15_0017C06C.inc"
 };
 
-u32 D_L15_0017C1CC[1] = {
+float D_L15_0017C1CC[1] = {
 #include "data_inc/l15/D_L15_0017C1CC.inc"
 };
 
@@ -401,7 +401,7 @@ u32 D_L15_0017C3C0[1] = {
 #include "data_inc/l15/D_L15_0017C3C0.inc"
 };
 
-f32 D_L15_0017C3C4[3] = {
+f32 hero_turn_input_or_approach_distance_threshold[3] __asm__("D_L15_0017C3C4") = {
 #include "data_inc/l15/D_L15_0017C3C4.inc"
 };
 
@@ -413,7 +413,7 @@ u32 D_L15_0017C3D8[6] = {
 #include "data_inc/l15/D_L15_0017C3D8.inc"
 };
 
-f32 D_L15_0017C3F0[76] = {
+float hero_hurt_animation_blend_samples[76] __asm__("D_L15_0017C3F0") = {
 #include "data_inc/l15/D_L15_0017C3F0.inc"
 };
 
@@ -575,33 +575,33 @@ f32 D_L15_001CBF60[16] = {
 #include "data_inc/l15/D_L15_001CBF60.inc"
 };
 
-f32 D_L15_001CBFE0[32] = {
+float sentrybot_positive_heading_delta_offsets_degrees[32] __asm__("D_L15_001CBFE0") = {
 #include "data_inc/l15/D_L15_001CBFE0.inc"
 };
 
-u32 D_L15_001CC060[32] = {
+float sentrybot_negative_heading_delta_offsets_degrees[32] __asm__("D_L15_001CC060") = {
 #include "data_inc/l15/D_L15_001CC060.inc"
 };
 
-u32 D_L15_001CC0E0[40] = {
+float sentrybot_turn_around_heading_offsets_degrees[40] __asm__("D_L15_001CC0E0") = {
 #include "data_inc/l15/D_L15_001CC0E0.inc"
 };
 
 u32 D_L15_001CE108[2] = {0};
 
-u32 D_L15_001CE230[8] = {
+int spark_emitter_pass_colors[8] __asm__("D_L15_001CE230") = {
 #include "data_inc/l15/D_L15_001CE230.inc"
 };
 
-f32 D_L15_001CE250[16] = {
+float spark_emitter_uv_phase_divisors_by_pass[16] __asm__("D_L15_001CE250") = {
 #include "data_inc/l15/D_L15_001CE250.inc"
 };
 
-u32 D_L15_001CE290[16] = {
+int spark_emitter_uv_cosine_flags_by_pass[16] __asm__("D_L15_001CE290") = {
 #include "data_inc/l15/D_L15_001CE290.inc"
 };
 
-f32 D_L15_001CE2D0[8] = {
+float spark_emitter_base_uvs[8] __asm__("D_L15_001CE2D0") = {
 #include "data_inc/l15/D_L15_001CE2D0.inc"
 };
 
@@ -1251,7 +1251,7 @@ u32 D_L15_001E27B0[4] = {
 #include "data_inc/l15/D_L15_001E27B0.inc"
 };
 
-f32 D_L15_001E27F0[8] = {
+float spiderbot_effect_quad_uvs[8] __asm__("D_L15_001E27F0") = {
 #include "data_inc/l15/D_L15_001E27F0.inc"
 };
 

@@ -36,7 +36,7 @@ struct {
 
 u32 D_L07_002085A0[4120] = {0};
 
-u32 D_L07_0020C600[48] = {
+int snagglebeast_ammo_drain_entries[48] __asm__("D_L07_0020C600") = {
 #include "data_inc/l07/D_L07_0020C600.inc"
 };
 
@@ -580,19 +580,13 @@ struct {
 #include "data_inc/l07/D_L07_002114F0.inc"
 };
 
-struct {
-    char m0[44];
-    u32  m2C[1];
-} D_L07_00211550 = {
+char mine_group_not_found_message[48] __asm__("D_L07_00211550") = {
 #include "data_inc/l07/D_L07_00211550.inc"
 };
 
 u8 D_L07_002115CD[3] = {0};
 
-struct {
-    char m0[72];
-    u32  m48[2];
-} D_L07_002115D0 = {
+char mine_group_extra_mines_message[80] __asm__("D_L07_002115D0") = {
 #include "data_inc/l07/D_L07_002115D0.inc"
 };
 
@@ -608,10 +602,7 @@ u16 D_L07_0021178E[1] = {0};
 
 u8 D_L07_00211835[3] = {0};
 
-struct {
-    char m0[28];
-    u32  m1C[3];
-} D_L07_00211838 = {
+char sharkigator_unexpected_init_message[40] __asm__("D_L07_00211838") = {
 #include "data_inc/l07/D_L07_00211838.inc"
 };
 

@@ -881,7 +881,7 @@ f32 D_L04_001618B4[2] = {
 #include "data_inc/l04/D_L04_001618B4.inc"
 };
 
-u32 D_L04_001618BC[1] = {
+f32 smoke_trail_puff_position_jitter_scale __asm__("D_L04_001618BC") = {
 #include "data_inc/l04/D_L04_001618BC.inc"
 };
 

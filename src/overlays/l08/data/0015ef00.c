@@ -600,19 +600,19 @@ u32 D_L08_0016144C[3] = {
 
 u32 D_L08_00161458[1] = {0};
 
-u32 D_L08_0016145C[1] = {
+float bolt_pickup_collision_speed_reduction __asm__("D_L08_0016145C") = {
 #include "data_inc/l08/D_L08_0016145C.inc"
 };
 
-u32 D_L08_00161460[1] = {
+int bolt_pickup_bob_period_ticks __asm__("D_L08_00161460") = {
 #include "data_inc/l08/D_L08_00161460.inc"
 };
 
-u32 D_L08_00161464[1] = {
+float bolt_pickup_bob_amplitude __asm__("D_L08_00161464") = {
 #include "data_inc/l08/D_L08_00161464.inc"
 };
 
-u32 D_L08_00161468[1] = {
+float bolt_pickup_spin_increment_range_start __asm__("D_L08_00161468") = {
 #include "data_inc/l08/D_L08_00161468.inc"
 };
 
@@ -880,15 +880,15 @@ u32 D_L08_00161888[3] = {
 #include "data_inc/l08/D_L08_00161888.inc"
 };
 
-u32 D_L08_00161894[1] = {
+float D_L08_00161894 = {
 #include "data_inc/l08/D_L08_00161894.inc"
 };
 
-u32 D_L08_00161898[1] = {
+float scoutbot_glow_position_offset_scale __asm__("D_L08_00161898") = {
 #include "data_inc/l08/D_L08_00161898.inc"
 };
 
-u32 D_L08_0016189C[1] = {
+float scoutbot_glow_quad_vertex_scale __asm__("D_L08_0016189C") = {
 #include "data_inc/l08/D_L08_0016189C.inc"
 };
 
@@ -904,19 +904,19 @@ u32 D_L08_001618CC[1] = {
 #include "data_inc/l08/D_L08_001618CC.inc"
 };
 
-u32 D_L08_001618D0[1] = {
+float D_L08_001618D0 = {
 #include "data_inc/l08/D_L08_001618D0.inc"
 };
 
-u32 D_L08_001618D4[1] = {
+int bomber_tank_joint_particle_initial_color __asm__("D_L08_001618D4") = {
 #include "data_inc/l08/D_L08_001618D4.inc"
 };
 
-u32 D_L08_001618D8[1] = {
+int bomber_tank_joint_particle_second_color __asm__("D_L08_001618D8") = {
 #include "data_inc/l08/D_L08_001618D8.inc"
 };
 
-u32 D_L08_001618DC[1] = {
+float bomber_tank_joint_particle_jitter_magnitude_base __asm__("D_L08_001618DC") = {
 #include "data_inc/l08/D_L08_001618DC.inc"
 };
 
@@ -924,27 +924,27 @@ u32 D_L08_001618E0[2] = {
 #include "data_inc/l08/D_L08_001618E0.inc"
 };
 
-u32 D_L08_001618E8[1] = {
+float bomber_tank_joint_particle_horizontal_spread_range_end __asm__("D_L08_001618E8") = {
 #include "data_inc/l08/D_L08_001618E8.inc"
 };
 
-u32 D_L08_001618EC[1] = {
+int bomber_tank_joint_particle_duration_frames_range_start __asm__("D_L08_001618EC") = {
 #include "data_inc/l08/D_L08_001618EC.inc"
 };
 
-u32 D_L08_001618F0[1] = {
+int bomber_tank_joint_particle_second_frame_count_range_start __asm__("D_L08_001618F0") = {
 #include "data_inc/l08/D_L08_001618F0.inc"
 };
 
-u32 D_L08_001618F4[1] = {
+int bomber_tank_joint_particle_third_frame_count_range_start __asm__("D_L08_001618F4") = {
 #include "data_inc/l08/D_L08_001618F4.inc"
 };
 
-u32 D_L08_001618F8[1] = {
+float bomber_tank_joint_particle_velocity_w __asm__("D_L08_001618F8") = {
 #include "data_inc/l08/D_L08_001618F8.inc"
 };
 
-u32 D_L08_001618FC[1] = {
+float bomber_tank_joint_particle_spread_vector_w __asm__("D_L08_001618FC") = {
 #include "data_inc/l08/D_L08_001618FC.inc"
 };
 
@@ -981,7 +981,7 @@ u32 D_L08_00161974[1] = {
 #include "data_inc/l08/D_L08_00161974.inc"
 };
 
-u32 D_L08_00161978[1] = {
+float D_L08_00161978 = {
 #include "data_inc/l08/D_L08_00161978.inc"
 };
 
@@ -991,11 +991,11 @@ f32 D_L08_0016197C[3] = {
 
 u32 D_L08_00161988[1] = {0};
 
-u32 D_L08_0016198C[1] = {
+float l08_bombthrower_death_horizontal_knockback_speed __asm__("D_L08_0016198C") = {
 #include "data_inc/l08/D_L08_0016198C.inc"
 };
 
-u32 D_L08_00161990[1] = {
+float l08_bombthrower_death_vertical_knockback_speed __asm__("D_L08_00161990") = {
 #include "data_inc/l08/D_L08_00161990.inc"
 };
 
@@ -1013,7 +1013,7 @@ u32 D_L08_001619A0[2] = {
 
 u32 D_L08_001619A8[1] = {0};
 
-u32 D_L08_001619AC[1] = {
+int D_L08_001619AC = {
 #include "data_inc/l08/D_L08_001619AC.inc"
 };
 
@@ -1039,15 +1039,15 @@ f32 D_L08_001619E4[7] = {
 #include "data_inc/l08/D_L08_001619E4.inc"
 };
 
-u32 D_L08_00161A00[1] = {
+float rocket_configured_heading_speed_base __asm__("D_L08_00161A00") = {
 #include "data_inc/l08/D_L08_00161A00.inc"
 };
 
-u32 D_L08_00161A04[1] = {
+float rocket_guidance_velocity_correction_limit __asm__("D_L08_00161A04") = {
 #include "data_inc/l08/D_L08_00161A04.inc"
 };
 
-u32 D_L08_00161A08[1] = {
+float rocket_route_speed __asm__("D_L08_00161A08") = {
 #include "data_inc/l08/D_L08_00161A08.inc"
 };
 
@@ -1059,95 +1059,95 @@ u32 D_L08_00161A14[3] = {
 #include "data_inc/l08/D_L08_00161A14.inc"
 };
 
-u32 D_L08_00161A20[1] = {
+int rocket_guidance_effect_frame_count __asm__("D_L08_00161A20") = {
 #include "data_inc/l08/D_L08_00161A20.inc"
 };
 
-u32 D_L08_00161A24[1] = {
+float rocket_guidance_effect_velocity_w __asm__("D_L08_00161A24") = {
 #include "data_inc/l08/D_L08_00161A24.inc"
 };
 
-u32 D_L08_00161A28[1] = {
+float rocket_guidance_effect_auxiliary_vector_w __asm__("D_L08_00161A28") = {
 #include "data_inc/l08/D_L08_00161A28.inc"
 };
 
-u32 D_L08_00161A2C[1] = {
+int rocket_guidance_effect_initial_color __asm__("D_L08_00161A2C") = {
 #include "data_inc/l08/D_L08_00161A2C.inc"
 };
 
-u32 D_L08_00161A30[1] = {
+int rocket_guidance_effect_second_color __asm__("D_L08_00161A30") = {
 #include "data_inc/l08/D_L08_00161A30.inc"
 };
 
-u32 D_L08_00161A34[1] = {
+int rocket_color_red __asm__("D_L08_00161A34") = {
 #include "data_inc/l08/D_L08_00161A34.inc"
 };
 
-u32 D_L08_00161A38[1] = {
+int rocket_color_green __asm__("D_L08_00161A38") = {
 #include "data_inc/l08/D_L08_00161A38.inc"
 };
 
-u32 D_L08_00161A3C[1] = {
+int rocket_color_blue __asm__("D_L08_00161A3C") = {
 #include "data_inc/l08/D_L08_00161A3C.inc"
 };
 
-u32 D_L08_00161A40[1] = {
+float rocket_scale_multiplier __asm__("D_L08_00161A40") = {
 #include "data_inc/l08/D_L08_00161A40.inc"
 };
 
-u32 D_L08_00161A44[1] = {
+float path_following_moby_speed __asm__("D_L08_00161A44") = {
 #include "data_inc/l08/D_L08_00161A44.inc"
 };
 
-u32 D_L08_00161A48[1] = {
+float moby_motion_spark_first_displacement_scale __asm__("D_L08_00161A48") = {
 #include "data_inc/l08/D_L08_00161A48.inc"
 };
 
-u32 D_L08_00161A4C[1] = {
+float moby_motion_spark_second_displacement_scale __asm__("D_L08_00161A4C") = {
 #include "data_inc/l08/D_L08_00161A4C.inc"
 };
 
-u32 D_L08_00161A50[1] = {
+float moby_motion_spark_jitter_magnitude_range_end __asm__("D_L08_00161A50") = {
 #include "data_inc/l08/D_L08_00161A50.inc"
 };
 
-u32 D_L08_00161A54[1] = {
+int moby_motion_spark_frame_count_random_span __asm__("D_L08_00161A54") = {
 #include "data_inc/l08/D_L08_00161A54.inc"
 };
 
-u32 D_L08_00161A58[1] = {
+int moby_motion_spark_second_frame_count_base __asm__("D_L08_00161A58") = {
 #include "data_inc/l08/D_L08_00161A58.inc"
 };
 
-u32 D_L08_00161A5C[1] = {
+int moby_motion_spark_third_frame_count_base __asm__("D_L08_00161A5C") = {
 #include "data_inc/l08/D_L08_00161A5C.inc"
 };
 
-u32 D_L08_00161A60[1] = {
+float moby_motion_spark_frame_count_variation_extent __asm__("D_L08_00161A60") = {
 #include "data_inc/l08/D_L08_00161A60.inc"
 };
 
-u32 D_L08_00161A64[1] = {
+float moby_motion_spark_first_vector_w_range_start __asm__("D_L08_00161A64") = {
 #include "data_inc/l08/D_L08_00161A64.inc"
 };
 
-u32 D_L08_00161A68[1] = {
+float moby_motion_spark_first_vector_w_range_end __asm__("D_L08_00161A68") = {
 #include "data_inc/l08/D_L08_00161A68.inc"
 };
 
-u32 D_L08_00161A6C[1] = {
+float moby_motion_spark_second_vector_w_range_start __asm__("D_L08_00161A6C") = {
 #include "data_inc/l08/D_L08_00161A6C.inc"
 };
 
-u32 D_L08_00161A70[1] = {
+float moby_motion_spark_second_vector_w_range_end __asm__("D_L08_00161A70") = {
 #include "data_inc/l08/D_L08_00161A70.inc"
 };
 
-u32 D_L08_00161A74[1] = {
+int moby_motion_spark_initial_color_start __asm__("D_L08_00161A74") = {
 #include "data_inc/l08/D_L08_00161A74.inc"
 };
 
-u32 D_L08_00161A7C[1] = {
+int moby_motion_spark_second_color_start __asm__("D_L08_00161A7C") = {
 #include "data_inc/l08/D_L08_00161A7C.inc"
 };
 
@@ -1197,49 +1197,49 @@ f32 D_L08_00161BF0[4] = {
 #include "data_inc/l08/D_L08_00161BF0.inc"
 };
 
-u32 D_L08_00161C00[1] = {
+int falling_debris_burst_particle_count __asm__("D_L08_00161C00") = {
 #include "data_inc/l08/D_L08_00161C00.inc"
 };
 
-u32 D_L08_00161C04[1] = {
+int l08_falling_debris_burst_initial_particle_word __asm__("D_L08_00161C04") = {
 #include "data_inc/l08/D_L08_00161C04.inc"
 };
 
-u32 D_L08_00161C08[1] = {
+int l08_falling_debris_burst_second_particle_word __asm__("D_L08_00161C08") = {
 #include "data_inc/l08/D_L08_00161C08.inc"
 };
 
-u32 D_L08_00161C0C[1] = {
+float falling_debris_burst_primary_vertical_scale __asm__("D_L08_00161C0C") = {
 #include "data_inc/l08/D_L08_00161C0C.inc"
 };
 
-u32 D_L08_00161C10[1] = {
+float falling_debris_burst_secondary_vertical_scale __asm__("D_L08_00161C10") = {
 #include "data_inc/l08/D_L08_00161C10.inc"
 };
 
 u32 D_L08_00161C14[1] = {0};
 
-u32 D_L08_00161C18[1] = {
+float falling_debris_burst_secondary_planar_scale __asm__("D_L08_00161C18") = {
 #include "data_inc/l08/D_L08_00161C18.inc"
 };
 
-u32 D_L08_00161C1C[1] = {
+int falling_debris_burst_frame_count_random_min __asm__("D_L08_00161C1C") = {
 #include "data_inc/l08/D_L08_00161C1C.inc"
 };
 
-u32 D_L08_00161C20[1] = {
+int falling_debris_burst_secondary_frame_count_random_min __asm__("D_L08_00161C20") = {
 #include "data_inc/l08/D_L08_00161C20.inc"
 };
 
-u32 D_L08_00161C24[1] = {
+int falling_debris_burst_tertiary_frame_count_random_min __asm__("D_L08_00161C24") = {
 #include "data_inc/l08/D_L08_00161C24.inc"
 };
 
-u32 D_L08_00161C28[1] = {
+float falling_debris_burst_primary_vector_w __asm__("D_L08_00161C28") = {
 #include "data_inc/l08/D_L08_00161C28.inc"
 };
 
-u32 D_L08_00161C2C[1] = {
+float falling_debris_burst_secondary_vector_w __asm__("D_L08_00161C2C") = {
 #include "data_inc/l08/D_L08_00161C2C.inc"
 };
 
@@ -1251,51 +1251,51 @@ f32 D_L08_00161C54[2] = {
 #include "data_inc/l08/D_L08_00161C54.inc"
 };
 
-u32 D_L08_00161C5C[1] = {
+float bolt_pickup_quad_center_offset_along_moby_e0 __asm__("D_L08_00161C5C") = {
 #include "data_inc/l08/D_L08_00161C5C.inc"
 };
 
-u32 D_L08_00161C60[1] = {
+float bolt_pickup_quad_center_offset_along_moby_c0 __asm__("D_L08_00161C60") = {
 #include "data_inc/l08/D_L08_00161C60.inc"
 };
 
-u32 D_L08_00161C64[1] = {
+float bolt_pickup_default_surface_base_tilt_degrees __asm__("D_L08_00161C64") = {
 #include "data_inc/l08/D_L08_00161C64.inc"
 };
 
-u32 D_L08_00161C68[1] = {
+float five_bolt_pickup_surface_base_tilt_degrees __asm__("D_L08_00161C68") = {
 #include "data_inc/l08/D_L08_00161C68.inc"
 };
 
-u32 D_L08_00161C6C[1] = {
+float ten_bolt_pickup_surface_base_tilt_degrees __asm__("D_L08_00161C6C") = {
 #include "data_inc/l08/D_L08_00161C6C.inc"
 };
 
-u32 D_L08_00161C70[1] = {
+float bolt_pickup_default_surface_normal_offset_per_scale __asm__("D_L08_00161C70") = {
 #include "data_inc/l08/D_L08_00161C70.inc"
 };
 
-u32 D_L08_00161C74[1] = {
+float five_bolt_pickup_surface_normal_offset_per_scale __asm__("D_L08_00161C74") = {
 #include "data_inc/l08/D_L08_00161C74.inc"
 };
 
-u32 D_L08_00161C78[1] = {
+float ten_bolt_pickup_surface_normal_offset_per_scale __asm__("D_L08_00161C78") = {
 #include "data_inc/l08/D_L08_00161C78.inc"
 };
 
-u32 D_L08_00161C7C[1] = {
+float bolt_pickup_default_surface_planar_offset_per_scale __asm__("D_L08_00161C7C") = {
 #include "data_inc/l08/D_L08_00161C7C.inc"
 };
 
-u32 D_L08_00161C80[1] = {
+float five_bolt_pickup_surface_planar_offset_per_scale __asm__("D_L08_00161C80") = {
 #include "data_inc/l08/D_L08_00161C80.inc"
 };
 
-u32 D_L08_00161C84[1] = {
+float ten_bolt_pickup_surface_planar_offset_per_scale __asm__("D_L08_00161C84") = {
 #include "data_inc/l08/D_L08_00161C84.inc"
 };
 
-u32 D_L08_00161C88[1] = {
+float l08_bolt_pickup_collection_target_speed __asm__("D_L08_00161C88") = {
 #include "data_inc/l08/D_L08_00161C88.inc"
 };
 
@@ -1303,143 +1303,143 @@ f32 D_L08_00161C8C[2] = {
 #include "data_inc/l08/D_L08_00161C8C.inc"
 };
 
-u32 D_L08_00161C94[1] = {
+float l08_bolt_pickup_collection_launch_spin_speed_degrees __asm__("D_L08_00161C94") = {
 #include "data_inc/l08/D_L08_00161C94.inc"
 };
 
-u32 D_L08_00161C98[1] = {
+float l08_bolt_pickup_detached_fall_spin_speed_degrees __asm__("D_L08_00161C98") = {
 #include "data_inc/l08/D_L08_00161C98.inc"
 };
 
-u32 D_L08_00161C9C[1] = {
+float bolt_pickup_default_surface_orbit_speed_degrees __asm__("D_L08_00161C9C") = {
 #include "data_inc/l08/D_L08_00161C9C.inc"
 };
 
-u32 D_L08_00161CA0[1] = {
+float l08_bolt_pickup_default_surface_roll_speed_degrees __asm__("D_L08_00161CA0") = {
 #include "data_inc/l08/D_L08_00161CA0.inc"
 };
 
-u32 D_L08_00161CA4[1] = {
+float l08_five_bolt_pickup_surface_orbit_speed_degrees __asm__("D_L08_00161CA4") = {
 #include "data_inc/l08/D_L08_00161CA4.inc"
 };
 
-u32 D_L08_00161CA8[1] = {
+float five_bolt_pickup_surface_roll_speed_degrees __asm__("D_L08_00161CA8") = {
 #include "data_inc/l08/D_L08_00161CA8.inc"
 };
 
-u32 D_L08_00161CAC[1] = {
+float l08_ten_bolt_pickup_surface_orbit_speed_degrees __asm__("D_L08_00161CAC") = {
 #include "data_inc/l08/D_L08_00161CAC.inc"
 };
 
-u32 D_L08_00161CB0[1] = {
+float ten_bolt_pickup_surface_roll_speed_degrees __asm__("D_L08_00161CB0") = {
 #include "data_inc/l08/D_L08_00161CB0.inc"
 };
 
-u32 D_L08_00161CB4[1] = {
+float D_L08_00161CB4 = {
 #include "data_inc/l08/D_L08_00161CB4.inc"
 };
 
-u32 D_L08_00161CB8[1] = {
+float D_L08_00161CB8 = {
 #include "data_inc/l08/D_L08_00161CB8.inc"
 };
 
-u32 D_L08_00161CBC[1] = {
+float D_L08_00161CBC = {
 #include "data_inc/l08/D_L08_00161CBC.inc"
 };
 
 u32 D_L08_00161CC0[1] = {0};
 
-u32 D_L08_00161CC4[1] = {
+int l08_bolt_pickup_collection_scale_fade_enabled __asm__("D_L08_00161CC4") = {
 #include "data_inc/l08/D_L08_00161CC4.inc"
 };
 
-u32 D_L08_00161CC8[1] = {
+int bolt_pickup_rotating_quad_enabled __asm__("D_L08_00161CC8") = {
 #include "data_inc/l08/D_L08_00161CC8.inc"
 };
 
-u32 D_L08_00161CCC[1] = {
+int l08_bolt_pickup_initial_rotating_quad_color __asm__("D_L08_00161CCC") = {
 #include "data_inc/l08/D_L08_00161CCC.inc"
 };
 
-u32 D_L08_00161CD0[1] = {
+float l08_bolt_pickup_surface_return_base_duration __asm__("D_L08_00161CD0") = {
 #include "data_inc/l08/D_L08_00161CD0.inc"
 };
 
 u32 D_L08_00161CD4[1] = {0};
 
-u32 D_L08_00161CD8[1] = {
+float moby_creation_default_timer_frames __asm__("D_L08_00161CD8") = {
 #include "data_inc/l08/D_L08_00161CD8.inc"
 };
 
-u32 D_L08_00161CDC[1] = {
+float homing_projectile_trail_particle_count_limit __asm__("D_L08_00161CDC") = {
 #include "data_inc/l08/D_L08_00161CDC.inc"
 };
 
-u32 D_L08_00161CE0[1] = {
+float moby_creation_particle_count_limit __asm__("D_L08_00161CE0") = {
 #include "data_inc/l08/D_L08_00161CE0.inc"
 };
 
-u32 D_L08_00161CE4[1] = {
+float homing_projectile_spin_rate_degrees __asm__("D_L08_00161CE4") = {
 #include "data_inc/l08/D_L08_00161CE4.inc"
 };
 
-u32 D_L08_00161CE8[1] = {
+int homing_projectile_trail_initial_spark_word __asm__("D_L08_00161CE8") = {
 #include "data_inc/l08/D_L08_00161CE8.inc"
 };
 
-u32 D_L08_00161CEC[1] = {
+int homing_projectile_trail_second_spark_word __asm__("D_L08_00161CEC") = {
 #include "data_inc/l08/D_L08_00161CEC.inc"
 };
 
-u32 D_L08_00161CF0[1] = {
+int moby_creation_initial_spark_word __asm__("D_L08_00161CF0") = {
 #include "data_inc/l08/D_L08_00161CF0.inc"
 };
 
-u32 D_L08_00161CF4[1] = {
+int moby_creation_second_spark_word __asm__("D_L08_00161CF4") = {
 #include "data_inc/l08/D_L08_00161CF4.inc"
 };
 
-u32 D_L08_00161CF8[1] = {
+int moby_creation_initial_particle_word __asm__("D_L08_00161CF8") = {
 #include "data_inc/l08/D_L08_00161CF8.inc"
 };
 
-u32 D_L08_00161CFC[1] = {
+int moby_creation_second_particle_word __asm__("D_L08_00161CFC") = {
 #include "data_inc/l08/D_L08_00161CFC.inc"
 };
 
-u32 D_L08_00161D00[1] = {
+float homing_projectile_trail_spread_speed_limit __asm__("D_L08_00161D00") = {
 #include "data_inc/l08/D_L08_00161D00.inc"
 };
 
-u32 D_L08_00161D04[1] = {
+float moby_creation_particle_spread_speed_base __asm__("D_L08_00161D04") = {
 #include "data_inc/l08/D_L08_00161D04.inc"
 };
 
-u32 D_L08_00161D08[1] = {
+int l08_turret_rocket_spark_first_frame_count_base __asm__("D_L08_00161D08") = {
 #include "data_inc/l08/D_L08_00161D08.inc"
 };
 
-u32 D_L08_00161D0C[1] = {
+int l08_turret_rocket_spark_second_frame_count_base __asm__("D_L08_00161D0C") = {
 #include "data_inc/l08/D_L08_00161D0C.inc"
 };
 
-u32 D_L08_00161D10[1] = {
+int l08_turret_rocket_spark_third_frame_count_base __asm__("D_L08_00161D10") = {
 #include "data_inc/l08/D_L08_00161D10.inc"
 };
 
-u32 D_L08_00161D14[1] = {
+float moby_creation_particle_primary_motion_w __asm__("D_L08_00161D14") = {
 #include "data_inc/l08/D_L08_00161D14.inc"
 };
 
-u32 D_L08_00161D18[1] = {
+float moby_creation_particle_secondary_motion_w __asm__("D_L08_00161D18") = {
 #include "data_inc/l08/D_L08_00161D18.inc"
 };
 
-u32 D_L08_00161D1C[1] = {
+float homing_projectile_trail_primary_motion_w __asm__("D_L08_00161D1C") = {
 #include "data_inc/l08/D_L08_00161D1C.inc"
 };
 
-u32 D_L08_00161D20[1] = {
+float homing_projectile_trail_secondary_motion_w __asm__("D_L08_00161D20") = {
 #include "data_inc/l08/D_L08_00161D20.inc"
 };
 
@@ -1517,19 +1517,19 @@ u32 D_L08_00161DC0[1] = {
 #include "data_inc/l08/D_L08_00161DC0.inc"
 };
 
-u32 D_L08_00161DC4[1] = {
+float layered_mesh_effect_center_y __asm__("D_L08_00161DC4") = {
 #include "data_inc/l08/D_L08_00161DC4.inc"
 };
 
-u32 D_L08_00161DC8[1] = {
+float layered_mesh_effect_center_z __asm__("D_L08_00161DC8") = {
 #include "data_inc/l08/D_L08_00161DC8.inc"
 };
 
-u32 D_L08_00161DCC[1] = {
+float layered_mesh_effect_culling_radius __asm__("D_L08_00161DCC") = {
 #include "data_inc/l08/D_L08_00161DCC.inc"
 };
 
-u32 D_L08_00161DD4[1] = {
+int scrolled_mesh_subtractive_base_fixed_alpha __asm__("D_L08_00161DD4") = {
 #include "data_inc/l08/D_L08_00161DD4.inc"
 };
 
@@ -1541,7 +1541,7 @@ f32 D_L08_00161DE8[2] = {
 #include "data_inc/l08/D_L08_00161DE8.inc"
 };
 
-u32 D_L08_00161DF4[1] = {
+int offset_mesh_second_pass_fixed_alpha __asm__("D_L08_00161DF4") = {
 #include "data_inc/l08/D_L08_00161DF4.inc"
 };
 
@@ -1695,51 +1695,51 @@ u32 D_L08_00161F64[3] = {
 #include "data_inc/l08/D_L08_00161F64.inc"
 };
 
-u32 D_L08_00161F74[1] = {
+s32 spark_emitter_default_initial_spark_word __asm__("D_L08_00161F74") = {
 #include "data_inc/l08/D_L08_00161F74.inc"
 };
 
-u32 D_L08_00161F78[1] = {
+s32 spark_emitter_default_second_spark_word __asm__("D_L08_00161F78") = {
 #include "data_inc/l08/D_L08_00161F78.inc"
 };
 
-u32 D_L08_00161F7C[1] = {
+f32 spark_emitter_default_primary_z_increment_base __asm__("D_L08_00161F7C") = {
 #include "data_inc/l08/D_L08_00161F7C.inc"
 };
 
 u32 D_L08_00161F80[1] = {0};
 
-u32 D_L08_00161F84[1] = {
+f32 spark_emitter_default_secondary_z_increment_base __asm__("D_L08_00161F84") = {
 #include "data_inc/l08/D_L08_00161F84.inc"
 };
 
-u32 D_L08_00161F88[1] = {
+f32 spark_emitter_default_secondary_magnitude_base __asm__("D_L08_00161F88") = {
 #include "data_inc/l08/D_L08_00161F88.inc"
 };
 
-u32 D_L08_00161F8C[1] = {
+s32 spark_emitter_default_frame_count_base __asm__("D_L08_00161F8C") = {
 #include "data_inc/l08/D_L08_00161F8C.inc"
 };
 
-u32 D_L08_00161F90[1] = {
+s32 spark_emitter_default_second_frame_count_base __asm__("D_L08_00161F90") = {
 #include "data_inc/l08/D_L08_00161F90.inc"
 };
 
-u32 D_L08_00161F94[1] = {
+s32 spark_emitter_default_third_frame_count_base __asm__("D_L08_00161F94") = {
 #include "data_inc/l08/D_L08_00161F94.inc"
 };
 
-u32 D_L08_00161F9C[1] = {
+f32 spark_emitter_default_primary_motion_w __asm__("D_L08_00161F9C") = {
 #include "data_inc/l08/D_L08_00161F9C.inc"
 };
 
-u32 D_L08_00161FA0[1] = {
+f32 spark_emitter_default_secondary_motion_w __asm__("D_L08_00161FA0") = {
 #include "data_inc/l08/D_L08_00161FA0.inc"
 };
 
 u32 D_L08_00161FA4[1] = {0};
 
-u32 D_L08_00161FA8[1] = {
+f32 spark_emitter_default_secondary_spread_limit __asm__("D_L08_00161FA8") = {
 #include "data_inc/l08/D_L08_00161FA8.inc"
 };
 
@@ -1843,7 +1843,7 @@ u32 D_L08_00162164[3] = {0};
 
 u32 D_L08_00162178[2] = {0};
 
-u32 D_L08_00162180[1] = {
+float l08_paratrooper_model_scale_multiplier __asm__("D_L08_00162180") = {
 #include "data_inc/l08/D_L08_00162180.inc"
 };
 
@@ -1851,11 +1851,11 @@ f32 D_L08_00162184[2] = {
 #include "data_inc/l08/D_L08_00162184.inc"
 };
 
-u32 D_L08_0016218C[1] = {
+float l08_paratrooper_recovery_knockback_xy_speed __asm__("D_L08_0016218C") = {
 #include "data_inc/l08/D_L08_0016218C.inc"
 };
 
-u32 D_L08_00162190[1] = {
+float l08_paratrooper_death_knockback_z_speed __asm__("D_L08_00162190") = {
 #include "data_inc/l08/D_L08_00162190.inc"
 };
 
@@ -1863,7 +1863,7 @@ f32 D_L08_00162194[7] = {
 #include "data_inc/l08/D_L08_00162194.inc"
 };
 
-u32 D_L08_001621B0[1] = {
+float D_L08_001621B0 = {
 #include "data_inc/l08/D_L08_001621B0.inc"
 };
 
@@ -1873,10 +1873,7 @@ u32 D_L08_001621D4[1] = {
 
 u32 D_L08_001621DC[1] = {0};
 
-struct {
-    char m0[12];
-    u32  mC[1];
-} D_L08_001621E0 = {
+char commando_name_string[16] __asm__("D_L08_001621E0") = {
 #include "data_inc/l08/D_L08_001621E0.inc"
 };
 
@@ -1946,10 +1943,7 @@ u32 D_L08_001622D4[5] = {
 #include "data_inc/l08/D_L08_001622D4.inc"
 };
 
-struct {
-    char m0[12];
-    u32  mC[1];
-} D_L08_001622E8 = {
+char batalia_deserter_name_text[16] __asm__("D_L08_001622E8") = {
 #include "data_inc/l08/D_L08_001622E8.inc"
 };
 
@@ -1987,15 +1981,15 @@ u32 D_L08_00162380[1] = {
 #include "data_inc/l08/D_L08_00162380.inc"
 };
 
-u32 D_L08_00162384[1] = {
+float batalia_effect_reference_position_y __asm__("D_L08_00162384") = {
 #include "data_inc/l08/D_L08_00162384.inc"
 };
 
-u32 D_L08_00162388[1] = {
+float batalia_effect_reference_position_z __asm__("D_L08_00162388") = {
 #include "data_inc/l08/D_L08_00162388.inc"
 };
 
-u32 D_L08_0016238C[1] = {
+float batalia_effect_culling_radius __asm__("D_L08_0016238C") = {
 #include "data_inc/l08/D_L08_0016238C.inc"
 };
 

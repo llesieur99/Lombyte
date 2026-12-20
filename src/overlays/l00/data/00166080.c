@@ -32,7 +32,7 @@ u32 D_L00_00179700[54] = {
 #include "data_inc/l00/D_L00_00179700.inc"
 };
 
-f32 D_L00_001797D8[46] = {
+float D_L00_001797D8[46] = {
 #include "data_inc/l00/D_L00_001797D8.inc"
 };
 
@@ -317,7 +317,7 @@ u32 D_L00_0017B368[7] = {
 #include "data_inc/l00/D_L00_0017B368.inc"
 };
 
-u32 D_L00_0017B38C[30] = {
+f32 D_L00_0017B38C[30] = {
 #include "data_inc/l00/D_L00_0017B38C.inc"
 };
 
@@ -415,11 +415,11 @@ u32 D_L00_0017BDC0[1] = {
 #include "data_inc/l00/D_L00_0017BDC0.inc"
 };
 
-f32 D_L00_0017BDC4[3] = {
+f32 l00_run_stick_scaled_turn_threshold[3] __asm__("D_L00_0017BDC4") = {
 #include "data_inc/l00/D_L00_0017BDC4.inc"
 };
 
-f32 D_L00_0017BDD0[2] = {
+f32 hero_deceleration_speed_reference[2] __asm__("D_L00_0017BDD0") = {
 #include "data_inc/l00/D_L00_0017BDD0.inc"
 };
 
@@ -427,7 +427,7 @@ u32 D_L00_0017BDD8[6] = {
 #include "data_inc/l00/D_L00_0017BDD8.inc"
 };
 
-f32 D_L00_0017BDF0[76] = {
+float D_L00_0017BDF0[76] = {
 #include "data_inc/l00/D_L00_0017BDF0.inc"
 };
 
@@ -449,11 +449,11 @@ u32 D_L00_0017C120[28] = {
 #include "data_inc/l00/D_L00_0017C120.inc"
 };
 
-f32 D_L00_0017C190[12] = {
+f32 hero_random_manipulator_blend_by_phase[12] __asm__("D_L00_0017C190") = {
 #include "data_inc/l00/D_L00_0017C190.inc"
 };
 
-u32 D_L00_0017C1C0[8] = {
+s32 hero_random_manipulator_attachment_indices[8] __asm__("D_L00_0017C1C0") = {
 #include "data_inc/l00/D_L00_0017C1C0.inc"
 };
 
@@ -469,7 +469,7 @@ f32 D_L00_0017C260[16] = {
 #include "data_inc/l00/D_L00_0017C260.inc"
 };
 
-f32 D_L00_0017C2A0[24] = {
+f32 hero_extra_manipulator_blend_by_phase[24] __asm__("D_L00_0017C2A0") = {
 #include "data_inc/l00/D_L00_0017C2A0.inc"
 };
 
@@ -511,7 +511,7 @@ u32 D_L00_0017ECB0[4] = {
 #include "data_inc/l00/D_L00_0017ECB0.inc"
 };
 
-f32 D_L00_00182A70[3] = {
+float map_coefficients[3] __asm__("D_L00_00182A70") = {
 #include "data_inc/l00/D_L00_00182A70.inc"
 };
 
@@ -525,7 +525,7 @@ u32 D_L00_00183EA0[20] = {
 #include "data_inc/l00/D_L00_00183EA0.inc"
 };
 
-u32 D_L00_00183EF0[40] = {
+int map_parameter_pair_defaults[40] __asm__("D_L00_00183EF0") = {
 #include "data_inc/l00/D_L00_00183EF0.inc"
 };
 
@@ -575,7 +575,7 @@ u32 D_L00_001CA720[8] = {0};
 
 u32 D_L00_001CA740[8] = {0};
 
-u32 D_L00_001CA760[72] = {
+int walker_gait_animation_index_by_state[72] __asm__("D_L00_001CA760") = {
 #include "data_inc/l00/D_L00_001CA760.inc"
 };
 
@@ -736,31 +736,31 @@ struct {
 #include "data_inc/l00/D_L00_001E11E8.inc"
 };
 
-f32 D_L00_001E1200[48] = {
+float smoke_fire_base_mesh_local_positions[48] __asm__("D_L00_001E1200") = {
 #include "data_inc/l00/D_L00_001E1200.inc"
 };
 
-f32 D_L00_001E12C0[48] = {
+float smoke_fire_mesh_particle_local_positions[48] __asm__("D_L00_001E12C0") = {
 #include "data_inc/l00/D_L00_001E12C0.inc"
 };
 
-u32 D_L00_001E1380[24] = {
+int smoke_fire_mesh_quad_vertex_indices[24] __asm__("D_L00_001E1380") = {
 #include "data_inc/l00/D_L00_001E1380.inc"
 };
 
 u32 D_L00_001E13E0[1] = {0};
 
-f32 D_L00_001E13E4[23] = {
+float smoke_fire_base_mesh_u_coordinates[23] __asm__("D_L00_001E13E4") = {
 #include "data_inc/l00/D_L00_001E13E4.inc"
 };
 
 u32 D_L00_001E1440[1] = {0};
 
-f32 D_L00_001E1444[23] = {
+float smoke_fire_mesh_particle_u_coordinates[23] __asm__("D_L00_001E1444") = {
 #include "data_inc/l00/D_L00_001E1444.inc"
 };
 
-u32 D_L00_001E14A0[8] = {
+float D_L00_001E14A0[8] = {
 #include "data_inc/l00/D_L00_001E14A0.inc"
 };
 
@@ -872,28 +872,19 @@ struct {
 #include "data_inc/l00/D_L00_001E7890.inc"
 };
 
-struct {
-    char m0[28];
-    u32  m1C[1];
-} D_L00_001E7938 = {
+char level_directory[32] __asm__("D_L00_001E7938") = {
 #include "data_inc/l00/D_L00_001E7938.inc"
 };
 
-char D_L00_001E7958[24] = {
+char occlusion_deltas_file_name[24] __asm__("D_L00_001E7958") = {
 #include "data_inc/l00/D_L00_001E7958.inc"
 };
 
-struct {
-    char m0[28];
-    u32  m1C[1];
-} D_L00_001E7970 = {
+char add_sample_format[32] __asm__("D_L00_001E7970") = {
 #include "data_inc/l00/D_L00_001E7970.inc"
 };
 
-struct {
-    char m0[28];
-    u32  m1C[1];
-} D_L00_001E7990 = {
+char start_point_format[32] __asm__("D_L00_001E7990") = {
 #include "data_inc/l00/D_L00_001E7990.inc"
 };
 
@@ -962,7 +953,7 @@ u32 D_L00_001E82A4[3] = {0};
 
 u32 D_L00_001E84BC[1] = {0};
 
-u32 D_L00_001E84C0[6] = {
+char freeze_stats_time_format[24] __asm__("D_L00_001E84C0") = {
 #include "data_inc/l00/D_L00_001E84C0.inc"
 };
 
@@ -1093,10 +1084,7 @@ struct {
 
 u32 D_L00_001E8AF4[3] = {0};
 
-struct {
-    char m0[20];
-    u32  m14[1];
-} D_L00_001E8B00 = {
+char map_archive_stash_tag[24] __asm__("D_L00_001E8B00") = {
 #include "data_inc/l00/D_L00_001E8B00.inc"
 };
 
@@ -1333,10 +1321,7 @@ u32 D_L00_001EA0F0[4] = {
 #include "data_inc/l00/D_L00_001EA0F0.inc"
 };
 
-struct {
-    char m0[52];
-    u32  m34[3];
-} D_L00_001EA130 = {
+char D_L00_001EA130[64] = {
 #include "data_inc/l00/D_L00_001EA130.inc"
 };
 

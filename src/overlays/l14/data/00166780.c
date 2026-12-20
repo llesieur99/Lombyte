@@ -409,7 +409,7 @@ u32 D_L14_0017C4D8[6] = {
 #include "data_inc/l14/D_L14_0017C4D8.inc"
 };
 
-f32 D_L14_0017C4F0[76] = {
+float level14_hero_animation_blend_curves[76] __asm__("D_L14_0017C4F0") = {
 #include "data_inc/l14/D_L14_0017C4F0.inc"
 };
 

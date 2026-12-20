@@ -593,10 +593,7 @@ struct {
 
 u32 D_L02_001FAD58[2] = {0};
 
-struct {
-    char m0[28];
-    u32  m1C[1];
-} D_L02_001FAD60 = {
+char background_ship_1_missing_path_message[32] __asm__("D_L02_001FAD60") = {
 #include "data_inc/l02/D_L02_001FAD60.inc"
 };
 

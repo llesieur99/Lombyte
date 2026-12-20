@@ -399,7 +399,7 @@ f32 D_L12_0017C244[3] = {
 #include "data_inc/l12/D_L12_0017C244.inc"
 };
 
-f32 D_L12_0017C250[2] = {
+f32 hop_deceleration_speed_reference[2] __asm__("D_L12_0017C250") = {
 #include "data_inc/l12/D_L12_0017C250.inc"
 };
 
@@ -407,7 +407,7 @@ u32 D_L12_0017C258[6] = {
 #include "data_inc/l12/D_L12_0017C258.inc"
 };
 
-f32 D_L12_0017C270[76] = {
+float level12_hero_animation_blend_curves[76] __asm__("D_L12_0017C270") = {
 #include "data_inc/l12/D_L12_0017C270.inc"
 };
 

@@ -127,7 +127,7 @@ f32 D_L12_001FB514[7] = {
 #include "data_inc/l12/D_L12_001FB514.inc"
 };
 
-f32 D_L12_001FB530[4] = {
+float oscillating_link_strip_quad_vertex_offsets[4] __asm__("D_L12_001FB530") = {
 #include "data_inc/l12/D_L12_001FB530.inc"
 };
 
@@ -135,11 +135,11 @@ f32 D_L12_001FB540[28] = {
 #include "data_inc/l12/D_L12_001FB540.inc"
 };
 
-u32 D_L12_001FB5B0[48] = {
+float oscillating_link_strip_transform_rotations[48] __asm__("D_L12_001FB5B0") = {
 #include "data_inc/l12/D_L12_001FB5B0.inc"
 };
 
-u32 D_L12_001FB670[6] = {
+int planetbuster_maximus_gun_part_slots[6] __asm__("D_L12_001FB670") = {
 #include "data_inc/l12/D_L12_001FB670.inc"
 };
 

@@ -74,7 +74,7 @@ f32 D_L06_001FE7F0[40] = {
 #include "data_inc/l06/D_L06_001FE7F0.inc"
 };
 
-u32 D_L06_001FE890[4] = {
+float l06_vector_stream_copy_rotations[4] __asm__("D_L06_001FE890") = {
 #include "data_inc/l06/D_L06_001FE890.inc"
 };
 

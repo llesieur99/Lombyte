@@ -128,7 +128,7 @@ struct {
 #include "data_inc/l07/D_L07_0015FC70.inc"
 };
 
-u32 D_L07_0015FC80[2] = {
+char l07_memory_report_newline[8] __asm__("D_L07_0015FC80") = {
 #include "data_inc/l07/D_L07_0015FC80.inc"
 };
 
@@ -1067,7 +1067,7 @@ u32 D_L07_00161B14[3] = {0};
 
 u32 D_L07_00161B28[2] = {0};
 
-u32 D_L07_00161B30[1] = {
+int water_grid_override_index __asm__("D_L07_00161B30") = {
 #include "data_inc/l07/D_L07_00161B30.inc"
 };
 
@@ -1089,11 +1089,11 @@ u32 D_L07_00161B50[5] = {
 
 u32 D_L07_00161B68[1] = {0};
 
-u32 D_L07_00161B6C[1] = {
+int snagglebeast_rope_reset_pending __asm__("D_L07_00161B6C") = {
 #include "data_inc/l07/D_L07_00161B6C.inc"
 };
 
-u32 D_L07_00161B70[1] = {
+int snagglebeast_rope_particles_reset_pending __asm__("D_L07_00161B70") = {
 #include "data_inc/l07/D_L07_00161B70.inc"
 };
 

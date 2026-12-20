@@ -1827,6 +1827,9 @@ class DataInCTests(unittest.TestCase):
         self.assertEqual(dic.render(dic.parse_type("{u8[2] u16[1] u32[1]}"), b"\x01\x02\0\0\xff\0\0\0"),
                          "{1, 2},\n{0},\n{0xff}\n")
         self.assertEqual(dic.parse_type("u32"), [("u32", 4)])
+        # int and short values print signed, as the code reads them
+        self.assertEqual(dic.render(dic.parse_type("{s32[1] s16[2]}"), b"\xff\xff\xff\xff\x10\0\xfe\xff"),
+                         "{-1},\n{0x10, -2}\n")
         self.assertEqual(dic.include_path("D_L05_00160000"), "data_inc/l05/D_L05_00160000.inc")
 
     def test_generates_each_block_from_your_executable(self):

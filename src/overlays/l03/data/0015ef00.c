@@ -887,11 +887,11 @@ u32 D_L03_001618D4[3] = {
 #include "data_inc/l03/D_L03_001618D4.inc"
 };
 
-u32 D_L03_001618E0[1] = {
+float D_L03_001618E0 = {
 #include "data_inc/l03/D_L03_001618E0.inc"
 };
 
-u32 D_L03_001618E4[1] = {
+float kerwan_path_enemy_knockback_horizontal_distance __asm__("D_L03_001618E4") = {
 #include "data_inc/l03/D_L03_001618E4.inc"
 };
 
@@ -899,39 +899,39 @@ f32 D_L03_001618E8[3] = {
 #include "data_inc/l03/D_L03_001618E8.inc"
 };
 
-u32 D_L03_001618F8[1] = {
+f32 mine_layer_lethal_knockback_speed_scale __asm__("D_L03_001618F8") = {
 #include "data_inc/l03/D_L03_001618F8.inc"
 };
 
-u32 D_L03_001618FC[1] = {
+f32 mine_layer_nonlethal_knockback_speed_scale __asm__("D_L03_001618FC") = {
 #include "data_inc/l03/D_L03_001618FC.inc"
 };
 
-u32 D_L03_00161900[1] = {
+f32 mine_layer_nonlethal_knockback_horizontal_speed_scale __asm__("D_L03_00161900") = {
 #include "data_inc/l03/D_L03_00161900.inc"
 };
 
-u32 D_L03_00161904[1] = {
+f32 mine_layer_nonlethal_knockback_vertical_launch_input __asm__("D_L03_00161904") = {
 #include "data_inc/l03/D_L03_00161904.inc"
 };
 
-u32 D_L03_00161908[1] = {
+f32 mine_layer_lethal_knockback_horizontal_speed_scale __asm__("D_L03_00161908") = {
 #include "data_inc/l03/D_L03_00161908.inc"
 };
 
-u32 D_L03_0016190C[1] = {
+f32 mine_layer_lethal_knockback_vertical_launch_input __asm__("D_L03_0016190C") = {
 #include "data_inc/l03/D_L03_0016190C.inc"
 };
 
-u32 D_L03_00161910[1] = {
+f32 mine_layer_projectile_lateral_spread_speed __asm__("D_L03_00161910") = {
 #include "data_inc/l03/D_L03_00161910.inc"
 };
 
-u32 D_L03_00161914[1] = {
+f32 mine_layer_projectile_vertical_launch_speed __asm__("D_L03_00161914") = {
 #include "data_inc/l03/D_L03_00161914.inc"
 };
 
-u32 D_L03_0016191C[1] = {
+f32 mine_layer_patrol_animation_speed __asm__("D_L03_0016191C") = {
 #include "data_inc/l03/D_L03_0016191C.inc"
 };
 
@@ -985,15 +985,15 @@ u32 D_L03_00161984[3] = {
 #include "data_inc/l03/D_L03_00161984.inc"
 };
 
-u32 D_L03_00161994[1] = {
+float blarg_helicopter_bob_period __asm__("D_L03_00161994") = {
 #include "data_inc/l03/D_L03_00161994.inc"
 };
 
-u32 D_L03_00161998[1] = {
+float blarg_helicopter_bob_amplitude __asm__("D_L03_00161998") = {
 #include "data_inc/l03/D_L03_00161998.inc"
 };
 
-u32 D_L03_0016199C[1] = {
+float blarg_helicopter_path_min_speed __asm__("D_L03_0016199C") = {
 #include "data_inc/l03/D_L03_0016199C.inc"
 };
 
@@ -1063,43 +1063,43 @@ u32 D_L03_00161AC0[8] = {0};
 
 u32 D_L03_00161AE4[3] = {0};
 
-u32 D_L03_00161AF0[1] = {
+float taxi_bobbing_amplitude __asm__("D_L03_00161AF0") = {
 #include "data_inc/l03/D_L03_00161AF0.inc"
 };
 
-u32 D_L03_00161AF4[1] = {
+float taxi_bobbing_phase_rate_degrees __asm__("D_L03_00161AF4") = {
 #include "data_inc/l03/D_L03_00161AF4.inc"
 };
 
-u32 D_L03_00161AF8[1] = {
+float taxi_rocking_amplitude __asm__("D_L03_00161AF8") = {
 #include "data_inc/l03/D_L03_00161AF8.inc"
 };
 
-u32 D_L03_00161AFC[1] = {
+float taxi_rocking_first_phase_rate_degrees __asm__("D_L03_00161AFC") = {
 #include "data_inc/l03/D_L03_00161AFC.inc"
 };
 
-u32 D_L03_00161B00[1] = {
+float taxi_rocking_second_phase_rate_degrees __asm__("D_L03_00161B00") = {
 #include "data_inc/l03/D_L03_00161B00.inc"
 };
 
-u32 D_L03_00161B08[1] = {
+f32 rail_flyer_max_speed __asm__("D_L03_00161B08") = {
 #include "data_inc/l03/D_L03_00161B08.inc"
 };
 
-u32 D_L03_00161B0C[1] = {
+f32 rail_flyer_speed_acceleration __asm__("D_L03_00161B0C") = {
 #include "data_inc/l03/D_L03_00161B0C.inc"
 };
 
-u32 D_L03_00161B10[1] = {
+f32 rail_flyer_pitch_acceleration_degrees __asm__("D_L03_00161B10") = {
 #include "data_inc/l03/D_L03_00161B10.inc"
 };
 
-u32 D_L03_00161B14[1] = {
+f32 rail_flyer_yaw_acceleration_degrees __asm__("D_L03_00161B14") = {
 #include "data_inc/l03/D_L03_00161B14.inc"
 };
 
-u32 D_L03_00161B18[1] = {
+f32 rail_flyer_roll_acceleration_degrees __asm__("D_L03_00161B18") = {
 #include "data_inc/l03/D_L03_00161B18.inc"
 };
 
@@ -1145,11 +1145,11 @@ u32 D_L03_00161BA8[3] = {
 #include "data_inc/l03/D_L03_00161BA8.inc"
 };
 
-u32 D_L03_00161BB4[1] = {
+float helga_big_head_attachment_uniform_value __asm__("D_L03_00161BB4") = {
 #include "data_inc/l03/D_L03_00161BB4.inc"
 };
 
-char D_L03_00161BB8[8] = {
+char helga_dialogue_script[8] __asm__("D_L03_00161BB8") = {
 #include "data_inc/l03/D_L03_00161BB8.inc"
 };
 
@@ -1157,23 +1157,23 @@ f32 D_L03_00161BC4[5] = {
 #include "data_inc/l03/D_L03_00161BC4.inc"
 };
 
-u32 D_L03_00161BD8[1] = {
+float moby_vertical_oscillation_amplitude __asm__("D_L03_00161BD8") = {
 #include "data_inc/l03/D_L03_00161BD8.inc"
 };
 
-u32 D_L03_00161BDC[1] = {
+float moby_vertical_oscillation_phase_rate __asm__("D_L03_00161BDC") = {
 #include "data_inc/l03/D_L03_00161BDC.inc"
 };
 
-u32 D_L03_00161BE0[1] = {
+float moby_rotation_oscillation_amplitude __asm__("D_L03_00161BE0") = {
 #include "data_inc/l03/D_L03_00161BE0.inc"
 };
 
-u32 D_L03_00161BE4[1] = {
+float moby_rotation_oscillation_first_phase_rate __asm__("D_L03_00161BE4") = {
 #include "data_inc/l03/D_L03_00161BE4.inc"
 };
 
-u32 D_L03_00161BE8[1] = {
+float moby_rotation_oscillation_second_phase_rate __asm__("D_L03_00161BE8") = {
 #include "data_inc/l03/D_L03_00161BE8.inc"
 };
 

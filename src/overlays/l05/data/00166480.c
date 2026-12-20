@@ -413,7 +413,7 @@ u32 D_L05_0017C238[6] = {
 #include "data_inc/l05/D_L05_0017C238.inc"
 };
 
-f32 D_L05_0017C250[76] = {
+float level05_hero_animation_blend_curves[76] __asm__("D_L05_0017C250") = {
 #include "data_inc/l05/D_L05_0017C250.inc"
 };
 
@@ -768,11 +768,11 @@ u32 D_L05_001D5A00[4] = {0};
 
 u32 D_L05_001D67A8[2] = {0};
 
-f32 D_L05_001D67B0[8] = {
+float wobble_quad_texcoords[8] __asm__("D_L05_001D67B0") = {
 #include "data_inc/l05/D_L05_001D67B0.inc"
 };
 
-f32 D_L05_001D67D0[4] = {
+float wobble_quad_a_base_vertices[4] __asm__("D_L05_001D67D0") = {
 #include "data_inc/l05/D_L05_001D67D0.inc"
 };
 
@@ -780,7 +780,7 @@ f32 D_L05_001D67E0[12] = {
 #include "data_inc/l05/D_L05_001D67E0.inc"
 };
 
-f32 D_L05_001D6810[4] = {
+float wobble_quad_b_base_vertices[4] __asm__("D_L05_001D6810") = {
 #include "data_inc/l05/D_L05_001D6810.inc"
 };
 

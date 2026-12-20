@@ -403,7 +403,7 @@ u32 D_L08_0017C5D8[6] = {
 #include "data_inc/l08/D_L08_0017C5D8.inc"
 };
 
-f32 D_L08_0017C5F0[76] = {
+float hero_animation_blend_curves[76] __asm__("D_L08_0017C5F0") = {
 #include "data_inc/l08/D_L08_0017C5F0.inc"
 };
 

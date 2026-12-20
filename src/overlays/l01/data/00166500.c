@@ -365,7 +365,7 @@ u32 D_L01_0017BB8C[304] = {
 #include "data_inc/l01/D_L01_0017BB8C.inc"
 };
 
-u32 D_L01_0017C04C[1] = {
+float D_L01_0017C04C[1] = {
 #include "data_inc/l01/D_L01_0017C04C.inc"
 };
 
@@ -397,7 +397,7 @@ f32 D_L01_0017C244[3] = {
 #include "data_inc/l01/D_L01_0017C244.inc"
 };
 
-f32 D_L01_0017C250[2] = {
+f32 hero_air_control_speed_reference[2] __asm__("D_L01_0017C250") = {
 #include "data_inc/l01/D_L01_0017C250.inc"
 };
 
@@ -405,13 +405,13 @@ u32 D_L01_0017C258[6] = {
 #include "data_inc/l01/D_L01_0017C258.inc"
 };
 
-f32 D_L01_0017C270[76] = {
+float level_01_hero_animation_blend_curves[76] __asm__("D_L01_0017C270") = {
 #include "data_inc/l01/D_L01_0017C270.inc"
 };
 
 u32 D_L01_0017C3DC[1] = {0};
 
-f32 D_L01_0017C440[32] = {
+float hero_swim_animation_speed_weights[32] __asm__("D_L01_0017C440") = {
 #include "data_inc/l01/D_L01_0017C440.inc"
 };
 
@@ -667,7 +667,7 @@ u32 D_L01_001DD5D0[880] = {0};
 
 u32 D_L01_001DE390[480] = {0};
 
-u32 D_L01_001DEB10[10] = {
+s32 gold_weapon_case_item_ids_by_slot[10] __asm__("D_L01_001DEB10") = {
 #include "data_inc/l01/D_L01_001DEB10.inc"
 };
 
@@ -737,19 +737,19 @@ u32 D_L01_001E346C[21] = {
 #include "data_inc/l01/D_L01_001E346C.inc"
 };
 
-u32 D_L01_001FA590[22] = {
+u32 pool_colors[22] __asm__("D_L01_001FA590") = {
 #include "data_inc/l01/D_L01_001FA590.inc"
 };
 
-u32 D_L01_001FA5E8[8] = {
+s32 pool_first[8] __asm__("D_L01_001FA5E8") = {
 #include "data_inc/l01/D_L01_001FA5E8.inc"
 };
 
-u32 D_L01_001FA608[8] = {
+s32 pool_count[8] __asm__("D_L01_001FA608") = {
 #include "data_inc/l01/D_L01_001FA608.inc"
 };
 
-u32 D_L01_001FA628[10] = {
+s32 pool_odds[10] __asm__("D_L01_001FA628") = {
 #include "data_inc/l01/D_L01_001FA628.inc"
 };
 
@@ -872,15 +872,15 @@ u32 D_L01_00200940[10] = {0};
 
 u32 D_L01_0020097C[1] = {0};
 
-u32 D_L01_00201600[6] = {
+int shared_teleporter_help_message_ids[6] __asm__("D_L01_00201600") = {
 #include "data_inc/l01/D_L01_00201600.inc"
 };
 
-u32 D_L01_00201618[6] = {
+int level_17_teleporter_help_message_ids[6] __asm__("D_L01_00201618") = {
 #include "data_inc/l01/D_L01_00201618.inc"
 };
 
-u32 D_L01_00201630[12] = {
+float moby_radius_ring_quad_uvs[12] __asm__("D_L01_00201630") = {
 #include "data_inc/l01/D_L01_00201630.inc"
 };
 
@@ -1379,7 +1379,7 @@ struct {
 #include "data_inc/l01/D_L01_0020AE78.inc"
 };
 
-char D_L01_0020AEA0[32] = {
+char sand_mouse_missing_start_house_message[32] __asm__("D_L01_0020AEA0") = {
 #include "data_inc/l01/D_L01_0020AEA0.inc"
 };
 
@@ -1387,10 +1387,7 @@ u32 D_L01_0020AF18[2] = {0};
 
 u32 D_L01_0020AF44[3] = {0};
 
-struct {
-    char m0[68];
-    u32  m44[3];
-} D_L01_0020AF80 = {
+char birdbot_missing_path_format[80] __asm__("D_L01_0020AF80") = {
 #include "data_inc/l01/D_L01_0020AF80.inc"
 };
 
@@ -1436,11 +1433,11 @@ f32 D_L01_0020B360[32] = {
 #include "data_inc/l01/D_L01_0020B360.inc"
 };
 
-char D_L01_0020B3E0[48] = {
+char gunship_missing_path_warning_format[48] __asm__("D_L01_0020B3E0") = {
 #include "data_inc/l01/D_L01_0020B3E0.inc"
 };
 
-char D_L01_0020B4A0[48] = {
+char gunship_no_path_fmt[48] __asm__("D_L01_0020B4A0") = {
 #include "data_inc/l01/D_L01_0020B4A0.inc"
 };
 
@@ -1456,10 +1453,7 @@ struct {
 
 u32 D_L01_0020B5F4[3] = {0};
 
-struct {
-    char m0[20];
-    u32  m14[3];
-} D_L01_0020B600 = {
+char plumber_level_one_dialogue_data[32] __asm__("D_L01_0020B600") = {
 #include "data_inc/l01/D_L01_0020B600.inc"
 };
 

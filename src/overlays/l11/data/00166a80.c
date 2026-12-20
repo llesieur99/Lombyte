@@ -426,7 +426,7 @@ u32 D_L11_0017C7D8[6] = {
 #include "data_inc/l11/D_L11_0017C7D8.inc"
 };
 
-f32 D_L11_0017C7F0[76] = {
+float level_11_hero_animation_blend_curves[76] __asm__("D_L11_0017C7F0") = {
 #include "data_inc/l11/D_L11_0017C7F0.inc"
 };
 
@@ -686,7 +686,7 @@ f32 D_L11_001D3510[8] = {
 #include "data_inc/l11/D_L11_001D3510.inc"
 };
 
-f32 D_L11_001D3530[8] = {
+float teleporter_ring_quad_uvs[8] __asm__("D_L11_001D3530") = {
 #include "data_inc/l11/D_L11_001D3530.inc"
 };
 
@@ -844,7 +844,7 @@ u32 D_L11_001F07C0[334] = {
 #include "data_inc/l11/D_L11_001F07C0.inc"
 };
 
-u32 D_L11_001F0CF8[216] = {
+short ship_ammo_pip_points[432] __asm__("D_L11_001F0CF8") = {
 #include "data_inc/l11/D_L11_001F0CF8.inc"
 };
 

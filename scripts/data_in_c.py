@@ -20,7 +20,16 @@ committed:
 config/us/data_in_c.tsv lists the blocks: label, type, source file. The type
 is an element type with its count (u32[16], char[12]; u32 alone for a scalar),
 or the members of a struct in order ({u8[3] u32[4] char[12]}); char is a
-string. D_XXXXXXXX is a block of the boot executable, D_LNN_XXXXXXXX one of
+string, s32, s16 and s8 are signed. A block the level code reads takes the
+name and type the code reads it by:
+
+    float spiderbot_effect_quad_uvs[8] __asm__("D_L15_001E27F0") = {
+    #include "data_inc/l15/D_L15_001E27F0.inc"
+    };
+
+Its row then gives that type's element (f32[8]).
+
+D_XXXXXXXX is a block of the boot executable, D_LNN_XXXXXXXX one of
 level NN. The values go to include/data_inc/ (gitignored): `make elf` writes
 the executable's, `make overlays` all of them. A block of zeros needs no
 values at all, so it is plain C and has no row.
@@ -44,8 +53,9 @@ HEADER = ("# Blocks of retail's data with a C file (scripts/data_in_c.py). No va
 EXE_DELTA = 0xFF080  # vram - file offset of the executable's main segment
 BOOT_LABEL = re.compile(r"^D_([0-9A-F]{8})$")
 LEVEL_LABEL = re.compile(r"^D_L(\d{2})_([0-9A-F]{8})$")
-ELEMENT = {"u32": (4, "<I"), "f32": (4, "<f"), "u16": (2, "<H"), "u8": (1, "<B"), "char": (1, None)}
-MEMBER = re.compile(r"^(u32|f32|u16|u8|char)(?:\[(\d+)\])?$")
+ELEMENT = {"u32": (4, "<I"), "s32": (4, "<i"), "f32": (4, "<f"), "u16": (2, "<H"), "s16": (2, "<h"),
+           "u8": (1, "<B"), "s8": (1, "<b"), "char": (1, None)}
+MEMBER = re.compile(r"^(u32|s32|f32|u16|s16|u8|s8|char)(?:\[(\d+)\])?$")
 INCLUDE = re.compile(r'^#include "data_inc/(?:l\d\d/)?(\w+)\.inc"$', re.M)
 WIDTH = 96
 

@@ -910,11 +910,11 @@ struct {
 
 u8 D_L08_001FC29F[1] = {0};
 
-char D_L08_001FC2A0[48] = {
+char flickering_mesh_texture_height_zero_message[48] __asm__("D_L08_001FC2A0") = {
 #include "data_inc/l08/D_L08_001FC2A0.inc"
 };
 
-char D_L08_001FC2D0[80] = {
+char flickering_mesh_texture_width_tile_limit_warning[80] __asm__("D_L08_001FC2D0") = {
 #include "data_inc/l08/D_L08_001FC2D0.inc"
 };
 

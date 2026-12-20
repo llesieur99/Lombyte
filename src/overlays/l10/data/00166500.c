@@ -807,15 +807,15 @@ u32 D_L10_001DA220[12] = {
 #include "data_inc/l10/D_L10_001DA220.inc"
 };
 
-u32 D_L10_001DA250[8] = {
+int quad_layer_colors[8] __asm__("D_L10_001DA250") = {
 #include "data_inc/l10/D_L10_001DA250.inc"
 };
 
-f32 D_L10_001DA270[16] = {
+float quad_layer_uv_phase_divisors[16] __asm__("D_L10_001DA270") = {
 #include "data_inc/l10/D_L10_001DA270.inc"
 };
 
-u32 D_L10_001DA2B0[24] = {
+int quad_layer_uv_cosine_selectors[24] __asm__("D_L10_001DA2B0") = {
 #include "data_inc/l10/D_L10_001DA2B0.inc"
 };
 

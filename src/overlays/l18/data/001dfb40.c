@@ -3,7 +3,7 @@
  * level records (scripts/data_in_c.py), checked by make overlays. */
 #include "types.h"
 
-u32 D_L18_001DFB40[20] = {
+short drek_boss_action_eligibility_by_phase[40] __asm__("D_L18_001DFB40") = {
 #include "data_inc/l18/D_L18_001DFB40.inc"
 };
 

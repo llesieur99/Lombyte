@@ -503,95 +503,95 @@ u32 D_L14_00161390[3] = {
 #include "data_inc/l14/D_L14_00161390.inc"
 };
 
-u32 D_L14_0016139C[1] = {
+f32 blarg_heavy_interceptor_culling_sphere_radius __asm__("D_L14_0016139C") = {
 #include "data_inc/l14/D_L14_0016139C.inc"
 };
 
-u32 D_L14_001613A0[1] = {
+f32 l14_blarg_heavy_interceptor_path_easing_error_gain __asm__("D_L14_001613A0") = {
 #include "data_inc/l14/D_L14_001613A0.inc"
 };
 
-u32 D_L14_001613A4[1] = {
+f32 l14_blarg_heavy_interceptor_path_easing_damping_coefficient __asm__("D_L14_001613A4") = {
 #include "data_inc/l14/D_L14_001613A4.inc"
 };
 
-u32 D_L14_001613A8[1] = {
+f32 blarg_heavy_interceptor_vertical_oscillation_amplitude __asm__("D_L14_001613A8") = {
 #include "data_inc/l14/D_L14_001613A8.inc"
 };
 
-u32 D_L14_001613AC[1] = {
+f32 blarg_heavy_interceptor_vertical_oscillation_phase_increment __asm__("D_L14_001613AC") = {
 #include "data_inc/l14/D_L14_001613AC.inc"
 };
 
-u32 D_L14_001613B0[1] = {
+f32 blarg_heavy_interceptor_rotation_oscillation_amplitude __asm__("D_L14_001613B0") = {
 #include "data_inc/l14/D_L14_001613B0.inc"
 };
 
-u32 D_L14_001613B4[1] = {
+f32 blarg_heavy_interceptor_rotation_oscillation_first_phase_increment __asm__("D_L14_001613B4") = {
 #include "data_inc/l14/D_L14_001613B4.inc"
 };
 
-u32 D_L14_001613B8[1] = {
+f32 blarg_heavy_interceptor_rotation_oscillation_second_phase_increment __asm__("D_L14_001613B8") = {
 #include "data_inc/l14/D_L14_001613B8.inc"
 };
 
-u32 D_L14_001613C0[1] = {
+f32 blarg_heavy_interceptor_patrol_heading_offset_magnitude __asm__("D_L14_001613C0") = {
 #include "data_inc/l14/D_L14_001613C0.inc"
 };
 
-u32 D_L14_001613C4[1] = {
+f32 blarg_heavy_interceptor_patrol_heading_error_gain __asm__("D_L14_001613C4") = {
 #include "data_inc/l14/D_L14_001613C4.inc"
 };
 
-u32 D_L14_001613C8[1] = {
+f32 blarg_heavy_interceptor_patrol_heading_damping_coefficient __asm__("D_L14_001613C8") = {
 #include "data_inc/l14/D_L14_001613C8.inc"
 };
 
-u32 D_L14_001613CC[1] = {
+f32 blarg_heavy_interceptor_patrol_heading_snap_threshold_scale __asm__("D_L14_001613CC") = {
 #include "data_inc/l14/D_L14_001613CC.inc"
 };
 
-u32 D_L14_001613D0[1] = {
+s32 blarg_heavy_interceptor_target_tracking_duration_frames __asm__("D_L14_001613D0") = {
 #include "data_inc/l14/D_L14_001613D0.inc"
 };
 
-u32 D_L14_001613D4[1] = {
+s32 blarg_heavy_interceptor_death_fall_duration_frames __asm__("D_L14_001613D4") = {
 #include "data_inc/l14/D_L14_001613D4.inc"
 };
 
-u32 D_L14_001613D8[1] = {
+f32 blarg_heavy_interceptor_death_launch_vector_magnitude_range_start __asm__("D_L14_001613D8") = {
 #include "data_inc/l14/D_L14_001613D8.inc"
 };
 
-u32 D_L14_001613DC[1] = {
+f32 blarg_heavy_interceptor_death_launch_vector_magnitude_range_end __asm__("D_L14_001613DC") = {
 #include "data_inc/l14/D_L14_001613DC.inc"
 };
 
-u32 D_L14_001613E0[1] = {
+f32 blarg_heavy_interceptor_death_launch_vertical_velocity_range_start __asm__("D_L14_001613E0") = {
 #include "data_inc/l14/D_L14_001613E0.inc"
 };
 
-u32 D_L14_001613E4[1] = {
+f32 blarg_heavy_interceptor_death_launch_vertical_velocity_range_end __asm__("D_L14_001613E4") = {
 #include "data_inc/l14/D_L14_001613E4.inc"
 };
 
-u32 D_L14_001613E8[1] = {
+f32 blarg_heavy_interceptor_death_fall_gravity __asm__("D_L14_001613E8") = {
 #include "data_inc/l14/D_L14_001613E8.inc"
 };
 
-u32 D_L14_001613EC[1] = {
+f32 blarg_heavy_interceptor_death_fall_velocity_retention_factor __asm__("D_L14_001613EC") = {
 #include "data_inc/l14/D_L14_001613EC.inc"
 };
 
-u32 D_L14_001613F0[1] = {
+f32 blarg_heavy_interceptor_death_fall_horizontal_drag_speed_threshold __asm__("D_L14_001613F0") = {
 #include "data_inc/l14/D_L14_001613F0.inc"
 };
 
-u32 D_L14_001613F4[1] = {
+f32 blarg_heavy_interceptor_group_wait_return_path_traversal_speed __asm__("D_L14_001613F4") = {
 #include "data_inc/l14/D_L14_001613F4.inc"
 };
 
-u32 D_L14_001613F8[1] = {
+f32 blarg_heavy_interceptor_group_wait_return_path_position_easing_factor __asm__("D_L14_001613F8") = {
 #include "data_inc/l14/D_L14_001613F8.inc"
 };
 
@@ -599,23 +599,23 @@ u32 D_L14_001613FC[1] = {
 #include "data_inc/l14/D_L14_001613FC.inc"
 };
 
-u32 D_L14_00161400[1] = {
+s32 blarg_heavy_interceptor_patrol_glow_red __asm__("D_L14_00161400") = {
 #include "data_inc/l14/D_L14_00161400.inc"
 };
 
-u32 D_L14_00161404[1] = {
+s32 blarg_heavy_interceptor_patrol_glow_green __asm__("D_L14_00161404") = {
 #include "data_inc/l14/D_L14_00161404.inc"
 };
 
-u32 D_L14_00161408[1] = {
+s32 blarg_heavy_interceptor_patrol_glow_blue __asm__("D_L14_00161408") = {
 #include "data_inc/l14/D_L14_00161408.inc"
 };
 
-u32 D_L14_0016140C[1] = {
+s32 blarg_heavy_interceptor_tracking_and_group_wait_glow_red __asm__("D_L14_0016140C") = {
 #include "data_inc/l14/D_L14_0016140C.inc"
 };
 
-u32 D_L14_00161410[1] = {
+s32 blarg_heavy_interceptor_tracking_and_group_wait_glow_green __asm__("D_L14_00161410") = {
 #include "data_inc/l14/D_L14_00161410.inc"
 };
 
@@ -625,41 +625,41 @@ u32 D_L14_00161418[7] = {
 #include "data_inc/l14/D_L14_00161418.inc"
 };
 
-u32 D_L14_00161434[1] = {
+float blarg_heavy_interceptor_spinning_beam_initial_offset_scale __asm__("D_L14_00161434") = {
 #include "data_inc/l14/D_L14_00161434.inc"
 };
 
-u32 D_L14_00161438[1] = {
+float blarg_heavy_interceptor_spinning_beam_offset_scale_increment_per_pair __asm__("D_L14_00161438") = {
 #include "data_inc/l14/D_L14_00161438.inc"
 };
 
-u32 D_L14_0016143C[1] = {
+float blarg_heavy_interceptor_spinning_beam_initial_quad_scale __asm__("D_L14_0016143C") = {
 #include "data_inc/l14/D_L14_0016143C.inc"
 };
 
-u32 D_L14_00161440[1] = {
+float blarg_heavy_interceptor_spinning_beam_quad_scale_increment_per_pair __asm__("D_L14_00161440") = {
 #include "data_inc/l14/D_L14_00161440.inc"
 };
 
-u32 D_L14_00161444[1] = {
+int blarg_heavy_interceptor_spinning_beam_initial_red __asm__("D_L14_00161444") = {
 #include "data_inc/l14/D_L14_00161444.inc"
 };
 
-u32 D_L14_00161448[1] = {
+int blarg_heavy_interceptor_spinning_beam_initial_green __asm__("D_L14_00161448") = {
 #include "data_inc/l14/D_L14_00161448.inc"
 };
 
-u32 D_L14_0016144C[1] = {
+int blarg_heavy_interceptor_spinning_beam_initial_blue __asm__("D_L14_0016144C") = {
 #include "data_inc/l14/D_L14_0016144C.inc"
 };
 
 u32 D_L14_00161454[1] = {0};
 
-u32 D_L14_00161458[1] = {
+int blarg_heavy_interceptor_spinning_beam_green_decrement_per_pair __asm__("D_L14_00161458") = {
 #include "data_inc/l14/D_L14_00161458.inc"
 };
 
-u32 D_L14_0016145C[1] = {
+int blarg_heavy_interceptor_spinning_beam_blue_decrement_per_pair __asm__("D_L14_0016145C") = {
 #include "data_inc/l14/D_L14_0016145C.inc"
 };
 
@@ -667,11 +667,11 @@ u32 D_L14_00161460[5] = {
 #include "data_inc/l14/D_L14_00161460.inc"
 };
 
-u32 D_L14_00161474[1] = {
+float blarg_heavy_interceptor_glow_quad_scale __asm__("D_L14_00161474") = {
 #include "data_inc/l14/D_L14_00161474.inc"
 };
 
-u32 D_L14_00161478[1] = {
+float blarg_heavy_interceptor_glow_position_offset_scale __asm__("D_L14_00161478") = {
 #include "data_inc/l14/D_L14_00161478.inc"
 };
 
@@ -691,35 +691,35 @@ u32 D_L14_00161498[1] = {0};
 
 u32 D_L14_001614A4[1] = {0};
 
-u32 D_L14_001614A8[1] = {
+f32 plasmabot_nozzle_bone_x_offset __asm__("D_L14_001614A8") = {
 #include "data_inc/l14/D_L14_001614A8.inc"
 };
 
-u32 D_L14_001614AC[1] = {
+float D_L14_001614AC = {
 #include "data_inc/l14/D_L14_001614AC.inc"
 };
 
-u32 D_L14_001614B0[1] = {
+f32 plasmabot_beam_bone_x_offset __asm__("D_L14_001614B0") = {
 #include "data_inc/l14/D_L14_001614B0.inc"
 };
 
-u32 D_L14_001614B4[1] = {
+f32 plasmabot_beam_endpoint_bone_y_offset __asm__("D_L14_001614B4") = {
 #include "data_inc/l14/D_L14_001614B4.inc"
 };
 
-u32 D_L14_001614B8[1] = {
+f32 plasmabot_beam_bone_z_offset __asm__("D_L14_001614B8") = {
 #include "data_inc/l14/D_L14_001614B8.inc"
 };
 
-u32 D_L14_001614BC[1] = {
+float D_L14_001614BC = {
 #include "data_inc/l14/D_L14_001614BC.inc"
 };
 
-u32 D_L14_001614C0[1] = {
+float D_L14_001614C0 = {
 #include "data_inc/l14/D_L14_001614C0.inc"
 };
 
-u32 D_L14_001614C4[1] = {
+f32 plasmabot_base_target_range __asm__("D_L14_001614C4") = {
 #include "data_inc/l14/D_L14_001614C4.inc"
 };
 
@@ -727,59 +727,59 @@ f32 D_L14_001614C8[4] = {
 #include "data_inc/l14/D_L14_001614C8.inc"
 };
 
-u32 D_L14_001614D8[1] = {
+float plasmabot_path_traversal_speed __asm__("D_L14_001614D8") = {
 #include "data_inc/l14/D_L14_001614D8.inc"
 };
 
-u32 D_L14_001614DC[1] = {
+float plasmabot_planar_velocity_base_scale __asm__("D_L14_001614DC") = {
 #include "data_inc/l14/D_L14_001614DC.inc"
 };
 
-u32 D_L14_001614E0[1] = {
+int plasmabot_beam_cooldown_frames __asm__("D_L14_001614E0") = {
 #include "data_inc/l14/D_L14_001614E0.inc"
 };
 
-u32 D_L14_001614E4[1] = {
+float l14_plasmabot_beam_trace_endpoint_distance __asm__("D_L14_001614E4") = {
 #include "data_inc/l14/D_L14_001614E4.inc"
 };
 
-u32 D_L14_001614E8[1] = {
+float l14_plasmabot_aim_sweep_half_angle __asm__("D_L14_001614E8") = {
 #include "data_inc/l14/D_L14_001614E8.inc"
 };
 
-u32 D_L14_001614EC[1] = {
+int l14_plasmabot_aim_sweep_duration_frames __asm__("D_L14_001614EC") = {
 #include "data_inc/l14/D_L14_001614EC.inc"
 };
 
-u32 D_L14_001614F0[1] = {
+int plasmabot_path_traversal_delay_frames __asm__("D_L14_001614F0") = {
 #include "data_inc/l14/D_L14_001614F0.inc"
 };
 
-u32 D_L14_001614F4[1] = {
+float l14_plasmabot_beam_origin_offset_distance __asm__("D_L14_001614F4") = {
 #include "data_inc/l14/D_L14_001614F4.inc"
 };
 
-u32 D_L14_001614F8[1] = {
+float plasmabot_glow_quad_scale __asm__("D_L14_001614F8") = {
 #include "data_inc/l14/D_L14_001614F8.inc"
 };
 
-u32 D_L14_001614FC[1] = {
+float plasmabot_glow_camera_pull_distance_limit __asm__("D_L14_001614FC") = {
 #include "data_inc/l14/D_L14_001614FC.inc"
 };
 
-u32 D_L14_00161500[1] = {
+float plasmabot_glow_camera_clearance_distance __asm__("D_L14_00161500") = {
 #include "data_inc/l14/D_L14_00161500.inc"
 };
 
-u32 D_L14_00161504[1] = {
+u32 plasmabot_glow_vertex_color __asm__("D_L14_00161504") = {
 #include "data_inc/l14/D_L14_00161504.inc"
 };
 
-u32 D_L14_00161508[1] = {
+float machinegun_turret_retraction_depth __asm__("D_L14_00161508") = {
 #include "data_inc/l14/D_L14_00161508.inc"
 };
 
-u32 D_L14_00161510[1] = {
+float D_L14_00161510 = {
 #include "data_inc/l14/D_L14_00161510.inc"
 };
 
@@ -787,27 +787,27 @@ u32 D_L14_00161514[2] = {
 #include "data_inc/l14/D_L14_00161514.inc"
 };
 
-u32 D_L14_0016151C[1] = {
+float machinegun_turret_bolt_launch_vector_magnitude __asm__("D_L14_0016151C") = {
 #include "data_inc/l14/D_L14_0016151C.inc"
 };
 
-u32 D_L14_00161520[1] = {
+float machinegun_turret_center_bolt_spawn_base_offset_magnitude __asm__("D_L14_00161520") = {
 #include "data_inc/l14/D_L14_00161520.inc"
 };
 
-u32 D_L14_00161524[1] = {
+float machinegun_turret_off_center_bolt_spawn_base_offset_magnitude __asm__("D_L14_00161524") = {
 #include "data_inc/l14/D_L14_00161524.inc"
 };
 
-u32 D_L14_00161528[1] = {
+float machinegun_turret_bolt_spawn_launch_axis_offset_magnitude __asm__("D_L14_00161528") = {
 #include "data_inc/l14/D_L14_00161528.inc"
 };
 
-u32 D_L14_0016152C[1] = {
+float machinegun_turret_bolt_spawn_symmetric_offset_magnitude __asm__("D_L14_0016152C") = {
 #include "data_inc/l14/D_L14_0016152C.inc"
 };
 
-u32 D_L14_00161530[1] = {
+int machinegun_turret_firing_cadence_divisor __asm__("D_L14_00161530") = {
 #include "data_inc/l14/D_L14_00161530.inc"
 };
 
@@ -831,11 +831,11 @@ u32 D_L14_00161548[1] = {
 #include "data_inc/l14/D_L14_00161548.inc"
 };
 
-u32 D_L14_0016154C[1] = {
+float minibomber_intro_exit_path_step_distance __asm__("D_L14_0016154C") = {
 #include "data_inc/l14/D_L14_0016154C.inc"
 };
 
-u32 D_L14_00161550[1] = {
+float minibomber_traversal_path_step_distance __asm__("D_L14_00161550") = {
 #include "data_inc/l14/D_L14_00161550.inc"
 };
 
@@ -843,43 +843,43 @@ f32 D_L14_00161554[2] = {
 #include "data_inc/l14/D_L14_00161554.inc"
 };
 
-u32 D_L14_0016155C[1] = {
+int minibomber_bomb_aim_duration_frames __asm__("D_L14_0016155C") = {
 #include "data_inc/l14/D_L14_0016155C.inc"
 };
 
-u32 D_L14_00161568[1] = {
+float minibomber_bomb_gravity __asm__("D_L14_00161568") = {
 #include "data_inc/l14/D_L14_00161568.inc"
 };
 
-u32 D_L14_0016156C[1] = {
+int minibomber_bomb_initial_fade_timer_frames __asm__("D_L14_0016156C") = {
 #include "data_inc/l14/D_L14_0016156C.inc"
 };
 
-u32 D_L14_00161570[1] = {
+float minibomber_path_traversal_trigger_distance __asm__("D_L14_00161570") = {
 #include "data_inc/l14/D_L14_00161570.inc"
 };
 
-u32 D_L14_00161574[1] = {
+float minibomber_intro_exit_position_error_gain __asm__("D_L14_00161574") = {
 #include "data_inc/l14/D_L14_00161574.inc"
 };
 
-u32 D_L14_00161578[1] = {
+float minibomber_position_velocity_damping __asm__("D_L14_00161578") = {
 #include "data_inc/l14/D_L14_00161578.inc"
 };
 
 u32 D_L14_0016157C[1] = {0};
 
-u32 D_L14_00161580[1] = {
+float minibomber_intro_exit_heading_error_gain __asm__("D_L14_00161580") = {
 #include "data_inc/l14/D_L14_00161580.inc"
 };
 
-u32 D_L14_00161584[1] = {
+float minibomber_heading_velocity_damping __asm__("D_L14_00161584") = {
 #include "data_inc/l14/D_L14_00161584.inc"
 };
 
 u32 D_L14_00161588[1] = {0};
 
-u32 D_L14_0016158C[1] = {
+float minibomber_retrace_and_traversal_position_error_gain __asm__("D_L14_0016158C") = {
 #include "data_inc/l14/D_L14_0016158C.inc"
 };
 
@@ -905,15 +905,15 @@ u32 D_L14_001615C8[1] = {0};
 
 u32 D_L14_001615CC[1] = {0};
 
-u32 D_L14_001615D0[1] = {
+f32 flying_debris_gravity __asm__("D_L14_001615D0") = {
 #include "data_inc/l14/D_L14_001615D0.inc"
 };
 
-u32 D_L14_001615D4[1] = {
+f32 flying_debris_velocity_retention_factor __asm__("D_L14_001615D4") = {
 #include "data_inc/l14/D_L14_001615D4.inc"
 };
 
-u32 D_L14_001615D8[1] = {
+f32 flying_debris_horizontal_drag_speed_threshold __asm__("D_L14_001615D8") = {
 #include "data_inc/l14/D_L14_001615D8.inc"
 };
 
@@ -1211,47 +1211,47 @@ u32 D_L14_00161A1C[1] = {0};
 
 u32 D_L14_00161A24[1] = {0};
 
-u32 D_L14_00161A2C[1] = {
+s32 level14_racer_start_interpolation_duration_frames __asm__("D_L14_00161A2C") = {
 #include "data_inc/l14/D_L14_00161A2C.inc"
 };
 
-u32 D_L14_00161A30[1] = {
+float l14_racer_path_follow_speed __asm__("D_L14_00161A30") = {
 #include "data_inc/l14/D_L14_00161A30.inc"
 };
 
-u32 D_L14_00161A34[1] = {
+s32 level14_racer_path_follow_initial_timer_frames __asm__("D_L14_00161A34") = {
 #include "data_inc/l14/D_L14_00161A34.inc"
 };
 
-u32 D_L14_00161A40[1] = {
+float weapon_aim_final_path_step __asm__("D_L14_00161A40") = {
 #include "data_inc/l14/D_L14_00161A40.inc"
 };
 
-u32 D_L14_00161A44[1] = {
+float muzzle_flash_joint_axis_offset __asm__("D_L14_00161A44") = {
 #include "data_inc/l14/D_L14_00161A44.inc"
 };
 
-u32 D_L14_00161A48[1] = {
+float muzzle_flash_particle_full_blend_endpoint __asm__("D_L14_00161A48") = {
 #include "data_inc/l14/D_L14_00161A48.inc"
 };
 
-u32 D_L14_00161A4C[1] = {
+float muzzle_light_full_blend_position_w __asm__("D_L14_00161A4C") = {
 #include "data_inc/l14/D_L14_00161A4C.inc"
 };
 
-u32 D_L14_00161A50[1] = {
+float muzzle_light_color_component_x __asm__("D_L14_00161A50") = {
 #include "data_inc/l14/D_L14_00161A50.inc"
 };
 
-u32 D_L14_00161A54[1] = {
+float muzzle_light_color_component_y __asm__("D_L14_00161A54") = {
 #include "data_inc/l14/D_L14_00161A54.inc"
 };
 
-u32 D_L14_00161A58[1] = {
+float muzzle_light_color_component_z __asm__("D_L14_00161A58") = {
 #include "data_inc/l14/D_L14_00161A58.inc"
 };
 
-u32 D_L14_00161A5C[1] = {
+s32 level14_racer_exit_debris_path_initialization_scale __asm__("D_L14_00161A5C") = {
 #include "data_inc/l14/D_L14_00161A5C.inc"
 };
 
@@ -1310,73 +1310,73 @@ f32 D_L14_00161AEC[4] = {
 #include "data_inc/l14/D_L14_00161AEC.inc"
 };
 
-u32 D_L14_00161AFC[1] = {
+float unused_platform_tilt_argument __asm__("D_L14_00161AFC") = {
 #include "data_inc/l14/D_L14_00161AFC.inc"
 };
 
-u32 D_L14_00161B00[1] = {
+float platform_max_tilt_degrees __asm__("D_L14_00161B00") = {
 #include "data_inc/l14/D_L14_00161B00.inc"
 };
 
-u32 D_L14_00161B04[1] = {
+float platform_tilt_direction_z_offset __asm__("D_L14_00161B04") = {
 #include "data_inc/l14/D_L14_00161B04.inc"
 };
 
-u32 D_L14_00161B08[1] = {
+float plasmabot_debris_launch_magnitude_range_start __asm__("D_L14_00161B08") = {
 #include "data_inc/l14/D_L14_00161B08.inc"
 };
 
-u32 D_L14_00161B0C[1] = {
+float plasmabot_debris_launch_magnitude_range_end __asm__("D_L14_00161B0C") = {
 #include "data_inc/l14/D_L14_00161B0C.inc"
 };
 
-u32 D_L14_00161B10[1] = {
+float plasmabot_debris_z_velocity_range_start __asm__("D_L14_00161B10") = {
 #include "data_inc/l14/D_L14_00161B10.inc"
 };
 
-u32 D_L14_00161B14[1] = {
+float plasmabot_debris_z_velocity_range_end __asm__("D_L14_00161B14") = {
 #include "data_inc/l14/D_L14_00161B14.inc"
 };
 
-u32 D_L14_00161B18[1] = {
+f32 D_L14_00161B18 = {
 #include "data_inc/l14/D_L14_00161B18.inc"
 };
 
-u32 D_L14_00161B1C[1] = {
+f32 D_L14_00161B1C = {
 #include "data_inc/l14/D_L14_00161B1C.inc"
 };
 
-u32 D_L14_00161B20[1] = {
+f32 D_L14_00161B20 = {
 #include "data_inc/l14/D_L14_00161B20.inc"
 };
 
 u32 D_L14_00161B28[1] = {0};
 
-u32 D_L14_00161B30[1] = {
+float ballistic_debris_launch_magnitude_range_start __asm__("D_L14_00161B30") = {
 #include "data_inc/l14/D_L14_00161B30.inc"
 };
 
-u32 D_L14_00161B34[1] = {
+float ballistic_debris_launch_magnitude_range_end __asm__("D_L14_00161B34") = {
 #include "data_inc/l14/D_L14_00161B34.inc"
 };
 
-u32 D_L14_00161B38[1] = {
+float ballistic_debris_z_velocity_range_start __asm__("D_L14_00161B38") = {
 #include "data_inc/l14/D_L14_00161B38.inc"
 };
 
-u32 D_L14_00161B3C[1] = {
+float ballistic_debris_z_velocity_range_end __asm__("D_L14_00161B3C") = {
 #include "data_inc/l14/D_L14_00161B3C.inc"
 };
 
-u32 D_L14_00161B40[1] = {
+f32 ballistic_debris_gravity __asm__("D_L14_00161B40") = {
 #include "data_inc/l14/D_L14_00161B40.inc"
 };
 
-u32 D_L14_00161B44[1] = {
+f32 ballistic_debris_velocity_base_scale __asm__("D_L14_00161B44") = {
 #include "data_inc/l14/D_L14_00161B44.inc"
 };
 
-u32 D_L14_00161B48[1] = {
+f32 ballistic_debris_planar_damping_speed_threshold __asm__("D_L14_00161B48") = {
 #include "data_inc/l14/D_L14_00161B48.inc"
 };
 
@@ -1396,7 +1396,7 @@ u32 D_L14_00161B7C[1] = {
 #include "data_inc/l14/D_L14_00161B7C.inc"
 };
 
-u32 D_L14_00161B88[1] = {
+f32 shuttle_horizontal_rider_correction_limit_scale __asm__("D_L14_00161B88") = {
 #include "data_inc/l14/D_L14_00161B88.inc"
 };
 
@@ -1478,7 +1478,7 @@ u32 D_L14_00161C64[1] = {
 #include "data_inc/l14/D_L14_00161C64.inc"
 };
 
-u32 D_L14_00161C68[1] = {
+f32 lightning_arc_alpha_pulse_angle_step __asm__("D_L14_00161C68") = {
 #include "data_inc/l14/D_L14_00161C68.inc"
 };
 
@@ -1488,41 +1488,41 @@ u32 D_L14_00161C70[1] = {
 #include "data_inc/l14/D_L14_00161C70.inc"
 };
 
-u32 D_L14_00161C74[1] = {
+f32 lightning_main_arc_point_spacing __asm__("D_L14_00161C74") = {
 #include "data_inc/l14/D_L14_00161C74.inc"
 };
 
-u32 D_L14_00161C78[1] = {
+int lightning_arc_outer_base_color __asm__("D_L14_00161C78") = {
 #include "data_inc/l14/D_L14_00161C78.inc"
 };
 
-u32 D_L14_00161C7C[1] = {
+int lightning_arc_inner_base_color __asm__("D_L14_00161C7C") = {
 #include "data_inc/l14/D_L14_00161C7C.inc"
 };
 
-u32 D_L14_00161C80[1] = {
+float lightning_arc_outer_half_width_end __asm__("D_L14_00161C80") = {
 #include "data_inc/l14/D_L14_00161C80.inc"
 };
 
-u32 D_L14_00161C84[1] = {
+float lightning_arc_outer_half_width_start __asm__("D_L14_00161C84") = {
 #include "data_inc/l14/D_L14_00161C84.inc"
 };
 
-u32 D_L14_00161C88[1] = {
+float D_L14_00161C88 = {
 #include "data_inc/l14/D_L14_00161C88.inc"
 };
 
 u32 D_L14_00161C8C[1] = {0};
 
-u32 D_L14_00161C90[1] = {
+f32 lightning_main_arc_z_step_range_end __asm__("D_L14_00161C90") = {
 #include "data_inc/l14/D_L14_00161C90.inc"
 };
 
-u32 D_L14_00161C94[1] = {
+f32 lightning_main_arc_z_displacement_limit __asm__("D_L14_00161C94") = {
 #include "data_inc/l14/D_L14_00161C94.inc"
 };
 
-u32 D_L14_00161C9C[1] = {
+s32 lightning_arc_lifetime_range_end __asm__("D_L14_00161C9C") = {
 #include "data_inc/l14/D_L14_00161C9C.inc"
 };
 
@@ -1698,19 +1698,19 @@ u32 D_L14_00161F04[3] = {0};
 
 u32 D_L14_00161F18[2] = {0};
 
-char D_L14_00161F20[16] = {
+char captain_qwark_name[16] __asm__("D_L14_00161F20") = {
 #include "data_inc/l14/D_L14_00161F20.inc"
 };
 
-u32 D_L14_00161F30[1] = {
+f32 enemy_fighter_exhaust_base_row0_offset __asm__("D_L14_00161F30") = {
 #include "data_inc/l14/D_L14_00161F30.inc"
 };
 
-u32 D_L14_00161F34[1] = {
+f32 enemy_fighter_exhaust_paired_emitter_offset __asm__("D_L14_00161F34") = {
 #include "data_inc/l14/D_L14_00161F34.inc"
 };
 
-u32 D_L14_00161F38[1] = {
+f32 enemy_fighter_exhaust_base_row2_offset __asm__("D_L14_00161F38") = {
 #include "data_inc/l14/D_L14_00161F38.inc"
 };
 
@@ -1718,7 +1718,7 @@ f32 D_L14_00161F3C[2] = {
 #include "data_inc/l14/D_L14_00161F3C.inc"
 };
 
-u32 D_L14_00161F44[1] = {
+s32 enemy_fighter_exhaust_paired_puff_color __asm__("D_L14_00161F44") = {
 #include "data_inc/l14/D_L14_00161F44.inc"
 };
 
@@ -1742,55 +1742,55 @@ u32 D_L14_00161F58[1] = {
 #include "data_inc/l14/D_L14_00161F58.inc"
 };
 
-u32 D_L14_00161F60[1] = {
+f32 rocket_strike_fighter_exhaust_base_row0_offset __asm__("D_L14_00161F60") = {
 #include "data_inc/l14/D_L14_00161F60.inc"
 };
 
-u32 D_L14_00161F64[1] = {
+f32 rocket_strike_fighter_exhaust_paired_emitter_offset __asm__("D_L14_00161F64") = {
 #include "data_inc/l14/D_L14_00161F64.inc"
 };
 
-u32 D_L14_00161F68[1] = {
+f32 rocket_strike_fighter_exhaust_base_row2_offset __asm__("D_L14_00161F68") = {
 #include "data_inc/l14/D_L14_00161F68.inc"
 };
 
-u32 D_L14_00161F6C[1] = {
+f32 rocket_strike_fighter_exhaust_ring_row0_offset __asm__("D_L14_00161F6C") = {
 #include "data_inc/l14/D_L14_00161F6C.inc"
 };
 
-u32 D_L14_00161F70[1] = {
+f32 rocket_strike_fighter_exhaust_grey_puff_row0_offset __asm__("D_L14_00161F70") = {
 #include "data_inc/l14/D_L14_00161F70.inc"
 };
 
-u32 D_L14_00161F74[1] = {
+s32 rocket_strike_fighter_exhaust_paired_puff_color __asm__("D_L14_00161F74") = {
 #include "data_inc/l14/D_L14_00161F74.inc"
 };
 
-u32 D_L14_00161F78[1] = {
+float rocket_strike_fighter_path_step_rate __asm__("D_L14_00161F78") = {
 #include "data_inc/l14/D_L14_00161F78.inc"
 };
 
-u32 D_L14_00161F7C[1] = {
+float rocket_strike_fighter_flight_spring_strength __asm__("D_L14_00161F7C") = {
 #include "data_inc/l14/D_L14_00161F7C.inc"
 };
 
-u32 D_L14_00161F80[1] = {
+float rocket_strike_fighter_flight_spring_damping __asm__("D_L14_00161F80") = {
 #include "data_inc/l14/D_L14_00161F80.inc"
 };
 
-u32 D_L14_00161F84[1] = {
+float rocket_strike_fighter_bank_angle_scale __asm__("D_L14_00161F84") = {
 #include "data_inc/l14/D_L14_00161F84.inc"
 };
 
-u32 D_L14_00161F88[1] = {
+float rocket_strike_fighter_bank_yaw_error_scale __asm__("D_L14_00161F88") = {
 #include "data_inc/l14/D_L14_00161F88.inc"
 };
 
-u32 D_L14_00161F8C[1] = {
+s32 rocket_strike_fighter_respawn_delay_frames __asm__("D_L14_00161F8C") = {
 #include "data_inc/l14/D_L14_00161F8C.inc"
 };
 
-u32 D_L14_00161F90[1] = {
+float rocket_puff_initial_right_offset __asm__("D_L14_00161F90") = {
 #include "data_inc/l14/D_L14_00161F90.inc"
 };
 
@@ -1798,19 +1798,19 @@ u32 D_L14_00161F94[1] = {0};
 
 u32 D_L14_00161F98[1] = {0};
 
-u32 D_L14_00161F9C[1] = {
+float rocket_puff_middle_right_offset_delta __asm__("D_L14_00161F9C") = {
 #include "data_inc/l14/D_L14_00161F9C.inc"
 };
 
-u32 D_L14_00161FA0[1] = {
+float rocket_puff_final_right_offset __asm__("D_L14_00161FA0") = {
 #include "data_inc/l14/D_L14_00161FA0.inc"
 };
 
-u32 D_L14_00161FA8[1] = {
+f32 rocket_travel_speed __asm__("D_L14_00161FA8") = {
 #include "data_inc/l14/D_L14_00161FA8.inc"
 };
 
-u32 D_L14_00161FAC[1] = {
+f32 rocket_steering_blend_fraction __asm__("D_L14_00161FAC") = {
 #include "data_inc/l14/D_L14_00161FAC.inc"
 };
 
@@ -1829,7 +1829,7 @@ struct {
 #include "data_inc/l14/D_L14_00161FE8.inc"
 };
 
-u32 D_L14_00162000[1] = {
+float floating_mine_glow_phase_step __asm__("D_L14_00162000") = {
 #include "data_inc/l14/D_L14_00162000.inc"
 };
 
@@ -1869,11 +1869,11 @@ u32 D_L14_0016209C[1] = {
 #include "data_inc/l14/D_L14_0016209C.inc"
 };
 
-u32 D_L14_001620A0[1] = {
+float D_L14_001620A0 = {
 #include "data_inc/l14/D_L14_001620A0.inc"
 };
 
-u32 D_L14_001620A4[1] = {
+float spark_first_bounce_horizontal_speed __asm__("D_L14_001620A4") = {
 #include "data_inc/l14/D_L14_001620A4.inc"
 };
 
@@ -1881,15 +1881,15 @@ u32 D_L14_001620B4[1] = {0};
 
 u32 D_L14_001620B8[1] = {0};
 
-u32 D_L14_001620BC[1] = {
+int electric_beam_min_pulse_duration_frames __asm__("D_L14_001620BC") = {
 #include "data_inc/l14/D_L14_001620BC.inc"
 };
 
-u32 D_L14_001620C0[1] = {
+int electric_beam_max_pulse_duration_frames __asm__("D_L14_001620C0") = {
 #include "data_inc/l14/D_L14_001620C0.inc"
 };
 
-u32 D_L14_001620C4[1] = {
+int electric_beam_color_transition_countdown __asm__("D_L14_001620C4") = {
 #include "data_inc/l14/D_L14_001620C4.inc"
 };
 
@@ -1899,25 +1899,25 @@ u32 D_L14_001620D8[1] = {0};
 
 u32 D_L14_001620E0[1] = {0};
 
-u32 D_L14_001620E4[1] = {
+int electric_beam_blend_subtrahend_selector __asm__("D_L14_001620E4") = {
 #include "data_inc/l14/D_L14_001620E4.inc"
 };
 
 u32 D_L14_001620E8[1] = {0};
 
-u32 D_L14_001620EC[1] = {
+int electric_beam_blend_addend_selector __asm__("D_L14_001620EC") = {
 #include "data_inc/l14/D_L14_001620EC.inc"
 };
 
-u32 D_L14_001620F4[1] = {
+int electric_beam_transition_color __asm__("D_L14_001620F4") = {
 #include "data_inc/l14/D_L14_001620F4.inc"
 };
 
-u32 D_L14_001620F8[1] = {
+int electric_beam_final_color __asm__("D_L14_001620F8") = {
 #include "data_inc/l14/D_L14_001620F8.inc"
 };
 
-u32 D_L14_001620FC[1] = {
+float electric_beam_displacement_radius __asm__("D_L14_001620FC") = {
 #include "data_inc/l14/D_L14_001620FC.inc"
 };
 
@@ -1925,7 +1925,7 @@ u32 D_L14_00162100[2] = {
 #include "data_inc/l14/D_L14_00162100.inc"
 };
 
-u32 D_L14_00162108[1] = {
+int electric_beam_spark_initial_word __asm__("D_L14_00162108") = {
 #include "data_inc/l14/D_L14_00162108.inc"
 };
 
@@ -1937,7 +1937,7 @@ u32 D_L14_00162114[2] = {
 #include "data_inc/l14/D_L14_00162114.inc"
 };
 
-u32 D_L14_0016211C[1] = {
+int D_L14_0016211C = {
 #include "data_inc/l14/D_L14_0016211C.inc"
 };
 
@@ -1997,19 +1997,19 @@ u32 D_L14_00162244[10] = {
 #include "data_inc/l14/D_L14_00162244.inc"
 };
 
-u32 D_L14_0016226C[1] = {
+float flying_car_tracking_spring_gain __asm__("D_L14_0016226C") = {
 #include "data_inc/l14/D_L14_0016226C.inc"
 };
 
-u32 D_L14_00162270[1] = {
+float flying_car_motion_spring_damping __asm__("D_L14_00162270") = {
 #include "data_inc/l14/D_L14_00162270.inc"
 };
 
-u32 D_L14_00162274[1] = {
+float D_L14_00162274 = {
 #include "data_inc/l14/D_L14_00162274.inc"
 };
 
-u32 D_L14_00162278[1] = {
+float flying_car_full_bank_yaw_error __asm__("D_L14_00162278") = {
 #include "data_inc/l14/D_L14_00162278.inc"
 };
 
@@ -2017,23 +2017,23 @@ f32 D_L14_00162280[2] = {
 #include "data_inc/l14/D_L14_00162280.inc"
 };
 
-u32 D_L14_00162288[1] = {
+float flying_car_sink_offset_recovery_rate __asm__("D_L14_00162288") = {
 #include "data_inc/l14/D_L14_00162288.inc"
 };
 
-u32 D_L14_0016228C[1] = {
+float flying_car_burst_height_threshold __asm__("D_L14_0016228C") = {
 #include "data_inc/l14/D_L14_0016228C.inc"
 };
 
-u32 D_L14_00162290[1] = {
+float flying_car_rotation_oscillation_amplitude __asm__("D_L14_00162290") = {
 #include "data_inc/l14/D_L14_00162290.inc"
 };
 
-u32 D_L14_00162294[1] = {
+float flying_car_rotation_oscillation_common_phase_update __asm__("D_L14_00162294") = {
 #include "data_inc/l14/D_L14_00162294.inc"
 };
 
-u32 D_L14_00162298[1] = {
+float flying_car_rotation_oscillation_axis_phase_update __asm__("D_L14_00162298") = {
 #include "data_inc/l14/D_L14_00162298.inc"
 };
 
@@ -2237,35 +2237,35 @@ u32 D_L14_00162480[4] = {
 #include "data_inc/l14/D_L14_00162480.inc"
 };
 
-u32 D_L14_00162490[1] = {
+float path_key_camera_heading_offset_spring_gain __asm__("D_L14_00162490") = {
 #include "data_inc/l14/D_L14_00162490.inc"
 };
 
-u32 D_L14_00162494[1] = {
+float path_key_camera_placement_elevation_spring_gain __asm__("D_L14_00162494") = {
 #include "data_inc/l14/D_L14_00162494.inc"
 };
 
-u32 D_L14_00162498[1] = {
+float path_key_camera_placement_distance_spring_gain __asm__("D_L14_00162498") = {
 #include "data_inc/l14/D_L14_00162498.inc"
 };
 
-u32 D_L14_0016249C[1] = {
+float path_key_camera_lateral_axis_rotation_spring_gain __asm__("D_L14_0016249C") = {
 #include "data_inc/l14/D_L14_0016249C.inc"
 };
 
-u32 D_L14_001624A0[1] = {
+float path_key_camera_up_axis_rotation_spring_gain __asm__("D_L14_001624A0") = {
 #include "data_inc/l14/D_L14_001624A0.inc"
 };
 
-u32 D_L14_001624A4[1] = {
+float path_key_camera_heading_blend_step_factor __asm__("D_L14_001624A4") = {
 #include "data_inc/l14/D_L14_001624A4.inc"
 };
 
-u32 D_L14_001624AC[1] = {
+float D_L14_001624AC = {
 #include "data_inc/l14/D_L14_001624AC.inc"
 };
 
-u32 D_L14_001624B0[1] = {
+float D_L14_001624B0 = {
 #include "data_inc/l14/D_L14_001624B0.inc"
 };
 

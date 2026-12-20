@@ -600,7 +600,7 @@ u32 D_L13_001CBD40[42] = {
 #include "data_inc/l13/D_L13_001CBD40.inc"
 };
 
-u32 D_L13_001CBDE8[33] = {
+short fighter_jet_hidden_moby_classes[66] __asm__("D_L13_001CBDE8") = {
 #include "data_inc/l13/D_L13_001CBDE8.inc"
 };
 
@@ -698,19 +698,19 @@ u32 D_L13_001D3420[10] = {
 #include "data_inc/l13/D_L13_001D3420.inc"
 };
 
-u32 D_L13_001D3448[12] = {
+int qwarks_starfighter_command_path_slots[12] __asm__("D_L13_001D3448") = {
 #include "data_inc/l13/D_L13_001D3448.inc"
 };
 
-u32 D_L13_001D3478[12] = {
+int l13_starfighter_attachment_slot_indices_by_command[12] __asm__("D_L13_001D3478") = {
 #include "data_inc/l13/D_L13_001D3478.inc"
 };
 
-u32 D_L13_001D34A8[12] = {
+int attachment_joint_indices_by_command[12] __asm__("D_L13_001D34A8") = {
 #include "data_inc/l13/D_L13_001D34A8.inc"
 };
 
-u32 D_L13_001D34D8[1] = {
+int qwarks_starfighter_attachment_class_ids[1] __asm__("D_L13_001D34D8") = {
 #include "data_inc/l13/D_L13_001D34D8.inc"
 };
 
@@ -718,15 +718,15 @@ u32 D_L13_001D34DC[11] = {
 #include "data_inc/l13/D_L13_001D34DC.inc"
 };
 
-u32 D_L13_001D3508[6] = {
+int joint_effect_gate_slot_indices[6] __asm__("D_L13_001D3508") = {
 #include "data_inc/l13/D_L13_001D3508.inc"
 };
 
-u32 D_L13_001D3520[6] = {
+int gated_effect_joint_indices[6] __asm__("D_L13_001D3520") = {
 #include "data_inc/l13/D_L13_001D3520.inc"
 };
 
-u32 D_L13_001D3538[8] = {
+int randomized_effect_joint_indices[8] __asm__("D_L13_001D3538") = {
 #include "data_inc/l13/D_L13_001D3538.inc"
 };
 
@@ -1229,10 +1229,7 @@ u32 D_L13_001F467C[1] = {0};
 
 u32 D_L13_001F46C8[2] = {0};
 
-struct {
-    char m0[36];
-    u32  m24[3];
-} D_L13_001F4700 = {
+char blarg_space_fighter_missing_path_debug_format[48] __asm__("D_L13_001F4700") = {
 #include "data_inc/l13/D_L13_001F4700.inc"
 };
 
@@ -1328,10 +1325,7 @@ u16 D_L13_001F4DCA[1] = {0};
 
 u32 D_L13_001F4DCC[1] = {0};
 
-struct {
-    char m0[28];
-    u32  m1C[1];
-} D_L13_001F4DD0 = {
+char linked_switch_closed_debug_format[32] __asm__("D_L13_001F4DD0") = {
 #include "data_inc/l13/D_L13_001F4DD0.inc"
 };
 
@@ -1363,7 +1357,7 @@ u32 D_L13_001F4F88[2] = {0};
 
 u32 D_L13_001F4FA4[3] = {0};
 
-char D_L13_001F4FB0[40] = {
+char forcefield_missing_trigger_format[40] __asm__("D_L13_001F4FB0") = {
 #include "data_inc/l13/D_L13_001F4FB0.inc"
 };
 

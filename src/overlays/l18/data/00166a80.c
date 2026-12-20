@@ -406,7 +406,7 @@ u32 D_L18_0017C7C0[1] = {
 #include "data_inc/l18/D_L18_0017C7C0.inc"
 };
 
-f32 D_L18_0017C7C4[3] = {
+f32 hero_run_stick_turn_threshold[3] __asm__("D_L18_0017C7C4") = {
 #include "data_inc/l18/D_L18_0017C7C4.inc"
 };
 
@@ -418,7 +418,7 @@ u32 D_L18_0017C7D8[6] = {
 #include "data_inc/l18/D_L18_0017C7D8.inc"
 };
 
-f32 D_L18_0017C7F0[76] = {
+float hero_hurt_animation_blend_curves[76] __asm__("D_L18_0017C7F0") = {
 #include "data_inc/l18/D_L18_0017C7F0.inc"
 };
 

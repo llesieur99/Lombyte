@@ -399,11 +399,11 @@ u32 D_L06_0017C540[1] = {
 #include "data_inc/l06/D_L06_0017C540.inc"
 };
 
-f32 D_L06_0017C544[3] = {
+f32 hero_run_stick_scaled_turn_threshold[3] __asm__("D_L06_0017C544") = {
 #include "data_inc/l06/D_L06_0017C544.inc"
 };
 
-f32 D_L06_0017C550[2] = {
+f32 hero_airborne_deceleration_speed_reference[2] __asm__("D_L06_0017C550") = {
 #include "data_inc/l06/D_L06_0017C550.inc"
 };
 
@@ -411,7 +411,7 @@ u32 D_L06_0017C558[6] = {
 #include "data_inc/l06/D_L06_0017C558.inc"
 };
 
-f32 D_L06_0017C570[76] = {
+float level06_hero_animation_blend_curves[76] __asm__("D_L06_0017C570") = {
 #include "data_inc/l06/D_L06_0017C570.inc"
 };
 
@@ -663,15 +663,15 @@ u32 D_L06_001D1D80[72] = {0};
 
 u32 D_L06_001D2B10[480] = {0};
 
-u32 D_L06_001D3290[228] = {
+float gadgebot_container_local_vertices[228] __asm__("D_L06_001D3290") = {
 #include "data_inc/l06/D_L06_001D3290.inc"
 };
 
-u32 D_L06_001D3620[168] = {
+short gadgebot_container_face_vertex_uv_indices[336] __asm__("D_L06_001D3620") = {
 #include "data_inc/l06/D_L06_001D3620.inc"
 };
 
-u32 D_L06_001D38C0[1] = {
+float gadgebot_container_static_uvs[1] __asm__("D_L06_001D38C0") = {
 #include "data_inc/l06/D_L06_001D38C0.inc"
 };
 
@@ -679,11 +679,11 @@ f32 D_L06_001D38C4[115] = {
 #include "data_inc/l06/D_L06_001D38C4.inc"
 };
 
-f32 D_L06_001D3A90[168] = {
+float gadgebot_container_face_normals[168] __asm__("D_L06_001D3A90") = {
 #include "data_inc/l06/D_L06_001D3A90.inc"
 };
 
-u32 D_L06_001D3D30[396] = {
+float gadgebot_container_vertex_normals[396] __asm__("D_L06_001D3D30") = {
 #include "data_inc/l06/D_L06_001D3D30.inc"
 };
 
@@ -809,11 +809,11 @@ u32 D_L06_001DAE64[91] = {
 #include "data_inc/l06/D_L06_001DAE64.inc"
 };
 
-f32 D_L06_001DAFD0[36] = {
+float l06_beam_barrier_segment_local_offsets[36] __asm__("D_L06_001DAFD0") = {
 #include "data_inc/l06/D_L06_001DAFD0.inc"
 };
 
-f32 D_L06_001DB060[36] = {
+float l06_beam_barrier_segment_euler_rotations[36] __asm__("D_L06_001DB060") = {
 #include "data_inc/l06/D_L06_001DB060.inc"
 };
 
