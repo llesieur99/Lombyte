@@ -1,6 +1,7 @@
-/* Level 17 .lit from 0x0015EF00 to 0x00162690 that no named object holds yet:
- * each block is what the level loads at its address. Its values come from your own
- * level records (scripts/data_in_c.py), checked by make overlays. */
+/* Level 17 .lit from 0x0015EF00 to 0x00162690 that no other file defines:
+ * each object is what the level loads at its address, with the name and type the level
+ * code reads it by, or its address while the code has none. Its values come from your
+ * own level records (scripts/data_in_c.py), checked by make overlays. */
 #include "types.h"
 
 u32 D_L17_0015EF00[16] = {
@@ -1227,16 +1228,24 @@ int fleet_radial_blend_subtract_color_selector __asm__("D_L17_00161B9C") = {
 
 u32 D_L17_00161BA0[1] = {0};
 
-u32 D_L17_00161BA4[5] = {
+int fleet_radial_blend_add_color_selector __asm__("D_L17_00161BA4") = {
 #include "data_inc/l17/D_L17_00161BA4.inc"
+};
+
+u32 D_L17_00161BA8[4] = {
+#include "data_inc/l17/D_L17_00161BA8.inc"
 };
 
 int fleet_radial_quad_rgba __asm__("D_L17_00161BB8") = {
 #include "data_inc/l17/D_L17_00161BB8.inc"
 };
 
-u32 D_L17_00161BBC[3] = {
+float fleet_radial_uv_scroll_rate __asm__("D_L17_00161BBC") = {
 #include "data_inc/l17/D_L17_00161BBC.inc"
+};
+
+u32 D_L17_00161BC0[2] = {
+#include "data_inc/l17/D_L17_00161BC0.inc"
 };
 
 u32 D_L17_00161BD0[1] = {
@@ -1479,8 +1488,12 @@ float fighter_jet_boarding_distance_limit __asm__("D_L17_00161FE0") = {
 #include "data_inc/l17/D_L17_00161FE0.inc"
 };
 
-f32 D_L17_00161FE4[5] = {
+float fighter_jet_initial_flight_speed __asm__("D_L17_00161FE4") = {
 #include "data_inc/l17/D_L17_00161FE4.inc"
+};
+
+f32 D_L17_00161FE8[4] = {
+#include "data_inc/l17/D_L17_00161FE8.inc"
 };
 
 float fighter_jet_startup_speed_step __asm__("D_L17_00161FF8") = {
@@ -1511,8 +1524,12 @@ float fighter_jet_impact_yaw_response_scale __asm__("D_L17_00162018") = {
 #include "data_inc/l17/D_L17_00162018.inc"
 };
 
-f32 D_L17_0016201C[2] = {
+float fighter_jet_impact_pitch_response_scale __asm__("D_L17_0016201C") = {
 #include "data_inc/l17/D_L17_0016201C.inc"
+};
+
+f32 D_L17_00162020[1] = {
+#include "data_inc/l17/D_L17_00162020.inc"
 };
 
 float D_L17_00162024 = {
@@ -1555,8 +1572,12 @@ float D_L17_00162048 = {
 #include "data_inc/l17/D_L17_00162048.inc"
 };
 
-u32 D_L17_0016204C[2] = {
+float fighter_jet_camera_pitch_bias __asm__("D_L17_0016204C") = {
 #include "data_inc/l17/D_L17_0016204C.inc"
+};
+
+u32 D_L17_00162050[1] = {
+#include "data_inc/l17/D_L17_00162050.inc"
 };
 
 float D_L17_00162054 = {
@@ -1603,8 +1624,12 @@ float D_L17_0016208C = {
 #include "data_inc/l17/D_L17_0016208C.inc"
 };
 
-f32 D_L17_00162090[3] = {
+float D_L17_00162090 = {
 #include "data_inc/l17/D_L17_00162090.inc"
+};
+
+f32 D_L17_00162094[2] = {
+#include "data_inc/l17/D_L17_00162094.inc"
 };
 
 float D_L17_0016209C = {
@@ -1655,8 +1680,12 @@ float fighter_jet_roll_velocity_damping __asm__("D_L17_001620D0") = {
 #include "data_inc/l17/D_L17_001620D0.inc"
 };
 
-f32 D_L17_001620D4[7] = {
+float fighter_jet_roll_settle_threshold_scale __asm__("D_L17_001620D4") = {
 #include "data_inc/l17/D_L17_001620D4.inc"
+};
+
+f32 D_L17_001620D8[6] = {
+#include "data_inc/l17/D_L17_001620D8.inc"
 };
 
 float fighter_jet_camera_roll_error_gain __asm__("D_L17_001620F0") = {
@@ -1759,8 +1788,12 @@ float fighter_jet_fov_velocity_damping __asm__("D_L17_00162150") = {
 #include "data_inc/l17/D_L17_00162150.inc"
 };
 
-f32 D_L17_00162154[2] = {
+float fighter_jet_fov_settle_threshold_scale __asm__("D_L17_00162154") = {
 #include "data_inc/l17/D_L17_00162154.inc"
+};
+
+f32 D_L17_00162158[1] = {
+#include "data_inc/l17/D_L17_00162158.inc"
 };
 
 float D_L17_00162160 = {
@@ -1851,9 +1884,11 @@ float ripple_pair_z_amplitude __asm__("D_L17_0016225C") = {
 #include "data_inc/l17/D_L17_0016225C.inc"
 };
 
-u32 D_L17_00162260[2] = {
+float ripple_pair_uv_scroll_rate __asm__("D_L17_00162260") = {
 #include "data_inc/l17/D_L17_00162260.inc"
 };
+
+u32 D_L17_00162264[1] = {0};
 
 u32 D_L17_00162278[2] = {
 #include "data_inc/l17/D_L17_00162278.inc"
@@ -1963,8 +1998,12 @@ float backdrop_heading_radius_numerator_addend __asm__("D_L17_001623D4") = {
 #include "data_inc/l17/D_L17_001623D4.inc"
 };
 
-u32 D_L17_001623D8[4] = {
+float backdrop_offset_radius_divisor __asm__("D_L17_001623D8") = {
 #include "data_inc/l17/D_L17_001623D8.inc"
+};
+
+u32 D_L17_001623DC[3] = {
+#include "data_inc/l17/D_L17_001623DC.inc"
 };
 
 u16 D_L17_001623EE[1] = {

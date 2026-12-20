@@ -1,6 +1,7 @@
-/* Level 13 .lit from 0x0015EF00 to 0x001620C8 that no named object holds yet:
- * each block is what the level loads at its address. Its values come from your own
- * level records (scripts/data_in_c.py), checked by make overlays. */
+/* Level 13 .lit from 0x0015EF00 to 0x001620C8 that no other file defines:
+ * each object is what the level loads at its address, with the name and type the level
+ * code reads it by, or its address while the code has none. Its values come from your
+ * own level records (scripts/data_in_c.py), checked by make overlays. */
 #include "types.h"
 
 u32 D_L13_0015EF00[16] = {
@@ -622,8 +623,12 @@ u32 D_L13_00161488[1] = {0};
 
 u32 D_L13_0016148C[1] = {0};
 
-u32 D_L13_00161490[3] = {
+float hovering_rocket_attacker_scale_multiplier __asm__("D_L13_00161490") = {
 #include "data_inc/l13/D_L13_00161490.inc"
+};
+
+u32 D_L13_00161494[2] = {
+#include "data_inc/l13/D_L13_00161494.inc"
 };
 
 float hovering_rocket_attacker_launch_vector_speed __asm__("D_L13_0016149C") = {
@@ -1457,8 +1462,12 @@ float moby_spark_first_batch_horizontal_acceleration __asm__("D_L13_00161F24") =
 #include "data_inc/l13/D_L13_00161F24.inc"
 };
 
-f32 D_L13_00161F28[2] = {
+float moby_spark_first_batch_vertical_acceleration_base __asm__("D_L13_00161F28") = {
 #include "data_inc/l13/D_L13_00161F28.inc"
+};
+
+f32 D_L13_00161F2C[1] = {
+#include "data_inc/l13/D_L13_00161F2C.inc"
 };
 
 float moby_spark_first_batch_vertical_velocity_base __asm__("D_L13_00161F30") = {
@@ -1471,8 +1480,12 @@ float moby_spark_second_batch_second_frame_count_base __asm__("D_L13_00161F38") 
 #include "data_inc/l13/D_L13_00161F38.inc"
 };
 
-f32 D_L13_00161F3C[2] = {
+float moby_spark_second_batch_third_frame_count_base __asm__("D_L13_00161F3C") = {
 #include "data_inc/l13/D_L13_00161F3C.inc"
+};
+
+f32 D_L13_00161F40[1] = {
+#include "data_inc/l13/D_L13_00161F40.inc"
 };
 
 float moby_spark_second_batch_vertical_velocity_base __asm__("D_L13_00161F44") = {

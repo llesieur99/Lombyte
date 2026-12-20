@@ -1,6 +1,7 @@
-/* Level 08 .lit from 0x0015EF00 to 0x001625E8 that no named object holds yet:
- * each block is what the level loads at its address. Its values come from your own
- * level records (scripts/data_in_c.py), checked by make overlays. */
+/* Level 08 .lit from 0x0015EF00 to 0x001625E8 that no other file defines:
+ * each object is what the level loads at its address, with the name and type the level
+ * code reads it by, or its address while the code has none. Its values come from your
+ * own level records (scripts/data_in_c.py), checked by make overlays. */
 #include "types.h"
 
 u32 D_L08_0015EF00[16] = {
@@ -594,8 +595,12 @@ u32 D_L08_00161448[1] = {
 #include "data_inc/l08/D_L08_00161448.inc"
 };
 
-u32 D_L08_0016144C[3] = {
+float bolt_pickup_collision_clearance_distance __asm__("D_L08_0016144C") = {
 #include "data_inc/l08/D_L08_0016144C.inc"
+};
+
+u32 D_L08_00161450[2] = {
+#include "data_inc/l08/D_L08_00161450.inc"
 };
 
 u32 D_L08_00161458[1] = {0};
@@ -616,8 +621,12 @@ float bolt_pickup_spin_increment_range_start __asm__("D_L08_00161468") = {
 #include "data_inc/l08/D_L08_00161468.inc"
 };
 
-f32 D_L08_0016146C[8] = {
+float bolt_pickup_spin_increment_range_end __asm__("D_L08_0016146C") = {
 #include "data_inc/l08/D_L08_0016146C.inc"
+};
+
+f32 D_L08_00161470[7] = {
+#include "data_inc/l08/D_L08_00161470.inc"
 };
 
 u32 D_L08_00161490[1] = {
@@ -892,12 +901,20 @@ float scoutbot_glow_quad_vertex_scale __asm__("D_L08_0016189C") = {
 #include "data_inc/l08/D_L08_0016189C.inc"
 };
 
-f32 D_L08_001618A0[2] = {
+float bomber_tank_part_reference_speed __asm__("D_L08_001618A0") = {
 #include "data_inc/l08/D_L08_001618A0.inc"
 };
 
-u32 D_L08_001618A8[9] = {
+f32 D_L08_001618A4[1] = {
+#include "data_inc/l08/D_L08_001618A4.inc"
+};
+
+float bomber_tank_projectile_speed __asm__("D_L08_001618A8") = {
 #include "data_inc/l08/D_L08_001618A8.inc"
+};
+
+u32 D_L08_001618AC[8] = {
+#include "data_inc/l08/D_L08_001618AC.inc"
 };
 
 u32 D_L08_001618CC[1] = {
@@ -920,9 +937,11 @@ float bomber_tank_joint_particle_jitter_magnitude_base __asm__("D_L08_001618DC")
 #include "data_inc/l08/D_L08_001618DC.inc"
 };
 
-u32 D_L08_001618E0[2] = {
+float bomber_tank_joint_particle_vertical_spread __asm__("D_L08_001618E0") = {
 #include "data_inc/l08/D_L08_001618E0.inc"
 };
+
+u32 D_L08_001618E4[1] = {0};
 
 float bomber_tank_joint_particle_horizontal_spread_range_end __asm__("D_L08_001618E8") = {
 #include "data_inc/l08/D_L08_001618E8.inc"
@@ -985,8 +1004,12 @@ float D_L08_00161978 = {
 #include "data_inc/l08/D_L08_00161978.inc"
 };
 
-f32 D_L08_0016197C[3] = {
+float l08_bombthrower_throw_timing_speed __asm__("D_L08_0016197C") = {
 #include "data_inc/l08/D_L08_0016197C.inc"
+};
+
+f32 D_L08_00161980[2] = {
+#include "data_inc/l08/D_L08_00161980.inc"
 };
 
 u32 D_L08_00161988[1] = {0};
@@ -1003,13 +1026,19 @@ u16 D_L08_00161996[1] = {
 #include "data_inc/l08/D_L08_00161996.inc"
 };
 
-f32 D_L08_00161998[2] = {
+float line_puff_initial_z_velocity_range_end __asm__("D_L08_00161998") = {
 #include "data_inc/l08/D_L08_00161998.inc"
 };
 
-u32 D_L08_001619A0[2] = {
+f32 D_L08_0016199C[1] = {
+#include "data_inc/l08/D_L08_0016199C.inc"
+};
+
+float line_puff_position_jitter_range_end __asm__("D_L08_001619A0") = {
 #include "data_inc/l08/D_L08_001619A0.inc"
 };
+
+u32 D_L08_001619A4[1] = {0};
 
 u32 D_L08_001619A8[1] = {0};
 
@@ -1051,12 +1080,20 @@ float rocket_route_speed __asm__("D_L08_00161A08") = {
 #include "data_inc/l08/D_L08_00161A08.inc"
 };
 
-f32 D_L08_00161A0C[2] = {
+float rocket_target_hit_distance __asm__("D_L08_00161A0C") = {
 #include "data_inc/l08/D_L08_00161A0C.inc"
 };
 
-u32 D_L08_00161A14[3] = {
+f32 D_L08_00161A10[1] = {
+#include "data_inc/l08/D_L08_00161A10.inc"
+};
+
+float rocket_effect_radial_speed_range_end __asm__("D_L08_00161A14") = {
 #include "data_inc/l08/D_L08_00161A14.inc"
+};
+
+u32 D_L08_00161A18[2] = {
+#include "data_inc/l08/D_L08_00161A18.inc"
 };
 
 int rocket_guidance_effect_frame_count __asm__("D_L08_00161A20") = {
@@ -1299,8 +1336,12 @@ float l08_bolt_pickup_collection_target_speed __asm__("D_L08_00161C88") = {
 #include "data_inc/l08/D_L08_00161C88.inc"
 };
 
-f32 D_L08_00161C8C[2] = {
+float l08_bolt_pickup_collection_acceleration __asm__("D_L08_00161C8C") = {
 #include "data_inc/l08/D_L08_00161C8C.inc"
+};
+
+f32 D_L08_00161C90[1] = {
+#include "data_inc/l08/D_L08_00161C90.inc"
 };
 
 float l08_bolt_pickup_collection_launch_spin_speed_degrees __asm__("D_L08_00161C94") = {
@@ -1533,9 +1574,11 @@ int scrolled_mesh_subtractive_base_fixed_alpha __asm__("D_L08_00161DD4") = {
 #include "data_inc/l08/D_L08_00161DD4.inc"
 };
 
-u32 D_L08_00161DD8[2] = {
+int scrolled_mesh_additive_base_fixed_alpha __asm__("D_L08_00161DD8") = {
 #include "data_inc/l08/D_L08_00161DD8.inc"
 };
+
+u32 D_L08_00161DDC[1] = {0};
 
 f32 D_L08_00161DE8[2] = {
 #include "data_inc/l08/D_L08_00161DE8.inc"
@@ -1847,8 +1890,12 @@ float l08_paratrooper_model_scale_multiplier __asm__("D_L08_00162180") = {
 #include "data_inc/l08/D_L08_00162180.inc"
 };
 
-f32 D_L08_00162184[2] = {
+float D_L08_00162184 = {
 #include "data_inc/l08/D_L08_00162184.inc"
+};
+
+f32 D_L08_00162188[1] = {
+#include "data_inc/l08/D_L08_00162188.inc"
 };
 
 float l08_paratrooper_recovery_knockback_xy_speed __asm__("D_L08_0016218C") = {
@@ -1859,8 +1906,12 @@ float l08_paratrooper_death_knockback_z_speed __asm__("D_L08_00162190") = {
 #include "data_inc/l08/D_L08_00162190.inc"
 };
 
-f32 D_L08_00162194[7] = {
+float l08_paratrooper_death_knockback_xy_speed __asm__("D_L08_00162194") = {
 #include "data_inc/l08/D_L08_00162194.inc"
+};
+
+f32 D_L08_00162198[6] = {
+#include "data_inc/l08/D_L08_00162198.inc"
 };
 
 float D_L08_001621B0 = {

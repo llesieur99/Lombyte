@@ -1,6 +1,7 @@
-/* Level 11 .lit from 0x0015EF00 to 0x00162788 that no named object holds yet:
- * each block is what the level loads at its address. Its values come from your own
- * level records (scripts/data_in_c.py), checked by make overlays. */
+/* Level 11 .lit from 0x0015EF00 to 0x00162788 that no other file defines:
+ * each object is what the level loads at its address, with the name and type the level
+ * code reads it by, or its address while the code has none. Its values come from your
+ * own level records (scripts/data_in_c.py), checked by make overlays. */
 #include "types.h"
 
 u32 D_L11_0015EF00[16] = {
@@ -532,8 +533,12 @@ float resort_owner_follow_hero_speed __asm__("D_L11_001613D0") = {
 #include "data_inc/l11/D_L11_001613D0.inc"
 };
 
-f32 D_L11_001613D4[3] = {
+float resort_owner_distant_follow_and_path_speed __asm__("D_L11_001613D4") = {
 #include "data_inc/l11/D_L11_001613D4.inc"
+};
+
+f32 D_L11_001613D8[2] = {
+#include "data_inc/l11/D_L11_001613D8.inc"
 };
 
 u32 D_L11_001613E4[3] = {
@@ -554,8 +559,10 @@ float resort_owner_gate_jump_target_local_y_offset __asm__("D_L11_00161414") = {
 #include "data_inc/l11/D_L11_00161414.inc"
 };
 
-f32 D_L11_00161418[14] = {
-#include "data_inc/l11/D_L11_00161418.inc"
+float resort_owner_gate_jump_target_local_x_offset __asm__("D_L11_00161418") = 0;
+
+f32 D_L11_0016141C[13] = {
+#include "data_inc/l11/D_L11_0016141C.inc"
 };
 
 u16 D_L11_00161452[1] = {
@@ -1291,16 +1298,24 @@ float pokitaru_boat_turn_acceleration_degrees __asm__("D_L11_00161DD8") = {
 #include "data_inc/l11/D_L11_00161DD8.inc"
 };
 
-f32 D_L11_00161DDC[4] = {
+float pokitaru_boat_max_turn_speed_degrees __asm__("D_L11_00161DDC") = {
 #include "data_inc/l11/D_L11_00161DDC.inc"
+};
+
+f32 D_L11_00161DE0[3] = {
+#include "data_inc/l11/D_L11_00161DE0.inc"
 };
 
 float pokitaru_boat_camera_distance __asm__("D_L11_00161DEC") = {
 #include "data_inc/l11/D_L11_00161DEC.inc"
 };
 
-u32 D_L11_00161DF0[2] = {
+float pokitaru_boat_camera_height __asm__("D_L11_00161DF0") = {
 #include "data_inc/l11/D_L11_00161DF0.inc"
+};
+
+u32 D_L11_00161DF4[1] = {
+#include "data_inc/l11/D_L11_00161DF4.inc"
 };
 
 u32 D_L11_00161E00[2] = {
@@ -1381,8 +1396,12 @@ float child_grid_parent_axis1_offset_length __asm__("D_L11_00161F44") = {
 #include "data_inc/l11/D_L11_00161F44.inc"
 };
 
-f32 D_L11_00161F48[3] = {
+float child_grid_child_axis1_offset_length __asm__("D_L11_00161F48") = {
 #include "data_inc/l11/D_L11_00161F48.inc"
+};
+
+f32 D_L11_00161F4C[2] = {
+#include "data_inc/l11/D_L11_00161F4C.inc"
 };
 
 float child_grid_pose_blend_acceleration __asm__("D_L11_00161F58") = {
@@ -1449,14 +1468,22 @@ float psytcopus_death_knockback_base_horizontal_speed __asm__("D_L11_00161F98") 
 #include "data_inc/l11/D_L11_00161F98.inc"
 };
 
-u32 D_L11_00161F9C[11] = {
+float D_L11_00161F9C = {
 #include "data_inc/l11/D_L11_00161F9C.inc"
+};
+
+u32 D_L11_00161FA0[10] = {
+#include "data_inc/l11/D_L11_00161FA0.inc"
 };
 
 u32 D_L11_00161FD0[1] = {0};
 
-f32 D_L11_00161FD4[5] = {
+float jet_fighter_initial_flight_speed __asm__("D_L11_00161FD4") = {
 #include "data_inc/l11/D_L11_00161FD4.inc"
+};
+
+f32 D_L11_00161FD8[4] = {
+#include "data_inc/l11/D_L11_00161FD8.inc"
 };
 
 float jet_fighter_startup_speed_increment __asm__("D_L11_00161FE8") = {
@@ -1487,8 +1514,12 @@ float jet_fighter_yaw_deflection_scale __asm__("D_L11_00162008") = {
 #include "data_inc/l11/D_L11_00162008.inc"
 };
 
-f32 D_L11_0016200C[2] = {
+float jet_fighter_pitch_deflection_scale __asm__("D_L11_0016200C") = {
 #include "data_inc/l11/D_L11_0016200C.inc"
+};
+
+f32 D_L11_00162010[1] = {
+#include "data_inc/l11/D_L11_00162010.inc"
 };
 
 float D_L11_00162014 = {
@@ -1531,8 +1562,12 @@ float D_L11_00162038 = {
 #include "data_inc/l11/D_L11_00162038.inc"
 };
 
-u32 D_L11_0016203C[3] = {
+float jet_fighter_camera_pitch_offset_radians __asm__("D_L11_0016203C") = {
 #include "data_inc/l11/D_L11_0016203C.inc"
+};
+
+u32 D_L11_00162040[2] = {
+#include "data_inc/l11/D_L11_00162040.inc"
 };
 
 float jet_fighter_initial_health __asm__("D_L11_00162048") = {
@@ -1575,8 +1610,12 @@ float D_L11_0016207C = {
 #include "data_inc/l11/D_L11_0016207C.inc"
 };
 
-f32 D_L11_00162080[3] = {
+float D_L11_00162080 = {
 #include "data_inc/l11/D_L11_00162080.inc"
+};
+
+f32 D_L11_00162084[2] = {
+#include "data_inc/l11/D_L11_00162084.inc"
 };
 
 float D_L11_0016208C = {
@@ -1627,8 +1666,12 @@ float l11_jet_fighter_rotation_x_spring_damping_coefficient __asm__("D_L11_00162
 #include "data_inc/l11/D_L11_001620C0.inc"
 };
 
-f32 D_L11_001620C4[7] = {
+float jet_fighter_rotation_x_snap_threshold_scale __asm__("D_L11_001620C4") = {
 #include "data_inc/l11/D_L11_001620C4.inc"
+};
+
+f32 D_L11_001620C8[6] = {
+#include "data_inc/l11/D_L11_001620C8.inc"
 };
 
 float l11_jet_fighter_camera_rotation_x_spring_error_gain __asm__("D_L11_001620E0") = {
@@ -1719,8 +1762,12 @@ float jet_fighter_cruise_camera_fov_radians __asm__("D_L11_00162134") = {
 #include "data_inc/l11/D_L11_00162134.inc"
 };
 
-u32 D_L11_00162138[5] = {
+float jet_fighter_boost_camera_fov_radians __asm__("D_L11_00162138") = {
 #include "data_inc/l11/D_L11_00162138.inc"
+};
+
+u32 D_L11_0016213C[4] = {
+#include "data_inc/l11/D_L11_0016213C.inc"
 };
 
 float D_L11_00162150 = {
@@ -1731,8 +1778,10 @@ float D_L11_00162154 = {
 #include "data_inc/l11/D_L11_00162154.inc"
 };
 
-u32 D_L11_00162158[2] = {
-#include "data_inc/l11/D_L11_00162158.inc"
+float D_L11_00162158 = 0;
+
+u32 D_L11_0016215C[1] = {
+#include "data_inc/l11/D_L11_0016215C.inc"
 };
 
 u32 D_L11_00162174[21] = {
@@ -1817,12 +1866,20 @@ float puffoid_jump_horizontal_speed __asm__("D_L11_001622EC") = {
 #include "data_inc/l11/D_L11_001622EC.inc"
 };
 
-f32 D_L11_001622F0[3] = {
+float l11_puffoid_jump_gravity __asm__("D_L11_001622F0") = {
 #include "data_inc/l11/D_L11_001622F0.inc"
 };
 
-f32 D_L11_001622FC[3] = {
+f32 D_L11_001622F4[2] = {
+#include "data_inc/l11/D_L11_001622F4.inc"
+};
+
+float l11_puffoid_horizontal_speed_limit __asm__("D_L11_001622FC") = {
 #include "data_inc/l11/D_L11_001622FC.inc"
+};
+
+f32 D_L11_00162300[2] = {
+#include "data_inc/l11/D_L11_00162300.inc"
 };
 
 u32 D_L11_00162318[2] = {
@@ -1845,8 +1902,12 @@ s32 oil_tanker_link_marker_cooldown_frames __asm__("D_L11_0016232C") = {
 #include "data_inc/l11/D_L11_0016232C.inc"
 };
 
-u32 D_L11_00162330[4] = {
+float oil_tanker_head_fragment_velocity_scale __asm__("D_L11_00162330") = {
 #include "data_inc/l11/D_L11_00162330.inc"
+};
+
+u32 D_L11_00162334[3] = {
+#include "data_inc/l11/D_L11_00162334.inc"
 };
 
 u32 D_L11_00162344[3] = {0};
@@ -2123,8 +2184,12 @@ int layered_effect_texture_2c_fixed_alpha __asm__("D_L11_001624F8") = {
 #include "data_inc/l11/D_L11_001624F8.inc"
 };
 
-u32 D_L11_001624FC[3] = {
+int layered_effect_texture_29_fixed_alpha_scale __asm__("D_L11_001624FC") = {
 #include "data_inc/l11/D_L11_001624FC.inc"
+};
+
+u32 D_L11_00162500[2] = {
+#include "data_inc/l11/D_L11_00162500.inc"
 };
 
 u32 D_L11_00162508[1] = {
@@ -2207,8 +2272,12 @@ char distance_faded_effect_texture_2c_fixed_alpha[4] __asm__("D_L11_001625C8") =
 #include "data_inc/l11/D_L11_001625C8.inc"
 };
 
-u32 D_L11_001625CC[3] = {
+int distance_faded_effect_texture_29_fixed_alpha_scale __asm__("D_L11_001625CC") = {
 #include "data_inc/l11/D_L11_001625CC.inc"
+};
+
+u32 D_L11_001625D0[2] = {
+#include "data_inc/l11/D_L11_001625D0.inc"
 };
 
 u32 D_L11_001625D8[1] = {

@@ -1,6 +1,7 @@
-/* Level 03 .lit from 0x0015EF00 to 0x00161E88 that no named object holds yet:
- * each block is what the level loads at its address. Its values come from your own
- * level records (scripts/data_in_c.py), checked by make overlays. */
+/* Level 03 .lit from 0x0015EF00 to 0x00161E88 that no other file defines:
+ * each object is what the level loads at its address, with the name and type the level
+ * code reads it by, or its address while the code has none. Its values come from your
+ * own level records (scripts/data_in_c.py), checked by make overlays. */
 #include "types.h"
 
 u32 D_L03_0015EF00[16] = {
@@ -895,8 +896,12 @@ float kerwan_path_enemy_knockback_horizontal_distance __asm__("D_L03_001618E4") 
 #include "data_inc/l03/D_L03_001618E4.inc"
 };
 
-f32 D_L03_001618E8[3] = {
+float kerwan_path_enemy_knockback_horizontal_deceleration __asm__("D_L03_001618E8") = {
 #include "data_inc/l03/D_L03_001618E8.inc"
+};
+
+f32 D_L03_001618EC[2] = {
+#include "data_inc/l03/D_L03_001618EC.inc"
 };
 
 f32 mine_layer_lethal_knockback_speed_scale __asm__("D_L03_001618F8") = {
@@ -935,8 +940,12 @@ f32 mine_layer_patrol_animation_speed __asm__("D_L03_0016191C") = {
 #include "data_inc/l03/D_L03_0016191C.inc"
 };
 
-u32 D_L03_00161920[4] = {
+f32 mine_layer_initial_scale_multiplier __asm__("D_L03_00161920") = {
 #include "data_inc/l03/D_L03_00161920.inc"
+};
+
+u32 D_L03_00161924[3] = {
+#include "data_inc/l03/D_L03_00161924.inc"
 };
 
 u32 D_L03_00161930[1] = {0};
@@ -1103,8 +1112,12 @@ f32 rail_flyer_roll_acceleration_degrees __asm__("D_L03_00161B18") = {
 #include "data_inc/l03/D_L03_00161B18.inc"
 };
 
-f32 D_L03_00161B1C[3] = {
+f32 D_L03_00161B1C = {
 #include "data_inc/l03/D_L03_00161B1C.inc"
+};
+
+f32 D_L03_00161B20[2] = {
+#include "data_inc/l03/D_L03_00161B20.inc"
 };
 
 u32 D_L03_00161B2C[1] = {

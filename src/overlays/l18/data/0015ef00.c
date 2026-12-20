@@ -1,6 +1,7 @@
-/* Level 18 .lit from 0x0015EF00 to 0x00162798 that no named object holds yet:
- * each block is what the level loads at its address. Its values come from your own
- * level records (scripts/data_in_c.py), checked by make overlays. */
+/* Level 18 .lit from 0x0015EF00 to 0x00162798 that no other file defines:
+ * each object is what the level loads at its address, with the name and type the level
+ * code reads it by, or its address while the code has none. Its values come from your
+ * own level records (scripts/data_in_c.py), checked by make overlays. */
 #include "types.h"
 
 u32 D_L18_0015EF00[16] = {
@@ -1033,8 +1034,12 @@ u32 D_L18_00161954[1] = {
 #include "data_inc/l18/D_L18_00161954.inc"
 };
 
-f32 D_L18_00161964[2] = {
+float rocket_target_pulse_lead_time __asm__("D_L18_00161964") = {
 #include "data_inc/l18/D_L18_00161964.inc"
+};
+
+f32 D_L18_00161968[1] = {
+#include "data_inc/l18/D_L18_00161968.inc"
 };
 
 u32 D_L18_00161970[1] = {0};
@@ -1061,8 +1066,12 @@ float thruster_pack_lock_green_active_height_offset __asm__("D_L18_0016199C") = 
 #include "data_inc/l18/D_L18_0016199C.inc"
 };
 
-u32 D_L18_001619A0[4] = {
+float thruster_pack_lock_green_rest_height_offset __asm__("D_L18_001619A0") = {
 #include "data_inc/l18/D_L18_001619A0.inc"
+};
+
+u32 D_L18_001619A4[3] = {
+#include "data_inc/l18/D_L18_001619A4.inc"
 };
 
 u32 D_L18_001619B0[1] = {0};
@@ -1139,8 +1148,12 @@ float floating_platform_bob_phase_rate __asm__("D_L18_00161A4C") = {
 #include "data_inc/l18/D_L18_00161A4C.inc"
 };
 
-f32 D_L18_00161A50[2] = {
+float floating_platform_tilt_rate_degrees_config_84_nonzero __asm__("D_L18_00161A50") = {
 #include "data_inc/l18/D_L18_00161A50.inc"
+};
+
+f32 D_L18_00161A54[1] = {
+#include "data_inc/l18/D_L18_00161A54.inc"
 };
 
 float floating_platform_tilt_rate_degrees_config_84_zero __asm__("D_L18_00161A58") = {
@@ -1449,8 +1462,12 @@ int expanding_projectile_ring_blend_subtrahend_selector __asm__("D_L18_00161C4C"
 
 u32 D_L18_00161C50[1] = {0};
 
-u32 D_L18_00161C54[2] = {
+int expanding_projectile_ring_blend_addend_selector __asm__("D_L18_00161C54") = {
 #include "data_inc/l18/D_L18_00161C54.inc"
+};
+
+u32 D_L18_00161C58[1] = {
+#include "data_inc/l18/D_L18_00161C58.inc"
 };
 
 int expanding_projectile_ring_color_start __asm__("D_L18_00161C5C") = {
@@ -1505,9 +1522,11 @@ int ring_segment_radial_particle_lifetime_frames __asm__("D_L18_00161C8C") = {
 #include "data_inc/l18/D_L18_00161C8C.inc"
 };
 
-u32 D_L18_00161C90[2] = {
+int ring_segment_horizontal_particle_lifetime_frames __asm__("D_L18_00161C90") = {
 #include "data_inc/l18/D_L18_00161C90.inc"
 };
+
+u32 D_L18_00161C94[1] = {0};
 
 float ring_segment_particle_spawn_probability __asm__("D_L18_00161C98") = {
 #include "data_inc/l18/D_L18_00161C98.inc"
@@ -1521,8 +1540,12 @@ int class_274_ring_blend_subtrahend_selector __asm__("D_L18_00161CA8") = {
 
 u32 D_L18_00161CAC[1] = {0};
 
-u32 D_L18_00161CB0[2] = {
+int class_274_ring_blend_addend_selector __asm__("D_L18_00161CB0") = {
 #include "data_inc/l18/D_L18_00161CB0.inc"
+};
+
+u32 D_L18_00161CB4[1] = {
+#include "data_inc/l18/D_L18_00161CB4.inc"
 };
 
 float D_L18_00161CC8 = {
@@ -1533,8 +1556,12 @@ u32 D_L18_00161CD0[1] = {
 #include "data_inc/l18/D_L18_00161CD0.inc"
 };
 
-f32 D_L18_00161CD4[2] = {
+float D_L18_00161CD4 = {
 #include "data_inc/l18/D_L18_00161CD4.inc"
+};
+
+f32 D_L18_00161CD8[1] = {
+#include "data_inc/l18/D_L18_00161CD8.inc"
 };
 
 u32 D_L18_00161CDC[1] = {
@@ -1653,8 +1680,12 @@ float target_effect_second_rotation_rate_degrees __asm__("D_L18_00161ED4") = {
 #include "data_inc/l18/D_L18_00161ED4.inc"
 };
 
-f32 D_L18_00161ED8[2] = {
+float electric_arc_endpoint_radius_scale __asm__("D_L18_00161ED8") = {
 #include "data_inc/l18/D_L18_00161ED8.inc"
+};
+
+f32 D_L18_00161EDC[1] = {
+#include "data_inc/l18/D_L18_00161EDC.inc"
 };
 
 float target_travel_speed __asm__("D_L18_00161EE0") = {
@@ -1669,9 +1700,11 @@ int l18_homing_spark_blend_subtrahend_selector __asm__("D_L18_00161EE8") = {
 
 u32 D_L18_00161EEC[1] = {0};
 
-u32 D_L18_00161EF0[2] = {
+int l18_homing_spark_blend_addend_selector __asm__("D_L18_00161EF0") = {
 #include "data_inc/l18/D_L18_00161EF0.inc"
 };
+
+u32 D_L18_00161EF4[1] = {0};
 
 u32 D_L18_00161EF8[4] = {
 #include "data_inc/l18/D_L18_00161EF8.inc"
@@ -1805,9 +1838,11 @@ float explosion_burst_spark_second_vector_scale __asm__("D_L18_00161F94") = {
 #include "data_inc/l18/D_L18_00161F94.inc"
 };
 
-u32 D_L18_00161F98[2] = {
+int explosion_burst_particle_count __asm__("D_L18_00161F98") = {
 #include "data_inc/l18/D_L18_00161F98.inc"
 };
+
+u32 D_L18_00161F9C[1] = {0};
 
 float explosion_burst_particle_speed_min __asm__("D_L18_00161FA0") = {
 #include "data_inc/l18/D_L18_00161FA0.inc"
@@ -1889,8 +1924,12 @@ int electric_bolt_initialization_requested __asm__("D_L18_00161FEC") = {
 #include "data_inc/l18/D_L18_00161FEC.inc"
 };
 
-u32 D_L18_00161FF0[3] = {
+float electric_bolt_initial_length_scale __asm__("D_L18_00161FF0") = {
 #include "data_inc/l18/D_L18_00161FF0.inc"
+};
+
+u32 D_L18_00161FF4[2] = {
+#include "data_inc/l18/D_L18_00161FF4.inc"
 };
 
 float primary_bolt_z_phase_step __asm__("D_L18_00161FFC") = {
@@ -1993,8 +2032,12 @@ int electric_bolt_initial_frame_count __asm__("D_L18_00162080") = {
 #include "data_inc/l18/D_L18_00162080.inc"
 };
 
-f32 D_L18_00162084[2] = {
+float electric_bolt_particle_direction_scale __asm__("D_L18_00162084") = {
 #include "data_inc/l18/D_L18_00162084.inc"
+};
+
+f32 D_L18_00162088[1] = {
+#include "data_inc/l18/D_L18_00162088.inc"
 };
 
 float primary_bolt_random_step_blend_weight __asm__("D_L18_0016208C") = {
@@ -2025,9 +2068,11 @@ float l18_billboard_quad_pair_first_corner_scale_base __asm__("D_L18_001620A8") 
 #include "data_inc/l18/D_L18_001620A8.inc"
 };
 
-u32 D_L18_001620AC[3] = {
+float l18_billboard_quad_pair_second_corner_scale_base __asm__("D_L18_001620AC") = {
 #include "data_inc/l18/D_L18_001620AC.inc"
 };
+
+u32 D_L18_001620B0[2] = {0};
 
 u32 D_L18_001620B8[2] = {0};
 
@@ -2225,9 +2270,11 @@ u16 D_L18_00162286[1] = {
 #include "data_inc/l18/D_L18_00162286.inc"
 };
 
-u32 D_L18_00162288[2] = {
+int group_transform_advance_enabled __asm__("D_L18_00162288") = {
 #include "data_inc/l18/D_L18_00162288.inc"
 };
+
+u32 D_L18_0016228C[1] = {0};
 
 float group_transform_initial_acceleration __asm__("D_L18_00162290") = {
 #include "data_inc/l18/D_L18_00162290.inc"
@@ -2249,8 +2296,12 @@ float group_transform_later_braking __asm__("D_L18_001622A0") = {
 #include "data_inc/l18/D_L18_001622A0.inc"
 };
 
-f32 D_L18_001622A4[4] = {
+float group_transform_later_maximum_speed __asm__("D_L18_001622A4") = {
 #include "data_inc/l18/D_L18_001622A4.inc"
+};
+
+f32 D_L18_001622A8[3] = {
+#include "data_inc/l18/D_L18_001622A8.inc"
 };
 
 float group_transform_fall_progress_threshold __asm__("D_L18_001622B4") = {
@@ -2265,12 +2316,20 @@ int group_transform_debris_initial_random_bound __asm__("D_L18_001622BC") = {
 #include "data_inc/l18/D_L18_001622BC.inc"
 };
 
-u32 D_L18_001622C0[2] = {
+float group_transform_debris_scale_multiplier __asm__("D_L18_001622C0") = {
 #include "data_inc/l18/D_L18_001622C0.inc"
 };
 
-f32 D_L18_001622D4[3] = {
+u32 D_L18_001622C4[1] = {
+#include "data_inc/l18/D_L18_001622C4.inc"
+};
+
+f32 D_L18_001622D4 = {
 #include "data_inc/l18/D_L18_001622D4.inc"
+};
+
+f32 D_L18_001622D8[2] = {
+#include "data_inc/l18/D_L18_001622D8.inc"
 };
 
 u32 D_L18_001622E4[1] = {0};
@@ -2281,8 +2340,12 @@ int glow_moby_blend_subtrahend_selector __asm__("D_L18_001622E8") = {
 
 u32 D_L18_001622EC[1] = {0};
 
-u32 D_L18_001622F0[2] = {
+int glow_moby_blend_addend_selector __asm__("D_L18_001622F0") = {
 #include "data_inc/l18/D_L18_001622F0.inc"
+};
+
+u32 D_L18_001622F4[1] = {
+#include "data_inc/l18/D_L18_001622F4.inc"
 };
 
 u32 D_L18_00162300[2] = {
@@ -2447,8 +2510,12 @@ float drek_boss_follow_camera_distance_target __asm__("D_L18_001623E0") = {
 #include "data_inc/l18/D_L18_001623E0.inc"
 };
 
-u32 D_L18_001623E4[2] = {
+float drek_boss_follow_camera_height_target __asm__("D_L18_001623E4") = {
 #include "data_inc/l18/D_L18_001623E4.inc"
+};
+
+u32 D_L18_001623E8[1] = {
+#include "data_inc/l18/D_L18_001623E8.inc"
 };
 
 u32 D_L18_001623EC[1] = {
@@ -2625,8 +2692,12 @@ int deplanetizer_three_quad_scale_ramp_start_frame __asm__("D_L18_001624C4") = {
 #include "data_inc/l18/D_L18_001624C4.inc"
 };
 
-u32 D_L18_001624C8[2] = {
+int deplanetizer_three_quad_scale_ramp_end_frame __asm__("D_L18_001624C8") = {
 #include "data_inc/l18/D_L18_001624C8.inc"
+};
+
+u32 D_L18_001624CC[1] = {
+#include "data_inc/l18/D_L18_001624CC.inc"
 };
 
 struct {

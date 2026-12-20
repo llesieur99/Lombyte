@@ -1,6 +1,7 @@
-/* Level 04 .lit from 0x0015EF00 to 0x00161F60 that no named object holds yet:
- * each block is what the level loads at its address. Its values come from your own
- * level records (scripts/data_in_c.py), checked by make overlays. */
+/* Level 04 .lit from 0x0015EF00 to 0x00161F60 that no other file defines:
+ * each object is what the level loads at its address, with the name and type the level
+ * code reads it by, or its address while the code has none. Its values come from your
+ * own level records (scripts/data_in_c.py), checked by make overlays. */
 #include "types.h"
 
 u32 D_L04_0015EF00[16] = {
@@ -877,8 +878,12 @@ u32 D_L04_001618B0[1] = {
 #include "data_inc/l04/D_L04_001618B0.inc"
 };
 
-f32 D_L04_001618B4[2] = {
+f32 smoke_trail_puff_vertical_velocity_scale __asm__("D_L04_001618B4") = {
 #include "data_inc/l04/D_L04_001618B4.inc"
+};
+
+f32 D_L04_001618B8[1] = {
+#include "data_inc/l04/D_L04_001618B8.inc"
 };
 
 f32 smoke_trail_puff_position_jitter_scale __asm__("D_L04_001618BC") = {

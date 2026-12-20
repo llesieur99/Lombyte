@@ -1,6 +1,7 @@
-/* Level 15 .lit from 0x0015EF00 to 0x001623E0 that no named object holds yet:
- * each block is what the level loads at its address. Its values come from your own
- * level records (scripts/data_in_c.py), checked by make overlays. */
+/* Level 15 .lit from 0x0015EF00 to 0x001623E0 that no other file defines:
+ * each object is what the level loads at its address, with the name and type the level
+ * code reads it by, or its address while the code has none. Its values come from your
+ * own level records (scripts/data_in_c.py), checked by make overlays. */
 #include "types.h"
 
 u32 D_L15_0015EF00[16] = {
@@ -616,8 +617,10 @@ float rocket_trail_spark_second_noise_radius_factor __asm__("D_L15_00161444") = 
 
 u32 D_L15_00161448[1] = {0};
 
-u32 D_L15_0016144C[2] = {
-#include "data_inc/l15/D_L15_0016144C.inc"
+float rocket_trail_spark_second_velocity_scale __asm__("D_L15_0016144C") = 0;
+
+u32 D_L15_00161450[1] = {
+#include "data_inc/l15/D_L15_00161450.inc"
 };
 
 int rocket_trail_spark_lookup_index_and_flags __asm__("D_L15_00161454") = {
@@ -1065,8 +1068,12 @@ float ultramech_knockback_vertical_speed __asm__("D_L15_00161B04") = {
 #include "data_inc/l15/D_L15_00161B04.inc"
 };
 
-f32 D_L15_00161B08[3] = {
+float ultramech_knockback_horizontal_speed __asm__("D_L15_00161B08") = {
 #include "data_inc/l15/D_L15_00161B08.inc"
+};
+
+f32 D_L15_00161B0C[2] = {
+#include "data_inc/l15/D_L15_00161B0C.inc"
 };
 
 u32 D_L15_00161B14[1] = {
@@ -1223,8 +1230,12 @@ int electric_water_bolt_init_requested __asm__("D_L15_00161BF8") = {
 #include "data_inc/l15/D_L15_00161BF8.inc"
 };
 
-u32 D_L15_00161BFC[3] = {
+float electric_water_bolt_initial_length_scale __asm__("D_L15_00161BFC") = {
 #include "data_inc/l15/D_L15_00161BFC.inc"
+};
+
+u32 D_L15_00161C00[2] = {
+#include "data_inc/l15/D_L15_00161C00.inc"
 };
 
 u32 D_L15_00161C08[1] = {
@@ -1361,9 +1372,11 @@ float l15_electric_water_bolt_start_first_quad_base_scale __asm__("D_L15_00161CB
 #include "data_inc/l15/D_L15_00161CB4.inc"
 };
 
-u32 D_L15_00161CB8[2] = {
+float l15_electric_water_bolt_start_second_quad_base_scale __asm__("D_L15_00161CB8") = {
 #include "data_inc/l15/D_L15_00161CB8.inc"
 };
+
+u32 D_L15_00161CBC[1] = {0};
 
 u32 D_L15_00161CC0[2] = {0};
 
@@ -1633,8 +1646,12 @@ u32 D_L15_00162198[1] = {
 #include "data_inc/l15/D_L15_00162198.inc"
 };
 
-u32 D_L15_001621A0[4] = {
+float D_L15_001621A0 = {
 #include "data_inc/l15/D_L15_001621A0.inc"
+};
+
+u32 D_L15_001621A4[3] = {
+#include "data_inc/l15/D_L15_001621A4.inc"
 };
 
 u32 D_L15_001621B4[7] = {

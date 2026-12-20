@@ -1,6 +1,7 @@
-/* Level 08 .data from 0x001DB100 to 0x001FC8A0 that no named object holds yet:
- * each block is what the level loads at its address. Its values come from your own
- * level records (scripts/data_in_c.py), checked by make overlays. */
+/* Level 08 .data from 0x001DB100 to 0x001FC8A0 that no other file defines:
+ * each object is what the level loads at its address, with the name and type the level
+ * code reads it by, or its address while the code has none. Its values come from your
+ * own level records (scripts/data_in_c.py), checked by make overlays. */
 #include "types.h"
 
 u32 D_L08_001DB100[2] = {0};

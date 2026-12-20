@@ -1,6 +1,7 @@
-/* Level 02 .lit from 0x0015EF00 to 0x001623A0 that no named object holds yet:
- * each block is what the level loads at its address. Its values come from your own
- * level records (scripts/data_in_c.py), checked by make overlays. */
+/* Level 02 .lit from 0x0015EF00 to 0x001623A0 that no other file defines:
+ * each object is what the level loads at its address, with the name and type the level
+ * code reads it by, or its address while the code has none. Its values come from your
+ * own level records (scripts/data_in_c.py), checked by make overlays. */
 #include "types.h"
 
 u32 D_L02_0015EF00[16] = {
@@ -953,8 +954,12 @@ float sand_shark_death_knockback_vertical_speed __asm__("D_L02_00161908") = {
 #include "data_inc/l02/D_L02_00161908.inc"
 };
 
-f32 D_L02_0016190C[2] = {
+float sand_shark_death_knockback_horizontal_speed __asm__("D_L02_0016190C") = {
 #include "data_inc/l02/D_L02_0016190C.inc"
+};
+
+f32 D_L02_00161910[1] = {
+#include "data_inc/l02/D_L02_00161910.inc"
 };
 
 float sand_shark_death_knockback_gravity __asm__("D_L02_00161914") = {
@@ -1089,8 +1094,12 @@ u32 D_L02_001619D0[1] = {
 #include "data_inc/l02/D_L02_001619D0.inc"
 };
 
-f32 D_L02_001619D4[2] = {
+float sand_shark_dust_vertical_velocity_scale __asm__("D_L02_001619D4") = {
 #include "data_inc/l02/D_L02_001619D4.inc"
+};
+
+f32 D_L02_001619D8[1] = {
+#include "data_inc/l02/D_L02_001619D8.inc"
 };
 
 float sand_shark_dust_position_jitter_radius __asm__("D_L02_001619DC") = {
@@ -1167,8 +1176,12 @@ float constructorbot_death_knockback_horizontal_speed_approach_rate __asm__("D_L
 #include "data_inc/l02/D_L02_00161A74.inc"
 };
 
-f32 D_L02_00161A78[2] = {
+float constructorbot_hit_knockback_horizontal_speed_approach_rate __asm__("D_L02_00161A78") = {
 #include "data_inc/l02/D_L02_00161A78.inc"
+};
+
+f32 D_L02_00161A7C[1] = {
+#include "data_inc/l02/D_L02_00161A7C.inc"
 };
 
 float constructorbot_attack_shot_nominal_length __asm__("D_L02_00161A80") = {
@@ -1297,8 +1310,12 @@ int tresspasser_ring_arc_fourth_vertex_uv __asm__("D_L02_00161B18") = {
 #include "data_inc/l02/D_L02_00161B18.inc"
 };
 
-u32 D_L02_00161B1C[5] = {
+int l02_tresspasser_puzzle_texture_index_offset __asm__("D_L02_00161B1C") = {
 #include "data_inc/l02/D_L02_00161B1C.inc"
+};
+
+u32 D_L02_00161B20[4] = {
+#include "data_inc/l02/D_L02_00161B20.inc"
 };
 
 int tresspasser_third_ring_arc_second_boundary_radius __asm__("D_L02_00161B30") = {
@@ -1353,12 +1370,20 @@ f32 D_L02_00161B60 = {
 #include "data_inc/l02/D_L02_00161B60.inc"
 };
 
-u32 D_L02_00161B64[12] = {
+s32 tresspasser_radial_strip_texture_index __asm__("D_L02_00161B64") = {
 #include "data_inc/l02/D_L02_00161B64.inc"
 };
 
-u32 D_L02_00161B94[2] = {
+u32 D_L02_00161B68[11] = {
+#include "data_inc/l02/D_L02_00161B68.inc"
+};
+
+int tresspasser_textured_quad_color __asm__("D_L02_00161B94") = {
 #include "data_inc/l02/D_L02_00161B94.inc"
+};
+
+u32 D_L02_00161B98[1] = {
+#include "data_inc/l02/D_L02_00161B98.inc"
 };
 
 int tresspasser_arrow_vertex_color __asm__("D_L02_00161B9C") = {
@@ -1383,8 +1408,12 @@ int tresspasser_reached_marker_strip_color __asm__("D_L02_00161BB0") = {
 #include "data_inc/l02/D_L02_00161BB0.inc"
 };
 
-u32 D_L02_00161BB4[2] = {
+int tresspasser_reverse_radial_strip_color __asm__("D_L02_00161BB4") = {
 #include "data_inc/l02/D_L02_00161BB4.inc"
+};
+
+u32 D_L02_00161BB8[1] = {
+#include "data_inc/l02/D_L02_00161BB8.inc"
 };
 
 int tresspasser_unreached_marker_arc_flag_clear_color __asm__("D_L02_00161BBC") = {
@@ -1395,20 +1424,30 @@ int tresspasser_unreached_marker_arc_flag_set_color __asm__("D_L02_00161BC0") = 
 #include "data_inc/l02/D_L02_00161BC0.inc"
 };
 
-u32 D_L02_00161BC4[3] = {
+int tresspasser_reached_marker_arc_color __asm__("D_L02_00161BC4") = {
 #include "data_inc/l02/D_L02_00161BC4.inc"
 };
 
-f32 D_L02_00161BD0[3] = {
+u32 D_L02_00161BC8[2] = {0};
+
+float level02_elevator_stop_height_offset __asm__("D_L02_00161BD0") = {
 #include "data_inc/l02/D_L02_00161BD0.inc"
+};
+
+f32 D_L02_00161BD4[2] = {
+#include "data_inc/l02/D_L02_00161BD4.inc"
 };
 
 float level02_elevator_max_vertical_speed __asm__("D_L02_00161BDC") = {
 #include "data_inc/l02/D_L02_00161BDC.inc"
 };
 
-f32 D_L02_00161BE0[2] = {
+float level02_elevator_vertical_acceleration __asm__("D_L02_00161BE0") = {
 #include "data_inc/l02/D_L02_00161BE0.inc"
+};
+
+f32 D_L02_00161BE4[1] = {
+#include "data_inc/l02/D_L02_00161BE4.inc"
 };
 
 float level02_elevator_ring_vertical_spacing __asm__("D_L02_00161BE8") = {
@@ -1469,9 +1508,11 @@ float D_L02_00161C54 = {
 #include "data_inc/l02/D_L02_00161C54.inc"
 };
 
-u32 D_L02_00161C58[2] = {
+float D_L02_00161C58 = {
 #include "data_inc/l02/D_L02_00161C58.inc"
 };
+
+u32 D_L02_00161C5C[1] = {0};
 
 u32 D_L02_00161C60[2] = {0};
 
@@ -1517,9 +1558,11 @@ f32 D_L02_00161CA4[3] = {
 #include "data_inc/l02/D_L02_00161CA4.inc"
 };
 
-u32 D_L02_00161CBC[2] = {
+float D_L02_00161CBC = {
 #include "data_inc/l02/D_L02_00161CBC.inc"
 };
+
+u32 D_L02_00161CC0[1] = {0};
 
 u32 D_L02_00161CCC[1] = {0};
 
@@ -1849,8 +1892,12 @@ f32 alternating_smoke_puff_lateral_acceleration_magnitude_bound __asm__("D_L02_0
 #include "data_inc/l02/D_L02_00162050.inc"
 };
 
-u32 D_L02_00162054[2] = {
+f32 alternating_smoke_puff_motion_variation_fraction __asm__("D_L02_00162054") = {
 #include "data_inc/l02/D_L02_00162054.inc"
+};
+
+u32 D_L02_00162058[1] = {
+#include "data_inc/l02/D_L02_00162058.inc"
 };
 
 s32 alternating_smoke_puff_second_timing_base __asm__("D_L02_0016205C") = {

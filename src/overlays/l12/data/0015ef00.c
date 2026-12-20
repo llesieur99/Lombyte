@@ -1,6 +1,7 @@
-/* Level 12 .lit from 0x0015EF00 to 0x00162260 that no named object holds yet:
- * each block is what the level loads at its address. Its values come from your own
- * level records (scripts/data_in_c.py), checked by make overlays. */
+/* Level 12 .lit from 0x0015EF00 to 0x00162260 that no other file defines:
+ * each object is what the level loads at its address, with the name and type the level
+ * code reads it by, or its address while the code has none. Its values come from your
+ * own level records (scripts/data_in_c.py), checked by make overlays. */
 #include "types.h"
 
 u32 D_L12_0015EF00[16] = {
@@ -918,9 +919,11 @@ float spark_scatter_vertical_vector_w __asm__("D_L12_001618A0") = {
 #include "data_inc/l12/D_L12_001618A0.inc"
 };
 
-u32 D_L12_001618A4[2] = {
+float spark_scatter_radial_vector_w __asm__("D_L12_001618A4") = {
 #include "data_inc/l12/D_L12_001618A4.inc"
 };
+
+u32 D_L12_001618A8[1] = {0};
 
 int spark_scatter_frame_count_range_start __asm__("D_L12_001618AC") = {
 #include "data_inc/l12/D_L12_001618AC.inc"
@@ -958,8 +961,12 @@ float hoven_anklebiter_leap_launch_speed __asm__("D_L12_001618D8") = {
 #include "data_inc/l12/D_L12_001618D8.inc"
 };
 
-f32 D_L12_001618DC[3] = {
+float hoven_anklebiter_leap_gravity __asm__("D_L12_001618DC") = {
 #include "data_inc/l12/D_L12_001618DC.inc"
+};
+
+f32 D_L12_001618E0[2] = {
+#include "data_inc/l12/D_L12_001618E0.inc"
 };
 
 u32 D_L12_001618EC[10] = {
@@ -1319,8 +1326,12 @@ int oscillating_link_strip_blend_subtrahend_color_selector __asm__("D_L12_00161D
 
 u32 D_L12_00161DD4[1] = {0};
 
-u32 D_L12_00161DD8[5] = {
+int oscillating_link_strip_blend_addend_color_selector __asm__("D_L12_00161DD8") = {
 #include "data_inc/l12/D_L12_00161DD8.inc"
+};
+
+u32 D_L12_00161DDC[4] = {
+#include "data_inc/l12/D_L12_00161DDC.inc"
 };
 
 int oscillating_link_strip_fade_source_color __asm__("D_L12_00161DEC") = {
@@ -1347,8 +1358,10 @@ float oscillating_link_strip_random_delta_magnitude_rate __asm__("D_L12_00161E00
 
 u32 D_L12_00161E04[1] = {0};
 
-u32 D_L12_00161E08[3] = {
-#include "data_inc/l12/D_L12_00161E08.inc"
+int oscillating_link_strip_fade_pivot_ticks __asm__("D_L12_00161E08") = 0;
+
+u32 D_L12_00161E0C[2] = {
+#include "data_inc/l12/D_L12_00161E0C.inc"
 };
 
 u32 D_L12_00161E14[1] = {
@@ -1427,8 +1440,12 @@ float hoven_turret_destruction_view_offset_distance_min __asm__("D_L12_00161E60"
 #include "data_inc/l12/D_L12_00161E60.inc"
 };
 
-f32 D_L12_00161E64[17] = {
+float hoven_turret_destruction_view_offset_distance_max __asm__("D_L12_00161E64") = {
 #include "data_inc/l12/D_L12_00161E64.inc"
+};
+
+f32 D_L12_00161E68[16] = {
+#include "data_inc/l12/D_L12_00161E68.inc"
 };
 
 float hoven_turret_pitch_min __asm__("D_L12_00161EA8") = {
@@ -1439,8 +1456,12 @@ float hoven_turret_pitch_max __asm__("D_L12_00161EAC") = {
 #include "data_inc/l12/D_L12_00161EAC.inc"
 };
 
-u32 D_L12_00161EB0[8] = {
+int hoven_turret_hud_frame_color __asm__("D_L12_00161EB0") = {
 #include "data_inc/l12/D_L12_00161EB0.inc"
+};
+
+u32 D_L12_00161EB4[7] = {
+#include "data_inc/l12/D_L12_00161EB4.inc"
 };
 
 float hoven_turret_yaw_input_rate __asm__("D_L12_00161ED0") = {
@@ -1467,9 +1488,11 @@ float hoven_turret_pitch_braking_rate __asm__("D_L12_00161EE4") = {
 #include "data_inc/l12/D_L12_00161EE4.inc"
 };
 
-u32 D_L12_00161EE8[2] = {
+float hoven_turret_firing_offset_rate __asm__("D_L12_00161EE8") = {
 #include "data_inc/l12/D_L12_00161EE8.inc"
 };
+
+u32 D_L12_00161EEC[1] = {0};
 
 f32 D_L12_00161EF0[4] = {
 #include "data_inc/l12/D_L12_00161EF0.inc"
@@ -1489,9 +1512,11 @@ int hoven_turret_hud_frame_vertex_2_uv __asm__("D_L12_00161F10") = {
 #include "data_inc/l12/D_L12_00161F10.inc"
 };
 
-u32 D_L12_00161F14[3] = {
+int hoven_turret_hud_frame_vertex_3_uv __asm__("D_L12_00161F14") = {
 #include "data_inc/l12/D_L12_00161F14.inc"
 };
+
+u32 D_L12_00161F18[2] = {0};
 
 u32 D_L12_00161F20[1] = {0};
 
@@ -1528,8 +1553,12 @@ int hoven_jittered_first_packet_vertex_color __asm__("D_L12_00161F90") = {
 #include "data_inc/l12/D_L12_00161F90.inc"
 };
 
-u32 D_L12_00161F94[10] = {
+int hoven_jittered_second_packet_vertex_color __asm__("D_L12_00161F94") = {
 #include "data_inc/l12/D_L12_00161F94.inc"
+};
+
+u32 D_L12_00161F98[9] = {
+#include "data_inc/l12/D_L12_00161F98.inc"
 };
 
 u32 D_L12_00161FBC[1] = {0};
@@ -1552,8 +1581,12 @@ int hoven_jittered_second_packet_blend_subtrahend_selector __asm__("D_L12_00161F
 
 u32 D_L12_00161FD4[1] = {0};
 
-u32 D_L12_00161FD8[10] = {
+int hoven_jittered_second_packet_blend_addend_selector __asm__("D_L12_00161FD8") = {
 #include "data_inc/l12/D_L12_00161FD8.inc"
+};
+
+u32 D_L12_00161FDC[9] = {
+#include "data_inc/l12/D_L12_00161FDC.inc"
 };
 
 u16 D_L12_0016200E[1] = {

@@ -1,6 +1,7 @@
-/* Level 05 .data from 0x00215BC0 to 0x00218C60 that no named object holds yet:
- * each block is what the level loads at its address. Its values come from your own
- * level records (scripts/data_in_c.py), checked by make overlays. */
+/* Level 05 .data from 0x00215BC0 to 0x00218C60 that no other file defines:
+ * each object is what the level loads at its address, with the name and type the level
+ * code reads it by, or its address while the code has none. Its values come from your
+ * own level records (scripts/data_in_c.py), checked by make overlays. */
 #include "types.h"
 
 f32 D_L05_00215BC0[4] = {

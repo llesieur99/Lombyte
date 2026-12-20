@@ -1,6 +1,7 @@
-/* Level 09 .lit from 0x0015EF00 to 0x00161F50 that no named object holds yet:
- * each block is what the level loads at its address. Its values come from your own
- * level records (scripts/data_in_c.py), checked by make overlays. */
+/* Level 09 .lit from 0x0015EF00 to 0x00161F50 that no other file defines:
+ * each object is what the level loads at its address, with the name and type the level
+ * code reads it by, or its address while the code has none. Its values come from your
+ * own level records (scripts/data_in_c.py), checked by make overlays. */
 #include "types.h"
 
 u32 D_L09_0015EF00[16] = {
@@ -610,8 +611,12 @@ u32 D_L09_001613E8[1] = {0};
 
 u32 D_L09_001613F4[1] = {0};
 
-f32 D_L09_001613F8[2] = {
+float seeker_knockback_gravity_scale __asm__("D_L09_001613F8") = {
 #include "data_inc/l09/D_L09_001613F8.inc"
+};
+
+f32 D_L09_001613FC[1] = {
+#include "data_inc/l09/D_L09_001613FC.inc"
 };
 
 float seeker_hurt_knockback_xy_scale __asm__("D_L09_00161400") = {
@@ -626,8 +631,12 @@ float seeker_fatal_knockback_xy_scale __asm__("D_L09_00161408") = {
 #include "data_inc/l09/D_L09_00161408.inc"
 };
 
-u32 D_L09_0016140C[3] = {
+float D_L09_0016140C = {
 #include "data_inc/l09/D_L09_0016140C.inc"
+};
+
+u32 D_L09_00161410[2] = {
+#include "data_inc/l09/D_L09_00161410.inc"
 };
 
 u16 D_L09_00161426[1] = {0};
@@ -1395,8 +1404,12 @@ float floating_ship_piece_sink_speed __asm__("D_L09_00161DC8") = {
 #include "data_inc/l09/D_L09_00161DC8.inc"
 };
 
-f32 D_L09_00161DCC[2] = {
+float floating_ship_piece_height_return_rate __asm__("D_L09_00161DCC") = {
 #include "data_inc/l09/D_L09_00161DCC.inc"
+};
+
+f32 D_L09_00161DD0[1] = {
+#include "data_inc/l09/D_L09_00161DD0.inc"
 };
 
 float floating_ship_piece_loaded_tilt_time_squared_gain __asm__("D_L09_00161DD4") = {
@@ -1419,12 +1432,20 @@ float floating_ship_piece_return_tilt_frame_scale_squared_gain __asm__("D_L09_00
 #include "data_inc/l09/D_L09_00161DE4.inc"
 };
 
-f32 D_L09_00161DE8[4] = {
+float floating_ship_piece_return_tilt_snap_tolerance_scale __asm__("D_L09_00161DE8") = {
 #include "data_inc/l09/D_L09_00161DE8.inc"
 };
 
-u32 D_L09_00161DF8[2] = {
+f32 D_L09_00161DEC[3] = {
+#include "data_inc/l09/D_L09_00161DEC.inc"
+};
+
+f32 D_L09_00161DF8 = {
 #include "data_inc/l09/D_L09_00161DF8.inc"
+};
+
+u32 D_L09_00161DFC[1] = {
+#include "data_inc/l09/D_L09_00161DFC.inc"
 };
 
 f32 D_L09_00161E04[2] = {

@@ -1,6 +1,7 @@
-/* Level 10 .lit from 0x0015EF00 to 0x00162220 that no named object holds yet:
- * each block is what the level loads at its address. Its values come from your own
- * level records (scripts/data_in_c.py), checked by make overlays. */
+/* Level 10 .lit from 0x0015EF00 to 0x00162220 that no other file defines:
+ * each object is what the level loads at its address, with the name and type the level
+ * code reads it by, or its address while the code has none. Its values come from your
+ * own level records (scripts/data_in_c.py), checked by make overlays. */
 #include "types.h"
 
 u32 D_L10_0015EF00[16] = {
@@ -1181,8 +1182,12 @@ int data_processor_linked_effect_blend_subtrahend_selector __asm__("D_L10_00161C
 
 u32 D_L10_00161C78[1] = {0};
 
-u32 D_L10_00161C7C[5] = {
+int data_processor_linked_effect_blend_addend_selector __asm__("D_L10_00161C7C") = {
 #include "data_inc/l10/D_L10_00161C7C.inc"
+};
+
+u32 D_L10_00161C80[4] = {
+#include "data_inc/l10/D_L10_00161C80.inc"
 };
 
 int data_processor_linked_effect_color_at_zero_progress __asm__("D_L10_00161C90") = {
@@ -1193,8 +1198,12 @@ int data_processor_linked_effect_color_at_full_progress __asm__("D_L10_00161C94"
 #include "data_inc/l10/D_L10_00161C94.inc"
 };
 
-f32 D_L10_00161C98[4] = {
+float data_processor_linked_effect_fade_duration_seconds __asm__("D_L10_00161C98") = {
 #include "data_inc/l10/D_L10_00161C98.inc"
+};
+
+f32 D_L10_00161C9C[3] = {
+#include "data_inc/l10/D_L10_00161C9C.inc"
 };
 
 u16 D_L10_00161CB2[1] = {0};
@@ -1331,12 +1340,20 @@ float toxic_crab_death_knockback_gravity __asm__("D_L10_00161E28") = {
 #include "data_inc/l10/D_L10_00161E28.inc"
 };
 
-f32 D_L10_00161E2C[2] = {
+float toxic_crab_hit_knockback_gravity __asm__("D_L10_00161E2C") = {
 #include "data_inc/l10/D_L10_00161E2C.inc"
 };
 
-f32 D_L10_00161E34[3] = {
+f32 D_L10_00161E30[1] = {
+#include "data_inc/l10/D_L10_00161E30.inc"
+};
+
+float toxic_crab_obstacle_pause_distance __asm__("D_L10_00161E34") = {
 #include "data_inc/l10/D_L10_00161E34.inc"
+};
+
+f32 D_L10_00161E38[2] = {
+#include "data_inc/l10/D_L10_00161E38.inc"
 };
 
 u32 D_L10_00161E40[1] = {
@@ -1351,8 +1368,12 @@ float toxic_crab_group_approach_angle_limit_degrees __asm__("D_L10_00161E48") = 
 #include "data_inc/l10/D_L10_00161E48.inc"
 };
 
-u32 D_L10_00161E4C[3] = {
+float toxic_crab_pursuit_heading_threshold_degrees __asm__("D_L10_00161E4C") = {
 #include "data_inc/l10/D_L10_00161E4C.inc"
+};
+
+u32 D_L10_00161E50[2] = {
+#include "data_inc/l10/D_L10_00161E50.inc"
 };
 
 u32 D_L10_00161E58[1] = {
@@ -1453,8 +1474,12 @@ int l10_toxic_crab_particle_fade_frames __asm__("D_L10_00161EB8") = {
 #include "data_inc/l10/D_L10_00161EB8.inc"
 };
 
-u32 D_L10_00161EBC[10] = {
+int l10_toxic_crab_particle_random_duration_base __asm__("D_L10_00161EBC") = {
 #include "data_inc/l10/D_L10_00161EBC.inc"
+};
+
+u32 D_L10_00161EC0[9] = {
+#include "data_inc/l10/D_L10_00161EC0.inc"
 };
 
 s32 directional_particle_color_range_start __asm__("D_L10_00161EF0") = {
@@ -1490,8 +1515,10 @@ struct {
 #include "data_inc/l10/D_L10_00161F0C.inc"
 };
 
-u32 D_L10_00161F38[2] = {
-#include "data_inc/l10/D_L10_00161F38.inc"
+int hero_inside_conditional_help_volume __asm__("D_L10_00161F38") = 0;
+
+u32 D_L10_00161F3C[1] = {
+#include "data_inc/l10/D_L10_00161F3C.inc"
 };
 
 u32 D_L10_00161F44[1] = {0};

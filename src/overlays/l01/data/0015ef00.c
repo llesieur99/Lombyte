@@ -1,6 +1,7 @@
-/* Level 01 .lit from 0x0015EF00 to 0x00162268 that no named object holds yet:
- * each block is what the level loads at its address. Its values come from your own
- * level records (scripts/data_in_c.py), checked by make overlays. */
+/* Level 01 .lit from 0x0015EF00 to 0x00162268 that no other file defines:
+ * each object is what the level loads at its address, with the name and type the level
+ * code reads it by, or its address while the code has none. Its values come from your
+ * own level records (scripts/data_in_c.py), checked by make overlays. */
 #include "types.h"
 
 u32 D_L01_0015EF00[16] = {
@@ -1243,8 +1244,10 @@ u32 D_L01_00161AFC[1] = {
 #include "data_inc/l01/D_L01_00161AFC.inc"
 };
 
-u32 D_L01_00161B00[8] = {
-#include "data_inc/l01/D_L01_00161B00.inc"
+s32 gunship_path_updates_disabled __asm__("D_L01_00161B00") = 0;
+
+u32 D_L01_00161B04[7] = {
+#include "data_inc/l01/D_L01_00161B04.inc"
 };
 
 u32 D_L01_00161BA4[3] = {0};
@@ -1267,8 +1270,12 @@ f32 water_lily_max_horizontal_speed __asm__("D_L01_00161BFC") = {
 #include "data_inc/l01/D_L01_00161BFC.inc"
 };
 
-u32 D_L01_00161C00[2] = {
+f32 water_lily_collision_radius __asm__("D_L01_00161C00") = {
 #include "data_inc/l01/D_L01_00161C00.inc"
+};
+
+u32 D_L01_00161C04[1] = {
+#include "data_inc/l01/D_L01_00161C04.inc"
 };
 
 u32 D_L01_00161C14[1] = {0};
@@ -1431,8 +1438,12 @@ f32 l01_gold_bolt_bobbing_height_offset __asm__("D_L01_00161F14") = {
 #include "data_inc/l01/D_L01_00161F14.inc"
 };
 
-f32 D_L01_00161F18[2] = {
+f32 l01_gold_bolt_bobbing_amplitude __asm__("D_L01_00161F18") = {
 #include "data_inc/l01/D_L01_00161F18.inc"
+};
+
+f32 D_L01_00161F1C[1] = {
+#include "data_inc/l01/D_L01_00161F1C.inc"
 };
 
 f32 gold_bolt_spin_x_degrees_per_second __asm__("D_L01_00161F20") = {
@@ -1447,8 +1458,12 @@ f32 gold_bolt_spin_z_degrees_per_second __asm__("D_L01_00161F28") = {
 #include "data_inc/l01/D_L01_00161F28.inc"
 };
 
-f32 D_L01_00161F2C[4] = {
+f32 l01_gold_bolt_bobbing_phase_degrees_per_second __asm__("D_L01_00161F2C") = {
 #include "data_inc/l01/D_L01_00161F2C.inc"
+};
+
+f32 D_L01_00161F30[3] = {
+#include "data_inc/l01/D_L01_00161F30.inc"
 };
 
 int gold_bolt_glow_ring_tween_start_color __asm__("D_L01_00161F3C") = {
@@ -1501,12 +1516,20 @@ float gold_bolt_particle_loop_scale __asm__("D_L01_00161F74") = {
 #include "data_inc/l01/D_L01_00161F74.inc"
 };
 
-f32 D_L01_00161F78[2] = {
+float teleporter_child_position_z_offset __asm__("D_L01_00161F78") = {
 #include "data_inc/l01/D_L01_00161F78.inc"
 };
 
-f32 D_L01_00161F80[2] = {
+f32 D_L01_00161F7C[1] = {
+#include "data_inc/l01/D_L01_00161F7C.inc"
+};
+
+float teleporter_child_displacement_angle_degrees __asm__("D_L01_00161F80") = {
 #include "data_inc/l01/D_L01_00161F80.inc"
+};
+
+f32 D_L01_00161F84[1] = {
+#include "data_inc/l01/D_L01_00161F84.inc"
 };
 
 float teleporter_child_motion_acceleration __asm__("D_L01_00161F88") = {
@@ -1517,8 +1540,12 @@ float teleporter_child_motion_deceleration __asm__("D_L01_00161F8C") = {
 #include "data_inc/l01/D_L01_00161F8C.inc"
 };
 
-u32 D_L01_00161F90[2] = {
+float teleporter_child_motion_max_speed __asm__("D_L01_00161F90") = {
 #include "data_inc/l01/D_L01_00161F90.inc"
+};
+
+u32 D_L01_00161F94[1] = {
+#include "data_inc/l01/D_L01_00161F94.inc"
 };
 
 u32 D_L01_00161F98[2] = {
@@ -1557,8 +1584,12 @@ int moby_radius_ring_vertex_color __asm__("D_L01_00161FCC") = {
 #include "data_inc/l01/D_L01_00161FCC.inc"
 };
 
-f32 D_L01_00161FD0[4] = {
+float moby_radius_ring_center_z __asm__("D_L01_00161FD0") = {
 #include "data_inc/l01/D_L01_00161FD0.inc"
+};
+
+f32 D_L01_00161FD4[3] = {
+#include "data_inc/l01/D_L01_00161FD4.inc"
 };
 
 u32 D_L01_00161FE0[2] = {
@@ -1581,9 +1612,11 @@ struct {
 #include "data_inc/l01/D_L01_00162044.inc"
 };
 
-u32 D_L01_00162064[2] = {
+f32 moby_quad_c0_offset_scale __asm__("D_L01_00162064") = {
 #include "data_inc/l01/D_L01_00162064.inc"
 };
+
+u32 D_L01_00162068[1] = {0};
 
 f32 moby_quad_e0_offset_scale __asm__("D_L01_0016206C") = {
 #include "data_inc/l01/D_L01_0016206C.inc"

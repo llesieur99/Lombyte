@@ -1,6 +1,7 @@
-/* Level 14 .lit from 0x0015EF00 to 0x001624D0 that no named object holds yet:
- * each block is what the level loads at its address. Its values come from your own
- * level records (scripts/data_in_c.py), checked by make overlays. */
+/* Level 14 .lit from 0x0015EF00 to 0x001624D0 that no other file defines:
+ * each object is what the level loads at its address, with the name and type the level
+ * code reads it by, or its address while the code has none. Its values come from your
+ * own level records (scripts/data_in_c.py), checked by make overlays. */
 #include "types.h"
 
 u32 D_L14_0015EF00[16] = {
@@ -621,8 +622,12 @@ s32 blarg_heavy_interceptor_tracking_and_group_wait_glow_green __asm__("D_L14_00
 
 u32 D_L14_00161414[1] = {0};
 
-u32 D_L14_00161418[7] = {
+s32 blarg_heavy_interceptor_light_ring_vertex_count __asm__("D_L14_00161418") = {
 #include "data_inc/l14/D_L14_00161418.inc"
+};
+
+u32 D_L14_0016141C[6] = {
+#include "data_inc/l14/D_L14_0016141C.inc"
 };
 
 float blarg_heavy_interceptor_spinning_beam_initial_offset_scale __asm__("D_L14_00161434") = {
@@ -663,8 +668,12 @@ int blarg_heavy_interceptor_spinning_beam_blue_decrement_per_pair __asm__("D_L14
 #include "data_inc/l14/D_L14_0016145C.inc"
 };
 
-u32 D_L14_00161460[5] = {
+int blarg_heavy_interceptor_spinning_beam_alpha_decrement_per_pair __asm__("D_L14_00161460") = {
 #include "data_inc/l14/D_L14_00161460.inc"
+};
+
+u32 D_L14_00161464[4] = {
+#include "data_inc/l14/D_L14_00161464.inc"
 };
 
 float blarg_heavy_interceptor_glow_quad_scale __asm__("D_L14_00161474") = {
@@ -723,8 +732,12 @@ f32 plasmabot_base_target_range __asm__("D_L14_001614C4") = {
 #include "data_inc/l14/D_L14_001614C4.inc"
 };
 
-f32 D_L14_001614C8[4] = {
+float plasmabot_stagger_motion_z_scale __asm__("D_L14_001614C8") = {
 #include "data_inc/l14/D_L14_001614C8.inc"
+};
+
+f32 D_L14_001614CC[3] = {
+#include "data_inc/l14/D_L14_001614CC.inc"
 };
 
 float plasmabot_path_traversal_speed __asm__("D_L14_001614D8") = {
@@ -783,8 +796,12 @@ float D_L14_00161510 = {
 #include "data_inc/l14/D_L14_00161510.inc"
 };
 
-u32 D_L14_00161514[2] = {
+float machinegun_turret_aiming_phase_increment __asm__("D_L14_00161514") = {
 #include "data_inc/l14/D_L14_00161514.inc"
+};
+
+u32 D_L14_00161518[1] = {
+#include "data_inc/l14/D_L14_00161518.inc"
 };
 
 float machinegun_turret_bolt_launch_vector_magnitude __asm__("D_L14_0016151C") = {
@@ -839,8 +856,12 @@ float minibomber_traversal_path_step_distance __asm__("D_L14_00161550") = {
 #include "data_inc/l14/D_L14_00161550.inc"
 };
 
-f32 D_L14_00161554[2] = {
+float minibomber_retrace_path_step_distance __asm__("D_L14_00161554") = {
 #include "data_inc/l14/D_L14_00161554.inc"
+};
+
+f32 D_L14_00161558[1] = {
+#include "data_inc/l14/D_L14_00161558.inc"
 };
 
 int minibomber_bomb_aim_duration_frames __asm__("D_L14_0016155C") = {
@@ -883,8 +904,12 @@ float minibomber_retrace_and_traversal_position_error_gain __asm__("D_L14_001615
 #include "data_inc/l14/D_L14_0016158C.inc"
 };
 
-u32 D_L14_00161590[3] = {
+float minibomber_retrace_and_traversal_heading_error_gain __asm__("D_L14_00161590") = {
 #include "data_inc/l14/D_L14_00161590.inc"
+};
+
+u32 D_L14_00161594[2] = {
+#include "data_inc/l14/D_L14_00161594.inc"
 };
 
 u32 D_L14_001615A4[3] = {
@@ -1714,8 +1739,12 @@ f32 enemy_fighter_exhaust_base_row2_offset __asm__("D_L14_00161F38") = {
 #include "data_inc/l14/D_L14_00161F38.inc"
 };
 
-f32 D_L14_00161F3C[2] = {
+f32 enemy_fighter_exhaust_ring_row0_offset __asm__("D_L14_00161F3C") = {
 #include "data_inc/l14/D_L14_00161F3C.inc"
+};
+
+f32 D_L14_00161F40[1] = {
+#include "data_inc/l14/D_L14_00161F40.inc"
 };
 
 s32 enemy_fighter_exhaust_paired_puff_color __asm__("D_L14_00161F44") = {
@@ -1814,8 +1843,12 @@ f32 rocket_steering_blend_fraction __asm__("D_L14_00161FAC") = {
 #include "data_inc/l14/D_L14_00161FAC.inc"
 };
 
-u32 D_L14_00161FB0[2] = {
+s32 rocket_initial_timer_frames __asm__("D_L14_00161FB0") = {
 #include "data_inc/l14/D_L14_00161FB0.inc"
+};
+
+u32 D_L14_00161FB4[1] = {
+#include "data_inc/l14/D_L14_00161FB4.inc"
 };
 
 f32 D_L14_00161FDC[2] = {
@@ -1921,29 +1954,43 @@ float electric_beam_displacement_radius __asm__("D_L14_001620FC") = {
 #include "data_inc/l14/D_L14_001620FC.inc"
 };
 
-u32 D_L14_00162100[2] = {
+float electric_beam_max_point_speed __asm__("D_L14_00162100") = {
 #include "data_inc/l14/D_L14_00162100.inc"
+};
+
+u32 D_L14_00162104[1] = {
+#include "data_inc/l14/D_L14_00162104.inc"
 };
 
 int electric_beam_spark_initial_word __asm__("D_L14_00162108") = {
 #include "data_inc/l14/D_L14_00162108.inc"
 };
 
-u32 D_L14_0016210C[2] = {
+int electric_beam_spark_second_word __asm__("D_L14_0016210C") = {
 #include "data_inc/l14/D_L14_0016210C.inc"
 };
 
-u32 D_L14_00162114[2] = {
+u32 D_L14_00162110[1] = {
+#include "data_inc/l14/D_L14_00162110.inc"
+};
+
+float electric_beam_spark_step_w __asm__("D_L14_00162114") = {
 #include "data_inc/l14/D_L14_00162114.inc"
+};
+
+u32 D_L14_00162118[1] = {
+#include "data_inc/l14/D_L14_00162118.inc"
 };
 
 int D_L14_0016211C = {
 #include "data_inc/l14/D_L14_0016211C.inc"
 };
 
-u32 D_L14_00162120[2] = {
+int electric_beam_branch_end_spark_color __asm__("D_L14_00162120") = {
 #include "data_inc/l14/D_L14_00162120.inc"
 };
+
+u32 D_L14_00162124[1] = {0};
 
 struct {
     u16  m0[1];
@@ -2013,8 +2060,12 @@ float flying_car_full_bank_yaw_error __asm__("D_L14_00162278") = {
 #include "data_inc/l14/D_L14_00162278.inc"
 };
 
-f32 D_L14_00162280[2] = {
+float flying_car_max_sink_offset_rate __asm__("D_L14_00162280") = {
 #include "data_inc/l14/D_L14_00162280.inc"
+};
+
+f32 D_L14_00162284[1] = {
+#include "data_inc/l14/D_L14_00162284.inc"
 };
 
 float flying_car_sink_offset_recovery_rate __asm__("D_L14_00162288") = {

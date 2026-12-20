@@ -1,6 +1,7 @@
-/* Level 17 .data from 0x00166980 to 0x001E7030 that no named object holds yet:
- * each block is what the level loads at its address. Its values come from your own
- * level records (scripts/data_in_c.py), checked by make overlays. */
+/* Level 17 .data from 0x00166980 to 0x001E7030 that no other file defines:
+ * each object is what the level loads at its address, with the name and type the level
+ * code reads it by, or its address while the code has none. Its values come from your
+ * own level records (scripts/data_in_c.py), checked by make overlays. */
 #include "types.h"
 
 u32 D_L17_00166980[156] = {

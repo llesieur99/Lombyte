@@ -1,6 +1,7 @@
-/* Level 06 .lit from 0x0015EF00 to 0x00162580 that no named object holds yet:
- * each block is what the level loads at its address. Its values come from your own
- * level records (scripts/data_in_c.py), checked by make overlays. */
+/* Level 06 .lit from 0x0015EF00 to 0x00162580 that no other file defines:
+ * each object is what the level loads at its address, with the name and type the level
+ * code reads it by, or its address while the code has none. Its values come from your
+ * own level records (scripts/data_in_c.py), checked by make overlays. */
 #include "types.h"
 
 u32 D_L06_0015EF00[16] = {
@@ -1259,8 +1260,10 @@ s32 moby_spark_third_frame_count_base __asm__("D_L06_00161C60") = {
 #include "data_inc/l06/D_L06_00161C60.inc"
 };
 
-u32 D_L06_00161C64[3] = {
-#include "data_inc/l06/D_L06_00161C64.inc"
+f32 moby_spark_push_scale_range_end __asm__("D_L06_00161C64") = 0;
+
+u32 D_L06_00161C68[2] = {
+#include "data_inc/l06/D_L06_00161C68.inc"
 };
 
 u32 D_L06_00161C74[3] = {
@@ -1327,8 +1330,12 @@ float rotation_group_max_angular_speed_degrees __asm__("D_L06_00161D40") = {
 
 u32 D_L06_00161D44[1] = {0};
 
-u32 D_L06_00161D48[2] = {
+float rotation_group_position_offset_distance __asm__("D_L06_00161D48") = {
 #include "data_inc/l06/D_L06_00161D48.inc"
+};
+
+u32 D_L06_00161D4C[1] = {
+#include "data_inc/l06/D_L06_00161D4C.inc"
 };
 
 f32 D_L06_00161D50[4] = {
@@ -1403,8 +1410,12 @@ float energy_sphere_destruction_speed_range_start __asm__("D_L06_00161E84") = {
 #include "data_inc/l06/D_L06_00161E84.inc"
 };
 
-f32 D_L06_00161E88[3] = {
+float energy_sphere_destruction_speed_range_end __asm__("D_L06_00161E88") = {
 #include "data_inc/l06/D_L06_00161E88.inc"
+};
+
+f32 D_L06_00161E8C[2] = {
+#include "data_inc/l06/D_L06_00161E8C.inc"
 };
 
 u32 D_L06_00161E94[1] = {
@@ -1435,16 +1446,24 @@ float D_L06_00161EB0 = {
 #include "data_inc/l06/D_L06_00161EB0.inc"
 };
 
-f32 D_L06_00161EB4[4] = {
+float l06_alien_snapper_gravity __asm__("D_L06_00161EB4") = {
 #include "data_inc/l06/D_L06_00161EB4.inc"
+};
+
+f32 D_L06_00161EB8[3] = {
+#include "data_inc/l06/D_L06_00161EB8.inc"
 };
 
 float l06_alien_snapper_bite_approach_radius __asm__("D_L06_00161EC4") = {
 #include "data_inc/l06/D_L06_00161EC4.inc"
 };
 
-f32 D_L06_00161EC8[2] = {
+float l06_alien_snapper_max_home_distance __asm__("D_L06_00161EC8") = {
 #include "data_inc/l06/D_L06_00161EC8.inc"
+};
+
+f32 D_L06_00161ECC[1] = {
+#include "data_inc/l06/D_L06_00161ECC.inc"
 };
 
 float l06_alien_snapper_base_targeting_radius __asm__("D_L06_00161ED0") = {
@@ -1709,8 +1728,12 @@ u32 D_L06_0016206C[2] = {
 #include "data_inc/l06/D_L06_0016206C.inc"
 };
 
-f32 D_L06_00162074[3] = {
+float backdrop_mesh_vertex_position_scale __asm__("D_L06_00162074") = {
 #include "data_inc/l06/D_L06_00162074.inc"
+};
+
+f32 D_L06_00162078[2] = {
+#include "data_inc/l06/D_L06_00162078.inc"
 };
 
 u32 D_L06_00162084[3] = {
@@ -1761,8 +1784,12 @@ float shuttle_second_stop_ride_scale_multiplier __asm__("D_L06_001620F4") = {
 #include "data_inc/l06/D_L06_001620F4.inc"
 };
 
-u32 D_L06_001620F8[2] = {
+float D_L06_001620F8 = {
 #include "data_inc/l06/D_L06_001620F8.inc"
+};
+
+u32 D_L06_001620FC[1] = {
+#include "data_inc/l06/D_L06_001620FC.inc"
 };
 
 u32 D_L06_00162104[1] = {0};
@@ -1913,9 +1940,11 @@ float D_L06_001621A4 = {
 #include "data_inc/l06/D_L06_001621A4.inc"
 };
 
-u32 D_L06_001621A8[2] = {
+float D_L06_001621A8 = {
 #include "data_inc/l06/D_L06_001621A8.inc"
 };
+
+u32 D_L06_001621AC[1] = {0};
 
 u32 D_L06_001621B0[1] = {0};
 
@@ -1933,8 +1962,12 @@ int vector_stream_blend_color_b_selector __asm__("D_L06_001621C4") = {
 
 u32 D_L06_001621C8[1] = {0};
 
-u32 D_L06_001621CC[5] = {
+int vector_stream_blend_color_d_selector __asm__("D_L06_001621CC") = {
 #include "data_inc/l06/D_L06_001621CC.inc"
+};
+
+u32 D_L06_001621D0[4] = {
+#include "data_inc/l06/D_L06_001621D0.inc"
 };
 
 int vector_stream_timer_threshold_color __asm__("D_L06_001621E0") = {

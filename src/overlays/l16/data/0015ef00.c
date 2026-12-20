@@ -1,6 +1,7 @@
-/* Level 16 .lit from 0x0015EF00 to 0x001621A4 that no named object holds yet:
- * each block is what the level loads at its address. Its values come from your own
- * level records (scripts/data_in_c.py), checked by make overlays. */
+/* Level 16 .lit from 0x0015EF00 to 0x001621A4 that no other file defines:
+ * each object is what the level loads at its address, with the name and type the level
+ * code reads it by, or its address while the code has none. Its values come from your
+ * own level records (scripts/data_in_c.py), checked by make overlays. */
 #include "types.h"
 
 u32 D_L16_0015EF00[16] = {
@@ -1042,8 +1043,12 @@ float test_dummy_path_movement_speed_limit __asm__("D_L16_001619D0") = {
 #include "data_inc/l16/D_L16_001619D0.inc"
 };
 
-f32 D_L16_001619D4[2] = {
+float test_dummy_spray_range __asm__("D_L16_001619D4") = {
 #include "data_inc/l16/D_L16_001619D4.inc"
+};
+
+f32 D_L16_001619D8[1] = {
+#include "data_inc/l16/D_L16_001619D8.inc"
 };
 
 float test_dummy_glow_phase_rate_degrees __asm__("D_L16_001619DC") = {
@@ -1386,8 +1391,12 @@ int grindrail_barrier_ring_base_color __asm__("D_L16_00161E1C") = {
 #include "data_inc/l16/D_L16_00161E1C.inc"
 };
 
-u32 D_L16_00161E20[2] = {
+int grindrail_barrier_accent_color __asm__("D_L16_00161E20") = {
 #include "data_inc/l16/D_L16_00161E20.inc"
+};
+
+u32 D_L16_00161E24[1] = {
+#include "data_inc/l16/D_L16_00161E24.inc"
 };
 
 u32 D_L16_00161E28[1] = {0};
@@ -1410,9 +1419,11 @@ int grindrail_barrier_accent_texture_id __asm__("D_L16_00161E3C") = {
 #include "data_inc/l16/D_L16_00161E3C.inc"
 };
 
-u32 D_L16_00161E40[2] = {
+int grindrail_barrier_ring_quad_count __asm__("D_L16_00161E40") = {
 #include "data_inc/l16/D_L16_00161E40.inc"
 };
+
+u32 D_L16_00161E44[1] = {0};
 
 u16 D_L16_00161E4A[1] = {
 #include "data_inc/l16/D_L16_00161E4A.inc"
@@ -1434,9 +1445,11 @@ float chomper_knockback_vertical_speed __asm__("D_L16_00161E5C") = {
 #include "data_inc/l16/D_L16_00161E5C.inc"
 };
 
-u32 D_L16_00161E60[2] = {
+float chomper_knockback_horizontal_speed __asm__("D_L16_00161E60") = {
 #include "data_inc/l16/D_L16_00161E60.inc"
 };
+
+u32 D_L16_00161E64[1] = {0};
 
 float path_walker_gap_range_start __asm__("D_L16_00161E68") = {
 #include "data_inc/l16/D_L16_00161E68.inc"
@@ -1462,8 +1475,12 @@ float path_walker_height_range_start __asm__("D_L16_00161E7C") = {
 #include "data_inc/l16/D_L16_00161E7C.inc"
 };
 
-f32 D_L16_00161E80[3] = {
+float path_walker_height_range_end __asm__("D_L16_00161E80") = {
 #include "data_inc/l16/D_L16_00161E80.inc"
+};
+
+f32 D_L16_00161E84[2] = {
+#include "data_inc/l16/D_L16_00161E84.inc"
 };
 
 float path_walker_reposition_advance_rate __asm__("D_L16_00161E8C") = {
@@ -1490,16 +1507,24 @@ float path_walker_particle_target_scalar_scale __asm__("D_L16_00161EA8") = {
 #include "data_inc/l16/D_L16_00161EA8.inc"
 };
 
-f32 D_L16_00161EAC[3] = {
+float elevator_height_offset __asm__("D_L16_00161EAC") = {
 #include "data_inc/l16/D_L16_00161EAC.inc"
+};
+
+f32 D_L16_00161EB0[2] = {
+#include "data_inc/l16/D_L16_00161EB0.inc"
 };
 
 u32 D_L16_00161EB8[1] = {
 #include "data_inc/l16/D_L16_00161EB8.inc"
 };
 
-f32 D_L16_00161EBC[2] = {
+float elevator_height_acceleration __asm__("D_L16_00161EBC") = {
 #include "data_inc/l16/D_L16_00161EBC.inc"
+};
+
+f32 D_L16_00161EC0[1] = {
+#include "data_inc/l16/D_L16_00161EC0.inc"
 };
 
 float elevator_ring_outer_radius __asm__("D_L16_00161EC4") = {
@@ -1514,8 +1539,12 @@ u32 D_L16_00161EE4[1] = {
 #include "data_inc/l16/D_L16_00161EE4.inc"
 };
 
-u32 D_L16_00161EE8[2] = {
+float elevator_ring_segment_angle_degrees __asm__("D_L16_00161EE8") = {
 #include "data_inc/l16/D_L16_00161EE8.inc"
+};
+
+u32 D_L16_00161EEC[1] = {
+#include "data_inc/l16/D_L16_00161EEC.inc"
 };
 
 u32 D_L16_00161F48[6] = {
