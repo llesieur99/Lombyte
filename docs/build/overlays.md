@@ -73,6 +73,13 @@ the zero globals in `src/overlays/shared/world/level_globals.c`; it is checked
 and counted in every level. A pointer to a function the level holds more than
 once must name the copy the level's word points to.
 
+Level bytes that no named object holds yet are blocks in
+`src/overlays/lNN/data/`: each declares what it holds, and its values come
+from your own level records through `include/data_inc/lNN/<label>.inc`,
+which `scripts/data-values.py` writes from `config/us/data_values.tsv` before
+`make overlays` builds (gitignored: no level bytes are committed). Naming and
+typing one means moving it to the file that reads it, like any data.
+
 Each level's `lvl.vtbl`, `lvl.camvtbl` and `lvl.sndvtbl` sections (the moby
 classes, camera types and sound emitter types the executable looks ids up in)
 are in `src/overlays/lNN/level_class_tables.c`.

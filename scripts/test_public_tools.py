@@ -1810,6 +1810,53 @@ class NoGameDataTests(unittest.TestCase):
         self.assertEqual(bad, [])
 
 
+class DataValuesTests(unittest.TestCase):
+    """scripts/data-values.py: the values of data in C come from your own files."""
+
+    def setUp(self):
+        self.dv = load_module("data_values", ROOT / "scripts/data-values.py")
+
+    def test_values_read_back_to_the_bytes(self):
+        dv = self.dv
+        self.assertEqual(dv.values_text([("u32", 8)], bytes.fromhex("0500000010000000")), "5, 0x10\n")
+        self.assertEqual(dv.values_text([("f32", 8)], struct.pack("<2f", 0.5, -3.0)), "0.5f, -3.0f\n")
+        self.assertEqual(dv.values_text([("str", 8)], b'a"b??c\0\0'), '"a\\"b\\??c"\n')
+        self.assertEqual(dv.values_text([("u8", 2), ("u16", 2), ("u32", 4)], b"\x01\x02\0\0\xff\0\0\0"),
+                         "{1, 2},\n{0},\n{0xff}\n")
+        self.assertEqual(dv.include_path("D_L05_00160000"), "data_inc/l05/D_L05_00160000.inc")
+
+    def test_writes_each_block_from_your_executable(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            table = tmp / "data_values.tsv"
+            table.write_text("# label\tlayout\nD_000FF084\tu16:2 u8:2\n")
+            exe = tmp / "exe"
+            exe.write_bytes(b"\0\0\0\0\x34\x12\x07\x08")
+            with mock.patch.object(self.dv, "EXE", exe):
+                self.assertEqual(self.dv.write(table=table, out=tmp / "inc"), (1, 4, 1))
+                self.assertEqual((tmp / "inc/D_000FF084.inc").read_text(), "{0x1234},\n{7, 8}\n")
+                # unchanged values are not written again
+                self.assertEqual(self.dv.write(table=table, out=tmp / "inc"), (1, 4, 0))
+
+    def test_refuses_a_layout_that_splits_an_element(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            table = Path(tmp) / "data_values.tsv"
+            table.write_text("D_000FF084\tu32:3\n")
+            with self.assertRaises(SystemExit):
+                self.dv.read_table(table)
+
+    def test_every_block_is_included_once(self):
+        """Each row's values are included by exactly one definition in src/, and each include has its row."""
+        rows = [label for label, _ in self.dv.read_table()]
+        included = []
+        for path in (ROOT / "src").rglob("*.c"):
+            text = path.read_text(encoding="latin-1")
+            if "data_inc/" in text:
+                included += re.findall(r'^#include "data_inc/(?:l\d\d/)?(\w+)\.inc"$', text, re.M)
+        self.assertEqual(len(included), len(set(included)))
+        self.assertEqual(sorted(included), sorted(rows))
+
+
 class OverlayStageTests(unittest.TestCase):
     def setUp(self):
         sys.path.insert(0, str(ROOT / "scripts" / "lib"))

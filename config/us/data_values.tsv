@@ -1,0 +1,3 @@
+# Data in C whose values come from your own files: scripts/data-values.py writes
+# include/data_inc/<label>.inc from them. Layout: the pieces in order, kind:bytes.
+# label	layout

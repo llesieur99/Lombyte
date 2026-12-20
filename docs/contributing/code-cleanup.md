@@ -174,8 +174,14 @@ edit fails at once.
   file's functions and listed in `DATA_OVERLAYS` (`BSS_OVERLAYS` when
   uninitialised) in `configure.py`; level data is a row in
   `config/us/levels/data.tsv`. `data-refs.py --emit ADDR --into FILE`
-  (`--level N` for level data) writes both. Shared data and raw bytes stay in
-  assembly, with their type in a header.
+  (`--level N` for level data) writes both.
+- **Values from your own files:** a block that no one has typed or named yet
+  is declared in C with what it holds (words, floats, halves, bytes,
+  strings), and its initialiser includes `data_inc/<label>.inc`. The block's
+  row in `config/us/data_values.tsv` (label, layout) lets
+  `scripts/data-values.py` write that file from your executable and level
+  records; `make elf` and `make overlays` run it, and `include/data_inc/` is
+  gitignored. Retail bytes are never committed. A block of zeros is plain C.
 - **Never guess a size.** When `--emit` stops (no declaration, `T x[]` with no
   size, a type it cannot write), the data stays in assembly. Code or bytes
   written as a C array of numbers are not data in C; `check-cleanup.py` flags

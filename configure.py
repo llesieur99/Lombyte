@@ -2385,6 +2385,10 @@ def build_overlays() -> Path:
             "the reconstructed game compiler is required: "
             f"{GAME_COMPILER} has no ee-gcc/cc1/sdk-as (see docs/build/building.md)"
         )
+    # Values of the data in C that come from your own files (scripts/data-values.py).
+    values = ROOT / "scripts/data-values.py"
+    if values.is_file():
+        subprocess.run([sys.executable, str(values)], check=True)
     asm_dir = Path("config/us/overlays/asm")
     if not asm_dir.is_dir():
         raise SystemExit(
