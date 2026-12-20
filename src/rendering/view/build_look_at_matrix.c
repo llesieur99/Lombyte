@@ -24,3 +24,11 @@ void build_look_at_matrix(void *rotated_vector, void *source_vector, void *axis,
 }
 
 extern __typeof__(build_look_at_matrix) func_00214890 __attribute__((alias("FUN_00214890")));
+
+u32 D_001610C8[2] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_001610C8.inc"
+};
+
+u32 D_001610D0[4] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_001610D0.inc"
+};

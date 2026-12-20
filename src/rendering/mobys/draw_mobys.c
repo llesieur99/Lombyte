@@ -31,3 +31,19 @@ void draw_mobys(void) {
 extern void func_0020D460(void) __attribute__((alias("FUN_0020d460")));
 
 const u8 vu_chain_overflow_message[] __asm__("D_001E8400") = "vu chain overflow - mobys dropped\n";
+
+const u8  D_001E8423 __attribute__((section(".rodata"))) = 0;
+const u32 D_001E8424 __attribute__((section(".rodata"))) = 0;
+
+const struct {
+    char m0[36];
+    u32  m24[1];
+    char m28[20];
+    u32  m3C[1];
+    char m40[44];
+    u32  m6C[13];
+    char mA0[20];
+    u32  mB4[1];
+} D_001E8428 __attribute__((section(".rodata"))) = {
+#include "data_inc/D_001E8428.inc"
+};

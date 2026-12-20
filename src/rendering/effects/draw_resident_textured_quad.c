@@ -6,6 +6,7 @@
 #include "rnc/math/fast_math.h"
 #include "rnc/math/asm_helpers.h"
 #include "rnc/rendering/vu1_registers.h"
+#include "sda.h"
 
 extern u64  D_00160580;
 extern s32  D_001604F0 __attribute__((sda));
@@ -65,3 +66,5 @@ f32 resident_quad_scale_by_level[19] = {0.8f,
                                         1.2f,
                                         1.1f,
                                         0.8f};
+
+u32 D_001D9ADC NOT_SDA = 0;

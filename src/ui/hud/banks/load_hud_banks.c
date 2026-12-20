@@ -3,6 +3,7 @@
 #include "rnc/game/game_globals.h"
 #include "rnc/math/asm_helpers.h"
 #include "rnc/ui/hud/banks.h"
+#include "sda.h"
 
 #define ALIGN64(x) (((x) + 0x3F) & ~0x3FU)
 
@@ -121,3 +122,53 @@ char hud_bank_3_stash_label[] __asm__("D_0015FBE0")
     __attribute__((section(".sdata"))) = "hud bank 3";
 char hud_bank_4_stash_label[] __asm__("D_0015FBF0")
     __attribute__((section(".sdata"))) = "hud bank 4";
+
+u32 D_0019A400[2] NOT_SDA = {0};
+
+u32 D_0019A408[2] NOT_SDA = {0};
+
+u32 D_0019A410[2] NOT_SDA = {0};
+
+u32 D_0019A418[2] NOT_SDA = {0};
+
+u32 D_0019A420_lui[8] __asm__("D_0019A420") NOT_SDA = {0};
+
+u8  D_0015FBFB __attribute__((section(".sdata"))) = 0;
+u32 D_0015FBFC __attribute__((section(".sdata"))) = 0;
+
+struct {
+    u32  m0[12];
+    char m30[12];
+    u32  m3C[1];
+    char m40[12];
+    u32  m4C[1];
+    char m50[12];
+    u32  m5C[1];
+    char m60[12];
+    u32  m6C[1];
+    char m70[12];
+    u32  m7C[1];
+    char m80[12];
+    u32  m8C[1];
+    char m90[12];
+    u32  m9C[1];
+    char mA0[12];
+    u32  mAC[1];
+    char mB0[12];
+    u32  mBC[1];
+    char mC0[12];
+    u32  mCC[1];
+    char mD0[16];
+    char mE0[16];
+    char mF0[16];
+    char m100[16];
+    char m110[16];
+    char m120[16];
+    char m130[16];
+    char m140[16];
+    char m150[16];
+} D_0015FC00 __attribute__((section(".sdata"))) = {
+#include "data_inc/D_0015FC00.inc"
+};
+
+u32 D_0015FD60[1] __attribute__((section(".sdata"))) = {0};

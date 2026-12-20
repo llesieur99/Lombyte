@@ -50,3 +50,12 @@ extern __typeof__(resolve_camera_surface_height) func_002135F0
     __attribute__((alias("FUN_002135f0")));
 
 s32 local_surface_region_center_x = 0;
+
+u32 D_001611A4 __attribute__((section(".sdata"))) = 0;
+u32 D_001611A8[14] __attribute__((section(".sdata"))) = {0};
+
+u32 D_001611E0[2] __attribute__((section(".sdata"))) = {0};
+
+u32 D_001611E8[2] __attribute__((section(".sdata"))) = {0};
+
+u32 D_001611F0[2] __attribute__((section(".sdata"))) = {0};

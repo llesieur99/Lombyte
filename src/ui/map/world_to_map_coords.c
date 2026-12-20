@@ -46,3 +46,21 @@ struct LevelMapTransform level_map_transforms[19] __asm__("D_0019E970") = {
 };
 
 extern __typeof__(world_to_map_coords) func_00208408 __attribute__((alias("FUN_00208408")));
+
+struct {
+    u32  m0[1284];
+    char m1410[4];
+    u32  m1414[15];
+    char m1450[4];
+    u32  m1454[33];
+    char m14D8[4];
+    u32  m14DC[2];
+    char m14E4[4];
+    u32  m14E8[9];
+    char m150C[4];
+    u32  m1510[1];
+    char m1514[4];
+    u32  m1518[78];
+} D_0019EAA0 = {
+#include "data_inc/D_0019EAA0.inc"
+};

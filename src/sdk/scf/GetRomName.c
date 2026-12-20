@@ -26,3 +26,13 @@ s8 *GetRomName(void) {
 
 const char rom_version_open_error_message[] __asm__("D_00153C10") = "Can't open rom0:ROMVER\n";
 const char rom_version_read_error_message[] __asm__("D_00153C28") = "Can't read rom error\n";
+
+const u16 D_00153C3E __attribute__((section(".rodata"))) = 0;
+
+const u32 D_00153C40[2] __attribute__((section(".rodata"))) = {
+#include "data_inc/D_00153C40.inc"
+};
+
+const u32 D_00153C48[2] __attribute__((section(".rodata"))) = {
+#include "data_inc/D_00153C48.inc"
+};

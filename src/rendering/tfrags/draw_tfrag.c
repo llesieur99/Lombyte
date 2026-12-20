@@ -67,3 +67,21 @@ extern __typeof__(draw_tfrag) func_002333A8 __attribute__((alias("FUN_002333a8")
 
 const char tfrag_textures_callback_label[] __asm__("D_00160E70") = "tfrag texs";
 const char tfrag_draw_callback_label[] __asm__("D_00160E80") = "tfrag draw";
+
+u32 D_00186F80[32] = {0};
+
+u32 D_00187000[16] = {0};
+
+const u8  D_00160E8B __attribute__((section(".rodata"))) = 0;
+const u32 D_00160E8C __attribute__((section(".rodata"))) = 0;
+const u32 D_00160E90[4] __attribute__((section(".rodata"))) = {0};
+
+const u32 D_00160EA0[2] __attribute__((section(".rodata"))) = {0};
+
+const u32 D_00160EA8[2] __attribute__((section(".rodata"))) = {0};
+
+const u32 D_00160EB0[2] __attribute__((section(".rodata"))) = {0};
+
+const u32 D_00160EB8[2] __attribute__((section(".rodata"))) = {0};
+
+const u32 D_00160EC0[1] __attribute__((section(".rodata"))) = {0};

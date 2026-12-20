@@ -68,3 +68,31 @@ void set_image_tag(void *tag_buffer, int texbuf, int image_w, int image_h) {
 }
 
 extern __typeof__(set_image_tag) func_0023B210 __attribute__((alias("FUN_0023b210")));
+
+u32 D_00151DF0_lui[2] __asm__("D_00151DF0") NOT_SDA = {0};
+
+u32 D_00151DF8[2] NOT_SDA = {0};
+
+u32 D_00151E00[2] NOT_SDA = {0};
+
+u32 D_00151E08[2] NOT_SDA = {0};
+
+u32 D_00151E10[2] NOT_SDA = {0};
+
+u32 D_00151E18[2] NOT_SDA = {0};
+
+u32 D_00151E20[2] NOT_SDA = {0};
+
+u32 D_00151E28[2] NOT_SDA = {0};
+
+u32 D_00151E30[2] NOT_SDA = {0};
+
+u32 D_00151E38[2] NOT_SDA = {0};
+
+u32 D_00151E40[2] NOT_SDA = {0};
+
+u32 D_00151E48[2] NOT_SDA = {0};
+
+u32 D_00151E50[58] = {0};
+
+u32 D_00151F38[66] = {0};

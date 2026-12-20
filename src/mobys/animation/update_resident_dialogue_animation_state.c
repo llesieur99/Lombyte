@@ -198,3 +198,17 @@ void update_resident_dialogue_animation_state(Moby *resident_moby) {
 
 extern __typeof__(update_resident_dialogue_animation_state) func_00237ED0
     __attribute__((alias("FUN_00237ed0")));
+
+struct {
+    char m0[12];
+    u32  mC[1];
+    char m10[12];
+    u32  m1C[1];
+    char m20[12];
+    u32  m2C[1];
+} D_00161048 __attribute__((section(".sdata"))) = {
+#include "data_inc/D_00161048.inc"
+};
+
+const u32 D_001E8AC4 __attribute__((section(".rodata"))) = 0;
+const u32 D_001E8AC8[2] __attribute__((section(".rodata"))) = {0};

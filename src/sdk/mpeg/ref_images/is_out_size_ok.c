@@ -37,3 +37,23 @@ tail:
     }
     return out_size_ok;
 }
+
+const u8 D_001539A9 __attribute__((section(".rodata"))) = {
+#include "data_inc/D_001539A9.inc"
+};
+
+const u16 D_001539AA __attribute__((section(".rodata"))) = {
+#include "data_inc/D_001539AA.inc"
+};
+
+const u32 D_001539AC __attribute__((section(".rodata"))) = {
+#include "data_inc/D_001539AC.inc"
+};
+
+const struct {
+    char m0[19];
+    u8   m13[1];
+    u32  m14[1];
+} D_001539B0 __attribute__((section(".rodata"))) = {
+#include "data_inc/D_001539B0.inc"
+};

@@ -83,3 +83,7 @@ u64 textured_rectangle_packet_header_template[2] __attribute__((section(".sdata"
     0xD400000000008001ULL,
     0x0008535353531806ULL,
 };
+
+u32 D_00160870[28] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_00160870.inc"
+};

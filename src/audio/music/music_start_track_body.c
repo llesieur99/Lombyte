@@ -2,6 +2,7 @@
 #include "rnc/streaming/disc_table.h"
 #include "rnc/audio/music/music_stream_state.h"
 #include "rnc/audio/streaming/music_callbacks.h"
+#include "sda.h"
 
 extern void snd_play_vag_stream_by_loc_ex_cb(int,
                                              int,
@@ -64,3 +65,5 @@ void music_start_track_body(int track, int track_flags, int volume) {
 }
 
 extern __typeof__(music_start_track_body) func_00215D18 __attribute__((alias("FUN_00215d18")));
+
+u32 D_00151718[2] NOT_SDA = {0};

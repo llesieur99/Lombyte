@@ -162,3 +162,51 @@ extern __typeof__(update_world_object_animation) func_00204790
    reaching the table through lui. */
 int cutscene_moby_ids_by_content_variant[3]
     __attribute__((section(".sdata"))) = {0x213, 0x214, 0x215};
+
+u32 D_0018CB60[2] NOT_SDA = {0};
+
+u32 D_0018CB68[4] = {0};
+
+u32 D_0018CB78[2] NOT_SDA = {0};
+
+u32 D_0018CB80[70] = {0};
+
+u32 D_0018CC98[26] = {0};
+
+u32 D_0018CD00[4] = {0};
+
+u32 D_0018CD10[4] = {0};
+
+u32 D_0018CD20[4] = {0};
+
+u32 D_0018CD30[4] = {0};
+
+u32 D_0018CD40[4] = {0};
+
+u32 D_0018CD50[4] = {0};
+
+u32 D_0018CD60[2] NOT_SDA = {0};
+
+u32 D_0018CD68[2] NOT_SDA = {0};
+
+u32 D_0018CD70[2] NOT_SDA = {0};
+
+u32 D_0018CD78[2] NOT_SDA = {0};
+
+u32 D_0018CD80[2] NOT_SDA = {0};
+
+u32 D_0018CD88[2] NOT_SDA = {0};
+
+u32 D_0018CD90[2] NOT_SDA = {0};
+
+u32 D_0018CD98[2] NOT_SDA = {0};
+
+u32 D_00160494 __attribute__((section(".sdata"))) = 0;
+
+u32 D_00160498[4] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_00160498.inc"
+};
+
+u32 D_001604A8[6] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_001604A8.inc"
+};

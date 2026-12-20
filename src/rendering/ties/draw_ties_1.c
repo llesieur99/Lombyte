@@ -2,6 +2,7 @@
 #include "rnc/globals.h"
 #include "rnc/rendering/dma_tag.h"
 #include "rnc/rendering/render_globals.h"
+#include "sda.h"
 
 extern u8   D_00160F30[];
 extern u8   D_00160F40[];
@@ -41,3 +42,7 @@ void draw_ties_1(void) {
 }
 
 extern __typeof__(draw_ties_1) func_002358C8 __attribute__((alias("FUN_002358c8")));
+
+u32 D_001DF030_lui[8] __asm__("D_001DF030") NOT_SDA = {
+#include "data_inc/D_001DF030.inc"
+};

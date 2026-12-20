@@ -18,3 +18,5 @@ void reset_draw_config(void) {
 }
 
 struct DrawConfig draw_config = {0};
+
+u32 D_0018A300[512] = {0};

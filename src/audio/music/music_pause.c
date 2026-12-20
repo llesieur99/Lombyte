@@ -1,5 +1,6 @@
 #include "types.h"
 #include "rnc/audio/music/music_stream_state.h"
+#include "sda.h"
 
 void music_pause(s32 pause_secondary) {
     if (pause_secondary != 0) {
@@ -13,3 +14,5 @@ void music_pause(s32 pause_secondary) {
 }
 
 /* ACCEPTED: attempt-1 (sn-O2) direct 100/100/100; s16 fields at 0x40/0x42/0x5C/0x5E/0x78/0x7A, retail store order. */
+
+u32 D_001516D0_lui[2] __asm__("D_001516D0") NOT_SDA = {0};

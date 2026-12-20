@@ -14,6 +14,7 @@
 #include "rnc/sdk/libc/malloc/__malloc_lock.h"
 #include "rnc/sdk/libc/malloc/__malloc_unlock.h"
 #include "rnc/sdk/libc/malloc.h"
+#include "sda.h"
 
 struct _reent;
 
@@ -120,3 +121,17 @@ void malloc_extend_top(struct _reent *reent_context, u32 nb) {
     if ((unsigned long)(sbrked_mem) > (unsigned long)max_total_mem)
         max_total_mem = sbrked_mem;
 }
+
+u32 D_0012FB98_lui[2] __asm__("D_0012FB98") NOT_SDA = {0};
+
+u32 D_0012FBA0_lui[2] __asm__("D_0012FBA0") NOT_SDA = {
+#include "data_inc/D_0012FBA0.inc"
+};
+
+u32 D_0012FBA8_lui[2] __asm__("D_0012FBA8") NOT_SDA = {0};
+
+u32 D_0012FBB0_lui[2] __asm__("D_0012FBB0") NOT_SDA = {0};
+
+u32 D_0012FBB8_lui[14] __asm__("D_0012FBB8") NOT_SDA = {
+#include "data_inc/D_0012FBB8.inc"
+};

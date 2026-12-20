@@ -52,3 +52,16 @@ extern __typeof__(snd_bank_load_by_loc) func_0012DF20 __attribute__((alias("FUN_
 
 const char snd_bank_load_by_loc_rpc_error_string[] __asm__("D_00153DF8") =
     "989snd.c: RPC call has failed inside snd_BankLoadByLoc\n";
+
+const struct {
+    char m0[48];
+    char m30[32];
+    char m50[60];
+    u32  m8C[1];
+} D_00153E30 __attribute__((section(".rodata"))) = {
+#include "data_inc/D_00153E30.inc"
+};
+
+u32 D_001E8C80[32] = {
+#include "data_inc/D_001E8C80.inc"
+};

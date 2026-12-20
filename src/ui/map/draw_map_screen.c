@@ -10,6 +10,7 @@
 #include "rnc/game/item_state.h"
 #include "rnc/game/level_state.h"
 #include "rnc/ui/menus/menu_globals.h"
+#include "sda.h"
 
 struct MapHdr {
     s32 mask_offset;
@@ -244,3 +245,25 @@ s32 draw_map_screen(struct MenuScreen *screen) {
 }
 
 extern __typeof__(draw_map_screen) func_0021BE60 __attribute__((alias("FUN_0021be60")));
+
+u32 D_001383A0_lui[38] __asm__("D_001383A0") NOT_SDA = {0};
+
+u32 D_00138438_lui[38] __asm__("D_00138438") NOT_SDA = {0};
+
+u32 D_001384D0[20] = {0};
+
+u32 D_00138520[38] = {0};
+
+u32 D_001385B8[38] = {0};
+
+u32 D_00138650[62] = {0};
+
+u32 D_00138748[120] = {0};
+
+u32 D_00138928[60] = {0};
+
+u32 D_00138A18[8] = {0};
+
+u32 D_00138A38[258] = {0};
+
+u32 D_00138E40[138] = {0};

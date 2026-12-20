@@ -60,3 +60,5 @@ int update_map_zoom_and_pan(void) {
 }
 
 extern __typeof__(update_map_zoom_and_pan) func_00205440 __attribute__((alias("FUN_00205440")));
+
+u32 D_0013CA40[36] = {0};

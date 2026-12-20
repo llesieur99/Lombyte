@@ -792,3 +792,6 @@ struct MenuTextItem moves_help_items[14] = {
     {0x4E8D, MENU_ACTION_NO_OP},
     {0},
 };
+
+u32 D_0015F678 __attribute__((section(".sdata"))) = 0;
+u32 D_0015F67C[1] __attribute__((section(".sdata"))) = {0};

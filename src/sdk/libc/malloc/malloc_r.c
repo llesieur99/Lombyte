@@ -6,6 +6,7 @@
 #include "types.h"
 #include "rnc/sdk/library/malloc_chunk.h"
 #include "rnc/data_labels.h"
+#include "sda.h"
 
 struct _reent;
 extern void __malloc_lock(struct _reent *) __asm__("func_001154C0");
@@ -279,3 +280,11 @@ void *_malloc_r(struct _reent *reent_context, u32 bytes) {
     __malloc_unlock(reent_context);
     return (void *)(((char *)victim) + (2 * 4));
 }
+
+u32 D_0012F798[254] = {
+#include "data_inc/D_0012F798.inc"
+};
+
+u32 D_0012FB90[2] NOT_SDA = {
+#include "data_inc/D_0012FB90.inc"
+};

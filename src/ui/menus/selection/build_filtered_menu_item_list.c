@@ -60,3 +60,5 @@ struct Item filtered_menu_item_records[14] = {0};
 s32 gadget_help_name_text_ids[14] = {0};
 
 s32 gadget_help_text_ids[14] = {0};
+
+u32 D_001D62B8[70] = {0};

@@ -21,3 +21,9 @@ extern void func_00237E90(s32 arg0) __attribute__((alias("FUN_00237e90")));
 
 /* Eighteen spaces of indent before the message. */
 const char scrolling_status_message_format[] __asm__("D_001E8A70") = "                  %s";
+
+u32 D_001E6400[6] = {0};
+
+const u8  D_001E8A85 __attribute__((section(".rodata"))) = 0;
+const u16 D_001E8A86 __attribute__((section(".rodata"))) = 0;
+const u32 D_001E8A88[2] __attribute__((section(".rodata"))) = {0};

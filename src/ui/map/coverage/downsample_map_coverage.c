@@ -62,3 +62,27 @@ extern __typeof__(downsample_map_coverage) func_00208030 __attribute__((alias("F
 const struct Table16 map_coverage_nibble_contribution_table __asm__("D_001E8080") = {
     {0, 1, 1, 2, 1, 2, 2, 3, 1, 2, 2, 3, 2, 3, 3, 4}
 };
+
+const struct {
+    char m0[20];
+    u32  m14[1];
+    char m18[20];
+    u32  m2C[1];
+    char m30[20];
+    u32  m44[1];
+    char m48[20];
+    u32  m5C[1];
+    char m60[24];
+    char m78[24];
+    char m90[20];
+    u32  mA4[1];
+    char mA8[20];
+    u32  mBC[1];
+    char mC0[20];
+    u32  mD4[1];
+    char mD8[28];
+    u32  mF4[1];
+    char mF8[24];
+} D_001E80C0 __attribute__((section(".rodata"))) = {
+#include "data_inc/D_001E80C0.inc"
+};

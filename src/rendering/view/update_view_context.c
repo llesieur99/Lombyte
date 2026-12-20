@@ -240,3 +240,73 @@ extern __typeof__(update_view_context) func_001F2D98 __attribute__((alias("FUN_0
 /* Filled above each frame; part_proc loads it as one vector.  Small data in
    retail, defined below the function, so it is reached with lui. */
 f32 view_projection_scale_bias_constants[4] __attribute__((section(".sdata"))) = {0};
+
+u32 D_0018D000[16] = {0};
+
+f32 D_00160730[8] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_00160730.inc"
+};
+
+u32 D_00160750[4] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_00160750.inc"
+};
+
+u32 D_00160760[4] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_00160760.inc"
+};
+
+u32 D_00160770[4] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_00160770.inc"
+};
+
+u32 D_00160780[4] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_00160780.inc"
+};
+
+u32 D_00160790[4] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_00160790.inc"
+};
+
+u32 D_001607A0[4] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_001607A0.inc"
+};
+
+u32 D_001607B0[4] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_001607B0.inc"
+};
+
+u32 D_001607C0[4] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_001607C0.inc"
+};
+
+u32 D_001607D0[4] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_001607D0.inc"
+};
+
+u32 D_001607E0[4] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_001607E0.inc"
+};
+
+u32 D_001607F0[4] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_001607F0.inc"
+};
+
+u32 D_00160800[4] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_00160800.inc"
+};
+
+u32 D_00160810[4] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_00160810.inc"
+};
+
+u32 D_00160820[4] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_00160820.inc"
+};
+
+u32 D_00160830[4] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_00160830.inc"
+};
+
+u32 D_00160840[4] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_00160840.inc"
+};

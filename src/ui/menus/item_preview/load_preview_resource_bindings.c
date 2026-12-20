@@ -4,6 +4,7 @@
 #include "rnc/data_labels.h"
 #include "rnc/ui/menus/menu_globals.h"
 #include "rnc/streaming/stash/stash.h"
+#include "sda.h"
 
 extern u8   preview_resource_ids[] __asm__("D_001D5D38");
 extern void relocate_asset_entry_pointers() __asm__("FUN_002032e0");
@@ -77,3 +78,5 @@ void load_preview_resource_bindings(s32 first_resource, s32 resource_count) {
         } while (resource_index < binding_count);
     }
 }
+
+u32 D_001D5D38_lui[22] __asm__("D_001D5D38") NOT_SDA = {0};

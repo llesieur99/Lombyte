@@ -12,6 +12,7 @@ struct FogMode {
 extern struct FogMode view_proj_clip __asm__("D_00187000");
 
 #include "rnc/rendering/effects/update_fog_globals.h"
+#include "sda.h"
 
 extern f32  water_fog_near_dist __asm__("D_001610C8");
 extern f32  water_fog_far_dist __asm__("D_001610CC");
@@ -53,3 +54,11 @@ u8 water_fog_color_red = 0x18;
 u8 water_fog_color_green = 0x30;
 
 u8 water_fog_color_blue = 0x90;
+
+u32 D_0018CF30[2] NOT_SDA = {0};
+
+u32 D_0018CF38[2] NOT_SDA = {0};
+
+u32 D_0018CF40[16] = {0};
+
+u8 D_001610C7 __attribute__((section(".sdata"))) = 0;

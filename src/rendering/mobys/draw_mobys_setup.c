@@ -40,3 +40,6 @@ void draw_mobys_setup(void) {
 extern __typeof__(draw_mobys_setup) func_0020D278 __attribute__((alias("FUN_0020d278")));
 
 const char moby_texture_label[] __asm__("D_0015FED0") = "moby texs";
+
+const u16 D_0015FEDA __attribute__((section(".rodata"))) = 0;
+const u32 D_0015FEDC __attribute__((section(".rodata"))) = 0;

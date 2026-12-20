@@ -25,3 +25,41 @@ u64 vu1_gs_regs_alt_dma_source[3][2] = {
     {0x000000000005380BULL, 0x47ULL}, /* TEST_1 */
     {0x0000000000000044ULL, 0x42ULL}, /* ALPHA_1 */
 };
+
+u32 D_001DE420[188] = {
+#include "data_inc/D_001DE420.inc"
+};
+
+u32 D_001DE710[4] = {0};
+
+u32 D_001DE720[4] = {0};
+
+u32 D_001DE730[4] = {0};
+
+u32 D_001DE740[4] = {
+#include "data_inc/D_001DE740.inc"
+};
+
+u32 D_001DE750[2] NOT_SDA = {
+#include "data_inc/D_001DE750.inc"
+};
+
+u32 D_001DE758[18] = {
+#include "data_inc/D_001DE758.inc"
+};
+
+u32 D_001DE7A0[4] = {
+#include "data_inc/D_001DE7A0.inc"
+};
+
+u32 D_001DE7B0[4] = {
+#include "data_inc/D_001DE7B0.inc"
+};
+
+u32 D_001DE7C0[8] = {
+#include "data_inc/D_001DE7C0.inc"
+};
+
+f32 D_001DE7E0[4] = {
+#include "data_inc/D_001DE7E0.inc"
+};

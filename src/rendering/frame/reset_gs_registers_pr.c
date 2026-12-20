@@ -17,3 +17,5 @@ void reset_gs_registers_pr(void) {
 extern __typeof__(reset_gs_registers_pr) func_001F3958 __attribute__((alias("FUN_001f3958")));
 
 u64 gs_display_settings[3] = {0};
+
+u32 D_001517A0[76] = {0};

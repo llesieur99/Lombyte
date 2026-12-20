@@ -18,6 +18,7 @@ struct SkyShellSet {
 };
 
 #include "rnc/rendering/sky/draw_scrolling_sky_shells_globals.h"
+#include "sda.h"
 
 extern f32                 sky_shell_angle_step_gp __asm__("D_00160400") __attribute__((sda));
 extern struct SkyShellSet *level_sky_effect_data __asm__("D_0016045C");
@@ -102,3 +103,14 @@ void draw_scrolling_sky_shells(void) {
 }
 
 extern __typeof__(draw_scrolling_sky_shells) func_0022ABD8 __attribute__((alias("FUN_0022abd8")));
+
+u32 D_001D96E0_lui[24] __asm__("D_001D96E0") NOT_SDA = {
+#include "data_inc/D_001D96E0.inc"
+};
+
+u32 D_001D9740[28] = {
+#include "data_inc/D_001D9740.inc"
+};
+
+const u32 D_001E8904 __attribute__((section(".rodata"))) = 0;
+const u32 D_001E8908[2] __attribute__((section(".rodata"))) = {0};

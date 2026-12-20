@@ -4,6 +4,7 @@
 #include "rnc/game/item_state.h"
 #include "rnc/game/level_object_states.h"
 #include "rnc/game/level_state.h"
+#include "sda.h"
 
 extern char *strncpy(char *, const char *, u32);
 void         memcard_get_name(u8 *src) __asm__("FUN_00209030");
@@ -82,3 +83,5 @@ s32 level_bolts[LEVEL_RECORD_COUNT] __asm__("D_0013DF38") = {0};
 s32 D_0013DF88[LEVEL_RECORD_COUNT] = {0};
 
 s32 hero_respawn_counts_by_level[LEVEL_RECORD_COUNT] = {0};
+
+u32 D_0013E028[2] NOT_SDA = {0};

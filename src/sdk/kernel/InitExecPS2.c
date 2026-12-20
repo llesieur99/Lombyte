@@ -4,6 +4,7 @@
 
 #include "types.h"
 #include "rnc/sdk/kernel.h"
+#include "sda.h"
 
 extern void Rfu116SetSyscallLate();
 extern s32  Rfu091Mid();
@@ -33,3 +34,19 @@ void InitExecPS2(void) {
         }
     }
 }
+
+u32 D_00130328_lui[490] __asm__("D_00130328") NOT_SDA = {
+#include "data_inc/D_00130328.inc"
+};
+
+u32 D_00130AD0_lui[2] __asm__("D_00130AD0") NOT_SDA = {
+#include "data_inc/D_00130AD0.inc"
+};
+
+u32 D_00130AD8[2] NOT_SDA = {
+#include "data_inc/D_00130AD8.inc"
+};
+
+u32 D_00130AE0[4] = {
+#include "data_inc/D_00130AE0.inc"
+};

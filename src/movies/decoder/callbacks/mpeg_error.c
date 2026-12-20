@@ -23,3 +23,6 @@ extern __typeof__(mpeg_error) mpegError__FP7sceMpegP18sceMpegCbDataErrorPv
     __attribute__((alias("FUN_0023d080")));
 
 const char video_error_message[] __asm__("D_00161220") = "%s\n";
+
+u32 D_00161224 __attribute__((section(".sdata"))) = 0;
+u32 D_00161228[22] __attribute__((section(".sdata"))) = {0};

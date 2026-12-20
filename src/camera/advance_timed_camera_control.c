@@ -19,3 +19,5 @@ void advance_timed_camera_control(void) {
         }
     }
 }
+
+u32 D_00187198[6] = {0};

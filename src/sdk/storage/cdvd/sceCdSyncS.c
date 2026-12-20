@@ -22,3 +22,5 @@ s32 sceCdSyncS(s32 nonblocking) {
     }
     return SceSifCheckStatRpc(&cd_scmd_client);
 }
+
+const u32 D_00152F0C __attribute__((section(".rodata"))) = 0;

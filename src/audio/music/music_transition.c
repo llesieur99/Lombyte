@@ -2,6 +2,7 @@
 #include "rnc/audio/music/music_stream_state.h"
 #include "rnc/streaming/disc_table.h"
 #include "rnc/audio/streaming/music_callbacks.h"
+#include "sda.h"
 
 extern s32 snd_play_vag_stream_by_loc_ex_cb(
     s32, s32, s32, s32, s16, s32, s32, s32, s32, void (*)(), u64) __asm__("func_0012EC08");
@@ -60,3 +61,9 @@ s32 music_transition(s32 target_track, s32 transition_track, s32 flags, s32 volu
 }
 
 extern __typeof__(music_transition) func_00215E00 __attribute__((alias("FUN_00215e00")));
+
+u32 D_00151740[2] NOT_SDA = {0};
+
+u32 D_00151748[2] NOT_SDA = {0};
+
+u32 D_00151750[12] = {0};

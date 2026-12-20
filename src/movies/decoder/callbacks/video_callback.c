@@ -71,3 +71,6 @@ s32 video_callback(s32 unused_callback_arg, struct VdecCb *cb, struct ReadBuf *a
 }
 
 extern __typeof__(video_callback) func_0023B5F0 __attribute__((alias("FUN_0023b5f0")));
+
+const u8  D_001E8B1D __attribute__((section(".rodata"))) = 0;
+const u16 D_001E8B1E __attribute__((section(".rodata"))) = 0;

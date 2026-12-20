@@ -84,3 +84,7 @@ void draw_letterbox_bars(void) {
 }
 
 extern __typeof__(draw_letterbox_bars) func_001F4D98 __attribute__((alias("FUN_001f4d98")));
+
+u32 D_0013E510[2] NOT_SDA = {0};
+
+u32 D_0013E518[2] NOT_SDA = {0};

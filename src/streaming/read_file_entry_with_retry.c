@@ -3,6 +3,7 @@
 #include "rnc/data_labels.h"
 #include "rnc/sdk/graph.h"
 #include "rnc/sdk/storage/cdvd.h"
+#include "sda.h"
 
 struct FileEntry {
     u32 lsn;
@@ -36,3 +37,7 @@ s32 read_file_entry_with_retry(s32 file) {
 }
 
 extern __typeof__(read_file_entry_with_retry) func_0012F368 __attribute__((alias("FUN_0012f368")));
+
+u32 D_0013A448_lui[38] __asm__("D_0013A448") NOT_SDA = {0};
+
+u32 D_0013A4E0_lui[82] __asm__("D_0013A4E0") NOT_SDA = {0};

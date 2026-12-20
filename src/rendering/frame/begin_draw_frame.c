@@ -10,3 +10,9 @@ void begin_draw_frame(void) {
     init_view_context();
     update_view_context();
 }
+
+u32 D_001603D8[2] __attribute__((section(".sdata"))) = {0};
+
+u32 D_001603E0[4] __attribute__((section(".sdata"))) = {0};
+
+u32 D_001603F0[2] __attribute__((section(".sdata"))) = {0};

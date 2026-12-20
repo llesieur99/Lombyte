@@ -132,3 +132,5 @@ void update_camera_tracking_state(void) {
 
 extern __typeof__(update_camera_tracking_state) func_001ED470
     __attribute__((alias("FUN_001ed470")));
+
+u32 D_0013F3E8[42] = {0};

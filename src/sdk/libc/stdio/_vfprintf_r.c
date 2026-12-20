@@ -3,6 +3,7 @@
 #include "rnc/sdk/library/stdio.h"
 #include "rnc/sdk/libc/stdio.h"
 #include "rnc/sdk/libc/stdlib.h"
+#include "sda.h"
 
 typedef char *va_list;
 #define _REENT        _impure_ptr
@@ -603,3 +604,11 @@ error:
     return (__sferror(fp) ? EOF : output_byte_count);
     /* NOTREACHED */
 }
+
+u32 D_0012F770_lui[6] __asm__("D_0012F770") NOT_SDA = {
+#include "data_inc/D_0012F770.inc"
+};
+
+const u32 D_001526E4 __attribute__((section(".rodata"))) = {
+#include "data_inc/D_001526E4.inc"
+};

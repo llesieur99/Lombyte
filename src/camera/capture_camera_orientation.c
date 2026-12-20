@@ -36,3 +36,15 @@ void capture_camera_orientation(void) {
 }
 
 extern __typeof__(capture_camera_orientation) func_001EC710 __attribute__((alias("FUN_001ec710")));
+
+u32 D_00187220[8] = {0};
+
+u32 D_00187240[4] = {0};
+
+u32 D_00187250[4] = {0};
+
+u32 D_00187260[4] = {0};
+
+u32 D_00187270[4] = {0};
+
+u32 D_00187280[4] = {0};

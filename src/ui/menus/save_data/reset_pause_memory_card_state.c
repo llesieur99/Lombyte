@@ -11,3 +11,5 @@ int reset_pause_memory_card_state(void) {
 
 extern __typeof__(reset_pause_memory_card_state) func_0021CAC8
     __attribute__((alias("FUN_0021cac8")));
+
+unsigned int D_001A0318_lui[8] __asm__("D_001A0318") NOT_SDA = {0};

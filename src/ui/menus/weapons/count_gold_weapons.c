@@ -19,3 +19,7 @@ s32 count_gold_weapons(void) {
 }
 
 extern __typeof__(count_gold_weapons) func_00215300 __attribute__((alias("FUN_00215300")));
+
+char D_001602D0[8] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_001602D0.inc"
+};

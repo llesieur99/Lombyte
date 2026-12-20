@@ -58,3 +58,10 @@ const char lconv_decimal_point[] __asm__("D_001523A8") __attribute__((section(".
 int *_localeconv_r(void *state_resource) {
     return (int *)&lconv;
 }
+
+const u16 D_001523AA __attribute__((section(".rodata"))) = 0;
+const u32 D_001523AC __attribute__((section(".rodata"))) = 0;
+
+const u32 D_001523B0[2] __attribute__((section(".rodata"))) = {
+#include "data_inc/D_001523B0.inc"
+};

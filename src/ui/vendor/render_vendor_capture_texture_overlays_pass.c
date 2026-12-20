@@ -121,3 +121,7 @@ extern __typeof__(render_vendor_capture_texture_overlays_pass) func_00239328
 s32 vendor_flash_timers[8] = {0};
 
 s32 vendor_scroll_timers[8] = {0};
+
+u32 D_001E6660[32] = {
+#include "data_inc/D_001E6660.inc"
+};

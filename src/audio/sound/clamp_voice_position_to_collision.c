@@ -1,5 +1,6 @@
 #include "types.h"
 #include "rnc/camera/camera_globals.h"
+#include "sda.h"
 
 extern s32  sound_probe_ignore[] __asm__("D_0013E5BC");
 extern char D_00194120[];
@@ -23,3 +24,5 @@ void clamp_voice_position_to_collision(s32 position) {
 
 extern __typeof__(clamp_voice_position_to_collision) func_0022C5A8
     __attribute__((alias("FUN_0022c5a8")));
+
+u32 D_00187080_lui[2] __asm__("D_00187080") NOT_SDA = {0};

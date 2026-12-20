@@ -1,6 +1,7 @@
 #include "types.h"
 #include "rnc/data_labels.h"
 #include "rnc/rendering/render_globals.h"
+#include "sda.h"
 
 void init_mem_slots(void) __asm__("FUN_002015d8");
 
@@ -24,3 +25,11 @@ void init_mem_slots(void) {
 }
 
 extern __typeof__(init_mem_slots) func_002015D8 __attribute__((alias("FUN_002015d8")));
+
+u32 D_001940D0[2] NOT_SDA = {0};
+
+u32 D_001940D8[2] NOT_SDA = {0};
+
+u32 D_001940E0[2] NOT_SDA = {0};
+
+u32 D_001940E8[6] = {0};

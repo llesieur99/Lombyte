@@ -3,6 +3,7 @@
 #include "rnc/rendering/texture_upload.h"
 #include "rnc/data_labels.h"
 #include "rnc/rendering/render_globals.h"
+#include "sda.h"
 
 struct EffectTextureDefinition {
     u64 tex0;
@@ -69,3 +70,7 @@ u64 get_effect_texture(s32 index) {
 }
 
 extern __typeof__(get_effect_texture) func_001F44B8 __attribute__((alias("FUN_001f44b8")));
+
+u32 D_0018D040_lui[256] __asm__("D_0018D040") NOT_SDA = {0};
+
+u32 D_0018D440_lui[4] __asm__("D_0018D440") NOT_SDA = {0};

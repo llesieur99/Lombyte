@@ -3,6 +3,7 @@
 #include "types.h"
 #include "rnc/sdk/kernel.h"
 #include "rnc/sdk/top_thread.h"
+#include "sda.h"
 
 struct ThreadParam {
     u8 pad0[4];
@@ -55,3 +56,5 @@ s32 InitThread(void) {
 
     return top_thread_id;
 }
+
+u32 D_0012FBF8_lui[2] __asm__("D_0012FBF8") NOT_SDA = {0};

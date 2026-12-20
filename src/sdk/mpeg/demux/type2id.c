@@ -1,4 +1,5 @@
 #include "types.h"
+#include "sda.h"
 
 /* {base id, field mask} per type; the mask selects the shift of value. */
 struct TypeEntry {
@@ -28,3 +29,7 @@ u64 _type2id(s32 id, s32 channel) {
     }
     return callback_id;
 }
+
+u32 D_00132ED8_lui[58] __asm__("D_00132ED8") NOT_SDA = {
+#include "data_inc/D_00132ED8.inc"
+};

@@ -60,3 +60,7 @@ PreviewResourceBinding preview_resource_bindings[PREVIEW_RESOURCE_BINDING_COUNT]
     {619,  3},
     {270,  4},
 };
+
+u32 D_001D5A60[80] = {
+#include "data_inc/D_001D5A60.inc"
+};

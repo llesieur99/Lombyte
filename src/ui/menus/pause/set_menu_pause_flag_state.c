@@ -23,3 +23,15 @@ int set_menu_pause_flag_state(struct MenuScreen *menu) {
 }
 
 extern __typeof__(set_menu_pause_flag_state) func_0021DDD0 __attribute__((alias("FUN_0021ddd0")));
+
+u32 D_001413E0[44] = {0};
+
+u32 D_00141490[96] = {0};
+
+u32 D_00141610[20] = {0};
+
+u32 D_00141660[8] = {0};
+
+u32 D_00141680[40] = {0};
+
+u32 D_00141720[74] = {0};

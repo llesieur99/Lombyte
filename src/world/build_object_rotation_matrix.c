@@ -51,3 +51,7 @@ unsigned char build_object_rotation_matrix(void) {
 
 extern __typeof__(build_object_rotation_matrix) func_0022DE10
     __attribute__((alias("FUN_0022de10")));
+
+u32 D_0015FF4C[31] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_0015FF4C.inc"
+};

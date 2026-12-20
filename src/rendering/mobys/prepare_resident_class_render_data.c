@@ -7,6 +7,7 @@
 #include "qcopy.h"
 #include "rnc/sdk/eetypes.h"
 #include "rnc/rendering/packets.h"
+#include "sda.h"
 
 typedef struct {
     s32 draw_high;
@@ -210,3 +211,27 @@ s32 D_001B6180[224] = {0};
 s32 moby_class_rectify[224] = {0};
 
 MaterialMap resident_class_material_maps[224] = {0};
+
+u32 D_001B7680[2] NOT_SDA = {0};
+
+u32 D_001B7688[2] NOT_SDA = {0};
+
+u32 D_001B7690[2] NOT_SDA = {0};
+
+u32 D_001B7698[2] NOT_SDA = {0};
+
+u32 D_001B76A0[2] NOT_SDA = {0};
+
+u32 D_001B76A8[2] NOT_SDA = {0};
+
+u32 D_001B76B0[2] NOT_SDA = {0};
+
+u32 D_001B76B8[2] NOT_SDA = {0};
+
+u32 D_001B76C0[2] NOT_SDA = {0};
+
+u32 D_001B76C8[2] NOT_SDA = {0};
+
+u32 D_001B76D0[2] NOT_SDA = {0};
+
+u32 D_001B76D8[2] NOT_SDA = {0};

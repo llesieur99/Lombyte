@@ -58,3 +58,6 @@ char menu_side_indicator_set_glyph_string[] __asm__("D_001602F0")
     __attribute__((section(".sdata"))) = "\x10";
 char menu_side_indicator_clear_glyph_string[] __asm__("D_001602F8")
     __attribute__((section(".sdata"))) = "\x11";
+
+u16 D_001602FA __attribute__((section(".sdata"))) = 0;
+u32 D_001602FC __attribute__((section(".sdata"))) = 0;

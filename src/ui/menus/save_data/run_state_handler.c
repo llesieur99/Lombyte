@@ -2,6 +2,7 @@
 #include "rnc/globals.h"
 #include "rnc/data_labels.h"
 #include "rnc/ui/menus/save_data.h"
+#include "sda.h"
 
 /* One handler per memory card state; save_card_state (0..0x18) picks it. */
 extern void (*save_card_state_handlers[25])(void) __asm__("D_001A0438");
@@ -46,3 +47,9 @@ void (*save_card_state_handlers[25])(void) __asm__("D_001A0438") = {
 };
 
 extern __typeof__(run_state_handler) func_00208840 __attribute__((alias("FUN_00208840")));
+
+u32 D_001A049C NOT_SDA = 0;
+
+u32 D_001A04A0[8] = {
+#include "data_inc/D_001A04A0.inc"
+};

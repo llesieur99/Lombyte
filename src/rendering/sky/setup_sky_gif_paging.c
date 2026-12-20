@@ -45,3 +45,6 @@ void setup_sky_gif_paging(void) {
 extern __typeof__(setup_sky_gif_paging) func_0022B4C8 __attribute__((alias("FUN_0022b4c8")));
 
 const char sky_textures_label[] __asm__("D_00160450") = "sky texs";
+
+const u8  D_00160459 __attribute__((section(".rodata"))) = 0;
+const u16 D_0016045A __attribute__((section(".rodata"))) = 0;

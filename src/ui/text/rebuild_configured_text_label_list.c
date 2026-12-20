@@ -76,3 +76,6 @@ struct LabelSelectorTable label_selector_table = {
 struct LabelTextTable label_text_table = {
     {0x501a, 0x501b, 0x501c, 0x501d, 0x501e, 0x5020, 0x5021}
 };
+
+u32 D_001E8764 NOT_SDA = 0;
+u32            D_001E8768[2] NOT_SDA = {0};

@@ -29,3 +29,7 @@ void _doMC(struct MpegDecoder *decoder, s32 index) {
             decoder->mb_buf[index].output, decoder->mc_work, decoder->mb_buf[index].ipu_out);
     }
 }
+
+const u8  D_00153781 __attribute__((section(".rodata"))) = 0;
+const u16 D_00153782 __attribute__((section(".rodata"))) = 0;
+const u32 D_00153784 __attribute__((section(".rodata"))) = 0;

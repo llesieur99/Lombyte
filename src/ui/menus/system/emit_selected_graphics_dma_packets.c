@@ -44,3 +44,21 @@ struct GsDepthTestPacket gs_depth_test_packets[4] = {
      GS_REG_TEST_1, 0,
      GS_REG_TEXFLUSH},
 };
+
+u32 D_00160368[2] __attribute__((section(".sdata"))) = {0};
+
+u32 D_00160370[2] __attribute__((section(".sdata"))) = {0};
+
+u32 D_00160378[2] __attribute__((section(".sdata"))) = {0};
+
+u32 D_00160380[2] __attribute__((section(".sdata"))) = {0};
+
+u32 D_00160388[2] __attribute__((section(".sdata"))) = {0};
+
+u32 D_00160390[2] __attribute__((section(".sdata"))) = {0};
+
+u32 D_00160398[2] __attribute__((section(".sdata"))) = {0};
+
+u32 D_001603A0[2] __attribute__((section(".sdata"))) = {0};
+
+u32 D_001603A8[2] __attribute__((section(".sdata"))) = {0};

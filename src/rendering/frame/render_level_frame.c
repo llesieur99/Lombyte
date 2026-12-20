@@ -20,6 +20,7 @@ struct LevelProjectionState {
 #include "rnc/save/memory_card_state.h"
 #include "rnc/game/level_state.h"
 #include "rnc/rendering/screen.h"
+#include "sda.h"
 
 extern s32                         D_0018CB54[];
 extern s32                         D_0018CC98[];
@@ -125,3 +126,13 @@ void render_level_frame(void) {
 }
 
 extern __typeof__(render_level_frame) func_0022F288 __attribute__((alias("FUN_0022f288")));
+
+u32 D_0013E088[2] NOT_SDA = {0};
+
+u32 D_0013E090[24] = {0};
+
+u32 D_0013E0F0[128] = {0};
+
+u32 D_0013E2F0[132] = {0};
+
+u32 D_0013E500_lui[2] __asm__("D_0013E500") NOT_SDA = {0};

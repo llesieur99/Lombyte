@@ -176,3 +176,5 @@ s32 update_menu_grid_selection(struct MenuScreen *grid) {
 }
 
 extern __typeof__(update_menu_grid_selection) func_0021B858 __attribute__((alias("FUN_0021b858")));
+
+u32 D_001412D0[64] = {0};

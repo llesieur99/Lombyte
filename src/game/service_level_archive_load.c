@@ -183,3 +183,67 @@ extern __typeof__(service_level_archive_load) func_00204428 __attribute__((alias
 /* Defined below their only user, so retail reaches them with lui. */
 u8 *sound_archive_base __asm__("D_0015EE50") MACRO_ADDR = 0;
 u8 *level_archive_base __asm__("D_0015EE54") MACRO_ADDR = 0;
+
+u32 D_0015EE58[4] __attribute__((section(".sdata"))) = {0};
+
+u32 D_0015EE68[4] __attribute__((section(".sdata"))) = {0};
+
+u32 D_0015EE78[2] __attribute__((section(".sdata"))) = {0};
+
+u32 D_0015EE80[2] __attribute__((section(".sdata"))) = {0};
+
+u32 D_0015EE88[2] __attribute__((section(".sdata"))) = {0};
+
+u32 D_0015EE90[2] __attribute__((section(".sdata"))) = {0};
+
+u32 D_0015EE98[2] __attribute__((section(".sdata"))) = {0};
+
+u32 D_0015EEA0[2] __attribute__((section(".sdata"))) = {0};
+
+u32 D_0015EEA8[2] __attribute__((section(".sdata"))) = {0};
+
+u32 D_0015EEB0[2] __attribute__((section(".sdata"))) = {0};
+
+u32 D_0015EEB8[2] __attribute__((section(".sdata"))) = {0};
+
+const struct {
+    char m0[32];
+    char m20[44];
+    u32  m4C[1];
+    char m50[24];
+    u32  m68[6];
+    char m80[24];
+    char m98[24];
+    char mB0[24];
+    u32  mC8[6];
+    char mE0[24];
+    char mF8[24];
+    char m110[28];
+    u32  m12C[1];
+    char m130[24];
+    u32  m148[6];
+    char m160[24];
+    char m178[24];
+    char m190[24];
+    char m1A8[24];
+    char m1C0[24];
+    u32  m1D8[6];
+    char m1F0[24];
+    char m208[24];
+    char m220[24];
+    char m238[24];
+    char m250[24];
+    char m268[24];
+    char m280[24];
+    char m298[24];
+    char m2B0[24];
+    char m2C8[24];
+    char m2E0[52];
+    u32  m314[1];
+    char m318[52];
+    u32  m34C[1];
+    char m350[20];
+    u32  m364[1];
+} D_001E7D00 __attribute__((section(".rodata"))) = {
+#include "data_inc/D_001E7D00.inc"
+};

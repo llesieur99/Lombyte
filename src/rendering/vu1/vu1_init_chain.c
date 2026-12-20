@@ -28,3 +28,7 @@ void vu1_init_chain(void) {
 }
 
 extern __typeof__(vu1_init_chain) func_002335D0 __attribute__((alias("FUN_002335d0")));
+
+u32 D_001940C0_lui[2] __asm__("D_001940C0") NOT_SDA = {0};
+
+u32 D_001940C8[2] NOT_SDA = {0};

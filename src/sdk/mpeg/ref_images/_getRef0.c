@@ -3,6 +3,7 @@
 
 #include "types.h"
 #include "rnc/sdk/libmpeg.h"
+#include "sda.h"
 
 /* libmpeg motion compensation: queues the forward/backward reference
    fetch of one macroblock (luma and chroma) for the IPU/DMA stage. */
@@ -132,3 +133,11 @@ void _getRef0(struct MpegDecoder  *decoder,
         mpeg_chroma_mc_functions[(avg << 2) | (xh << 1) | yh];
     decoder->mb_buf[decoder->mb_buf_index].fetch_count++;
 }
+
+u32 D_00132E30_lui[8] __asm__("D_00132E30") NOT_SDA = {
+#include "data_inc/D_00132E30.inc"
+};
+
+u32 D_00132E50_lui[8] __asm__("D_00132E50") NOT_SDA = {
+#include "data_inc/D_00132E50.inc"
+};

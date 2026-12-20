@@ -62,3 +62,15 @@ void update_moby_shadow_range(char *moby) {
 }
 
 extern __typeof__(update_moby_shadow_range) func_00213700 __attribute__((alias("FUN_00213700")));
+
+u32 D_00194100_lui[2] __asm__("D_00194100") NOT_SDA = {0};
+
+u32 D_00194108[2] NOT_SDA = {0};
+
+u32 D_00194110[4] = {0};
+
+u32 D_00194120[2] NOT_SDA = {0};
+
+u32 D_00194128[22] = {0};
+
+u32 D_00194180[16] = {0};

@@ -88,3 +88,11 @@ void sky_draw_shell_textured(struct Shell *shell) {
 }
 
 extern __typeof__(sky_draw_shell_textured) func_0022B6E8 __attribute__((alias("FUN_0022b6e8")));
+
+u32 D_0013D160_lui[4] __asm__("D_0013D160") NOT_SDA = {
+#include "data_inc/D_0013D160.inc"
+};
+
+u32 D_0013D170[24] = {
+#include "data_inc/D_0013D170.inc"
+};

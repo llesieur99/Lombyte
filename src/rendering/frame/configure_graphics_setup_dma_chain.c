@@ -45,3 +45,5 @@ extern __typeof__(configure_graphics_setup_dma_chain) func_0020D060
     __attribute__((alias("FUN_0020d060")));
 
 const char moby_shadow_callback_label[] __asm__("D_0015FEC0") = "moby shadow";
+
+const u32 D_0015FECC __attribute__((section(".rodata"))) = 0;

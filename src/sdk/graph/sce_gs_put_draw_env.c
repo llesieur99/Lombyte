@@ -27,3 +27,11 @@ s32 sceGsPutDrawEnv(u64 *env) {
     *(volatile u32 *)0x1000A000 = 0x101;
     return 0;
 }
+
+const u8 D_001530A7 __attribute__((section(".rodata"))) = {
+#include "data_inc/D_001530A7.inc"
+};
+
+const u32 D_001530A8[2] __attribute__((section(".rodata"))) = {
+#include "data_inc/D_001530A8.inc"
+};

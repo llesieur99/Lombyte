@@ -32,3 +32,7 @@ void init_pads(void) {
 }
 
 extern __typeof__(init_pads) func_00217048 __attribute__((alias("FUN_00217048")));
+
+u32 D_001CD770[4] = {0};
+
+u32 D_001CD780[128] = {0};

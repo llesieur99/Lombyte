@@ -19,3 +19,5 @@ void load_map_chunk(s32 destination, u8 *map_chunk_data, s32 skip_count_stream) 
         }
     }
 }
+
+u32 D_001A0118_lui[34] __asm__("D_001A0118") NOT_SDA = {0};

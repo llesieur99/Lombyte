@@ -44,3 +44,5 @@ s32 enter_menu_help_text(struct MenuScreen *menu) {
 }
 
 extern __typeof__(enter_menu_help_text) func_0021D1F8 __attribute__((alias("FUN_0021d1f8")));
+
+u32 D_001390A0[60] = {0};

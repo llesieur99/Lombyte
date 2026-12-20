@@ -822,3 +822,32 @@ s32 D_001A03B4 NOT_SDA = 0;
 int D_001A03B8 NOT_SDA = 0;
 s32 D_001A03BC NOT_SDA = 0;
 int D_001A03C0 NOT_SDA = 0;
+
+u32 D_001A03C4 NOT_SDA = 0;
+
+u32 D_001A03C8[28] = {
+#include "data_inc/D_001A03C8.inc"
+};
+
+u32 D_0015FD68 __attribute__((section(".sdata"))) = {
+#include "data_inc/D_0015FD68.inc"
+};
+
+struct {
+    char m0[4];
+    u32  m4[5];
+} D_0015FD6C __attribute__((section(".sdata"))) = {
+#include "data_inc/D_0015FD6C.inc"
+};
+
+f32 D_0015FD84[2] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_0015FD84.inc"
+};
+
+f32 D_0015FD8C[2] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_0015FD8C.inc"
+};
+
+u32 D_0015FD94[3] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_0015FD94.inc"
+};

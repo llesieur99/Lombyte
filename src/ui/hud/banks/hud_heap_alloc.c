@@ -1,6 +1,7 @@
 #include "types.h"
 #include "rnc/ui/hud/hud_state.h"
 #include "rnc/ui/hud/banks/hud_heap_reset.h"
+#include "sda.h"
 
 s32 hud_heap_alloc(s32 size) __asm__("FUN_001ff288");
 
@@ -21,3 +22,5 @@ s32 hud_heap_alloc(s32 allocation_size_bytes) {
 }
 
 extern __typeof__(hud_heap_alloc) func_001ff288 __attribute__((alias("FUN_001ff288")));
+
+u32 D_0019A3F8[2] NOT_SDA = {0};

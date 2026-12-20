@@ -236,3 +236,14 @@ void do_space_transition(void) {
 extern __typeof__(do_space_transition) func_00231FF0 __attribute__((alias("FUN_00231ff0")));
 
 const char unloaded_sound_bank_format[] __asm__("D_001E8988") = "unloaded sound bank %#010x\n";
+
+u32 D_0013E030_lui[2] __asm__("D_0013E030") NOT_SDA = {0};
+
+u32 D_0013E038[6] = {0};
+
+u32 D_0013E050[12] = {0};
+
+u32 D_0013E080[2] NOT_SDA = {0};
+
+const u32 D_001E89A4 __attribute__((section(".rodata"))) = 0;
+const u32 D_001E89A8[2] __attribute__((section(".rodata"))) = {0};

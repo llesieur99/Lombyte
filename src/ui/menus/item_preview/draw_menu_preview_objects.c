@@ -61,3 +61,7 @@ extern __typeof__(draw_menu_preview_objects) func_0021DDF8 __attribute__((alias(
 /* Nonzero: the preview draws slot i (the loop above walks the 24 slots). */
 s32 menu_preview_slot_draw_enabled[24] __asm__("D_001D5020") = {1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
                                                                 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1};
+
+u32 D_001D5080[6] = {
+#include "data_inc/D_001D5080.inc"
+};

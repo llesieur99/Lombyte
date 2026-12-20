@@ -38,3 +38,7 @@ extern __typeof__(init_stash) func_00232D00 __attribute__((alias("FUN_00232d00")
 struct StashState stash_state = {0};
 
 struct StashEntry stash_entries[STASH_SLOT_COUNT] = {0};
+
+u32 D_001DD5D8[474] = {
+#include "data_inc/D_001DD5D8.inc"
+};

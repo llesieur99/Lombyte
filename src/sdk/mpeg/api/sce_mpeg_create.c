@@ -97,3 +97,6 @@ s32 sceMpegCreate(void *mp, u8 *mpeg_work_area, s32 mpeg_work_area_size) {
     W(decoder, 0x81C) = 0x70003600;
     W(decoder, 0x854) = 0;
 }
+
+const u8  D_00153A33 __attribute__((section(".rodata"))) = 0;
+const u32 D_00153A34 __attribute__((section(".rodata"))) = 0;

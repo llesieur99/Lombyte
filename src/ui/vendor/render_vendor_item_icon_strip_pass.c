@@ -1,5 +1,6 @@
 #include "types.h"
 #include "rnc/ui/menus/menu_globals.h"
+#include "sda.h"
 
 struct HudMenuState {
     u8  pad_0[0x4];
@@ -108,3 +109,5 @@ void render_vendor_item_icon_strip_pass(void) {
         } while (slot < 9);
     }
 }
+
+u32 D_001E63C0_lui[8] __asm__("D_001E63C0") NOT_SDA = {0};

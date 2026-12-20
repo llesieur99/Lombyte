@@ -13,6 +13,7 @@ extern char D_0013F5E0[];
 
 #include "rnc/camera/camera_globals.h"
 #include "rnc/camera/update_cam.h"
+#include "sda.h"
 
 extern void fast_vec_cross(void *, void *, void *) __asm__("func_001F9AD8");
 extern void
@@ -161,3 +162,15 @@ int advance_alternate_camera_transition(char *target_camera, struct CameraOrbit 
 
 extern __typeof__(advance_alternate_camera_transition) func_001ECCD8
     __attribute__((alias("FUN_001eccd8")));
+
+u32 D_0013F3D0_lui[2] __asm__("D_0013F3D0") NOT_SDA = {0};
+
+u32 D_0013F3D8[2] NOT_SDA = {0};
+
+u32 D_0013F3E0[2] NOT_SDA = {0};
+
+u32 D_0015EF48[2] __attribute__((section(".sdata"))) = {0};
+
+u32 D_0015EF50[2] __attribute__((section(".sdata"))) = {0};
+
+u32 D_0015EF58[1] __attribute__((section(".sdata"))) = {0};

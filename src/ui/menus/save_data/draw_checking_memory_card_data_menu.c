@@ -112,3 +112,5 @@ done:
 
 extern __typeof__(draw_checking_memory_card_data_menu) func_00220348
     __attribute__((alias("FUN_00220348")));
+
+u32 D_00160350[4] __attribute__((section(".sdata"))) = {0};

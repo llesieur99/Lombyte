@@ -69,3 +69,17 @@ extern __typeof__(matrix_to_quaternion) func_00214260 __attribute__((alias("FUN_
 QuatNext matrix_to_quaternion_next_axis_table __attribute__((section(".sdata"))) = {
     {1, 2, 0}
 };
+
+u32 D_0015FFE4 __attribute__((section(".sdata"))) = 0;
+
+struct {
+    char m0[12];
+    u32  mC[1];
+    char m10[12];
+    u32  m1C[1];
+    char m20[12];
+    u32  m2C[19];
+    char m78[8];
+} D_0015FFE8 __attribute__((section(".sdata"))) = {
+#include "data_inc/D_0015FFE8.inc"
+};

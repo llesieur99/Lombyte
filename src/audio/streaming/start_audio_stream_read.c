@@ -27,3 +27,11 @@ s32 start_audio_stream_read(s32 read_destination, s32 sector, s32 sector_count) 
     }
     return 0;
 }
+
+u32 D_001516E0[4] = {0};
+
+const u32 D_001E8674 __attribute__((section(".rodata"))) = 0;
+
+const u32 D_001E8678[2] __attribute__((section(".rodata"))) = {
+#include "data_inc/D_001E8678.inc"
+};

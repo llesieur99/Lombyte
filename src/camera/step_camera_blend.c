@@ -61,3 +61,11 @@ int step_camera_blend(void *to_blend, struct CameraBlend *blend) {
 }
 
 extern __typeof__(step_camera_blend) func_001ECAF8 __attribute__((alias("FUN_001ecaf8")));
+
+u32 D_0013F490_lui[84] __asm__("D_0013F490") NOT_SDA = {0};
+
+u32 D_0013F5E0[24] = {0};
+
+u32 D_0013F640[120] = {0};
+
+u32 D_0013F820[36] = {0};

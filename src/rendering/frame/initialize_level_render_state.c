@@ -485,3 +485,21 @@ ShrubInstance *shrubs = 0;
 
 const char too_many_directional_lights_message[] __asm__("D_001E76D8") =
     "!!!! Too many directional lights !!!! - Lighting will look bogus as a penalty.\n";
+
+u32 D_001C7740[112] = {0};
+
+u32 D_001C7900[512] = {0};
+
+u32 D_001C8100[36] = {0};
+
+u32 D_001C8190[220] = {0};
+
+u32 D_001C8500[48] = {0};
+
+u32 D_001C85C0[48] = {0};
+
+u32 D_001C8680[2304] = {0};
+
+const u32 D_001E7728[2] __attribute__((section(".rodata"))) = {
+#include "data_inc/D_001E7728.inc"
+};

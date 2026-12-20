@@ -19,3 +19,7 @@ u32 SendIpuCommand(IpuCommandState *decoder_state, u32 command) {
 }
 
 u32 IpuCommandTable[16] = {1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 2, 0, 2, 0, 2, 3};
+
+u32 D_00132EB0[10] = {
+#include "data_inc/D_00132EB0.inc"
+};

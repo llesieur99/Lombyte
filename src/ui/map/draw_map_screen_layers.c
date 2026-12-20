@@ -5,6 +5,7 @@
 #include "rnc/game/game_globals.h"
 #include "rnc/rendering/packets.h"
 #include "rnc/world/level_id.h"
+#include "sda.h"
 
 extern s32 map_layer_screen_insets[LEVEL_COUNT] __asm__("D_001DDF68");
 
@@ -119,3 +120,5 @@ s32 map_layer_screen_insets[LEVEL_COUNT] = {
     [LEVEL_QUARTU] = 900,   [LEVEL_KALEBO3] = 500,     [LEVEL_VELDIN_ORBIT] = 0,
     [LEVEL_VELDIN2] = 1200,
 };
+
+u32 D_001DDFB4 NOT_SDA = 0;

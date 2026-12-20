@@ -45,3 +45,7 @@ void music_start_track(s32 track, s32 track_flags, s32 volume) {
 }
 
 extern __typeof__(music_start_track) func_00215C40 __attribute__((alias("FUN_00215c40")));
+
+u32 D_0013A628[2246] = {
+#include "data_inc/D_0013A628.inc"
+};

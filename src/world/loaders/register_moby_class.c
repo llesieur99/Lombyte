@@ -43,3 +43,5 @@ s32 moby_class_updates[224] = {0};
 s16 resident_class_id_by_slot[224] = {0};
 
 u8 resident_class_slot_by_id[0x800] = {0};
+
+u32 D_001B42C0[1456] = {0};

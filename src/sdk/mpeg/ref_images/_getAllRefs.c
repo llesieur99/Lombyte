@@ -308,3 +308,5 @@ void _getAllRefs(struct MpegDecoder *decoder,
         }
     }
 }
+
+const u16 D_0015376E __attribute__((section(".rodata"))) = 0;

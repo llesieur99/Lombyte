@@ -8,6 +8,7 @@
 #include "rnc/globals.h"
 #include "rnc/game/item_state.h"
 #include "rnc/ui/menus/stream_buffers/clear_menu_stream_buffer_read_active.h"
+#include "sda.h"
 
 typedef struct {
     s32 values[6];
@@ -324,3 +325,7 @@ extern s32 func_0021FDC8(struct MenuScreen *stream) __attribute__((alias("FUN_00
 LanguageResourceOffsets menu_language_resource_offsets = {
     {0, 0, 0xc, 0x24, 0x30, 0x18}
 };
+
+u32 D_001E87E8[2] NOT_SDA = {0};
+
+const u32 D_001E880C __attribute__((section(".rodata"))) = 0;

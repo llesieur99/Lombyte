@@ -18,6 +18,7 @@ extern char        setup_menu_text_format[] __asm__("D_001602A8");
 extern int gold_bolts_per_level[LEVEL_COUNT] __asm__("D_001E0888");
 
 #include "rnc/rendering/screen.h"
+#include "sda.h"
 
 extern void font_print_right(int, int, long, char *, int) __asm__("func_001F6940");
 int         setup_menu_display_text(struct MenuScreen *menu) __asm__("FUN_0021ef78");
@@ -85,3 +86,12 @@ int gold_bolts_per_level[LEVEL_COUNT] __asm__("D_001E0888") = {
     2, /* LEVEL_VELDIN_ORBIT */
     3, /* LEVEL_VELDIN2 */
 };
+
+u32 D_001E08D4 NOT_SDA = 0;
+u32            D_001E08D8[10] = {0};
+
+u32 D_001E0900[192] = {0};
+
+u32 D_001E0C00[192] = {0};
+
+u32 D_001602B4 __attribute__((section(".sdata"))) = 0;

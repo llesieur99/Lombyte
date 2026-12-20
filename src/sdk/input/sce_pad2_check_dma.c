@@ -37,3 +37,11 @@ s32 scePad2CheckDma(s32 socket_index) {
 
 /* The DMA sequence words both sides showed at the last new transfer. */
 DmaState D_00132DD8 __attribute__((section(".data"))) = {0, 0};
+
+u32 D_00132DE0[8] = {
+#include "data_inc/D_00132DE0.inc"
+};
+
+u32 D_00132E00[12] = {
+#include "data_inc/D_00132E00.inc"
+};

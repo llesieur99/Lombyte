@@ -5,6 +5,7 @@
 #include "rnc/sdk/deci2.h"
 #include "rnc/sdk/rpc/rpc.h"
 #include "rnc/sdk/storage/cdvd.h"
+#include "sda.h"
 
 /* libcdvd: bind the CD/DVD init RPC server, send the init mode and read
    back the drive state. */
@@ -140,3 +141,29 @@ int sceCdInit(int init_mode) {
 done:
     return compatibility_result;
 }
+
+u32 D_001312E0_lui[2] __asm__("D_001312E0") NOT_SDA = {
+#include "data_inc/D_001312E0.inc"
+};
+
+u32 D_001312E8_lui[2] __asm__("D_001312E8") NOT_SDA = {
+#include "data_inc/D_001312E8.inc"
+};
+
+u32 D_001312F0_lui[2] __asm__("D_001312F0") NOT_SDA = {0};
+
+u32 D_001312F8_lui[2] __asm__("D_001312F8") NOT_SDA = {
+#include "data_inc/D_001312F8.inc"
+};
+
+u32 D_00131300_lui[2] __asm__("D_00131300") NOT_SDA = {
+#include "data_inc/D_00131300.inc"
+};
+
+u32 D_00131308_lui[2] __asm__("D_00131308") NOT_SDA = {
+#include "data_inc/D_00131308.inc"
+};
+
+u32 D_00131310_lui[2] __asm__("D_00131310") NOT_SDA = {0};
+
+const u16 D_00152F7E __attribute__((section(".rodata"))) = 0;

@@ -36,3 +36,5 @@ void draw_mobys_clean_up(void) {
 
 const char moby_draw_callback_label[] __asm__("D_0015FEE0") = "moby draw";
 const char moby_skin_callback_label[] __asm__("D_0015FEF0") = "moby skin";
+
+const u16 D_0015FEFA __attribute__((section(".rodata"))) = 0;

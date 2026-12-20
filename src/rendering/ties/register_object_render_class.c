@@ -4,6 +4,7 @@
 #include "rnc/rendering/object_render_class.h"
 #include "rnc/rendering/material_templates.h"
 #include "rnc/rendering/render_globals.h"
+#include "sda.h"
 
 extern s32 registered_object_render_class_count __asm__("D_00160F4C");
 extern u8  object_render_class_slot_by_id[] __asm__("D_001E1A00");
@@ -160,3 +161,7 @@ s16 object_render_class_ids[128] = {0};
 
 extern __typeof__(register_object_render_class) func_00203730
     __attribute__((alias("FUN_00203730")));
+
+u32 D_001E1A00_lui[768] __asm__("D_001E1A00") NOT_SDA = {0};
+
+u32 D_001E2600[256] = {0};

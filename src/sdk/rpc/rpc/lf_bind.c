@@ -2,6 +2,7 @@
 #include "rnc/sdk/sifrpc.h"
 #include "rnc/data_labels.h"
 #include "rnc/sdk/rpc/rpc.h"
+#include "sda.h"
 
 extern s32                     sif_load_module_bind_status[] __asm__("D_0012FCB0");
 extern struct sceSifClientData D_00158400;
@@ -29,3 +30,7 @@ s32 _lf_bind(void) {
     }
     return 0;
 }
+
+u32 D_0012FCB0_lui[2] __asm__("D_0012FCB0") NOT_SDA = {
+#include "data_inc/D_0012FCB0.inc"
+};

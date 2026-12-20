@@ -136,6 +136,7 @@ extern s32 D_001B6180[];
 #include "rnc/rendering/resident_class.h"
 #include "rnc/rendering/render_globals.h"
 #include "rnc/game/startlevel.h"
+#include "sda.h"
 
 extern s32           shrub_render_texture_lookup_table[] __asm__("D_001D84B0");
 extern s32           tfrag_texture_size_table[] __asm__("D_001E0900");
@@ -344,3 +345,15 @@ void transition_load_wad(void) {
 }
 
 extern __typeof__(transition_load_wad) func_001EA830 __attribute__((alias("FUN_001ea830")));
+
+u32 D_00139068[4] = {0};
+
+u32 D_00139078[2] NOT_SDA = {0};
+
+u32 D_00139080[2] NOT_SDA = {0};
+
+u32 D_00139088[2] NOT_SDA = {0};
+
+u32 D_00139090[2] NOT_SDA = {0};
+
+u32 D_00139098[2] NOT_SDA = {0};

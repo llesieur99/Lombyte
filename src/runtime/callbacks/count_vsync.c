@@ -19,3 +19,7 @@ extern __typeof__(count_vsync) func_0012F1C8 __attribute__((alias("FUN_0012f1c8"
 long frm_clock_time __asm__("D_0015ED40") MACRO_ADDR = 0;
 long frm_vsync_cnt __asm__("D_0015ED48") MACRO_ADDR = 0;
 long frm_vsync_time __asm__("D_0015ED50") MACRO_ADDR = 0;
+
+unsigned int D_0015ED58[2] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_0015ED58.inc"
+};

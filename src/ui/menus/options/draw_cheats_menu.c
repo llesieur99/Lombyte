@@ -95,3 +95,7 @@ s32 draw_cheats_menu(struct CheatsMenu *menu) {
 }
 
 extern __typeof__(draw_cheats_menu) func_00221030 __attribute__((alias("FUN_00221030")));
+
+u32 D_0015EE20[2] __attribute__((section(".sdata"))) = {0};
+
+u32 D_0015EE28[2] __attribute__((section(".sdata"))) = {0};

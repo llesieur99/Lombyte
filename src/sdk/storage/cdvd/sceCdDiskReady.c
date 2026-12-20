@@ -80,3 +80,15 @@ s32 sceCdDiskReady(s32 mode) {
 }
 
 extern __typeof__(sceCdDiskReady) func_00121190 __attribute__((alias("FUN_00121190")));
+
+const u8 D_00152FC1 __attribute__((section(".rodata"))) = {
+#include "data_inc/D_00152FC1.inc"
+};
+
+const u16 D_00152FC2 __attribute__((section(".rodata"))) = {
+#include "data_inc/D_00152FC2.inc"
+};
+
+const u32 D_00152FC4 __attribute__((section(".rodata"))) = {
+#include "data_inc/D_00152FC4.inc"
+};

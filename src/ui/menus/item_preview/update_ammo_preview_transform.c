@@ -5,6 +5,7 @@
 #include "rnc/data_labels.h"
 #include "rnc/game/game_globals.h"
 #include "rnc/math/asm_helpers.h"
+#include "sda.h"
 
 struct AmmoPreviewMoby;
 
@@ -119,3 +120,7 @@ void update_ammo_preview_transform(struct AmmoPreviewMoby *moby) {
 
 extern __typeof__(update_ammo_preview_transform) func_00225180
     __attribute__((alias("FUN_00225180")));
+
+u32 D_001D5E90_lui[6] __asm__("D_001D5E90") NOT_SDA = {0};
+
+u32 D_001D5EA8_lui[6] __asm__("D_001D5EA8") NOT_SDA = {0};

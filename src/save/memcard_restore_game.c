@@ -107,3 +107,17 @@ struct SaveDataBlock mc_leveldata[12] = {
     {&hero_respawn_counts_by_level, 4, 4002, 0},
     {0},
 };
+
+u32 D_001A0880[8] = {0};
+
+u32 D_001A08A0[8] = {0};
+
+const u8  D_001E81E3 __attribute__((section(".rodata"))) = 0;
+const u32 D_001E81E4 __attribute__((section(".rodata"))) = 0;
+
+const struct {
+    char m0[20];
+    u32  m14[1];
+} D_001E81E8 __attribute__((section(".rodata"))) = {
+#include "data_inc/D_001E81E8.inc"
+};

@@ -1,4 +1,5 @@
 #include "types.h"
+#include "sda.h"
 
 extern u8   tlb_init_syscall_payload[] __asm__("D_0012FCB8");
 extern s32  saved_syscall_3_handler[] __asm__("D_00130030");
@@ -29,3 +30,42 @@ void InitTLBFunctions(void) {
     } while (i < 8U);
     saved_syscall_3_handler[0] = Rfu091Early(3);
 }
+
+struct {
+    u32  m0[2];
+    u8   m8[1];
+    char m9[7];
+    u32  m10[218];
+} D_0012FCB8_lui __asm__("D_0012FCB8") NOT_SDA = {
+#include "data_inc/D_0012FCB8.inc"
+};
+
+u32 D_00130030_lui[2] __asm__("D_00130030") NOT_SDA = {0};
+
+u32 D_00130038_lui[2] __asm__("D_00130038") NOT_SDA = {
+#include "data_inc/D_00130038.inc"
+};
+
+u32 D_00130040[2] NOT_SDA = {
+#include "data_inc/D_00130040.inc"
+};
+
+u32 D_00130048[2] NOT_SDA = {
+#include "data_inc/D_00130048.inc"
+};
+
+u32 D_00130050[166] = {
+#include "data_inc/D_00130050.inc"
+};
+
+u32 D_001302E8[2] NOT_SDA = {
+#include "data_inc/D_001302E8.inc"
+};
+
+u32 D_001302F0[2] NOT_SDA = {
+#include "data_inc/D_001302F0.inc"
+};
+
+u32 D_001302F8[6] = {
+#include "data_inc/D_001302F8.inc"
+};

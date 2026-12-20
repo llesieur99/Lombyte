@@ -103,3 +103,15 @@ void draw_ties_2(void) {
 }
 
 extern __typeof__(draw_ties_2) func_00235990 __attribute__((alias("FUN_00235990")));
+
+u32 D_001E3200_lui[256] __asm__("D_001E3200") NOT_SDA = {0};
+
+u32 D_001E3600_lui[512] __asm__("D_001E3600") NOT_SDA = {0};
+
+u32 D_001E3E00_lui[256] __asm__("D_001E3E00") NOT_SDA = {0};
+
+u32 D_001E4200_lui[128] __asm__("D_001E4200") NOT_SDA = {0};
+
+u32 D_001E4400_lui[1774] __asm__("D_001E4400") NOT_SDA = {
+#include "data_inc/D_001E4400.inc"
+};

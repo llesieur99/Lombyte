@@ -9,6 +9,7 @@
 #include "rnc/audio/voices/snd_continue_all_sounds_in_group.h"
 #include "rnc/game/transitions.h"
 #include "rnc/runtime.h"
+#include "sda.h"
 
 extern u16  D_0013E05A[];
 extern u8   saved_camera_vectors[] __asm__("D_00141050");
@@ -400,3 +401,7 @@ extern __typeof__(update_mode_freeze) func_001FCE28 __attribute__((alias("FUN_00
 /* Small data: two counters only this file reads and bumps. */
 s32 D_0015EE38 = 0;
 s32 D_0015EE3C = 0;
+
+u32 D_0013C940_lui[64] __asm__("D_0013C940") NOT_SDA = {0};
+
+const u32 D_001E7A1C __attribute__((section(".rodata"))) = 0;

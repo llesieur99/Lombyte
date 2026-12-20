@@ -5,6 +5,7 @@
 #include "rnc/camera/camera_shake.h"
 #include "rnc/math/fast_math.h"
 #include "rnc/math/asm_helpers.h"
+#include "sda.h"
 
 extern struct UpdateCam *cur_cam[] __asm__("D_001870C0");
 extern u8                D_001872B0[];
@@ -54,3 +55,5 @@ void apply_camera_shake(struct CameraShake *shake, s32 axis_index) {
 }
 
 extern __typeof__(apply_camera_shake) func_001ED360 __attribute__((alias("FUN_001ed360")));
+
+u32 D_001870C0_lui[4] __asm__("D_001870C0") NOT_SDA = {0};

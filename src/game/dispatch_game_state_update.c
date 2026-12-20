@@ -40,3 +40,5 @@ void dispatch_game_state_update(void) {
 }
 
 extern __typeof__(dispatch_game_state_update) func_00230EE8 __attribute__((alias("FUN_00230ee8")));
+
+const u32 D_001E8984 __attribute__((section(".rodata"))) = 0;

@@ -72,3 +72,7 @@ s32 draw_selected_item_ammo(s32 image_descriptor_input) {
 char ammo_count_decimal_format[] __asm__("D_001602B8") __attribute__((section(".sdata"))) = "%d/";
 char ammo_count_grouped_decimal_format[] __asm__("D_001602C0")
     __attribute__((section(".sdata"))) = "%d,%03d/";
+
+u8  D_001602C9 __attribute__((section(".sdata"))) = 0;
+u16 D_001602CA __attribute__((section(".sdata"))) = 0;
+u32 D_001602CC __attribute__((section(".sdata"))) = 0;

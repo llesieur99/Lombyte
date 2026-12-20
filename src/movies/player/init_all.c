@@ -7,6 +7,7 @@
 #include "rnc/movies/display.h"
 #include "rnc/sdk/debug.h"
 #include "rnc/sdk/mpeg/api.h"
+#include "sda.h"
 
 extern u8 movie_open_error_text[18] __asm__("D_001E8AF0");
 
@@ -92,3 +93,6 @@ s32 init_all(s32 movie_sector, s32 movie_size, s32 callback_context) {
 extern __typeof__(init_all) func_0023A7C0 __attribute__((alias("FUN_0023a7c0")));
 
 u8 movie_open_error_text[18] = "Can't Open movie\n";
+
+u16 D_001E8B02 NOT_SDA = 0;
+u32 D_001E8B04 NOT_SDA = 0;

@@ -145,3 +145,5 @@ s16 class_runtime_indices[24][16] = {0};
 
 s32 runtime_resource_tag __asm__("D_0015FF44") MACRO_ADDR = 0;
 s32 class_resource_count __asm__("D_0015FF48") MACRO_ADDR = 0;
+
+u32 D_001CC060[8] = {0};

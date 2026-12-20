@@ -9,6 +9,7 @@
 extern HelpMessageEntry *help_msgs __asm__("D_0015F6A0");
 
 #include "rnc/rendering/screen.h"
+#include "sda.h"
 
 extern void allocate_voice_for_bank_entry(s32, s32, s32) __asm__("func_0022DB10");
 extern void font_print_window_small(void *, u64, void *, s32) __asm__("func_001F75F0");
@@ -55,3 +56,15 @@ void link_localized_display_text(void) {
 }
 
 extern __typeof__(link_localized_display_text) func_001FDD58 __attribute__((alias("FUN_001fdd58")));
+
+u32 D_001996D0_lui[2] __asm__("D_001996D0") NOT_SDA = {0};
+
+u32 D_001996D8[2] NOT_SDA = {0};
+
+u32 D_001996E0[2] NOT_SDA = {0};
+
+u32 D_001996E8[2] NOT_SDA = {0};
+
+u32 D_001996F0[4] = {
+#include "data_inc/D_001996F0.inc"
+};

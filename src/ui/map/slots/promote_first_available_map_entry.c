@@ -24,3 +24,5 @@ s32 promote_first_available_map_entry(void) {
 
 extern __typeof__(promote_first_available_map_entry) func_00204F60
     __attribute__((alias("FUN_00204f60")));
+
+u32 D_001A0380[4] = {0};

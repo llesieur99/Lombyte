@@ -17,3 +17,35 @@ void vu1_gs_regs_font(void) {
 extern __typeof__(vu1_gs_regs_font) func_00233C90 __attribute__((alias("FUN_00233c90")));
 /* Recovered original symbol name. */
 extern __typeof__(vu1_gs_regs_font) VU1_gsRegsFont__Fv __attribute__((alias("FUN_00233c90")));
+
+u32 D_0013CF10_lui[4] __asm__("D_0013CF10") NOT_SDA = {
+#include "data_inc/D_0013CF10.inc"
+};
+
+u32 D_0013CF20[4] = {
+#include "data_inc/D_0013CF20.inc"
+};
+
+u32 D_0013CF30[4] = {
+#include "data_inc/D_0013CF30.inc"
+};
+
+u32 D_0013CF40[4] = {
+#include "data_inc/D_0013CF40.inc"
+};
+
+u32 D_0013CF50[4] = {
+#include "data_inc/D_0013CF50.inc"
+};
+
+u32 D_0013CF60[4] = {
+#include "data_inc/D_0013CF60.inc"
+};
+
+u32 D_0013CF70[8] = {
+#include "data_inc/D_0013CF70.inc"
+};
+
+u32 D_0013CF90[12] = {
+#include "data_inc/D_0013CF90.inc"
+};

@@ -807,3 +807,43 @@ struct Glyph large_font_metrics[232] = {
     { 32, 112,   0,  1},
     { 48, 112,   0,  1},
 };
+
+u32 D_001DFB30[176] = {
+#include "data_inc/D_001DFB30.inc"
+};
+
+u32 D_001DFDF0[64] = {
+#include "data_inc/D_001DFDF0.inc"
+};
+
+f32 D_001DFEF0[4] = {
+#include "data_inc/D_001DFEF0.inc"
+};
+
+u32 D_001DFF00[8] = {
+#include "data_inc/D_001DFF00.inc"
+};
+
+u32 D_001DFF20[4] = {
+#include "data_inc/D_001DFF20.inc"
+};
+
+u32 D_001DFF30[8] = {
+#include "data_inc/D_001DFF30.inc"
+};
+
+f32 D_001DFF50[12] = {
+#include "data_inc/D_001DFF50.inc"
+};
+
+u32 D_001DFF80[4] = {
+#include "data_inc/D_001DFF80.inc"
+};
+
+u32 D_001DFF90[4] = {
+#include "data_inc/D_001DFF90.inc"
+};
+
+u32 D_001DFFA0[4] = {
+#include "data_inc/D_001DFFA0.inc"
+};

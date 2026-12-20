@@ -75,3 +75,7 @@ FRow light_quad_vertex_template[4] = {
     {{1.0f, 1.0f, 1.0f, 1.0f}},
     {{-1.0f, 1.0f, 1.0f, 0.0f}},
 };
+
+u32 D_0018CAE0[6] = {
+#include "data_inc/D_0018CAE0.inc"
+};

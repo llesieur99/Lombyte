@@ -106,3 +106,5 @@ void draw_sky_shells(void) {
 }
 
 extern __typeof__(draw_sky_shells) func_0022B288 __attribute__((alias("FUN_0022b288")));
+
+const u32 D_001E8928[2] __attribute__((section(".rodata"))) = {0};

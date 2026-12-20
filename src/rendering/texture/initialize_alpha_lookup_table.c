@@ -23,3 +23,7 @@ extern __typeof__(initialize_alpha_lookup_table) func_001F7A30
     __attribute__((alias("FUN_001f7a30")));
 
 s32 bit_swap_lut[256] = {0};
+
+u32 D_0018EB40[112] = {
+#include "data_inc/D_0018EB40.inc"
+};

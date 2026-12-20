@@ -11,6 +11,7 @@
 #include "rnc/audio/streaming/continue_audio_stream_if_ready.h"
 #include "rnc/world/loaders/relocate_asset_entry_pointers.h"
 #include "rnc/ui/menus/stream_buffers/mark_menu_stream_buffer_read_active.h"
+#include "sda.h"
 
 typedef struct {
     u8 pad_0[0x20];
@@ -193,3 +194,11 @@ s32 update_streamed_moby_animation(MobyAnimationStream *stream) {
 
 extern __typeof__(update_streamed_moby_animation) func_002256E8
     __attribute__((alias("FUN_002256e8")));
+
+u32 D_00139190[122] = {0};
+
+u32 D_00139378[2] NOT_SDA = {0};
+
+u32 D_00139380[1074] = {0};
+
+const u32 D_001E88CC __attribute__((section(".rodata"))) = 0;

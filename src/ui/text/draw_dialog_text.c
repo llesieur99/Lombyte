@@ -563,3 +563,12 @@ char freeze_fmt_race_other_place[] __asm__("D_0015F580")
 char freeze_fmt_record_label[] __asm__("D_0015F588") __attribute__((section(".sdata"))) = "%s";
 char freeze_fmt_time[] __asm__("D_0015F590") __attribute__((section(".sdata"))) = "%d:%02d:%02d";
 char freeze_fmt_score[] __asm__("D_0015F5A0") __attribute__((section(".sdata"))) = "%d";
+
+u8  D_0015F5A3 __attribute__((section(".sdata"))) = 0;
+u32 D_0015F5A4 __attribute__((section(".sdata"))) = 0;
+
+u32 D_0015F5A8[2] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_0015F5A8.inc"
+};
+
+const u32 D_001E799C __attribute__((section(".rodata"))) = 0;

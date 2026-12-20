@@ -320,3 +320,9 @@ void initialize_level_runtime(void) {
 extern __typeof__(initialize_level_runtime) func_00230F60 __attribute__((alias("FUN_00230f60")));
 
 char resident_indexed_textures[4096] = {0};
+
+u32 D_001CBAC0_lui[24] __asm__("D_001CBAC0") NOT_SDA = {0};
+
+u32 D_001CBB20_lui[48] __asm__("D_001CBB20") NOT_SDA = {0};
+
+u32 D_0015EEC0[2] __attribute__((section(".sdata"))) = {0};

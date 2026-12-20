@@ -5,6 +5,7 @@
 #include "rnc/ui/menus/menu_screen.h"
 #include "rnc/mobys/moby.h"
 #include "rnc/ui/menus/item_preview/clear_preview_animation_queue.h"
+#include "sda.h"
 
 extern u8           D_00186310[];
 extern int          active_class_resource_index __asm__("D_0015FF4C");
@@ -90,3 +91,7 @@ int initialize_menu_preview_objects(struct MenuScreen *preview) {
 
 extern __typeof__(initialize_menu_preview_objects) func_002240C8
     __attribute__((alias("FUN_002240c8")));
+
+u32 D_00186310_lui[16] __asm__("D_00186310") NOT_SDA = {0};
+
+u32 D_00186350[32] = {0};

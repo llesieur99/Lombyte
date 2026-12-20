@@ -66,3 +66,32 @@ void draw_map_markers(s32 left, s32 top, s32 right, s32 bottom) {
 extern __typeof__(draw_map_markers) func_00208508 __attribute__((alias("FUN_00208508")));
 
 s32 marker_half_size __asm__("D_0015FDB0") MACRO_ADDR = 32;
+
+u32 D_001A01A0[94] = {0};
+
+u32 D_0015FDB4 __attribute__((section(".sdata"))) = 0;
+
+struct {
+    char m0[8];
+    char m8[16];
+    char m18[12];
+    u32  m24[1];
+    char m28[12];
+    u32  m34[1];
+    char m38[16];
+    char m48[16];
+    char m58[16];
+    char m68[16];
+    char m78[12];
+    u32  m84[1];
+    char m88[12];
+    u32  m94[1];
+    char m98[12];
+    u32  mA4[1];
+    char mA8[16];
+    char mB8[16];
+    char mC8[12];
+    u32  mD4[1];
+} D_0015FDB8 __attribute__((section(".sdata"))) = {
+#include "data_inc/D_0015FDB8.inc"
+};

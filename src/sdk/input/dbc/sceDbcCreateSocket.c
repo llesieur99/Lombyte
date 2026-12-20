@@ -33,3 +33,9 @@ s32 sceDbcCreateSocket(void *socket_configuration, s32 port, s32 send_address) {
     }
     return socket_rpc_buffer[9];
 }
+
+const u8 D_00153597 __attribute__((section(".rodata"))) = 0;
+
+const char D_00153598[32] __attribute__((section(".rodata"))) = {
+#include "data_inc/D_00153598.inc"
+};

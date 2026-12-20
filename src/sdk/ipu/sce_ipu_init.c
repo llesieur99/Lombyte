@@ -1,6 +1,7 @@
 #include "types.h"
 #include "rnc/sdk/eetypes.h"
 #include "rnc/sdk/dma.h"
+#include "sda.h"
 
 extern volatile u128 ipu_default_quantization_matrices[] __asm__("D_00133050");
 extern u128          ipu_default_vq_table[] __asm__("D_001330A0");
@@ -46,3 +47,31 @@ void sceIpuInit(void) {
     while (*IPU_CTRL < 0) {
     }
 }
+
+u32 D_00133050_lui[4] __asm__("D_00133050") NOT_SDA = {
+#include "data_inc/D_00133050.inc"
+};
+
+u32 D_00133060[4] = {
+#include "data_inc/D_00133060.inc"
+};
+
+u32 D_00133070[4] = {
+#include "data_inc/D_00133070.inc"
+};
+
+u32 D_00133080[4] = {
+#include "data_inc/D_00133080.inc"
+};
+
+u32 D_00133090[4] = {
+#include "data_inc/D_00133090.inc"
+};
+
+u32 D_001330A0_lui[4] __asm__("D_001330A0") NOT_SDA = {
+#include "data_inc/D_001330A0.inc"
+};
+
+u32 D_001330B0[8] = {
+#include "data_inc/D_001330B0.inc"
+};

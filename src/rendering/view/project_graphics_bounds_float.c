@@ -59,3 +59,5 @@ void project_graphics_bounds_float(
 
 extern __typeof__(project_graphics_bounds_float) func_00237C80
     __attribute__((alias("FUN_00237c80")));
+
+u32 D_00187040[16] = {0};

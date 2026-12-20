@@ -33,3 +33,5 @@ void _quantMatrixExtension(struct MpegDecoder *mpeg) {
         _Error(mpeg, D_00153910);
     }
 }
+
+const u32 D_0015393C __attribute__((section(".rodata"))) = 0;

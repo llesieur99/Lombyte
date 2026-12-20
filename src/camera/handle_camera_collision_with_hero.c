@@ -1,6 +1,7 @@
 #include "types.h"
 #include "rnc/camera/update_cam.h"
 #include "rnc/mobys/moby_spawn.h"
+#include "sda.h"
 
 struct CamColl {
     u8    pad0[0xC4];
@@ -26,3 +27,11 @@ void handle_camera_collision_with_hero(struct UpdateCam *selected_camera) {
 
 extern __typeof__(handle_camera_collision_with_hero) func_001EBE68
     __attribute__((alias("FUN_001ebe68")));
+
+u32 D_001870D0_lui[8] __asm__("D_001870D0") NOT_SDA = {0};
+
+u32 D_001870F0[4] = {0};
+
+u32 D_00187100[4] = {0};
+
+u32 D_00187110[34] = {0};

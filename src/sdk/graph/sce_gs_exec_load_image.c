@@ -36,3 +36,29 @@ s32 sceGsExecLoadImage(u8 *lp, u8 *image_payload) {
     *(volatile u32 *)0x1000A000 = 0x101;
     return 0;
 }
+
+const u16 D_00153202 __attribute__((section(".rodata"))) = {
+#include "data_inc/D_00153202.inc"
+};
+
+const u32 D_00153204 __attribute__((section(".rodata"))) = {
+#include "data_inc/D_00153204.inc"
+};
+
+const struct {
+    u32  m0[16];
+    char m40[48];
+} D_00153208 __attribute__((section(".rodata"))) = {
+#include "data_inc/D_00153208.inc"
+};
+
+const char D_00153278[64] __attribute__((section(".rodata"))) = {
+#include "data_inc/D_00153278.inc"
+};
+
+const struct {
+    char m0[56];
+    u32  m38[60];
+} D_001532B8 __attribute__((section(".rodata"))) = {
+#include "data_inc/D_001532B8.inc"
+};

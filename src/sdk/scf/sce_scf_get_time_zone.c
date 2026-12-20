@@ -22,3 +22,5 @@ int sceScfGetTimeZone(void) {
 
 /* The T10K's time zone, in minutes from UTC (540: UTC+9), like the fallback above. */
 short t10k_time_zone __asm__("D_001330D0") NOT_SDA = 0x21C;
+
+u16 D_001330D2 NOT_SDA = 0;

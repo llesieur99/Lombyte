@@ -19,6 +19,7 @@ void       update_hud(void) __asm__("FUN_001ff780");
 extern s32 D_0015F684;
 
 #include "rnc/ui/hud/update_hud_globals.h"
+#include "sda.h"
 
 void update_hud(void) {
     s32   update_fn;
@@ -128,3 +129,9 @@ __attribute__((alias("FUN_001ff780"))) extern void func_001FF780(void);
 s32 hud_msg_count __asm__("D_0015F680") = 0;
 s32 D_0015F684 = 0;
 s32 hud_msg_y = 0;
+
+u32 D_001993D8_lui[20] __asm__("D_001993D8") NOT_SDA = {0};
+
+u32 D_00199428_lui[20] __asm__("D_00199428") NOT_SDA = {0};
+
+u32 D_0015F68C __attribute__((section(".sdata"))) = 0;

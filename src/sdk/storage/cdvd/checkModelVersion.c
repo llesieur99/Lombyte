@@ -25,3 +25,5 @@ s32 checkModelVersion(void) {
     sceClose(fd);
     return 0x1315670 < atoi((const char *)&rom_version_string[i - 9]);
 }
+
+const u32 D_0015303C __attribute__((section(".rodata"))) = 0;

@@ -166,3 +166,15 @@ LevelMapMarker level_map_markers[20] = {
 };
 
 extern __typeof__(draw_level_selection_map) func_001FD748 __attribute__((alias("FUN_001fd748")));
+
+u32 D_0015F694 __attribute__((section(".sdata"))) = {
+#include "data_inc/D_0015F694.inc"
+};
+
+u32 D_0015F698[2] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_0015F698.inc"
+};
+
+u32 D_0015F6A0[14] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_0015F6A0.inc"
+};

@@ -21,3 +21,12 @@ s32 alloc_work_area(s32 decoder_state, struct MpegWorkArea *area, s32 size, u32 
     _Error(decoder_state, work_area_too_small_message);
     return 0;
 }
+
+const u32 D_00153A54 __attribute__((section(".rodata"))) = 0;
+
+const struct {
+    char m0[60];
+    u32  m3C[3];
+} D_00153A58 __attribute__((section(".rodata"))) = {
+#include "data_inc/D_00153A58.inc"
+};

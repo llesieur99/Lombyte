@@ -4,6 +4,7 @@
 #include "rnc/rendering/screen.h"
 #include "rnc/rendering/view.h"
 #include "rnc/math/fast_math.h"
+#include "sda.h"
 
 void init_view_context(void) __asm__("FUN_001f2c60");
 
@@ -37,3 +38,15 @@ void init_view_context(void) {
 }
 
 extern __typeof__(init_view_context) func_001F2C60 __attribute__((alias("FUN_001f2c60")));
+
+u32 D_0018CF00[2] NOT_SDA = {0};
+
+u32 D_0018CF08[2] NOT_SDA = {0};
+
+u32 D_0018CF10[2] NOT_SDA = {0};
+
+u32 D_0018CF18[2] NOT_SDA = {0};
+
+u32 D_0018CF20[2] NOT_SDA = {0};
+
+u32 D_0018CF28[2] NOT_SDA = {0};

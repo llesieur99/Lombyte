@@ -12,6 +12,7 @@
 #include "rnc/sdk/library/malloc_chunk.h"
 #include "rnc/data_labels.h"
 #include "rnc/sdk/libc/malloc.h"
+#include "sda.h"
 
 struct _reent;
 
@@ -170,3 +171,9 @@ void _free_r(struct _reent *reent_context, void *mem) {
 
     __malloc_unlock(reent_context);
 }
+
+u32 D_0012F788_lui[2] __asm__("D_0012F788") NOT_SDA = {0};
+
+u32 D_0012F790[2] NOT_SDA = {
+#include "data_inc/D_0012F790.inc"
+};

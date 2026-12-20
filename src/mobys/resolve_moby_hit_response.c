@@ -354,3 +354,23 @@ f32 hit_vector_scale_table[4][8] = {
     {1.0f, 0.75f, 1.0f, 1.0f, 1.1f, 0.85f, 1.0f, 1.25f},
     {1.0f, 0.65f, 0.9f, 1.0f, 1.0f, 0.75f, 1.0f,  1.0f},
 };
+
+u32 D_001CC148[154] = {
+#include "data_inc/D_001CC148.inc"
+};
+
+u32 D_001CC3B0[1260] = {
+#include "data_inc/D_001CC3B0.inc"
+};
+
+f32 D_0015FFD0[2] __attribute__((section(".sdata"))) = {
+#include "data_inc/D_0015FFD0.inc"
+};
+
+const struct {
+    char m0[64];
+    char m40[48];
+    u32  m70[32];
+} D_001E8560 __attribute__((section(".rodata"))) = {
+#include "data_inc/D_001E8560.inc"
+};

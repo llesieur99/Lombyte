@@ -53,3 +53,20 @@ s32 sceDbcGetDepNumber(s32 dependency_index) {
     }
     return -0xC;
 }
+
+const u8 D_001535D7 __attribute__((section(".rodata"))) = 0;
+
+const struct {
+    char m0[32];
+    char m20[32];
+    char m40[36];
+    u32  m64[1];
+    char m68[28];
+    u32  m84[1];
+    char m88[28];
+    u32  mA4[1];
+    char mA8[28];
+    u32  mC4[1];
+} D_001535D8 __attribute__((section(".rodata"))) = {
+#include "data_inc/D_001535D8.inc"
+};

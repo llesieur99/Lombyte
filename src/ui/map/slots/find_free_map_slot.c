@@ -1,4 +1,5 @@
 #include "types.h"
+#include "sda.h"
 
 struct Slots {
     s32 used[5];
@@ -27,3 +28,5 @@ s32 find_free_map_slot(s32 reverse) {
 }
 
 extern __typeof__(find_free_map_slot) func_00204EF8 __attribute__((alias("FUN_00204ef8")));
+
+u32 D_001A0368_lui[6] __asm__("D_001A0368") NOT_SDA = {0};

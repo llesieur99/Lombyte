@@ -56,3 +56,6 @@ s32 _pictureData0(MpegDec *decoder) {
     }
     return decode_status == DECODE_STATUS_SUCCESS;
 }
+
+const u8  D_001537FD __attribute__((section(".rodata"))) = 0;
+const u16 D_001537FE __attribute__((section(".rodata"))) = 0;

@@ -28,3 +28,6 @@ void set_sound_handle_id(u32 id, s64 playback_record_address) {
 extern __typeof__(set_sound_handle_id) func_00216B68 __attribute__((alias("FUN_00216b68")));
 
 const char sound_handle_id_conflict_diagnostic[] __asm__("D_00160068") = "wtf\n";
+
+u8  D_0016006D __attribute__((section(".sdata"))) = 0;
+u16 D_0016006E __attribute__((section(".sdata"))) = 0;
