@@ -1,6 +1,6 @@
 /* Level 04 .lit from 0x0015EF00 to 0x00161F60 that no named object holds yet:
- * each block is what the level loads at its address, its values written at
- * build time from your level records (scripts/data-values.py), checked by make overlays. */
+ * each block is what the level loads at its address. Its values come from your own
+ * level records (scripts/data_in_c.py), checked by make overlays. */
 #include "types.h"
 
 u32 D_L04_0015EF00[16] = {

@@ -76,7 +76,7 @@ once must name the copy the level's word points to.
 Level bytes that no named object holds yet are blocks in
 `src/overlays/lNN/data/`: each declares what it holds, and its values come
 from your own level records through `include/data_inc/lNN/<label>.inc`,
-which `scripts/data-values.py` writes from `config/us/data_values.tsv` before
+which `scripts/data_in_c.py generate` writes from `config/us/data_in_c.tsv` before
 `make overlays` builds (gitignored: no level bytes are committed). Naming and
 typing one means moving it to the file that reads it, like any data.
 

@@ -1,6 +1,6 @@
 /* Level 18 .data from 0x001EE628 to 0x001F2CB0 that no named object holds yet:
- * each block is what the level loads at its address, its values written at
- * build time from your level records (scripts/data-values.py), checked by make overlays. */
+ * each block is what the level loads at its address. Its values come from your own
+ * level records (scripts/data_in_c.py), checked by make overlays. */
 #include "types.h"
 
 u32 D_L18_001EE628[1402] = {0};

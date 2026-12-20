@@ -8,7 +8,7 @@ config/us/SCUS_971.99
 # own disc image by scripts/overlay-extract.py, never committed here
 config/us/overlays/
 # Values of the data in C, written from your own executable and level records
-# by scripts/data-values.py: retail bytes, never committed
+# by scripts/data_in_c.py: retail bytes, never committed
 include/data_inc/
 
 # Disc images / build output (drop a legally owned dump into dumps/)

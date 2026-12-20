@@ -1,6 +1,6 @@
 /* Level 03 .data from 0x001E0244 to 0x001E3820 that no named object holds yet:
- * each block is what the level loads at its address, its values written at
- * build time from your level records (scripts/data-values.py), checked by make overlays. */
+ * each block is what the level loads at its address. Its values come from your own
+ * level records (scripts/data_in_c.py), checked by make overlays. */
 #include "types.h"
 
 u32 D_L03_001E0244[127] = {0};
