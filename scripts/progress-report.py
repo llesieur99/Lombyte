@@ -204,12 +204,24 @@ def read_level_data(repo: Path) -> dict[int, int]:
                 spans.setdefault(int(level), []).append((int(address, 16), int(size)))
     out: dict[int, int] = {}
     for level, rows in spans.items():
-        covered, end = 0, 0
+        merged: list[list[int]] = []
         for address, size in sorted(rows):
-            covered += max(0, address + size - max(address, end))
-            end = max(end, address + size)
-        out[level] = covered
+            if merged and address <= merged[-1][1]:
+                merged[-1][1] = max(merged[-1][1], address + size)
+            else:
+                merged.append([address, address + size])
+        # only bytes inside the sections the level's total counts (a bss object
+        # is proven too, but bss is not in the total)
+        counted = counted_level_sections(folder / f"level-{level:02d}.json")
+        out[level] = sum(max(0, min(end, hi) - max(start, lo))
+                         for start, end in merged for lo, hi in counted)
     return out
+
+
+def counted_level_sections(path: Path) -> list[tuple[int, int]]:
+    """[start, end) of the level's LEVEL_DATA sections, the ones its data total counts."""
+    sections = json.loads(path.read_text()).get("sections", []) if path.is_file() else []
+    return [(sec["addr"], sec["addr"] + sec["size"]) for sec in sections if sec["name"] in LEVEL_DATA]
 
 
 def zero_level_data(repo: Path) -> int:

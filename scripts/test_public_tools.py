@@ -380,9 +380,12 @@ class ProgressReportTests(unittest.TestCase):
             overlays = repo / "config" / "us" / "levels"
             overlays.mkdir(parents=True)
             (overlays / "level-02.json").write_text(json.dumps({"sections": [
-                {"name": ".lit", "size": 64}, {"name": ".bss", "size": 999},
-                {"name": ".data", "size": 192}, {"name": ".text", "size": 4096}]}))
-            (overlays / "data.tsv").write_text("# name\tsize\nD_L02_00160000\t12\n")
+                {"name": ".lit", "addr": 0x160000, "size": 64},
+                {"name": ".bss", "addr": 0x160040, "size": 999},
+                {"name": ".data", "addr": 0x160440, "size": 192},
+                {"name": ".text", "addr": 0x160500, "size": 4096}]}))
+            # a bss object is proven but not counted: bss is not in the total
+            (overlays / "data.tsv").write_text("# name\tsize\nD_L02_00160000\t12\nD_L02_00160040\t8\n")
             report = self._build(repo, {})
         self.assertEqual(report["measures"]["total_data"], str(0x100 + 0x80 + 64 + 192))
         self.assertEqual(report["measures"]["matched_data"], str(16 + 12))
