@@ -2764,8 +2764,7 @@ extern char drek_boss_firing_particle_increment_range_end_gp[4] __asm__("D_L18_0
 extern char drek_boss_firing_particle_lifetime_range_start_frames_gp[4] __asm__("D_L18_00162428")
     __attribute__((sda));
 
-char drek_boss_firing_particle_lifetime_range_end_frames_gp[4] __asm__("D_L18_0016242C") = {
-    0x28, 0, 0, 0};
+int drek_boss_firing_particle_lifetime_range_end_frames_gp __asm__("D_L18_0016242C") = 0x28;
 
 extern char drek_boss_firing_particle_velocity_multiplier_gp[4] __asm__("D_L18_00162430")
     __attribute__((sda));
@@ -2781,8 +2780,7 @@ extern char
     drek_boss_firing_secondary_effect_lifetime_range_start_frames_gp[4] __asm__("D_L18_00162444")
         __attribute__((sda));
 
-char drek_boss_firing_secondary_effect_lifetime_range_end_frames_gp[4] __asm__("D_L18_00162448") = {
-    0x28, 0, 0, 0};
+int drek_boss_firing_secondary_effect_lifetime_range_end_frames_gp __asm__("D_L18_00162448") = 0x28;
 
 extern char drek_boss_firing_secondary_effect_initial_size_gp[4] __asm__("D_L18_0016244C")
     __attribute__((sda));
@@ -2830,7 +2828,7 @@ void spawn_drek_boss_firing_effects(char *moby, void *effect_position) {
                              scaled_emission_direction,
                              scale_game_frames(random_int_between(
                                  *(int *)&drek_boss_firing_particle_lifetime_range_start_frames_gp,
-                                 *(int *)&drek_boss_firing_particle_lifetime_range_end_frames_gp)),
+                                 drek_boss_firing_particle_lifetime_range_end_frames_gp)),
                              0x7F,
                              0xFFFFFF,
                              random_particle_parameter,
@@ -2857,7 +2855,7 @@ void spawn_drek_boss_firing_effects(char *moby, void *effect_position) {
                 *(int *)&drek_boss_firing_secondary_effect_final_color_gp,
                 scale_game_frames(random_int_between(
                     *(int *)&drek_boss_firing_secondary_effect_lifetime_range_start_frames_gp,
-                    *(int *)&drek_boss_firing_secondary_effect_lifetime_range_end_frames_gp)),
+                    drek_boss_firing_secondary_effect_lifetime_range_end_frames_gp)),
                 1,
                 *(float *)&drek_boss_firing_secondary_effect_initial_size_gp);
         }

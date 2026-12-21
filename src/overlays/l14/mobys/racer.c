@@ -105,7 +105,6 @@ void level14_racer_update(struct Moby *racer_moby) __asm__("FUN_L14_002d5f40");
 void level14_racer_update(struct Moby *m) __asm__("FUN_L14_002d5f40");
 
 s32 level14_racer_path_follow_initial_timer_frames_gp = 0x78;
-s32 level14_racer_exit_debris_path_initialization_scale_gp = 0x41500000;
 
 /* Moby class 211 */
 void level14_racer_update(struct Moby *racer_moby) {

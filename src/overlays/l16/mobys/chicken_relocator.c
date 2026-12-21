@@ -64,12 +64,15 @@ extern void  build_spherical_offset(float, float, float, void *) __asm__("FUN_00
 
 #include "rnc/overlay/l16/mobys/chicken_relocator_globals.h"
 
-float        reposition_effect_velocity_elevation_degrees_gp __asm__("D_L16_001618E8") = 7e+01f;
-float        reposition_effect_velocity_scale_range_start_gp __asm__("D_L16_001618EC") = 5.0f;
-float        reposition_effect_velocity_scale_range_end_gp __asm__("D_L16_001618F0") = 9.0f;
-float        reposition_effect_spawn_z_offset_gp __asm__("D_L16_001618F4") = 0.25f;
+extern float reposition_effect_velocity_elevation_degrees_gp __asm__("D_L16_001618E8")
+    __attribute__((sda));
+extern float reposition_effect_velocity_scale_range_start_gp __asm__("D_L16_001618EC")
+    __attribute__((sda));
+extern float reposition_effect_velocity_scale_range_end_gp __asm__("D_L16_001618F0")
+    __attribute__((sda));
+extern float reposition_effect_spawn_z_offset_gp __asm__("D_L16_001618F4") __attribute__((sda));
 extern float reposition_effect_radius_range_start_gp __asm__("D_L16_001618F8") __attribute__((sda));
-float        reposition_effect_radius_range_end_gp __asm__("D_L16_001618FC") = 0.35f;
+extern float reposition_effect_radius_range_end_gp __asm__("D_L16_001618FC") __attribute__((sda));
 void         reposition_moby_with_collision_check(struct Moby *moby,
                                                   void        *new_position) __asm__("FUN_L16_002c44f0");
 

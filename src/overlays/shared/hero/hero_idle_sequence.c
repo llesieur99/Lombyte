@@ -434,7 +434,8 @@ extern f32 D_0015EE18 __asm__("D_0015EE18");
 
 #include "rnc/overlay/shared/hero/hero_idle_sequence_globals.h"
 
-s32         hero_extra_manipulator_attachment_indices_gp __asm__("D_L00_0015F6F8") = 2;
+extern s32 hero_extra_manipulator_attachment_indices_gp __asm__("D_L00_0015F6F8")
+    __attribute__((sda));
 extern u128 hero_extra_manipulator_initial_quaternions[] __asm__("D_L00_0017C1E0");
 extern u128 hero_extra_manipulator_initial_scales[] __asm__("D_L00_0017C220");
 extern u128 hero_extra_manipulator_initial_translations[] __asm__("D_L00_0017C260");

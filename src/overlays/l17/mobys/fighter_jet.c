@@ -1125,7 +1125,6 @@ int l17_fighter_jet_startup_speed_ramp_count_limit __asm__("D_L17_00162000") = 1
 
 #include "rnc/overlay/l17/mobys/fighter_jet_data/update_fighter_jet_flight_7.h"
 
-float fighter_jet_cruise_speed_gp = 0.4f;
 float fighter_jet_boost_speed_limit_gp = 0.5f;
 float fighter_jet_boost_speed_step_gp = 0.035f;
 float fighter_jet_cruise_speed_return_factor_gp = 0.1f;

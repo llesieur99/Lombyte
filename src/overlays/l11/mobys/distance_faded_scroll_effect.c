@@ -5914,12 +5914,11 @@ void emit_oil_tanker_render_batches_with_pair_offset(int pair_index) {
 /* Ported from rac1-decomp (src/overlays/l11_pokitaru/vendor_0031EFC0.c: func_L11_0031FDA0), where it is exact; names translated to the US level program. */
 
 extern int D_L11_00162610; /* no foreign declaration */
-char distance_faded_effect_texture_2c_fixed_alpha_gp[4] __asm__("D_L11_001625C8") = {0x40, 0, 0, 0};
+int        distance_faded_effect_texture_2c_fixed_alpha_gp __asm__("D_L11_001625C8") = 0x40;
 
-char distance_faded_effect_texture_2a_pair_zero_fixed_alpha_gp[4] __asm__("D_L11_001625E8") = {
-    0x20, 0, 0, 0};
+int distance_faded_effect_texture_2a_pair_zero_fixed_alpha_gp __asm__("D_L11_001625E8") = 0x20;
 
-char distance_faded_effect_texture_2b_fixed_alpha_gp[4] __asm__("D_L11_001625F8") = {0x30, 0, 0, 0};
+int distance_faded_effect_texture_2b_fixed_alpha_gp __asm__("D_L11_001625F8") = 0x30;
 
 void draw_level11_distance_faded_effect_batches(struct Moby *moby) __asm__("FUN_L11_0031e930");
 
@@ -5941,8 +5940,8 @@ void draw_level11_distance_faded_effect_batches(struct Moby *moby) {
     }
     if (flag) {
         vu1_add_g_sregister(6, get_effect_texture(0x2C));
-        vu1_add_g_sregister(
-            0x42, ((long)*(int *)&distance_faded_effect_texture_2c_fixed_alpha_gp << 32) | 0x44);
+        vu1_add_g_sregister(0x42,
+                            ((long)distance_faded_effect_texture_2c_fixed_alpha_gp << 32) | 0x44);
         emit_render_batches_with_pair_offset(0);
     }
     if (*(unsigned char *)&D_L11_00162610 != 0 && flag) {
@@ -5964,16 +5963,15 @@ void draw_level11_distance_faded_effect_batches(struct Moby *moby) {
     }
     vu1_add_g_sregister(6, get_effect_texture(0x2A));
     vu1_add_g_sregister(
-        0x42,
-        ((long)*(int *)&distance_faded_effect_texture_2a_pair_zero_fixed_alpha_gp << 32) | 0x48);
+        0x42, ((long)distance_faded_effect_texture_2a_pair_zero_fixed_alpha_gp << 32) | 0x48);
     emit_oil_tanker_render_batches_with_pair_offset(0);
     vu1_add_g_sregister(0x42,
                         ((long)distance_faded_effect_texture_2a_pair_one_fixed_alpha << 32) | 0x48);
     emit_oil_tanker_render_batches_with_pair_offset(1);
     if (flag) {
         vu1_add_g_sregister(6, get_effect_texture(0x2B));
-        vu1_add_g_sregister(
-            0x42, ((long)*(int *)&distance_faded_effect_texture_2b_fixed_alpha_gp << 32) | 0x48);
+        vu1_add_g_sregister(0x42,
+                            ((long)distance_faded_effect_texture_2b_fixed_alpha_gp << 32) | 0x48);
         queue_oil_tanker_front_texture_2b_batches(0);
     }
 }

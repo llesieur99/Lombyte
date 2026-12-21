@@ -968,5 +968,3 @@ float deplanetizer_three_quad_local_vertices[4][4] __asm__("D_L18_001DFBD0") = {
 };
 
 int deplanetizer_camera_quad_end_frame_gp __asm__("D_L18_001624A0") = 0x17c;
-
-float beam_effect_default_length = 8.0f;

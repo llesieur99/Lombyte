@@ -65,7 +65,7 @@ extern unsigned char D_00141968_r[] __asm__("D_00141968");
 extern Moby         *D_L10_0015FFD8_c2 __asm__("D_L10_0015FFD8");      /* no foreign declaration */
 extern int   D_0015EEA4_gp __asm__("D_0015EEA4") __attribute__((sda)); /* no foreign declaration */
 extern Moby *l10_conditional_help_moby_list_head __asm__("D_L10_0015FFE4");
-int          hero_inside_conditional_help_volume __asm__("D_L10_00161F38") = 0;
+extern int   hero_inside_conditional_help_volume __asm__("D_L10_00161F38") __attribute__((sda));
 
 extern unsigned char l10_help_message_2710_gate[] __asm__("D_00141B10");
 extern unsigned char l10_help_message_2711_gate[] __asm__("D_00141B18");
