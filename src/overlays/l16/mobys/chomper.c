@@ -251,14 +251,13 @@ typedef struct {
 
 #include "rnc/overlay/l16/mobys/chomper_globals.h"
 
-extern float chomper_knockback_horizontal_speed_approach_rate_gp __asm__("D_L16_00161E58")
-    __attribute__((sda));
-extern float chomper_knockback_gravity_gp __asm__("D_L16_00161E54") __attribute__((sda));
-extern float chomper_knockback_vertical_speed_gp __asm__("D_L16_00161E5C") __attribute__((sda));
-extern float chomper_knockback_horizontal_speed_gp __asm__("D_L16_00161E60") __attribute__((sda));
-extern int   FUN_L00_0025ff38(void *, void *, float, int, int, void *, int);
-extern void  trooper_knockback_arc(void *, float *, void *, void *) __asm__("FUN_L00_0025ab48");
-extern void  start_hit_color_flash(void *m, short *p) __asm__("FUN_L00_0025d458");
+float       chomper_knockback_horizontal_speed_approach_rate_gp __asm__("D_L16_00161E58") = 2e+01f;
+float       chomper_knockback_gravity_gp __asm__("D_L16_00161E54") = 2e+01f;
+float       chomper_knockback_vertical_speed_gp __asm__("D_L16_00161E5C") = 8.0f;
+float       chomper_knockback_horizontal_speed_gp __asm__("D_L16_00161E60") = 15.0f;
+extern int  FUN_L00_0025ff38(void *, void *, float, int, int, void *, int);
+extern void trooper_knockback_arc(void *, float *, void *, void *) __asm__("FUN_L00_0025ab48");
+extern void start_hit_color_flash(void *m, short *p) __asm__("FUN_L00_0025d458");
 
 void update_chomper_hit_reaction_and_target(void *chomper_instance) {
     enum {

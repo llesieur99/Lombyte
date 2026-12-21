@@ -1,7 +1,6 @@
 #include "types.h"
 #include "rnc/audio/music/music_stream_state.h"
 #include "rnc/streaming/disc_table.h"
-#include "sda.h"
 
 extern void music_primary_preseek_callback() __asm__("func_00216A20");
 extern void snd_play_vag_stream_by_loc_ex_cb(
@@ -46,5 +45,3 @@ void music_preseek_track(s32 track, s32 track_flags, s32 volume) {
 }
 
 extern __typeof__(music_preseek_track) func_00215B68 __attribute__((alias("FUN_00215b68")));
-
-u32 D_00137B80_lui[2] __asm__("D_00137B80") NOT_SDA = {0};

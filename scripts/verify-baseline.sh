@@ -43,9 +43,6 @@ cp "$PROJECT_ROOT/config/us/checksum.sha1" "$BASELINE_ROOT/config/us/checksum.sh
 cp "$PROJECT_ROOT/config/us/undefined_syms.txt" "$BASELINE_ROOT/config/us/undefined_syms.txt"
 cp "$PROJECT_ROOT/config/us/undefined_funcs_auto.txt" "$BASELINE_ROOT/config/us/undefined_funcs_auto.txt" 2>/dev/null || true
 cp "$PROJECT_ROOT/config/us/symbol_addrs.txt" "$BASELINE_ROOT/config/us/symbol_addrs.txt" 2>/dev/null || true
-# Values of the executable's data in C come from your own executable
-# (scripts/data_in_c.py writes include/data_inc/, gitignored).
-"$VENV/bin/python" "$PROJECT_ROOT/scripts/data_in_c.py" generate --boot
 cp -a "$PROJECT_ROOT/include/." "$BASELINE_ROOT/include/"
 cp -a "$PROJECT_ROOT/src/." "$BASELINE_ROOT/src/"
 touch "$BASELINE_ROOT/config/us/undefined_syms_auto.txt"

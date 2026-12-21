@@ -108,6 +108,12 @@ FUN_L00_0025ff38_p(struct Moby *, void *, int, int, void *, int, float) __asm__(
    spawns and fires a projectile (pvars 0x160) and dies by explosion or by reaching the end of its path. */
 void psytcopus_update(struct Moby *m) __asm__("FUN_L11_00310180");
 
+float psytcopus_knockback_base_gravity_gp = 2e+01f;
+float psytcopus_hurt_knockback_base_vertical_speed_gp = 4.0f;
+float psytcopus_hurt_knockback_base_horizontal_speed_gp = 4.0f;
+float psytcopus_death_knockback_base_vertical_speed_gp = 8.0f;
+float psytcopus_death_knockback_base_horizontal_speed_gp = 8.0f;
+
 /* Moby class 1231 */
 void psytcopus_update(struct Moby *psytcopus) {
     struct PokiPathVars *psytcopus_vars = (struct PokiPathVars *)psytcopus->pvars;

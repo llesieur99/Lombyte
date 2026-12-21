@@ -56,8 +56,7 @@ extern char rocket_strike_fighter_missing_flight_path_error_format[] __asm__("D_
 
 extern char rocket_strike_fighter_empty_flight_path_error_format[] __asm__("D_L14_001FCED0");
 
-extern s32 rocket_strike_fighter_respawn_delay_frames_gp __asm__("D_L14_00161F8C")
-    __attribute__((sda));
+s32 rocket_strike_fighter_respawn_delay_frames_gp __asm__("D_L14_00161F8C") = 0x1f4;
 
 extern void FUN_L00_0025f090(void *, void *, int, float, float);
 
@@ -262,22 +261,19 @@ void rocket_strike_fighter_update(struct Moby *moby) {
         moby_vars->sound = allocate_voice_for_target_entry(0, 4, moby);
 }
 
-extern f32 rocket_strike_fighter_exhaust_base_row0_offset_gp __asm__("D_L14_00161F60")
-    __attribute__((sda));
+f32 rocket_strike_fighter_exhaust_base_row0_offset_gp __asm__("D_L14_00161F60") = -5.75f;
 
-extern f32 rocket_strike_fighter_exhaust_paired_emitter_offset_gp __asm__("D_L14_00161F64")
-    __attribute__((sda));
+f32 rocket_strike_fighter_exhaust_paired_emitter_offset_gp __asm__("D_L14_00161F64") = 0.5f;
 
-extern f32 rocket_strike_fighter_exhaust_base_row2_offset_gp __asm__("D_L14_00161F68")
-    __attribute__((sda));
+f32 rocket_strike_fighter_exhaust_base_row2_offset_gp __asm__("D_L14_00161F68") = 0.3f;
 
-extern f32 rocket_strike_fighter_exhaust_ring_row0_offset_gp __asm__("D_L14_00161F6C")
-    __attribute__((sda));
+f32 rocket_strike_fighter_exhaust_ring_row0_offset_gp __asm__("D_L14_00161F6C") = 0.25f;
 
-extern f32 rocket_strike_fighter_exhaust_grey_puff_row0_offset_gp __asm__("D_L14_00161F70")
-    __attribute__((sda));
+f32 rocket_strike_fighter_exhaust_grey_puff_row0_offset_gp __asm__("D_L14_00161F70") = -0.5f;
 
 #include "rnc/overlay/l14/mobys/rocket_strike_fighter_data/spawn_rocket_strike_fighter_exhaust.h"
+
+s32 rocket_strike_fighter_exhaust_paired_puff_color_gp = 0x7f204080;
 
 void spawn_rocket_strike_fighter_exhaust(struct Moby *moby) {
     Vec4     step;
@@ -412,19 +408,15 @@ extern u8 *D_L14_00167500 NOT_SDA;
 
 extern float vector_length_xy(void *);
 
-extern float rocket_strike_fighter_flight_spring_strength_gp __asm__("D_L14_00161F7C")
-    __attribute__((sda));
+float rocket_strike_fighter_flight_spring_strength_gp __asm__("D_L14_00161F7C") = 0.01f;
 
-extern float rocket_strike_fighter_flight_spring_damping_gp __asm__("D_L14_00161F80")
-    __attribute__((sda));
+float rocket_strike_fighter_flight_spring_damping_gp __asm__("D_L14_00161F80") = 0.2f;
 
-extern float rocket_strike_fighter_bank_angle_scale_gp __asm__("D_L14_00161F84")
-    __attribute__((sda));
+float rocket_strike_fighter_bank_angle_scale_gp __asm__("D_L14_00161F84") = 0.87266463f;
 
-extern float rocket_strike_fighter_bank_yaw_error_scale_gp __asm__("D_L14_00161F88")
-    __attribute__((sda));
+float rocket_strike_fighter_bank_yaw_error_scale_gp __asm__("D_L14_00161F88") = 0.025307275f;
 
-extern float rocket_strike_fighter_path_step_rate_gp __asm__("D_L14_00161F78") __attribute__((sda));
+float rocket_strike_fighter_path_step_rate_gp __asm__("D_L14_00161F78") = 12.0f;
 
 int advance_rocket_strike_fighter_along_flight_path(struct Moby *moby) {
     char *moby_vars = (char *)moby->pvars;

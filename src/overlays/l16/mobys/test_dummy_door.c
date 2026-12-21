@@ -27,8 +27,8 @@ extern s32 SubtractIntegerWithClamp(s32);
 
 #include "rnc/overlay/l16/mobys/test_dummy_door_globals.h"
 
-extern float test_dummy_door_height_offset_gp __asm__("D_L16_00161A84") __attribute__((sda));
-extern int   last_test_dummy_door_sound_request_frame_gp __asm__("D_L16_00161A88")
+float      test_dummy_door_height_offset_gp __asm__("D_L16_00161A84") = 3.0f;
+extern int last_test_dummy_door_sound_request_frame_gp __asm__("D_L16_00161A88")
     __attribute__((sda));
 void test_dummy_door_update(struct Moby *moby) __asm__("FUN_L16_002d5cb8");
 

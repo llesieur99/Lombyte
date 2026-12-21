@@ -68,10 +68,10 @@ struct RailTaxiVars {
     s32 unkE4;      /* 0xE4: set to -1 on arrival */
 };
 
-s32        taxi_path_point_debug_draw_enabled_gp __asm__("D_L03_00161B04") = 0;
-extern f32 rail_flyer_max_speed_gp __asm__("D_L03_00161B08") __attribute__((sda));
-extern f32 rail_flyer_pitch_acceleration_degrees_gp __asm__("D_L03_00161B10") __attribute__((sda));
-extern f32 rail_flyer_roll_acceleration_degrees_gp __asm__("D_L03_00161B18") __attribute__((sda));
+s32 taxi_path_point_debug_draw_enabled_gp __asm__("D_L03_00161B04") = 0;
+f32 rail_flyer_max_speed_gp __asm__("D_L03_00161B08") = 18.0f;
+f32 rail_flyer_pitch_acceleration_degrees_gp __asm__("D_L03_00161B10") = 1.8e+02f;
+f32 rail_flyer_roll_acceleration_degrees_gp __asm__("D_L03_00161B18") = 45.0f;
 
 extern s32 D_L03_0015F594 __attribute__((sda));
 extern void
@@ -286,8 +286,8 @@ typedef struct {
     f32 roll_vel;  /* 0x70 */
 } RailFlyerVars;
 
-extern f32 rail_flyer_speed_acceleration_gp __asm__("D_L03_00161B0C") __attribute__((sda));
-extern f32 rail_flyer_yaw_acceleration_degrees_gp __asm__("D_L03_00161B14") __attribute__((sda));
+f32        rail_flyer_speed_acceleration_gp __asm__("D_L03_00161B0C") = 4.5f;
+f32        rail_flyer_yaw_acceleration_degrees_gp __asm__("D_L03_00161B14") = 45.0f;
 extern f32 D_L03_00161B1C __attribute__((sda));
 extern f32 advance_accelerated_scalar(f32 *, f32, f32, f32, f32, f32 *) __asm__("FUN_00213f38");
 extern s32 play_moby_sound(s32, s32, void *, s32) __asm__("FUN_L00_0028dc90");
@@ -367,13 +367,11 @@ s32 advance_moby_along_rail_path(struct Moby *rail_moby, s32 path, s32 *snd) {
 /* Sets two speed pairs on a moby's data from level constants scaled by degrees-to-radians and the frame scale. */
 /* Ported from rac1-decomp (src/overlays/l03_kerwan/vendor_002CB280.c: func_L03_002D5008), where it is exact; names translated to the US level program. */
 
-extern float taxi_bobbing_amplitude_gp __asm__("D_L03_00161AF0") __attribute__((sda));
-extern float taxi_bobbing_phase_rate_degrees_gp __asm__("D_L03_00161AF4") __attribute__((sda));
-extern float taxi_rocking_amplitude_gp __asm__("D_L03_00161AF8") __attribute__((sda));
-extern float taxi_rocking_first_phase_rate_degrees_gp __asm__("D_L03_00161AFC")
-    __attribute__((sda));
-extern float taxi_rocking_second_phase_rate_degrees_gp __asm__("D_L03_00161B00")
-    __attribute__((sda));
+float       taxi_bobbing_amplitude_gp __asm__("D_L03_00161AF0") = 0.2f;
+float       taxi_bobbing_phase_rate_degrees_gp __asm__("D_L03_00161AF4") = 1.2e+02f;
+float       taxi_rocking_amplitude_gp __asm__("D_L03_00161AF8") = 0.07853982f;
+float       taxi_rocking_first_phase_rate_degrees_gp __asm__("D_L03_00161AFC") = 7e+01f;
+float       taxi_rocking_second_phase_rate_degrees_gp __asm__("D_L03_00161B00") = 1e+02f;
 extern void update_moby_vertical_oscillation(float, float, char *, float *, float *) __asm__("FUN_L00_00262b00");
 extern void update_moby_rotation_oscillation(char *, char *, char *, float, float, float) __asm__("FUN_L00_00262b80");
 

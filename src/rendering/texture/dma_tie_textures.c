@@ -49,15 +49,3 @@ extern __typeof__(dma_tie_textures) func_00235640 __attribute__((alias("FUN_0023
 s32 max_tie_texture_dma_size = 0;
 
 const char tie_texture_overflow_message[] __asm__("D_001E8A50") = "tie texture overflow\n";
-
-u32 D_00160F78 __attribute__((section(".sdata"))) = 0;
-
-f32 D_00160F7C[45] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_00160F7C.inc"
-};
-
-const u16 D_001E8A66 __attribute__((section(".rodata"))) = 0;
-
-const u32 D_001E8A68[2] __attribute__((section(".rodata"))) = {
-#include "data_inc/D_001E8A68.inc"
-};

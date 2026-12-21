@@ -518,7 +518,3 @@ void draw_map_overlay(void) {
 extern __typeof__(draw_map_overlay) func_00205640 __attribute__((alias("FUN_00205640")));
 
 char no_map_available_text[] __asm__("D_001E8068") = "No Map Available";
-
-u8 D_001E8079  NOT_SDA = 0;
-u16 D_001E807A NOT_SDA = 0;
-u32 D_001E807C NOT_SDA = 0;

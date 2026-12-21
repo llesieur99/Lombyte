@@ -50,5 +50,3 @@ SurfaceHeightTile *surface_height_tiles = 0;
 ZoneBox *occl_cell_table = 0;
 
 s32 occl_cell_count = 0;
-
-u32 D_0016119C __attribute__((section(".sdata"))) = 0;

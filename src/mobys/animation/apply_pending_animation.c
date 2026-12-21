@@ -41,7 +41,3 @@ void apply_pending_animation(struct Anim *anim) {
 }
 
 extern __typeof__(apply_pending_animation) func_001FF418 __attribute__((alias("FUN_001ff418")));
-
-u32 D_0015FF14[2] __attribute__((section(".sdata"))) = {0};
-
-u32 D_0015FF1C[2] __attribute__((section(".sdata"))) = {0};

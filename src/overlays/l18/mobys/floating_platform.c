@@ -41,8 +41,7 @@ extern float D_L18_0015F638 __attribute__((sda));
 
 #include "rnc/overlay/l18/mobys/floating_platform_globals.h"
 
-extern float floating_platform_sink_trigger_distance_gp __asm__("D_L18_00161A5C")
-    __attribute__((sda));
+float floating_platform_sink_trigger_distance_gp __asm__("D_L18_00161A5C") = 1e+01f;
 
 #include "rnc/overlay/l18/mobys/floating_platform_data/floating_platform_update.h"
 
@@ -55,6 +54,13 @@ extern void update_entity_matrix(void *, void *, void *, void *) __asm__("FUN_L0
 /* Ported from rac1-decomp nonmatching/l18_veldin2/func_L18_002D96B0.c (func_L18_002D96B0) */
 /* Sinking platform update: arms its tilt, then sinks it under the hero until it is removed. */
 void floating_platform_update(struct Moby *moby) __asm__("FUN_L18_002d82c0");
+
+float floating_platform_sink_acceleration_config_84_nonzero_gp = 0.5f;
+float floating_platform_sink_acceleration_config_84_zero_gp = 2.0f;
+float floating_platform_tilt_rate_degrees_config_84_nonzero_gp = 2.0f;
+float floating_platform_tilt_rate_degrees_config_84_zero_gp = 2e+01f;
+float floating_platform_motion_scale_input_start_gp = 3.0f;
+float floating_platform_motion_scale_input_end_gp = 12.0f;
 
 /* Moby classes 481, 587, 810 */
 void floating_platform_update(struct Moby *moby) {
@@ -185,8 +191,8 @@ void floating_platform_update(struct Moby *moby) {
     update_entity_matrix(floating_platform_update_private_vars + 0x20, delta, old_rot, &moby->rot);
 }
 
-extern float floating_platform_bob_amplitude_gp __asm__("D_L18_00161A48") __attribute__((sda));
-extern float floating_platform_bob_phase_rate_gp __asm__("D_L18_00161A4C") __attribute__((sda));
+float floating_platform_bob_amplitude_gp __asm__("D_L18_00161A48") = 0.3f;
+float floating_platform_bob_phase_rate_gp __asm__("D_L18_00161A4C") = 1.2e+02f;
 
 void update_floating_platform_tilt_and_bob(struct Moby *moby) {
     char *floating_platform_private_vars = (char *)moby->pvars;

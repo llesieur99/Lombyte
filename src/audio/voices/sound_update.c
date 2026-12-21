@@ -414,17 +414,3 @@ s32 sound_update(void) {
 }
 
 extern __typeof__(sound_update) func_0022CA50 __attribute__((alias("FUN_0022ca50")));
-
-u32 D_0013E598[2] NOT_SDA = {0};
-
-u32 D_0013E5A0[8] = {0};
-
-u32 D_0013E5C0[8] = {0};
-
-u32 D_0013E5E0[4] = {0};
-
-u32 D_0013E5F0[20] = {0};
-
-u32 D_0013E640[472] = {0};
-
-u32 D_0013EDA0[308] = {0};

@@ -46,7 +46,3 @@ s32 vif1_dma_interrupt_handler(s32 cause) {
     CpuEnableInt();
     return 0;
 }
-
-u32 D_00160EF8[2] __attribute__((section(".sdata"))) = {0};
-
-u32 D_00160F00[1] __attribute__((section(".sdata"))) = {0};

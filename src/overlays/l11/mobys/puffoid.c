@@ -101,10 +101,10 @@ extern float D_L11_001622CC __attribute__((sda));
 
 #include "rnc/overlay/l11/mobys/puffoid_data/puffoid_update.h"
 
-extern float l11_puffoid_jump_gravity __asm__("D_L11_001622F0") __attribute__((sda));
-extern void  update_puffoid_damage_and_path_goal(struct Moby *) __asm__("FUN_L11_00315968");
-extern void  update_moby_target_heading_and_conditional_movement(
-     char *moby, float *target_position) __asm__("FUN_L11_00315f58");
+float       l11_puffoid_jump_gravity __asm__("D_L11_001622F0") = 2e+01f;
+extern void update_puffoid_damage_and_path_goal(struct Moby *) __asm__("FUN_L11_00315968");
+extern void update_moby_target_heading_and_conditional_movement(
+    char *moby, float *target_position) __asm__("FUN_L11_00315f58");
 extern short count_group_puffoids_in_states_13_to_17(struct Moby *self) __asm__("FUN_L11_00316090");
 extern void  spawn_4318(struct Moby *, int, void *, float) __asm__("FUN_L00_00263ac8");
 extern void  FUN_L00_0025a120_4318(struct Moby *) __asm__("FUN_L00_0025a120");
@@ -124,6 +124,10 @@ extern int   FUN_L00_002dc9f0_4318(struct Moby *, void *) __asm__("FUN_L00_002dc
 /* Update for the class 0x4DE creature: spawns on a path or a carrier moby, wanders, chases and attacks
    the target, jumps between path points, and smokes while it dies. */
 void puffoid_update(struct Moby *moby) __asm__("FUN_L11_00314318");
+
+float puffoid_spray_target_distance_metric_threshold_gp = 12.0f;
+float puffoid_chase_heading_offset_limit_degrees_gp = 3e+01f;
+float puffoid_jump_horizontal_speed_gp = 4.0f;
 
 /* Moby class 1246 */
 void puffoid_update(struct Moby *moby) {
@@ -669,18 +673,23 @@ extern float D_L11_001622CC __attribute__((sda));
 
 #include "rnc/overlay/l11/mobys/puffoid_data/update_puffoid_damage_and_path_goal_3.h"
 
+float puffoid_hit_motion_time_squared_scale_gp = 2e+01f;
+
 #include "rnc/overlay/l11/mobys/puffoid_globals.h"
 
-extern float puffoid_hit_knockback_vertical_scale_gp __asm__("D_L11_001622D4") __attribute__((sda));
+float puffoid_hit_knockback_vertical_scale_gp __asm__("D_L11_001622D4") = 6.0f;
 
 #include "rnc/overlay/l11/mobys/puffoid_data/update_puffoid_damage_and_path_goal_2.h"
 
-extern float puffoid_death_knockback_vertical_scale_gp __asm__("D_L11_001622DC")
-    __attribute__((sda));
+float puffoid_hit_knockback_horizontal_scale_gp = 6.0f;
+
+float puffoid_death_knockback_vertical_scale_gp __asm__("D_L11_001622DC") = 8.0f;
 
 #include "rnc/overlay/l11/mobys/puffoid_data/update_puffoid_damage_and_path_goal.h"
 
-extern float l11_puffoid_horizontal_speed_limit __asm__("D_L11_001622FC") __attribute__((sda));
+float puffoid_death_knockback_horizontal_scale_gp = 8.0f;
+
+float l11_puffoid_horizontal_speed_limit __asm__("D_L11_001622FC") = 6.0f;
 
 /* Private variables of the moby FUN_L11_00315968 updates (only the fields it uses). */
 struct L11PatrolVars {

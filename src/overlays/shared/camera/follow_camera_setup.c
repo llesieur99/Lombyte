@@ -25,10 +25,9 @@ extern float          D_L00_0015EF44_macro __asm__("D_L00_0015EF44") MACRO_ADDR;
 extern unsigned char *D_L00_00168FC0_lui __asm__("D_L00_00168FC0") NOT_SDA;
 extern int            D_L00_0015EF60_macro __asm__("D_L00_0015EF60") MACRO_ADDR;
 extern float          D_L00_00161CA0_gp __asm__("D_L00_00161CA0") __attribute__((sda));
-extern float          l00_follow_camera_collision_probe_step_growth_factor __asm__("D_L00_00161CDC")
-    __attribute__((sda));
-extern float l00_follow_camera_collision_probe_count __asm__("D_L00_00161CE0") __attribute__((sda));
-extern float l00_follow_camera_collision_probe_scale __asm__("D_L00_00161CE4") __attribute__((sda));
+float        l00_follow_camera_collision_probe_step_growth_factor __asm__("D_L00_00161CDC") = 0.1f;
+float        l00_follow_camera_collision_probe_count __asm__("D_L00_00161CE0") = 8.0f;
+float        l00_follow_camera_collision_probe_scale __asm__("D_L00_00161CE4") = 1.0f;
 extern float D_L00_00161D1C_gp __asm__("D_L00_00161D1C") __attribute__((sda));
 
 /* FollowCamTail (rnc/camera/follow_cam.h), from saved state + 0x130 */
@@ -88,8 +87,8 @@ void follow_camera_approach(unsigned char *moby) __asm__("FUN_L00_002e5e38");
 #include "rnc/overlay/shared/camera/follow_camera_setup_globals.h"
 #include "rnc/mobys/moby.h"
 
-extern float follow_camera_orbit_distance_damping_gp __asm__("D_L00_00161D04") __attribute__((sda));
-extern float follow_camera_orbit_height_damping_gp __asm__("D_L00_00161D08") __attribute__((sda));
+float follow_camera_orbit_distance_damping_gp __asm__("D_L00_00161D04") = 0.2f;
+float follow_camera_orbit_height_damping_gp __asm__("D_L00_00161D08") = 0.2f;
 
 void follow_camera_approach(unsigned char *moby) {
     unsigned char *init, *camera_state, *defaults, *orbit, *target, *default_target, *default_orbit,
@@ -231,13 +230,19 @@ extern f32      D_L00_0015EF40;
 
 #include "rnc/overlay/shared/camera/follow_camera_setup_data/follow_camera_apply_overrides_2.h"
 
-extern f32 follow_camera_vehicle_offset_scale_gp __asm__("D_L00_00161D98") __attribute__((sda));
-extern f32 follow_camera_vehicle_orbit_distance_gp __asm__("D_L00_00161D9C") __attribute__((sda));
-extern f32 follow_camera_vehicle_orbit_height_gp __asm__("D_L00_00161DA0") __attribute__((sda));
+f32 follow_camera_rotation_slide_trigger_threshold_gp = 0.3f;
+f32 follow_camera_rotation_slide_lateral_spring_target_gp = 0.04f;
+
+f32 follow_camera_vehicle_offset_scale_gp __asm__("D_L00_00161D98") = 9.0f;
+f32 follow_camera_vehicle_orbit_distance_gp __asm__("D_L00_00161D9C") = 12.0f;
+f32 follow_camera_vehicle_orbit_height_gp __asm__("D_L00_00161DA0") = 15.0f;
 
 #include "rnc/overlay/shared/camera/follow_camera_setup_data/follow_camera_apply_overrides.h"
 #include "rnc/math/fast_math.h"
 #include "rnc/math/asm_helpers.h"
+
+f32 follow_camera_vehicle_collision_probe_step_growth_factor_gp = 0.14f;
+f32 follow_camera_vehicle_collision_probe_scale_gp = 2.0f;
 
 extern s32 collect_mobies_in_sphere(void *, s32, s32, s32, f32) __asm__("FUN_L00_001f2868");
 extern void
@@ -923,13 +928,12 @@ extern float D_0013CA40_lui[] __asm__("D_0013CA40") NOT_SDA;
 extern float D_L00_00161CC8_gp __asm__("D_L00_00161CC8") __attribute__((sda));
 void         FUN_L00_001ff500_2e7138(void *, void *, float) __asm__("FUN_L00_001ff500");
 
-extern float follow_camera_collision_retraction_rate_gp __asm__("D_L00_00161CB8")
-    __attribute__((sda));
-int update_follow_camera_orbit_after_collision(
-    unsigned char *camera_moby,
-    void          *candidate_camera_position,
-    int            skip_previous_length_clamp,
-    int            sphere_collision_found) __asm__("FUN_L00_002e7138");
+float follow_camera_collision_retraction_rate_gp __asm__("D_L00_00161CB8") = 0.075f;
+int   update_follow_camera_orbit_after_collision(
+      unsigned char *camera_moby,
+      void          *candidate_camera_position,
+      int            skip_previous_length_clamp,
+      int            sphere_collision_found) __asm__("FUN_L00_002e7138");
 
 int update_follow_camera_orbit_after_collision(unsigned char *camera_moby,
                                                void          *candidate_camera_position,
@@ -1391,8 +1395,7 @@ extern u8        camera_view[] __asm__("D_L00_00166E10") NOT_SDA;
 extern u8        g_debug_camera_lui[] __asm__("D_L00_00166DC0") NOT_SDA;
 extern u8       *D_L00_00177F00_lui[] __asm__("D_L00_00177F00") NOT_SDA;
 extern u8       *D_L00_001E75C0[] NOT_SDA;
-extern f32       follow_camera_minimum_retracted_orbit_distance_gp __asm__("D_L00_00161CD0")
-    __attribute__((sda));
+f32              follow_camera_minimum_retracted_orbit_distance_gp __asm__("D_L00_00161CD0") = 1.5f;
 
 typedef struct {
     u8  pad[0x18];

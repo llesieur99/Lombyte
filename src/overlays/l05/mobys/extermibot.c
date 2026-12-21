@@ -74,9 +74,8 @@ extern float D_L05_00161A98 __attribute__((sda));
 
 #include "rnc/overlay/l05/mobys/extermibot_data/extermibot_update_2.h"
 
-extern float extermibot_spark_paired_frame_count_min_gp __asm__("D_L05_00161AB0")
-    __attribute__((sda));
-extern float l05_extermibot_spark_timing_min_frames __asm__("D_L05_00161AB4") __attribute__((sda));
+float extermibot_spark_paired_frame_count_min_gp __asm__("D_L05_00161AB0") = 1e+01f;
+float l05_extermibot_spark_timing_min_frames __asm__("D_L05_00161AB4") = 6e+01f;
 
 #include "rnc/overlay/l05/mobys/extermibot_data/extermibot_update.h"
 
@@ -142,6 +141,17 @@ typedef struct ExtermibotVars {
     f32                      glow_phase_angle;
     s32                      temporary_flags_applied;
 } ExtermibotVars;
+
+int   extermibot_primary_spark_initial_color_gp = 0x2010c020;
+int   extermibot_primary_spark_paired_color_gp = 0x1010c020;
+int   extermibot_secondary_spark_initial_color_gp = 0x8040ff80;
+int   extermibot_secondary_spark_paired_color_gp = 0x8040ff80;
+float extermibot_spark_lifetime_min_frames_gp = 5.0f;
+float extermibot_spark_facing_xy_scale_gp = 6.0f;
+float extermibot_spark_random_z_scale_gp = 1.0f;
+float extermibot_spark_facing_vector_w_gp = 0.43f;
+float extermibot_spark_random_vector_w_gp = 0.63f;
+int   extermibot_pre_strike_delay_frames_gp = 0x23;
 
 /* Moby class 623 */
 void extermibot_update(unsigned char *moby) {
@@ -715,9 +725,17 @@ int l05_extermibot_glow_color_end __asm__("D_L05_00161A78") = 0x80008000;
 
 #include "rnc/overlay/l05/mobys/extermibot_data/handle_extermibot_hits_and_update_targeting_2.h"
 
+float extermibot_nonlethal_knockback_xy_scale_gp = 15.0f;
+float extermibot_nonlethal_knockback_z_scale_gp = 5.0f;
+float extermibot_death_knockback_xy_scale_gp = 2e+01f;
+float extermibot_death_knockback_z_scale_gp = 6.0f;
+
 extern float D_L05_00161A98_gp __asm__("D_L05_00161A98") __attribute__((sda));
 
 #include "rnc/overlay/l05/mobys/extermibot_data/handle_extermibot_hits_and_update_targeting.h"
+
+float extermibot_knockback_gravity_gp = 2e+01f;
+float extermibot_death_knockback_gravity_gp = 2e+01f;
 
 extern Hit_3047E8 *func_L00_0025B478_3047E8(void *, int, int) __asm__("FUN_L00_0025a420");
 extern int         collision_line(void *, void *, int, void *, void *) __asm__("FUN_001efa68");

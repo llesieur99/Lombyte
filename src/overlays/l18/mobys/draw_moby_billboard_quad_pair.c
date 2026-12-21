@@ -36,11 +36,9 @@ typedef struct {
 
 extern unsigned int l18_billboard_quad_pair_first_color __asm__("D_L18_001620A0")
     __attribute__((sda));
-extern int   D_L18_00162054 __asm__("D_L18_00162054") __attribute__((sda));
-extern float l18_billboard_quad_pair_first_corner_scale_base __asm__("D_L18_001620A8")
-    __attribute__((sda));
-extern float l18_billboard_quad_pair_second_corner_scale_base __asm__("D_L18_001620AC")
-    __attribute__((sda));
+extern int    D_L18_00162054 __asm__("D_L18_00162054") __attribute__((sda));
+float         l18_billboard_quad_pair_first_corner_scale_base __asm__("D_L18_001620A8") = 0.1f;
+float         l18_billboard_quad_pair_second_corner_scale_base __asm__("D_L18_001620AC") = 0.35f;
 extern Vec130 D_L18_001677C0 __asm__("D_L18_001677C0") NOT_SDA;
 
 /* One corner and one (u, v) per quad corner (both draw loops run i < 4). */

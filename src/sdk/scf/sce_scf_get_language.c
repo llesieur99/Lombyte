@@ -24,6 +24,3 @@ int sceScfGetLanguage(void) {
 }
 
 u8 ScfLanguage NOT_SDA = 0;
-
-u8 D_001330D5  NOT_SDA = 0;
-u16 D_001330D6 NOT_SDA = 0;

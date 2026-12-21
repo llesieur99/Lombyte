@@ -73,12 +73,11 @@ int          ripple_pair_vertex_alpha __asm__("D_L17_00162250") = 64;
 
 #include "rnc/overlay/l17/mobys/radial_ripple_mesh_globals.h"
 
-extern float ripple_pair_radial_phase_distance_scale_gp __asm__("D_L17_00162254")
-    __attribute__((sda));
-extern float ripple_pair_phase_period_gp __asm__("D_L17_00162258") __attribute__((sda));
-extern float ripple_pair_z_amplitude_gp __asm__("D_L17_0016225C") __attribute__((sda));
-extern float ripple_pair_uv_scroll_rate_gp __asm__("D_L17_00162260") __attribute__((sda));
-extern void  FUN_L00_001fde98(int, int, int, void *, int);
+float       ripple_pair_radial_phase_distance_scale_gp __asm__("D_L17_00162254") = 8.0f;
+float       ripple_pair_phase_period_gp __asm__("D_L17_00162258") = 1.14f;
+float       ripple_pair_z_amplitude_gp __asm__("D_L17_0016225C") = 0.1f;
+float       ripple_pair_uv_scroll_rate_gp __asm__("D_L17_00162260") = 0.1f;
+extern void FUN_L00_001fde98(int, int, int, void *, int);
 
 /* The two strips: ripple_pair_vertex_counts holds their vertex counts (148 and 11) and
    each table below one stream per strip. draw_moby_radial_ripple_mesh_pair
@@ -632,6 +631,8 @@ T4_c ring_ripple_uv_scroll_factors __asm__("D_L17_001622D0") = {
 
 #include "rnc/overlay/l17/mobys/radial_ripple_mesh_data/draw_ripple_ring_2.h"
 
+float ring_ripple_uv_scroll_rate_gp = 0.025f;
+
 float ring_template_uvs[89][2] __asm__("D_L17_001DC250") = {
     { 3.341198f,  1.332162f},
     { 3.840261f,  0.722865f},
@@ -744,6 +745,10 @@ int ring_ripple_vertex_alpha __asm__("D_L17_001622BC") = 64;
 
 #include "rnc/overlay/l17/mobys/radial_ripple_mesh_data/draw_ripple_ring.h"
 
+float ring_ripple_radial_phase_distance_scale_gp = 8.0f;
+float ring_ripple_phase_period_gp = 1.14f;
+float ring_ripple_z_amplitude_gp = 0.1f;
+
 void draw_ripple_ring(struct Moby *moby) __asm__("FUN_L17_002f0948");
 
 void draw_ripple_ring(struct Moby *moby) {
@@ -817,7 +822,7 @@ Quad4 radial_ripple_uv_scroll_factors __asm__("D_L17_00162390") = {
     {1.0f, -0.62831855f, 1.0f, 0.62831855f}
 };
 
-extern float ripple_uv_scroll_rate_gp __asm__("D_L17_0016238C") __attribute__((sda));
+float ripple_uv_scroll_rate_gp __asm__("D_L17_0016238C") = 0.025f;
 
 float radial_ripple_template_vertices[135] __asm__("D_L17_001DD760") = {
     -7.788906f, -7.788906f, 0.005259f,  -7.788906f, -3.894453f, 0.005259f,  -3.894453f, -7.788906f,
@@ -902,12 +907,12 @@ int radial_ripple_colours[45] __asm__("D_L17_001DDF28") = {0};
 
 int radial_ripple_colour_tables[1] __asm__("D_L17_00162370") = {(int)radial_ripple_colours};
 
-int          radial_ripple_alpha_1_fix __asm__("D_L17_00162374") = 128;
-int          radial_ripple_effect_texture_id __asm__("D_L17_00162378") = 45;
-int          radial_ripple_vertex_alpha __asm__("D_L17_0016237C") = 64;
-extern float ripple_radial_phase_distance_scale_gp __asm__("D_L17_00162380") __attribute__((sda));
-extern float ripple_phase_period_gp __asm__("D_L17_00162384") __attribute__((sda));
-extern float ripple_z_amplitude_gp __asm__("D_L17_00162388") __attribute__((sda));
+int   radial_ripple_alpha_1_fix __asm__("D_L17_00162374") = 128;
+int   radial_ripple_effect_texture_id __asm__("D_L17_00162378") = 45;
+int   radial_ripple_vertex_alpha __asm__("D_L17_0016237C") = 64;
+float ripple_radial_phase_distance_scale_gp __asm__("D_L17_00162380") = 8.0f;
+float ripple_phase_period_gp __asm__("D_L17_00162384") = 1.14f;
+float ripple_z_amplitude_gp __asm__("D_L17_00162388") = 0.1f;
 
 void draw_moby_radial_ripple_mesh(struct Moby *moby) __asm__("FUN_L17_002f10c8");
 

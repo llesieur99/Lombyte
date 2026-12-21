@@ -71,11 +71,3 @@ s32 sceDmaPutEnv(sceDmaEnv *env) {
     dma_last_applied_environment = *env;
     return 0;
 }
-
-const u16 D_0015344A __attribute__((section(".rodata"))) = {
-#include "data_inc/D_0015344A.inc"
-};
-
-const u32 D_0015344C __attribute__((section(".rodata"))) = {
-#include "data_inc/D_0015344C.inc"
-};

@@ -1,5 +1,3 @@
-#include "sda.h"
-
 typedef signed char        s8;
 typedef unsigned char      u8;
 typedef signed short       s16;
@@ -27,7 +25,3 @@ s32 sif_file_server_changed(void) {
 }
 
 extern s32 func_0011BBB8(void) __attribute__((alias("FUN_0011bbb8")));
-
-u32 D_0012FCA8_lui[2] __asm__("D_0012FCA8") NOT_SDA = {
-#include "data_inc/D_0012FCA8.inc"
-};

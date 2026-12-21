@@ -77,7 +77,3 @@ s32 _getpic(struct sceMpeg *mpeg) {
     } while (decoder->is_end == 0);
     return 1;
 }
-
-const u32 D_00153AB4 __attribute__((section(".rodata"))) = {
-#include "data_inc/D_00153AB4.inc"
-};

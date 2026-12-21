@@ -170,26 +170,20 @@ spawn_spark(void *, void *, void *, int, int, int, int, int, int) __asm__("FUN_0
 
 #include "rnc/overlay/l12/mobys/hoven_anklebiter_globals.h"
 
-extern float spark_scatter_vertical_z_range_start_gp __asm__("D_L12_00161888") __attribute__((sda));
-extern float spark_scatter_vertical_z_range_end_gp __asm__("D_L12_0016188C") __attribute__((sda));
-extern float spark_scatter_radial_z_range_start_gp __asm__("D_L12_00161890") __attribute__((sda));
-extern float spark_scatter_radial_z_range_end_gp __asm__("D_L12_00161894") __attribute__((sda));
-extern float spark_scatter_radial_xy_scale_range_start_gp __asm__("D_L12_00161898")
-    __attribute__((sda));
-extern float spark_scatter_radial_xy_scale_range_end_gp __asm__("D_L12_0016189C")
-    __attribute__((sda));
-extern float spark_scatter_vertical_vector_w_gp __asm__("D_L12_001618A0") __attribute__((sda));
-extern float spark_scatter_radial_vector_w_gp __asm__("D_L12_001618A4") __attribute__((sda));
-extern int spark_scatter_frame_count_range_start_gp __asm__("D_L12_001618AC") __attribute__((sda));
-extern int spark_scatter_frame_count_range_end_gp __asm__("D_L12_001618B0") __attribute__((sda));
-extern int spark_scatter_second_frame_count_range_start_gp __asm__("D_L12_001618B4")
-    __attribute__((sda));
-extern int spark_scatter_second_frame_count_range_end_gp __asm__("D_L12_001618B8")
-    __attribute__((sda));
-extern int spark_scatter_third_frame_count_range_start_gp __asm__("D_L12_001618BC")
-    __attribute__((sda));
-extern int spark_scatter_third_frame_count_range_end_gp __asm__("D_L12_001618C0")
-    __attribute__((sda));
+float       spark_scatter_vertical_z_range_start_gp __asm__("D_L12_00161888") = 7.0f;
+float       spark_scatter_vertical_z_range_end_gp __asm__("D_L12_0016188C") = 2.0f;
+float       spark_scatter_radial_z_range_start_gp __asm__("D_L12_00161890") = -0.1f;
+float       spark_scatter_radial_z_range_end_gp __asm__("D_L12_00161894") = -1.0f;
+float       spark_scatter_radial_xy_scale_range_start_gp __asm__("D_L12_00161898") = 1.0f;
+float       spark_scatter_radial_xy_scale_range_end_gp __asm__("D_L12_0016189C") = 3.0f;
+float       spark_scatter_vertical_vector_w_gp __asm__("D_L12_001618A0") = 0.3f;
+float       spark_scatter_radial_vector_w_gp __asm__("D_L12_001618A4") = 0.55f;
+int         spark_scatter_frame_count_range_start_gp __asm__("D_L12_001618AC") = 1;
+int         spark_scatter_frame_count_range_end_gp __asm__("D_L12_001618B0") = 0xa;
+int         spark_scatter_second_frame_count_range_start_gp __asm__("D_L12_001618B4") = 0xf;
+int         spark_scatter_second_frame_count_range_end_gp __asm__("D_L12_001618B8") = 0x19;
+int         spark_scatter_third_frame_count_range_start_gp __asm__("D_L12_001618BC") = 0x28;
+int         spark_scatter_third_frame_count_range_end_gp __asm__("D_L12_001618C0") = 0x46;
 int         l12_spark_scatter_start_color __asm__("D_L12_001618C4") = 0xa0f0e8e0;
 int         l12_spark_scatter_end_color __asm__("D_L12_001618C8") = 0x20f0e8e0;
 int         l12_spark_scatter_table_index_and_mode __asm__("D_L12_001618CC") = 0x10017;
@@ -259,8 +253,8 @@ int                  l12_anklebiter_tuning_preset __asm__("D_L12_001618E8") = 0x
 extern float         D_0015ED64;
 extern float         D_0015ED6C;
 extern float         D_0015ED70;
-extern float hoven_anklebiter_leap_launch_speed_gp __asm__("D_L12_001618D8") __attribute__((sda));
-extern float hoven_anklebiter_leap_gravity_gp __asm__("D_L12_001618DC") __attribute__((sda));
+float                hoven_anklebiter_leap_launch_speed_gp __asm__("D_L12_001618D8") = 7.0f;
+float                hoven_anklebiter_leap_gravity_gp __asm__("D_L12_001618DC") = 28.0f;
 extern void
     spawn_nearby_effect(void *, int, int, void *, void *, float) __asm__("FUN_L00_00259bc8");
 f32 compute_interpolated_record_value(void *anim) __asm__("FUN_0020c9e0");
@@ -727,21 +721,14 @@ int move_hoven_anklebiter_toward_heading(struct Moby *moby, float speed) {
 
 int          l12_anklebiter_spark_burst_count __asm__("D_L12_0016183C") = 0xa;
 int          l12_anklebiter_sparks_per_burst __asm__("D_L12_00161840") = 8;
-extern float l12_anklebiter_spark_burst_origin_jitter __asm__("D_L12_00161844")
-    __attribute__((sda));
-extern float l12_anklebiter_spark_position_jitter __asm__("D_L12_00161848") __attribute__((sda));
-extern float l12_anklebiter_spark_velocity_jitter_scale __asm__("D_L12_0016184C")
-    __attribute__((sda));
-extern float l12_anklebiter_spark_horizontal_speed_range_start __asm__("D_L12_00161850")
-    __attribute__((sda));
-extern float l12_anklebiter_spark_horizontal_speed_range_end __asm__("D_L12_00161854")
-    __attribute__((sda));
-extern float l12_anklebiter_spark_vertical_speed_range_start __asm__("D_L12_00161858")
-    __attribute__((sda));
-extern float l12_anklebiter_spark_vertical_speed_range_end __asm__("D_L12_0016185C")
-    __attribute__((sda));
-extern float l12_anklebiter_spark_downward_velocity_scale __asm__("D_L12_00161860")
-    __attribute__((sda));
+float        l12_anklebiter_spark_burst_origin_jitter __asm__("D_L12_00161844") = 0.5f;
+float        l12_anklebiter_spark_position_jitter __asm__("D_L12_00161848") = 0.2f;
+float        l12_anklebiter_spark_velocity_jitter_scale __asm__("D_L12_0016184C") = 0.5f;
+float        l12_anklebiter_spark_horizontal_speed_range_start __asm__("D_L12_00161850") = 1.0f;
+float        l12_anklebiter_spark_horizontal_speed_range_end __asm__("D_L12_00161854") = 5.0f;
+float        l12_anklebiter_spark_vertical_speed_range_start __asm__("D_L12_00161858") = 2.0f;
+float        l12_anklebiter_spark_vertical_speed_range_end __asm__("D_L12_0016185C") = 5.0f;
+float        l12_anklebiter_spark_downward_velocity_scale __asm__("D_L12_00161860") = 2e+01f;
 extern float D_L12_00161864 __attribute__((sda));
 extern float D_L12_00161868 __attribute__((sda));
 int          l12_anklebiter_spark_start_color_range_start __asm__("D_L12_0016186C") = 0x8000eeee;
@@ -750,7 +737,7 @@ int          l12_anklebiter_spark_start_color_range_end __asm__("D_L12_00161874"
 int          l12_anklebiter_spark_end_color_range_end __asm__("D_L12_00161878") = 0xffee;
 int          l12_anklebiter_spark_life_frames __asm__("D_L12_0016187C") = 0xa;
 int          l12_anklebiter_spark_fade_frames __asm__("D_L12_00161880") = 0x1e;
-extern int   l12_anklebiter_spark_random_time_base __asm__("D_L12_00161884") __attribute__((sda));
+int          l12_anklebiter_spark_random_time_base __asm__("D_L12_00161884") = 0xa;
 extern void  add_random_offset_to_vector_xyz(void *, float) __asm__("FUN_L00_0025f8e0");
 extern float scale_time(float) __asm__("FUN_001f96b0");
 extern int   fast_tween_color(int, int, float) __asm__("FUN_001fa6e0");
@@ -879,6 +866,9 @@ extern void start_hit_color_flash(struct Moby *, void *) __asm__("FUN_L00_0025d4
 extern void update_hit_color_flash(struct Moby *, void *) __asm__("FUN_L00_0025d538");
 
 #include "rnc/overlay/l12/mobys/hoven_anklebiter_data/process_hoven_anklebiter_damage_and_alerts.h"
+
+f32 hoven_anklebiter_nonlethal_knockback_z_scale_gp = 7.5f;
+f32 hoven_anklebiter_nonlethal_knockback_scale_gp = 3.8f;
 
 /* Damage and alert step of the Hoven anklebiter: refreshes its speed while alerted, now and then calls for help behind
    itself, and takes hits (dying, or staggering back). */

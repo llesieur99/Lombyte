@@ -770,6 +770,9 @@ int ripple_mesh_buffers_template_uv_tables[2] __asm__("D_L15_001620D0") = {
 
 void draw_moby_radial_ripple_mesh_buffers(struct Moby *moby) __asm__("FUN_L15_002eac90");
 
+float ripple_mesh_buffers_radial_wavelength_gp = 8.0f;
+float ripple_mesh_buffers_phase_advance_divisor_gp = 1.14f;
+
 void draw_moby_radial_ripple_mesh_buffers(struct Moby *moby) {
     RippleData *ripple_data = (RippleData *)moby->pvars;
     float       scale;
@@ -974,6 +977,8 @@ int ripple_mesh_vertex_alpha __asm__("D_L15_0016215C") = 64;
 float ripple_mesh_radial_wavelength_gp __asm__("D_L15_00162160") = 8.0f;
 
 #include "rnc/overlay/l15/mobys/radial_ripple_mesh_data/draw_moby_radial_ripple_mesh.h"
+
+float ripple_mesh_phase_advance_divisor_gp = 1.14f;
 
 float ripple_mesh_z_amplitude_gp __asm__("D_L15_00162168") = 0.1f;
 
@@ -1193,6 +1198,8 @@ int scaled_ripple_vertex_alpha __asm__("D_L15_001621EC") = 64;
 float scaled_ripple_radial_wavelength_gp __asm__("D_L15_001621F0") = 8.0f;
 
 #include "rnc/overlay/l15/mobys/radial_ripple_mesh_data/draw_scaled_moby_radial_ripple_mesh.h"
+
+float scaled_ripple_phase_advance_divisor_gp = 2.0f;
 
 float scaled_ripple_z_amplitude_gp __asm__("D_L15_001621F8") = 0.1f;
 
@@ -1487,6 +1494,8 @@ int ripple_88_vertex_alpha __asm__("D_L15_0016225C") = 64;
 float ripple_88_radial_wavelength_gp __asm__("D_L15_00162260") = 8.0f;
 
 #include "rnc/overlay/l15/mobys/radial_ripple_mesh_data/draw_scaled_88_vertex_moby_radial_ripple_mesh.h"
+
+float ripple_88_phase_advance_divisor_gp = 2.0f;
 
 float ripple_88_z_amplitude_gp __asm__("D_L15_00162268") = 0.1f;
 

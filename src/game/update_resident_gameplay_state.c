@@ -794,6 +794,3 @@ f32 resident_path_companion_b_local_offsets[3][4] = {
     {2.0f,  -0.5f,  2.6f, 0.0f},
     {0.7f,  -0.3f, 1.25f, 0.0f},
 };
-
-const u32 D_001E8954 __attribute__((section(".rodata"))) = 0;
-const u32 D_001E8958[2] __attribute__((section(".rodata"))) = {0};

@@ -370,5 +370,3 @@ f32 level_render_motion_vectors_by_mode[5][4] = {
 f32 level_render_depth_by_mode[5] = {0.0f, 0.0f, 0.0f, 0.0f, 3.0f};
 
 f32 cam_mode_min_fov[5] = {0.3f, 0.3f, 0.3f, 0.3f, 0.63f};
-
-u32 D_001D9B5C NOT_SDA = 0;

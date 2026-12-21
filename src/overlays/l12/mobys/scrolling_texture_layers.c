@@ -2553,7 +2553,8 @@ void draw_hoven_scrolling_texture_layers(struct Moby *moby) {
 extern int hoven_scrolling_color_tables_initialized_gp __asm__("D_L12_001620F0")
     __attribute__((sda));
 /* The ready flag is followed, 8 bytes on, by two pairs of phases. */
-extern float hoven_scrolling_layer_phase_rates[1] __asm__("D_L12_001620E0") __attribute__((sda));
+float hoven_scrolling_layer_phase_rates[1] __asm__("D_L12_001620E0") = {0.02f};
+
 extern float hoven_scrolling_clipped_uv_scroll_rates[2] __asm__("D_L12_001620D8")
     __attribute__((sda));
 extern float frame_delta_time __asm__("D_0015ED7C") MACRO_ADDR;
@@ -2721,3 +2722,5 @@ void scrolling_texture_layers_update(M_bff0 *moby) {
 s32 D_L12_001FB6CC[1] __attribute__((section(".data"))) = {0};
 
 float D_L12_00162108[2] = {0};
+
+int hoven_scrolling_second_layer_fixed_alpha = 0x78;

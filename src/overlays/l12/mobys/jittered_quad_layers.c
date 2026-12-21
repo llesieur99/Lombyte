@@ -101,26 +101,20 @@ typedef struct {
 
 #include "rnc/overlay/l12/mobys/jittered_quad_layers_globals.h"
 
-extern int hoven_jittered_first_packet_vertex_color_gp __asm__("D_L12_00161F90")
-    __attribute__((sda));
-extern int hoven_jittered_second_packet_vertex_color_gp __asm__("D_L12_00161F94")
-    __attribute__((sda));
+int        hoven_jittered_first_packet_vertex_color_gp __asm__("D_L12_00161F90") = 0x405050ff;
+int        hoven_jittered_second_packet_vertex_color_gp __asm__("D_L12_00161F94") = 0x40ff80ff;
 extern int hoven_jittered_first_packet_blend_minuend_selector_gp __asm__("D_L12_00161FBC")
     __attribute__((sda));
-extern int hoven_jittered_first_packet_blend_subtrahend_selector_gp __asm__("D_L12_00161FC0")
-    __attribute__((sda));
+int        hoven_jittered_first_packet_blend_subtrahend_selector_gp __asm__("D_L12_00161FC0") = 2;
 extern int hoven_jittered_first_packet_blend_alpha_factor_selector_gp __asm__("D_L12_00161FC4")
     __attribute__((sda));
-extern int hoven_jittered_first_packet_blend_addend_selector_gp __asm__("D_L12_00161FC8")
-    __attribute__((sda));
+int        hoven_jittered_first_packet_blend_addend_selector_gp __asm__("D_L12_00161FC8") = 1;
 extern int hoven_jittered_second_packet_blend_minuend_selector_gp __asm__("D_L12_00161FCC")
     __attribute__((sda));
-extern int hoven_jittered_second_packet_blend_subtrahend_selector_gp __asm__("D_L12_00161FD0")
-    __attribute__((sda));
+int        hoven_jittered_second_packet_blend_subtrahend_selector_gp __asm__("D_L12_00161FD0") = 2;
 extern int hoven_jittered_second_packet_blend_alpha_factor_selector_gp __asm__("D_L12_00161FD4")
     __attribute__((sda));
-extern int hoven_jittered_second_packet_blend_addend_selector_gp __asm__("D_L12_00161FD8")
-    __attribute__((sda));
+int          hoven_jittered_second_packet_blend_addend_selector_gp __asm__("D_L12_00161FD8") = 1;
 extern float hoven_jittered_quad_base_uvs[4][2] __asm__("D_L12_001FB6D0");
 
 VendorQuadCorner D_L12_001FB6F0[4] = {

@@ -65,10 +65,9 @@ typedef struct {
     f32          velocity[3];
 } Data;
 
-extern f32 ballistic_debris_gravity_gp __asm__("D_L14_00161B40") __attribute__((sda));
-extern f32 ballistic_debris_velocity_base_scale_gp __asm__("D_L14_00161B44") __attribute__((sda));
-extern f32 ballistic_debris_planar_damping_speed_threshold_gp __asm__("D_L14_00161B48")
-    __attribute__((sda));
+f32 ballistic_debris_gravity_gp __asm__("D_L14_00161B40") = 0.003f;
+f32 ballistic_debris_velocity_base_scale_gp __asm__("D_L14_00161B44") = 0.97f;
+f32 ballistic_debris_planar_damping_speed_threshold_gp __asm__("D_L14_00161B48") = 0.05f;
 /* A piece of debris: follows its race path until its timer runs out, then flies, spins and falls until it hits something or leaves the map. */
 void path_or_ballistic_debris_update(struct Moby *moby) __asm__("FUN_L14_002dfd10");
 
@@ -178,14 +177,10 @@ void path_or_ballistic_debris_update(struct Moby *moby) {
 extern void create_effect_2e0170(
     void *, void *, void *, void *, void *, int, float, float, float) __asm__("FUN_L00_0025df68");
 
-extern float ballistic_debris_launch_magnitude_range_start_gp __asm__("D_L14_00161B30")
-    __attribute__((sda));
-extern float ballistic_debris_launch_magnitude_range_end_gp __asm__("D_L14_00161B34")
-    __attribute__((sda));
-extern float ballistic_debris_z_velocity_range_start_gp __asm__("D_L14_00161B38")
-    __attribute__((sda));
-extern float ballistic_debris_z_velocity_range_end_gp __asm__("D_L14_00161B3C")
-    __attribute__((sda));
+float ballistic_debris_launch_magnitude_range_start_gp __asm__("D_L14_00161B30") = 0.075f;
+float ballistic_debris_launch_magnitude_range_end_gp __asm__("D_L14_00161B34") = 0.2f;
+float ballistic_debris_z_velocity_range_start_gp __asm__("D_L14_00161B38") = 0.2f;
+float ballistic_debris_z_velocity_range_end_gp __asm__("D_L14_00161B3C") = 0.2f;
 
 unsigned char *
 spawn_path_or_ballistic_debris(char *owner, float *scale, int mode) __asm__("FUN_L14_002e0170");

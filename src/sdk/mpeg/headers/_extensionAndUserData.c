@@ -54,5 +54,3 @@ void _extensionAndUserData(void *decoder_state) {
         }
     }
 }
-
-const u32 D_001538E4 __attribute__((section(".rodata"))) = 0;

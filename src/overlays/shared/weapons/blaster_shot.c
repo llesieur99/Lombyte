@@ -98,9 +98,9 @@ extern void  add_vector_xyz_2cb418(void *, void *, void *) __asm__("FUN_001f9a10
 
 extern f32 homing_shot_pitch_bias[2] __asm__("D_L00_00161894");
 extern f32 D_L00_00161890[2];
-extern f32 jitter __asm__("D_L00_0016187C") __attribute__((sda));
-extern f32 trail_speed __asm__("D_L00_00161880") __attribute__((sda));
-extern f32 trail_decay __asm__("D_L00_00161884") __attribute__((sda));
+f32        jitter __asm__("D_L00_0016187C") = 0.075f;
+f32        trail_speed __asm__("D_L00_00161880") = 0.15f;
+f32        trail_decay __asm__("D_L00_00161884") = 0.85f;
 
 extern void  free_effect_particle(void *) __asm__("FUN_L00_00267a08");
 extern f32   FUN_L00_00257be8_2cbcc0(f32, f32) __asm__("FUN_L00_00257be8");
@@ -120,6 +120,10 @@ char *spawn_homing_shot(char *owner,
                         float vy,
                         float yaw,
                         float pitch) __asm__("FUN_L00_002caf70");
+
+float homing_shot_trail_initial_size_min = 3e+04f;
+float homing_shot_trail_initial_size_max = 5e+04f;
+float homing_shot_trail_size_blend_target = 1.6e+04f;
 
 char *spawn_homing_shot(
 

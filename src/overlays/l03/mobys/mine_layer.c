@@ -64,13 +64,11 @@ typedef struct {
     u8                       big_head_manipulator[0x10]; /* 0x160: FUN_L00_00263ac8 record */
 } TrooperVars;
 
-s32        mine_layer_fire_interval_frames_gp __asm__("D_L03_00161918") = 0x12c;
-extern f32 mine_layer_patrol_animation_speed_gp __asm__("D_L03_0016191C") __attribute__((sda));
-extern f32 mine_layer_initial_scale_multiplier_gp __asm__("D_L03_00161920") __attribute__((sda));
-extern f32 mine_layer_projectile_lateral_spread_speed_gp __asm__("D_L03_00161910")
-    __attribute__((sda));
-extern f32 mine_layer_projectile_vertical_launch_speed_gp __asm__("D_L03_00161914")
-    __attribute__((sda));
+s32         mine_layer_fire_interval_frames_gp __asm__("D_L03_00161918") = 0x12c;
+f32         mine_layer_patrol_animation_speed_gp __asm__("D_L03_0016191C") = 1.0f;
+f32         mine_layer_initial_scale_multiplier_gp __asm__("D_L03_00161920") = 1.0f;
+f32         mine_layer_projectile_lateral_spread_speed_gp __asm__("D_L03_00161910") = 2.0f;
+f32         mine_layer_projectile_vertical_launch_speed_gp __asm__("D_L03_00161914") = 6.0f;
 extern char D_L03_00166EC0[];
 extern void select_moby_target_with_hero_fallback(void *, void *, f32) __asm__("FUN_L03_0024e830");
 extern void FUN_L00_00263ac8(struct Moby *, int, void *, f32);
@@ -349,12 +347,15 @@ typedef struct {
     struct Moby *source; /* 0x20: moby that dealt it */
 } TrooperHit;
 
-extern f32 mine_layer_lethal_knockback_speed_scale_gp __asm__("D_L03_001618F8")
-    __attribute__((sda));
-extern f32 mine_layer_nonlethal_knockback_speed_scale_gp __asm__("D_L03_001618FC")
-    __attribute__((sda));
+f32 mine_layer_lethal_knockback_speed_scale_gp __asm__("D_L03_001618F8") = 6e+01f;
+f32 mine_layer_nonlethal_knockback_speed_scale_gp __asm__("D_L03_001618FC") = 7e+01f;
 
 #include "rnc/overlay/l03/mobys/mine_layer_data/handle_mine_layer_damage.h"
+
+f32 mine_layer_nonlethal_knockback_horizontal_speed_scale_gp = 2.5f;
+f32 mine_layer_nonlethal_knockback_vertical_launch_input_gp = 1.5f;
+f32 mine_layer_lethal_knockback_horizontal_speed_scale_gp = 6.0f;
+f32 mine_layer_lethal_knockback_vertical_launch_input_gp = 2.5f;
 
 extern TrooperHit *trooper_find_hit(struct Moby *, s32, s32) __asm__("FUN_L00_0025a420");
 extern s32         resolve_moby_hit_response(

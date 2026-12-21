@@ -78,11 +78,11 @@ extern float            D_L08_0015F580_macro[] __asm__("D_L08_0015F580") MACRO_A
 
 /* Bomber tank (class 253) update: spawns its two parts, then a state machine for driving, firing and the group's debris. */
 /* Ported from rac1-decomp (src/overlays/l08_batalia/vendor_002B9438.c: func_L08_002D55E0), where it is exact; names translated to the US level program. */
-extern char        D_0013D388[] NOT_SDA;
-extern s32         D_001413D0[];
-extern const float D_L08_001618CC __attribute__((sda));
-extern float       bomber_tank_projectile_speed_gp __asm__("D_L08_001618A8") __attribute__((sda));
-extern float       D_L08_001618D0 __attribute__((sda));
+extern char                     D_0013D388[] NOT_SDA;
+extern s32                      D_001413D0[];
+extern const float              D_L08_001618CC __attribute__((sda));
+float                           bomber_tank_projectile_speed_gp __asm__("D_L08_001618A8") = 2e+01f;
+extern float                    D_L08_001618D0 __attribute__((sda));
 extern unsigned char D_0013D3B6 NOT_SDA;
 extern unsigned char D_0013D4CB NOT_SDA;
 extern void                     FUN_L00_00260738(void *, void *, void *, void *);
@@ -738,9 +738,9 @@ void update_bomber_tank_damage_and_aim(Moby *moby) {
     }
 }
 
-extern float bomber_tank_part_reference_speed_gp __asm__("D_L08_001618A0") __attribute__((sda));
-extern void  approach_value(float *, float, float) __asm__("FUN_00213ed8");
-extern void  vendor_volume(int, int) __asm__("FUN_L01_002a1968");
+float       bomber_tank_part_reference_speed_gp __asm__("D_L08_001618A0") = 4.0f;
+extern void approach_value(float *, float, float) __asm__("FUN_00213ed8");
+extern void vendor_volume(int, int) __asm__("FUN_L01_002a1968");
 
 typedef struct {
     u8  pad0[0x80];
@@ -841,14 +841,20 @@ extern float scale_time(float) __asm__("FUN_001f96b0");
 
 #include "rnc/overlay/l08/mobys/bomber_tank_data/spawn_bomber_tank_joint_particles_2.h"
 
-extern float bomber_tank_joint_particle_jitter_magnitude_base_gp __asm__("D_L08_001618DC")
-    __attribute__((sda));
-extern float bomber_tank_joint_particle_vertical_spread_gp __asm__("D_L08_001618E0")
-    __attribute__((sda));
-extern float bomber_tank_joint_particle_horizontal_spread_range_end_gp __asm__("D_L08_001618E8")
-    __attribute__((sda));
+int bomber_tank_joint_particle_initial_color_gp = 0x20405048;
+int bomber_tank_joint_particle_second_color_gp = 0x20607068;
+
+float bomber_tank_joint_particle_jitter_magnitude_base_gp __asm__("D_L08_001618DC") = 1.5f;
+float bomber_tank_joint_particle_vertical_spread_gp __asm__("D_L08_001618E0") = 0.5f;
+float bomber_tank_joint_particle_horizontal_spread_range_end_gp __asm__("D_L08_001618E8") = 1.0f;
 
 #include "rnc/overlay/l08/mobys/bomber_tank_data/spawn_bomber_tank_joint_particles.h"
+
+int   bomber_tank_joint_particle_duration_frames_range_start_gp = 0xf;
+int   bomber_tank_joint_particle_second_frame_count_range_start_gp = 0xf;
+int   bomber_tank_joint_particle_third_frame_count_range_start_gp = 0x1e;
+float bomber_tank_joint_particle_velocity_w_gp = 0.1f;
+float bomber_tank_joint_particle_spread_vector_w_gp = 0.2f;
 
 extern void  build_moby_bone_transform(int, int, void *) __asm__("func_0020CCA8");
 extern void  func_L00_001FF4B0_2D6C58(void *, void *, float) __asm__("FUN_001f9bf8");

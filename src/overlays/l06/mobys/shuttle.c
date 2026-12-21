@@ -136,8 +136,8 @@ int          shuttle_forced_return_requested_gp __asm__("D_L06_00162100") = 0;
 
 #include "rnc/overlay/l06/mobys/shuttle_data/shuttle_update.h"
 
-extern int l06_shuttle_projected_sprite_start_color __asm__("D_L06_0016210C") __attribute__((sda));
-extern int l06_shuttle_projected_sprite_end_color __asm__("D_L06_00162110") __attribute__((sda));
+int l06_shuttle_projected_sprite_start_color __asm__("D_L06_0016210C") = 0x80808080;
+int l06_shuttle_projected_sprite_end_color __asm__("D_L06_00162110") = 0x101040;
 extern unsigned char D_0013D4D5[] NOT_SDA;
 
 /* Update of moby class 1109 (shuttle): waits at one of three camera points, takes the hero's choice of destination, flies there through a cutscene and hands over to the level's travel sequence. */
@@ -194,38 +194,25 @@ Colors D_L06_00201948 = {
 
 extern float l06_shuttle_explosion_spark_velocity_scale_random_bound_a __asm__("D_L06_00162114")
     __attribute__((sda));
-extern float l06_shuttle_explosion_spark_velocity_scale_random_bound_b __asm__("D_L06_00162118")
-    __attribute__((sda));
-extern float l06_shuttle_explosion_spark_velocity_w_random_bound_a __asm__("D_L06_0016211C")
-    __attribute__((sda));
-extern float l06_shuttle_explosion_spark_velocity_w_random_bound_b __asm__("D_L06_00162120")
-    __attribute__((sda));
+float l06_shuttle_explosion_spark_velocity_scale_random_bound_b __asm__("D_L06_00162118") = 3e+01f;
+float l06_shuttle_explosion_spark_velocity_w_random_bound_a __asm__("D_L06_0016211C") = 0.05f;
+float l06_shuttle_explosion_spark_velocity_w_random_bound_b __asm__("D_L06_00162120") = 0.1f;
 extern float l06_shuttle_explosion_spark_acceleration_scale_random_bound_a __asm__("D_L06_00162124")
     __attribute__((sda));
-extern float l06_shuttle_explosion_spark_acceleration_scale_random_bound_b __asm__("D_L06_00162128")
-    __attribute__((sda));
-extern float l06_shuttle_explosion_spark_acceleration_w_random_bound_a __asm__("D_L06_0016212C")
-    __attribute__((sda));
-extern float l06_shuttle_explosion_spark_acceleration_w_random_bound_b __asm__("D_L06_00162130")
-    __attribute__((sda));
-extern int l06_shuttle_explosion_spark_first_color_blend_a __asm__("D_L06_00162134")
-    __attribute__((sda));
-extern int l06_shuttle_explosion_spark_first_color_blend_b __asm__("D_L06_00162138")
-    __attribute__((sda));
-extern int l06_shuttle_explosion_spark_second_color_blend_a __asm__("D_L06_0016213C")
-    __attribute__((sda));
-extern int l06_shuttle_explosion_spark_second_color_blend_b __asm__("D_L06_00162140")
-    __attribute__((sda));
-extern int l06_shuttle_explosion_spark_timing_random_min_frames __asm__("D_L06_00162144")
-    __attribute__((sda));
-extern int l06_shuttle_explosion_spark_timing_base_a_frames __asm__("D_L06_00162148")
-    __attribute__((sda));
-extern int l06_shuttle_explosion_spark_timing_base_b_frames __asm__("D_L06_0016214C")
-    __attribute__((sda));
-extern int D_L06_00162150 __attribute__((sda));
-extern int l06_shuttle_explosion_spark_table_index __asm__("D_L06_00162154") __attribute__((sda));
-extern int l06_shuttle_explosion_spark_alternate_mode_flag __asm__("D_L06_00162158")
-    __attribute__((sda));
+float l06_shuttle_explosion_spark_acceleration_scale_random_bound_b __asm__("D_L06_00162128") =
+    1e+01f;
+float l06_shuttle_explosion_spark_acceleration_w_random_bound_a __asm__("D_L06_0016212C") = 0.025f;
+float l06_shuttle_explosion_spark_acceleration_w_random_bound_b __asm__("D_L06_00162130") = 0.05f;
+int   l06_shuttle_explosion_spark_first_color_blend_a __asm__("D_L06_00162134") = 0x600040ff;
+int   l06_shuttle_explosion_spark_first_color_blend_b __asm__("D_L06_00162138") = 0x6000ffff;
+int   l06_shuttle_explosion_spark_second_color_blend_a __asm__("D_L06_0016213C") = 0x30002080;
+int   l06_shuttle_explosion_spark_second_color_blend_b __asm__("D_L06_00162140") = 0x30008080;
+int   l06_shuttle_explosion_spark_timing_random_min_frames __asm__("D_L06_00162144") = 0x14;
+int   l06_shuttle_explosion_spark_timing_base_a_frames __asm__("D_L06_00162148") = 0x3c;
+int   l06_shuttle_explosion_spark_timing_base_b_frames __asm__("D_L06_0016214C") = 0xfe;
+extern int  D_L06_00162150 __attribute__((sda));
+int         l06_shuttle_explosion_spark_table_index __asm__("D_L06_00162154") = 0xe;
+int         l06_shuttle_explosion_spark_alternate_mode_flag __asm__("D_L06_00162158") = 1;
 extern void random_vector(void *, float, float) __asm__("FUN_L00_00257d78");
 extern int  fast_tween_color(int, int, float) __asm__("FUN_001fa6e0");
 extern u8 *
@@ -245,6 +232,22 @@ int shuttle_breakup_particles_per_piece_gp __asm__("D_L06_00162190") = 20;
 /* Ported from rac1-decomp (src/overlays/l06_blarg/vendor_002FE5D0.c: func_L06_00305468), where it is exact; names translated to the US level program. */
 extern char  *D_L06_0015FFD8_u __asm__("D_L06_0015FFD8");
 extern short *D_L06_001ABFC0_c[] __asm__("D_L06_001ABFC0");
+
+float shuttle_second_stop_ride_scale_multiplier_gp = 0.6f;
+int   class_076a_moby_rate_input_frames_gp = 0x19;
+int   shuttle_breakup_particle_timing_random_span_frames_gp = 1;
+int   shuttle_breakup_particle_timing_base_a_frames_gp = 0xf0;
+int   shuttle_breakup_particle_timing_base_b_frames_gp = 0xf0;
+float shuttle_breakup_particle_timing_variation_fraction_gp = 0.2f;
+float shuttle_breakup_particle_velocity_w_random_bound_a_gp = 2.0f;
+float shuttle_breakup_particle_velocity_w_random_bound_b_gp = 1.0f;
+float shuttle_breakup_particle_acceleration_w_random_bound_a_gp = 2.0f;
+float shuttle_breakup_particle_acceleration_w_random_bound_b_gp = 1.0f;
+int   shuttle_breakup_particle_first_color_blend_a_gp = 0x804080ff;
+int   shuttle_breakup_particle_first_color_blend_b_gp = 0x8040ffff;
+int   shuttle_breakup_particle_second_color_blend_a_gp = 0x804080ff;
+int   shuttle_breakup_particle_second_color_blend_b_gp = 0x8040ffff;
+int   shuttle_breakup_particle_table_index_and_flags_gp = 0x10019;
 
 void begin_moby_linear_and_angular_motion(char *moby,
                                           void *linear_velocity,

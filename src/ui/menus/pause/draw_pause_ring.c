@@ -26,7 +26,6 @@ struct PauseState {
 };
 
 #include "rnc/game/item_state.h"
-#include "sda.h"
 
 extern char pause_ring_left_label_text[] __asm__("D_001602D8");
 extern char pause_ring_right_label_text[] __asm__("D_001602E0");
@@ -109,11 +108,3 @@ extern __typeof__(draw_pause_ring) func_00220B20 __attribute__((alias("FUN_00220
 char pause_ring_left_label_text[] __asm__("D_001602D8") __attribute__((section(".sdata"))) = "\x14";
 char pause_ring_right_label_text[] __asm__("D_001602E0")
     __attribute__((section(".sdata"))) = "\x15";
-
-u32 D_0013E520_lui[12] __asm__("D_0013E520") NOT_SDA = {0};
-
-u16 D_001602E2 __attribute__((section(".sdata"))) = 0;
-
-u32 D_001602E4 __attribute__((section(".sdata"))) = {
-#include "data_inc/D_001602E4.inc"
-};

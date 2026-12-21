@@ -759,9 +759,18 @@ int l11_jet_fighter_collision_damage_cooldown_frames __asm__("D_L11_0016214C") =
 
 #include "rnc/overlay/l11/mobys/jet_fighter_data/update_player_ship_flight_15.h"
 
+float jet_fighter_startup_speed_increment_gp = 0.003f;
+float jet_fighter_cruise_speed_increment_gp = 0.025f;
+
 extern float D_L11_00161FF4_gp __asm__("D_L11_00161FF4") __attribute__((sda));
 
 #include "rnc/overlay/l11/mobys/jet_fighter_data/update_player_ship_flight_14.h"
+
+float jet_fighter_boost_speed_limit_gp = 0.5f;
+float jet_fighter_boost_speed_increment_gp = 0.035f;
+float jet_fighter_cruise_speed_relaxation_factor_gp = 0.1f;
+float jet_fighter_yaw_deflection_scale_gp = 0.1f;
+float jet_fighter_pitch_deflection_scale_gp = 0.1f;
 
 extern float D_L11_00162014 __attribute__((sda));
 extern float D_L11_00162018 __attribute__((sda));
@@ -770,87 +779,101 @@ extern float D_L11_00162020 __attribute__((sda));
 
 #include "rnc/overlay/l11/mobys/jet_fighter_data/update_player_ship_flight_13.h"
 
+float jet_fighter_camera_base_local_x_offset_gp = -15.0f;
+float jet_fighter_camera_base_local_z_offset_gp = 4.0f;
+float jet_fighter_alternate_camera_local_x_offset_gp = -5.1f;
+float jet_fighter_alternate_camera_local_z_offset_gp = 2.6f;
+
 extern float D_L11_00162034 __attribute__((sda));
 extern float D_L11_00162038 __attribute__((sda));
 
 #include "rnc/overlay/l11/mobys/jet_fighter_data/update_player_ship_flight_12.h"
 
+float jet_fighter_camera_pitch_offset_radians_gp = 0.09817477f;
+
 extern float D_L11_0016204C __attribute__((sda));
 
 #include "rnc/overlay/l11/mobys/jet_fighter_data/update_player_ship_flight_11.h"
 
+float jet_fighter_collision_damage_gp = 5.0f;
+
 extern float D_L11_0016207C __attribute__((sda));
 extern float D_L11_00162080 __attribute__((sda));
 extern float D_L11_0016208C __attribute__((sda));
-extern float l11_jet_fighter_horizontal_steering_spring_error_gain __asm__("D_L11_0016209C")
-    __attribute__((sda));
-extern float
-    l11_jet_fighter_horizontal_steering_spring_damping_coefficient __asm__("D_L11_001620A0")
-        __attribute__((sda));
+float l11_jet_fighter_horizontal_steering_spring_error_gain __asm__("D_L11_0016209C") = 0.03f;
+float
+    l11_jet_fighter_horizontal_steering_spring_damping_coefficient __asm__("D_L11_001620A0") = 1.0f;
 
 #include "rnc/overlay/l11/mobys/jet_fighter_data/update_player_ship_flight_10.h"
 
-extern float l11_jet_fighter_vertical_steering_spring_error_gain __asm__("D_L11_001620AC")
-    __attribute__((sda));
-extern float l11_jet_fighter_vertical_steering_spring_damping_coefficient __asm__("D_L11_001620B0")
-    __attribute__((sda));
+float jet_fighter_horizontal_steering_snap_threshold_scale_gp = 0.1f;
+float jet_fighter_l3_horizontal_steering_snap_threshold_scale_gp = 0.08f;
+
+float l11_jet_fighter_vertical_steering_spring_error_gain __asm__("D_L11_001620AC") = 0.03f;
+float l11_jet_fighter_vertical_steering_spring_damping_coefficient __asm__("D_L11_001620B0") = 1.0f;
 
 #include "rnc/overlay/l11/mobys/jet_fighter_data/update_player_ship_flight_9.h"
 
-extern float l11_jet_fighter_rotation_x_spring_error_gain __asm__("D_L11_001620BC")
-    __attribute__((sda));
-extern float l11_jet_fighter_rotation_x_spring_damping_coefficient __asm__("D_L11_001620C0")
-    __attribute__((sda));
+float jet_fighter_vertical_steering_snap_threshold_scale_gp = 0.25f;
+float jet_fighter_l3_vertical_steering_snap_threshold_scale_gp = 0.08f;
+
+float l11_jet_fighter_rotation_x_spring_error_gain __asm__("D_L11_001620BC") = 0.05f;
+float l11_jet_fighter_rotation_x_spring_damping_coefficient __asm__("D_L11_001620C0") = 1.0f;
 
 #include "rnc/overlay/l11/mobys/jet_fighter_data/update_player_ship_flight_8.h"
 
-extern float l11_jet_fighter_camera_rotation_x_spring_error_gain __asm__("D_L11_001620E0")
-    __attribute__((sda));
-extern float l11_jet_fighter_camera_rotation_x_spring_damping_coefficient __asm__("D_L11_001620E4")
-    __attribute__((sda));
+float jet_fighter_rotation_x_snap_threshold_scale_gp = 1.0f;
+
+float l11_jet_fighter_camera_rotation_x_spring_error_gain __asm__("D_L11_001620E0") = 0.15f;
+float l11_jet_fighter_camera_rotation_x_spring_damping_coefficient __asm__("D_L11_001620E4") = 0.8f;
 
 #include "rnc/overlay/l11/mobys/jet_fighter_data/update_player_ship_flight_7.h"
 
-extern float l11_jet_fighter_camera_rotation_y_spring_error_gain __asm__("D_L11_001620EC")
-    __attribute__((sda));
-extern float l11_jet_fighter_camera_rotation_y_spring_damping_coefficient __asm__("D_L11_001620F0")
-    __attribute__((sda));
+float jet_fighter_camera_rotation_x_snap_threshold_scale_gp = 1.0f;
+
+float l11_jet_fighter_camera_rotation_y_spring_error_gain __asm__("D_L11_001620EC") = 0.15f;
+float l11_jet_fighter_camera_rotation_y_spring_damping_coefficient __asm__("D_L11_001620F0") = 0.8f;
 
 #include "rnc/overlay/l11/mobys/jet_fighter_data/update_player_ship_flight_6.h"
 
-extern float l11_jet_fighter_camera_rotation_z_spring_error_gain __asm__("D_L11_001620F8")
-    __attribute__((sda));
-extern float l11_jet_fighter_camera_rotation_z_spring_damping_coefficient __asm__("D_L11_001620FC")
-    __attribute__((sda));
+float jet_fighter_camera_rotation_y_snap_threshold_scale_gp = 1.0f;
+
+float l11_jet_fighter_camera_rotation_z_spring_error_gain __asm__("D_L11_001620F8") = 0.15f;
+float l11_jet_fighter_camera_rotation_z_spring_damping_coefficient __asm__("D_L11_001620FC") = 0.8f;
 
 #include "rnc/overlay/l11/mobys/jet_fighter_data/update_player_ship_flight_5.h"
 
-extern float l11_jet_fighter_camera_local_x_spring_error_gain __asm__("D_L11_00162104")
-    __attribute__((sda));
-extern float l11_jet_fighter_camera_local_x_spring_damping_coefficient __asm__("D_L11_00162108")
-    __attribute__((sda));
+float jet_fighter_camera_rotation_z_snap_threshold_scale_gp = 1.0f;
+
+float l11_jet_fighter_camera_local_x_spring_error_gain __asm__("D_L11_00162104") = 0.15f;
+float l11_jet_fighter_camera_local_x_spring_damping_coefficient __asm__("D_L11_00162108") = 0.8f;
 
 #include "rnc/overlay/l11/mobys/jet_fighter_data/update_player_ship_flight_4.h"
 
-extern float l11_jet_fighter_camera_local_y_spring_error_gain __asm__("D_L11_00162110")
-    __attribute__((sda));
-extern float l11_jet_fighter_camera_local_y_spring_damping_coefficient __asm__("D_L11_00162114")
-    __attribute__((sda));
+float jet_fighter_camera_local_x_snap_threshold_scale_gp = 1.0f;
+
+float l11_jet_fighter_camera_local_y_spring_error_gain __asm__("D_L11_00162110") = 0.15f;
+float l11_jet_fighter_camera_local_y_spring_damping_coefficient __asm__("D_L11_00162114") = 0.8f;
 
 #include "rnc/overlay/l11/mobys/jet_fighter_data/update_player_ship_flight_3.h"
 
-extern float l11_jet_fighter_camera_local_z_spring_error_gain __asm__("D_L11_0016211C")
-    __attribute__((sda));
-extern float l11_jet_fighter_camera_local_z_spring_damping_coefficient __asm__("D_L11_00162120")
-    __attribute__((sda));
+float jet_fighter_camera_local_y_snap_threshold_scale_gp = 1.0f;
+
+float l11_jet_fighter_camera_local_z_spring_error_gain __asm__("D_L11_0016211C") = 0.15f;
+float l11_jet_fighter_camera_local_z_spring_damping_coefficient __asm__("D_L11_00162120") = 0.8f;
 
 #include "rnc/overlay/l11/mobys/jet_fighter_data/update_player_ship_flight_2.h"
+
+float jet_fighter_camera_local_z_snap_threshold_scale_gp = 1.0f;
 
 extern float D_L11_00162128 __attribute__((sda));
 extern float D_L11_0016212C __attribute__((sda));
 extern float D_L11_00162130 __attribute__((sda));
 
 #include "rnc/overlay/l11/mobys/jet_fighter_data/update_player_ship_flight.h"
+
+float jet_fighter_cruise_camera_fov_radians_gp = 1.134464f;
+float jet_fighter_boost_camera_fov_radians_gp = 1.4835298f;
 
 extern float D_L11_00162150 __attribute__((sda));
 extern float D_L11_00162154 __attribute__((sda));
@@ -1238,10 +1261,15 @@ extern int  D_L11_0015F608;
 
 #include "rnc/overlay/l11/mobys/jet_fighter_data/jet_fighter_update_2.h"
 
+float jet_fighter_initial_flight_speed_gp = 0.1f;
+float jet_fighter_initial_health_gp = 255.0f;
+
 unsigned char l11_jet_fighter_initial_ammo __asm__("D_L11_00162054") = 0xa;
 unsigned char l11_jet_fighter_max_ammo __asm__("D_L11_00162058") = 0x14;
 
 #include "rnc/overlay/l11/mobys/jet_fighter_data/jet_fighter_update.h"
+
+float jet_fighter_max_health_gp = 256.0f;
 
 extern float D_L11_00162078 __attribute__((sda));
 int          l11_jet_fighter_exit_delay_frames __asm__("D_L11_00162168") = 180;

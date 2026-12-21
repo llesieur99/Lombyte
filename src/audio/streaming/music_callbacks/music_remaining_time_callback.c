@@ -1,7 +1,6 @@
 /* Ported from rac1-decomp (src/game/stream.c, func_00217A60). */
 #include "types.h"
 #include "rnc/audio/music/music_stream_state.h"
-#include "sda.h"
 
 void music_remaining_time_callback(int remaining_time, long context) __asm__("FUN_00216bc0");
 
@@ -36,7 +35,3 @@ void music_remaining_time_callback(int remaining_time, long channel_context) {
 
 extern __typeof__(music_remaining_time_callback) func_00216BC0
     __attribute__((alias("FUN_00216bc0")));
-
-u32 D_001516F0[2] NOT_SDA = {0};
-
-u32 D_001516F8[2] NOT_SDA = {0};

@@ -27,42 +27,30 @@ void         spawn_rocket_trail_spark(char *moby) __asm__("FUN_L15_0029ae18");
 
 void spawn_rocket_detonation_glow(char *moby) __asm__("FUN_L15_0029af88");
 
-extern char *
+extern char       *
 spawn_spark(void *, void *, void *, int, int, int, int, int, int) __asm__("FUN_00218888");
-extern int rocket_trail_spark_initial_configuration_word_gp __asm__("D_L15_00161418")
-    __attribute__((sda));
-extern float rocket_trail_spark_frame_count_range_start_gp __asm__("D_L15_00161428")
-    __attribute__((sda));
-extern float rocket_trail_spark_third_frame_count_range_start_gp __asm__("D_L15_00161438")
-    __attribute__((sda));
+int   rocket_trail_spark_initial_configuration_word_gp __asm__("D_L15_00161418") = 0x8000c070;
+float rocket_trail_spark_frame_count_range_start_gp __asm__("D_L15_00161428") = 2.0f;
+float rocket_trail_spark_third_frame_count_range_start_gp __asm__("D_L15_00161438") = 5.0f;
 extern float rocket_trail_spark_first_velocity_scale_gp __asm__("D_L15_00161448")
     __attribute__((sda));
-extern int rocket_trail_spark_second_configuration_word_gp __asm__("D_L15_0016141C")
-    __attribute__((sda));
+int rocket_trail_spark_second_configuration_word_gp __asm__("D_L15_0016141C") = 0x4000c0c0;
 
-extern float rocket_trail_spark_frame_count_range_end_gp __asm__("D_L15_0016142C")
-    __attribute__((sda));
-extern float rocket_trail_spark_second_frame_count_range_start_gp __asm__("D_L15_00161430")
-    __attribute__((sda));
-extern float rocket_trail_spark_second_frame_count_range_end_gp __asm__("D_L15_00161434")
-    __attribute__((sda));
-extern float rocket_trail_spark_third_frame_count_range_end_gp __asm__("D_L15_0016143C")
-    __attribute__((sda));
-extern float rocket_trail_spark_first_noise_radius_factor_gp __asm__("D_L15_00161440")
-    __attribute__((sda));
-extern float rocket_trail_spark_second_noise_radius_factor_gp __asm__("D_L15_00161444")
-    __attribute__((sda));
-extern float rocket_trail_spark_second_velocity_scale_gp __asm__("D_L15_0016144C")
-    __attribute__((sda));
-extern int rocket_trail_spark_lookup_index_and_flags_gp __asm__("D_L15_00161454")
-    __attribute__((sda));
+float       rocket_trail_spark_frame_count_range_end_gp __asm__("D_L15_0016142C") = 2.0f;
+float       rocket_trail_spark_second_frame_count_range_start_gp __asm__("D_L15_00161430") = 5.0f;
+float       rocket_trail_spark_second_frame_count_range_end_gp __asm__("D_L15_00161434") = 1e+01f;
+float       rocket_trail_spark_third_frame_count_range_end_gp __asm__("D_L15_0016143C") = 1e+01f;
+float       rocket_trail_spark_first_noise_radius_factor_gp __asm__("D_L15_00161440") = 0.25f;
+float       rocket_trail_spark_second_noise_radius_factor_gp __asm__("D_L15_00161444") = 2.0f;
+float       rocket_trail_spark_second_velocity_scale_gp __asm__("D_L15_0016144C") = 0;
+int         rocket_trail_spark_lookup_index_and_flags_gp __asm__("D_L15_00161454") = 0x18;
 extern void random_vector(float *, float, float) __asm__("FUN_L00_00257d78");
 
 extern float D_L15_0015F580[] MACRO_ADDR;
 extern void  spawn_glow_particle(char *, char *, int, int, float, int, int, int, int) __asm__("FUN_L00_002ac910");
 
-extern float rocket_detonation_glow_scale_gp __asm__("D_L15_00161458") __attribute__((sda));
-extern int rocket_detonation_glow_lifetime_frames_gp __asm__("D_L15_0016145C") __attribute__((sda));
+float                rocket_detonation_glow_scale_gp __asm__("D_L15_00161458") = 0.5f;
+int                  rocket_detonation_glow_lifetime_frames_gp __asm__("D_L15_0016145C") = 0xf;
 extern unsigned char l15_rocket_detonation_glow_alpha __asm__("D_L15_00161460")
     __attribute__((sda));
 extern unsigned char l15_rocket_detonation_glow_red __asm__("D_L15_00161464") __attribute__((sda));
@@ -73,6 +61,9 @@ extern unsigned char l15_rocket_detonation_glow_blue __asm__("D_L15_0016146C") _
 /* Flies the moby along its velocity, spinning; it dies with a sound when it hits something or times out. */
 
 void blarg_elite_commando_rocket_update(unsigned char *m) __asm__("FUN_L15_0029ac30");
+
+float rocket_trail_spark_first_vector_fourth_component_gp = 0.25f;
+float rocket_trail_spark_second_vector_fourth_component_gp = 0.125f;
 
 /* Moby class 49 */
 void blarg_elite_commando_rocket_update(unsigned char *moby) {

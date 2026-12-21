@@ -3,7 +3,6 @@
 #include "rnc/globals.h"
 #include "rnc/audio/voices/snd_pause_all_sounds_in_group.h"
 #include "rnc/audio/music.h"
-#include "sda.h"
 
 extern s32 scale_game_frames(s32) __asm__("func_001F96F8");
 extern s32 get_help_message_text() __asm__("func_001FDD10");
@@ -85,11 +84,3 @@ void mode_freeze_init(u32 initial_state, s32 freeze_context) {
 extern __typeof__(mode_freeze_init) func_001FBAB8 __attribute__((alias("FUN_001fbab8")));
 
 FreezeModeState freeze = {0};
-
-u32 D_0019332C NOT_SDA = 0;
-
-u32 D_00193330[804] = {
-#include "data_inc/D_00193330.inc"
-};
-
-const u32 D_001E78EC __attribute__((section(".rodata"))) = 0;

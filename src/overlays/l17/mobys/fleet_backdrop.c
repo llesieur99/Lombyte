@@ -193,8 +193,8 @@ void draw_fleet_backdrop_quads(struct Moby *moby) {
 
 /* Ported from rac1-decomp (src/overlays/l17_fleet/vendor_002F1558.c: func_L17_002F5388), where it is exact; names translated to the US level program. */
 
-extern float backdrop_shared_radius_numerator_gp __asm__("D_L17_001623D0") __attribute__((sda));
-extern float backdrop_offset_radius_divisor_gp __asm__("D_L17_001623D8") __attribute__((sda));
+float backdrop_shared_radius_numerator_gp __asm__("D_L17_001623D0") = 1.15e+04f;
+float backdrop_offset_radius_divisor_gp __asm__("D_L17_001623D8") = 5e+01f;
 
 float backdrop_quad_uv_rotation_rate_factors[5] __asm__("D_L17_001DDFE0") = {
     0.5f, -0.24f, 0.3f, 1.0f, -0.6f};
@@ -205,9 +205,8 @@ float backdrop_quad_color_blend_direction_multipliers[5] __asm__("D_L17_001DE058
 float backdrop_quad_color_blend_rates[5] __asm__("D_L17_001DE070") = {
     0.1f, 0.15f, 0.26f, 0.17f, 0.05f};
 
-extern float backdrop_heading_radius_numerator_addend_gp __asm__("D_L17_001623D4")
-    __attribute__((sda));
-void fleet_backdrop_animation_update(struct Moby *moby) __asm__("FUN_L17_002f3848");
+float backdrop_heading_radius_numerator_addend_gp __asm__("D_L17_001623D4") = 2.5e+04f;
+void  fleet_backdrop_animation_update(struct Moby *moby) __asm__("FUN_L17_002f3848");
 
 /* Moby class 1772 */
 void fleet_backdrop_animation_update(struct Moby *moby) {

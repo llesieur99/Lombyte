@@ -24,15 +24,12 @@ int l10_bombthrower_grass_launch_delay_max_frames __asm__("D_L10_00161BF4") = 60
 
 #include "rnc/overlay/l10/mobys/bombthrower_grass_globals.h"
 
-extern float bombthrower_grass_yaw_offset_limit_degrees_gp __asm__("D_L10_00161BF8")
-    __attribute__((sda));
-extern float bombthrower_grass_launch_elevation_min_degrees_gp __asm__("D_L10_00161BFC")
-    __attribute__((sda));
-extern float bombthrower_grass_launch_elevation_max_degrees_gp __asm__("D_L10_00161C00")
-    __attribute__((sda));
-extern float bombthrower_grass_launch_speed_min_gp __asm__("D_L10_00161C04") __attribute__((sda));
-extern float bombthrower_grass_launch_speed_max_gp __asm__("D_L10_00161C08") __attribute__((sda));
-void         bombthrower_grass_update(struct Moby *moby) __asm__("FUN_L10_002d8c00");
+float bombthrower_grass_yaw_offset_limit_degrees_gp __asm__("D_L10_00161BF8") = 1e+01f;
+float bombthrower_grass_launch_elevation_min_degrees_gp __asm__("D_L10_00161BFC") = 5e+01f;
+float bombthrower_grass_launch_elevation_max_degrees_gp __asm__("D_L10_00161C00") = 6e+01f;
+float bombthrower_grass_launch_speed_min_gp __asm__("D_L10_00161C04") = 7.0f;
+float bombthrower_grass_launch_speed_max_gp __asm__("D_L10_00161C08") = 9.0f;
+void  bombthrower_grass_update(struct Moby *moby) __asm__("FUN_L10_002d8c00");
 
 #include "qcopy.h"
 

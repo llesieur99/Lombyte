@@ -2,7 +2,6 @@
 #include "rnc/ui/map/map_state.h"
 #include "rnc/ui/map/map_icon.h"
 #include "rnc/sdk/libc/stdio.h"
-#include "sda.h"
 
 struct Weapon {
     s32 name;
@@ -60,7 +59,3 @@ extern __typeof__(format_menu_item_text) func_00208280 __attribute__((alias("FUN
 char menu_item_decimal_format[] __asm__("D_0015FDA0") __attribute__((section(".sdata"))) = "%d";
 char menu_item_placeholder_error_text[] __asm__("D_0015FDA8")
     __attribute__((section(".sdata"))) = "error";
-
-u32 D_001A0110[2] NOT_SDA = {0};
-
-u16 D_0015FDAE __attribute__((section(".sdata"))) = 0;

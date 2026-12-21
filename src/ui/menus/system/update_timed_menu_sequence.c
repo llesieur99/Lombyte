@@ -242,5 +242,3 @@ s32 update_timed_menu_sequence(struct MenuScreen *menu) {
 }
 
 extern __typeof__(update_timed_menu_sequence) func_002223F0 __attribute__((alias("FUN_002223f0")));
-
-u32 D_001D52E4 NOT_SDA = 0;

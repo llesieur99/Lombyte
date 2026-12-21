@@ -88,7 +88,3 @@ void set_pal_mode(void) {
 extern __typeof__(set_pal_mode) func_001F34E8 __attribute__((alias("FUN_001f34e8")));
 
 u64 depth_buffer_register NOT_SDA = 0x31000000;
-
-u32 D_0013D108[22] = {
-#include "data_inc/D_0013D108.inc"
-};

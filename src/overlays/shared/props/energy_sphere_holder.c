@@ -36,15 +36,12 @@ extern int  level_frame_count __asm__("D_L06_0015F5CC");
 extern char D_L06_00167540[];
 extern s32  level_frame_count __asm__("D_L06_0015F5CC");
 extern int  energy_sphere_holder_completion_bits[] __asm__("D_L06_001BAC50");
-extern int  energy_sphere_holder_beam_color_start_gp __asm__("D_L06_00161E58") __attribute__((sda));
+int         energy_sphere_holder_beam_color_start_gp __asm__("D_L06_00161E58") = 0x40ff4040;
 extern int  energy_sphere_holder_beam_color_end_gp __asm__("D_L06_00161E5C") __attribute__((sda));
-extern int  energy_sphere_holder_beam_texture_index_gp __asm__("D_L06_00161E64")
-    __attribute__((sda));
-extern int   energy_sphere_holder_spark_color_gp __asm__("D_L06_00161E68") __attribute__((sda));
-extern float energy_sphere_holder_spark_size_scale_gp __asm__("D_L06_00161E6C")
-    __attribute__((sda));
-extern int energy_sphere_holder_spark_lifetime_frames_gp __asm__("D_L06_00161E70")
-    __attribute__((sda));
+int         energy_sphere_holder_beam_texture_index_gp __asm__("D_L06_00161E64") = 0x35;
+int         energy_sphere_holder_spark_color_gp __asm__("D_L06_00161E68") = 0x30ff3040;
+float       energy_sphere_holder_spark_size_scale_gp __asm__("D_L06_00161E6C") = 0.5f;
+int         energy_sphere_holder_spark_lifetime_frames_gp __asm__("D_L06_00161E70") = 0x14;
 
 int   D_L10_00161C14 = 0x40ff4040;
 int   D_L10_00161C18 = 0x10208080;
@@ -61,6 +58,8 @@ int   D_L17_00161DFC = 0x14;
 
 /* Ported from rac1-decomp (src/overlays/shared/vendor_002D9548.c: func_L06_002F86B8), where it is exact; names translated to the US level program. */
 void energy_sphere_holder_update(char *m) __asm__("FUN_L06_002f7288");
+
+int energy_sphere_holder_beam_particle_variant_flag_gp = 1;
 
 /* Moby class 1038 */
 void energy_sphere_holder_update(char *holder_moby) {

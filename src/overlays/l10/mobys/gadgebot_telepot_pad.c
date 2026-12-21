@@ -30,10 +30,8 @@ extern float        D_0015ED6C;
 extern float        D_0015ED70;
 extern float        vector_distance_xy_alt(void *, void *) __asm__("FUN_001f9b80");
 extern int          D_L10_0015F5CC;
-extern int          gadgebot_telepot_camera_effect_duration_frames_gp __asm__("D_L10_001618A0")
-    __attribute__((sda));
-extern int gadgebot_telepot_camera_spring_decay_frames_gp __asm__("D_L10_001618A4")
-    __attribute__((sda));
+int          gadgebot_telepot_camera_effect_duration_frames_gp __asm__("D_L10_001618A0") = 0x78;
+int          gadgebot_telepot_camera_spring_decay_frames_gp __asm__("D_L10_001618A4") = 0x3c;
 extern int   tick_countdown_32_alt(int *) __asm__("FUN_001f9740");
 extern s32   func_001FA6E0(s32, s32, f32);
 extern void *spawn_moving_resizing_height_snapped_alpha_fade_particle(

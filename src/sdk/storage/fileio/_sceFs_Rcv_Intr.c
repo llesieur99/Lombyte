@@ -1,6 +1,5 @@
 #include "types.h"
 #include "rnc/sdk/library/sif_file_slot.h"
-#include "sda.h"
 
 typedef struct {
     s32 v;
@@ -138,23 +137,3 @@ void _sceFs_Rcv_Intr(s32 *command_packet) {
     }
     iSignalSema(completion_header.ret.v);
 }
-
-u32 D_0012FC10_lui[32] __asm__("D_0012FC10") NOT_SDA = {
-#include "data_inc/D_0012FC10.inc"
-};
-
-u32 D_0012FC90_lui[2] __asm__("D_0012FC90") NOT_SDA = {0};
-
-u32 D_0012FC98_lui[2] __asm__("D_0012FC98") NOT_SDA = {
-#include "data_inc/D_0012FC98.inc"
-};
-
-const u32 D_00152944 __attribute__((section(".rodata"))) = 0;
-
-const struct {
-    u32  m0[4];
-    char m10[4];
-    u32  m14[1];
-} D_00152948 __attribute__((section(".rodata"))) = {
-#include "data_inc/D_00152948.inc"
-};

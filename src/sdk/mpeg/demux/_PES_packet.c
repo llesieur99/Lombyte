@@ -175,11 +175,3 @@ s32 _PES_packet(s32 error_context, struct PES_BS *bs, struct PES_HDR *hdr) {
     }
     return 1;
 }
-
-const u16 D_00153A06 __attribute__((section(".rodata"))) = {
-#include "data_inc/D_00153A06.inc"
-};
-
-const u32 D_00153A08[2] __attribute__((section(".rodata"))) = {
-#include "data_inc/D_00153A08.inc"
-};

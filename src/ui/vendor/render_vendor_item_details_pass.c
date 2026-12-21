@@ -33,7 +33,6 @@ extern Menu D_001E63C0;
 extern StatEntry D_001DFFB0[];
 
 #include "rnc/game/item_state.h"
-#include "sda.h"
 #define ITEM_DISCOUNT_FLAG item_available[ITEM_VENDOR_DISCOUNT]
 
 extern void  draw_framebuffer_rect(s32, s32, s32, s32, s32, s32, s32) __asm__("func_001FB8F0");
@@ -107,7 +106,3 @@ void render_vendor_item_details_pass(void) {
 
 extern __typeof__(render_vendor_item_details_pass) func_002389E0
     __attribute__((alias("FUN_002389e0")));
-
-u32 D_001E63E0[6] = {0};
-
-u32 D_001E63F8[1] NOT_SDA = {0};

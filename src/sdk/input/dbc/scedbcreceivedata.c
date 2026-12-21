@@ -51,24 +51,3 @@ s32                    sceDbcReceiveData(s32  rpc_request_word_0,
     }
     return *(volatile s32 *)&rpc_transfer_buffer->result;
 }
-
-const u16 D_001536BE __attribute__((section(".rodata"))) = {
-#include "data_inc/D_001536BE.inc"
-};
-
-const struct {
-    char m0[8];
-    char m8[8];
-    char m10[8];
-    char m18[8];
-    u32  m20[2];
-} D_001536C0 __attribute__((section(".rodata"))) = {
-#include "data_inc/D_001536C0.inc"
-};
-
-const struct {
-    char m0[36];
-    u32  m24[1];
-} D_001536E8 __attribute__((section(".rodata"))) = {
-#include "data_inc/D_001536E8.inc"
-};

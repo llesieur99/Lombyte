@@ -1,7 +1,6 @@
 #include "types.h"
 
 #include "rnc/rendering/material_templates.h"
-#include "sda.h"
 
 void set_up_vis_gif_viewer(u64 *packet_destination,
                            s32  draw_control_high_word,
@@ -61,29 +60,3 @@ void set_up_vis_gif_viewer(u64 *packet_destination,
 }
 
 extern __typeof__(set_up_vis_gif_viewer) func_00202FD0 __attribute__((alias("FUN_00202fd0")));
-
-u32 D_0019E540_lui[6] __asm__("D_0019E540") NOT_SDA = {0};
-
-u32 D_0019E558[6] = {0};
-
-u32 D_0019E570[84] = {0};
-
-u32 D_0019E6C0_lui[2] __asm__("D_0019E6C0") NOT_SDA = {0};
-
-u32 D_0019E6C8[2] NOT_SDA = {0};
-
-u32 D_0019E6D0[2] NOT_SDA = {0};
-
-u32 D_0019E6D8_lui[6] __asm__("D_0019E6D8") NOT_SDA = {0};
-
-u32 D_0019E6F0_lui[4] __asm__("D_0019E6F0") NOT_SDA = {0};
-
-struct {
-    u32  m0[47];
-    u8   mBC[1];
-    char mBD[5];
-    u16  mC2[1];
-    f32  mC4[107];
-} D_0019E700 = {
-#include "data_inc/D_0019E700.inc"
-};

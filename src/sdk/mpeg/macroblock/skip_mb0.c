@@ -62,6 +62,3 @@ s32 _skipMB0(struct MpegDecoder   *decoder,
     *flags &= ~1;
     return ok;
 }
-
-const u8  D_00153895 __attribute__((section(".rodata"))) = 0;
-const u16 D_00153896 __attribute__((section(".rodata"))) = 0;

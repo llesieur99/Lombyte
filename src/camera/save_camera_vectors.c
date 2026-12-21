@@ -3,7 +3,6 @@
 #include "rnc/data_labels.h"
 #include "rnc/camera/camera_globals.h"
 #include "rnc/math/fast_math.h"
-#include "sda.h"
 
 void save_camera_vectors(void) __asm__("FUN_001ec7f0");
 
@@ -23,5 +22,3 @@ void save_camera_vectors(void) {
 }
 
 extern __typeof__(save_camera_vectors) func_001EC7F0 __attribute__((alias("FUN_001ec7f0")));
-
-u32 D_001871B0_lui[4] __asm__("D_001871B0") NOT_SDA = {0};

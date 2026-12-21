@@ -383,6 +383,11 @@ extern float D_0015ED70;
 
 #include "rnc/overlay/shared/enemies/seeker_data/update_seeker_damage_and_target.h"
 
+float seeker_knockback_gravity_scale = 2e+01f;
+float seeker_hurt_knockback_xy_scale = 12.0f;
+float seeker_fatal_knockback_z_scale = 8.0f;
+float seeker_fatal_knockback_xy_scale = 24.0f;
+
 extern float D_L09_0016140C __attribute__((sda));
 extern int   scale_time() __asm__("FUN_001f96b0");
 extern void  FUN_L00_00257470_c(void *, int, int) __asm__("FUN_L00_00257470");

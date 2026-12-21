@@ -65,8 +65,7 @@ void update_hovering_rocket_attacker_common(unsigned char *moby) __asm__("FUN_L1
 
 extern void update_hovering_rocket_attacker_common(unsigned char *) __asm__("FUN_L13_002c2d30");
 
-extern float hovering_rocket_attacker_launch_vector_speed_gp __asm__("D_L13_0016149C")
-    __attribute__((sda));
+float hovering_rocket_attacker_launch_vector_speed_gp __asm__("D_L13_0016149C") = 3e+01f;
 
 extern float
 advance_accelerated_scalar(float, float, float, float, float *, float *) __asm__("FUN_00213f38");
@@ -367,8 +366,7 @@ extern char *D_L13_001B07B0[];
 
 #include "rnc/overlay/shared/world/level_labels.h"
 
-extern float hovering_rocket_attacker_scale_multiplier_gp __asm__("D_L13_00161490")
-    __attribute__((sda));
+float hovering_rocket_attacker_scale_multiplier_gp __asm__("D_L13_00161490") = 0.75f;
 
 void update_hovering_rocket_attacker_common(unsigned char *moby) {
     enum {

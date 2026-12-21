@@ -203,24 +203,24 @@ void  FUN_001f9ad8_2be890(void *, void *, void *) __asm__("FUN_001f9ad8");
 void  FUN_001f9d20_2be890(void *, void *, void *) __asm__("FUN_001f9d20");
 void  FUN_001f7d30_2be890(void *, void *, int) __asm__("FUN_001f7d30");
 
-extern char         *active_mobies[] __asm__("D_L00_001ABA00");
-extern Vec4          zero_vector_macro __asm__("D_L00_0015F580") MACRO_ADDR;
-extern char          D_0013F5E0[];
-extern Vec4          collision_hit_point __asm__("D_L00_00173E60");
-extern int           D_L00_00173E40[];
-extern float         D_L00_001616DC __attribute__((sda));
-extern float         D_0015ED6C;
-extern int           D_0015EEA4;
-extern float         morphoray_base_drain_rate_gp __asm__("D_L00_001616E0") __attribute__((sda));
-extern int           D_L00_001616EC __attribute__((sda));
-extern int           D_L00_001617BC;
-extern int           D_L00_001617C8;
-extern unsigned char D_0013E633_2BDAF0[] __asm__("D_0013E533");
-extern f32           D_L00_001616DC_gp __asm__("D_L00_001616DC") __attribute__((sda));
-extern f32           D_L00_001617CC_macro __asm__("D_L00_001617CC") MACRO_ADDR;
-extern s32           D_L00_00161718_gp __asm__("D_L00_00161718") __attribute__((sda));
-extern s32           D_L00_00161720_gp __asm__("D_L00_00161720") __attribute__((sda));
-extern s32           D_L00_00161724_gp __asm__("D_L00_00161724") __attribute__((sda));
+extern char                *active_mobies[] __asm__("D_L00_001ABA00");
+extern Vec4                 zero_vector_macro __asm__("D_L00_0015F580") MACRO_ADDR;
+extern char                 D_0013F5E0[];
+extern Vec4                 collision_hit_point __asm__("D_L00_00173E60");
+extern int                  D_L00_00173E40[];
+extern float                D_L00_001616DC __attribute__((sda));
+extern float                D_0015ED6C;
+extern int                  D_0015EEA4;
+float                       morphoray_base_drain_rate_gp __asm__("D_L00_001616E0") = 3.0f;
+extern int                  D_L00_001616EC __attribute__((sda));
+extern int                  D_L00_001617BC;
+extern int                  D_L00_001617C8;
+extern unsigned char        D_0013E633_2BDAF0[] __asm__("D_0013E533");
+extern f32                  D_L00_001616DC_gp __asm__("D_L00_001616DC") __attribute__((sda));
+extern f32                  D_L00_001617CC_macro __asm__("D_L00_001617CC") MACRO_ADDR;
+extern s32                  D_L00_00161718_gp __asm__("D_L00_00161718") __attribute__((sda));
+extern s32                  D_L00_00161720_gp __asm__("D_L00_00161720") __attribute__((sda));
+extern s32                  D_L00_00161724_gp __asm__("D_L00_00161724") __attribute__((sda));
 extern float D_L00_001617D0 MACRO_ADDR;
 extern s32                  D_L00_00161824;
 extern s32                  D_L00_00161818;
@@ -232,26 +232,23 @@ extern float                D_L00_001616DC_gp __asm__("D_L00_001616DC") __attrib
 extern int                  D_L00_00161818;
 extern int                  D_L00_00161824;
 extern float                D_L00_001616F0_gp __asm__("D_L00_001616F0") __attribute__((sda));
-extern int   l00_beam_target_bend_after_node_index __asm__("D_L00_001616F4") __attribute__((sda));
-extern float l00_beam_rail_wave_phase_increment __asm__("D_L00_001616F8") __attribute__((sda));
-extern float l00_beam_rail_wave_phase_step_per_node __asm__("D_L00_001616FC") __attribute__((sda));
+int                         l00_beam_target_bend_after_node_index __asm__("D_L00_001616F4") = 6;
+float        l00_beam_rail_wave_phase_increment __asm__("D_L00_001616F8") = 0.20071286f;
+float        l00_beam_rail_wave_phase_step_per_node __asm__("D_L00_001616FC") = 0.39968038f;
 extern float D_L00_00161704_gp __asm__("D_L00_00161704") __attribute__((sda));
-extern float l00_beam_ring_start_radius __asm__("D_L00_00161708") __attribute__((sda));
-extern float l00_beam_ring_end_radius __asm__("D_L00_0016170C") __attribute__((sda));
-extern float l00_beam_rail_wave_start_amplitude __asm__("D_L00_0016172C") __attribute__((sda));
-extern float l00_beam_rail_wave_end_amplitude __asm__("D_L00_00161730") __attribute__((sda));
-extern float l00_beam_origin_particle_speed __asm__("D_L00_00161734") __attribute__((sda));
-extern float l00_beam_origin_particle_angular_spread __asm__("D_L00_0016173C") __attribute__((sda));
-extern float l00_beam_origin_particle_basis_offset_length __asm__("D_L00_00161740")
-    __attribute__((sda));
-extern float l00_beam_pulse_travel_speed __asm__("D_L00_00161748") __attribute__((sda));
-extern int   l00_beam_pulse_lifetime_frames __asm__("D_L00_0016174C") __attribute__((sda));
-extern int   l00_beam_pulse_alpha_fade_remaining_frames_threshold __asm__("D_L00_00161750")
-    __attribute__((sda));
-extern float l00_beam_pulse_end_corner_scale __asm__("D_L00_00161758") __attribute__((sda));
-extern float l00_beam_pulse_start_corner_scale __asm__("D_L00_0016175C") __attribute__((sda));
-extern float l00_beam_pulse_alpha_decrement_per_update __asm__("D_L00_00161768")
-    __attribute__((sda));
+float        l00_beam_ring_start_radius __asm__("D_L00_00161708") = 0.05f;
+float        l00_beam_ring_end_radius __asm__("D_L00_0016170C") = 1.234f;
+float        l00_beam_rail_wave_start_amplitude __asm__("D_L00_0016172C") = 0.01f;
+float        l00_beam_rail_wave_end_amplitude __asm__("D_L00_00161730") = 0.5f;
+float        l00_beam_origin_particle_speed __asm__("D_L00_00161734") = 0.2f;
+float        l00_beam_origin_particle_angular_spread __asm__("D_L00_0016173C") = 0.2617994f;
+float        l00_beam_origin_particle_basis_offset_length __asm__("D_L00_00161740") = -0.25f;
+float        l00_beam_pulse_travel_speed __asm__("D_L00_00161748") = 8.0f;
+int          l00_beam_pulse_lifetime_frames __asm__("D_L00_0016174C") = 0x3c;
+int          l00_beam_pulse_alpha_fade_remaining_frames_threshold __asm__("D_L00_00161750") = 0x1e;
+float        l00_beam_pulse_end_corner_scale __asm__("D_L00_00161758") = 1.5f;
+float        l00_beam_pulse_start_corner_scale __asm__("D_L00_0016175C") = 0.1f;
+float        l00_beam_pulse_alpha_decrement_per_update __asm__("D_L00_00161768") = 2.13333f;
 extern signed char   D_L00_00161763_macro[] __asm__("D_L00_00161763") MACRO_ADDR;
 extern float         D_L00_001617CC_macro __asm__("D_L00_001617CC") MACRO_ADDR;
 extern int           D_L00_00161824_macro __asm__("D_L00_00161824") MACRO_ADDR;
@@ -273,22 +270,19 @@ extern float         D_L00_00161724 __attribute__((sda));
 extern int           D_L00_00161798 __attribute__((sda));
 extern OvlQuad       D_L00_001DC060[][20] NOT_SDA;
 extern OvlQuad       D_L00_001DC1A0[][20] NOT_SDA;
-extern int beam_rail_first_pass_base_vertex_color_gp __asm__("D_L00_00161780") __attribute__((sda));
-extern int beam_rail_first_pass_texture_index_gp __asm__("D_L00_001617A4") __attribute__((sda));
-extern int beam_rail_second_pass_texture_index_gp __asm__("D_L00_001617A8") __attribute__((sda));
-extern int beam_pulse_default_rgb_gp __asm__("D_L00_00161760") __attribute__((sda));
-extern int D_L00_00161764 __attribute__((sda));
-extern float   D_L00_001617E8_macro[3] __asm__("D_L00_001617E8") MACRO_ADDR;
-extern float   D_L00_00161808_macro[3] __asm__("D_L00_00161808") MACRO_ADDR;
-extern int     D_L00_00161818_macro[3] __asm__("D_L00_00161818") MACRO_ADDR;
-extern OvlVec4 D_L00_001DBF20[] NOT_SDA;
-extern float beam_origin_quad_basis_offset_length_gp __asm__("D_L00_001617B4") __attribute__((sda));
-extern float beam_origin_quad_first_pass_corner_scale_gp __asm__("D_L00_001617AC")
-    __attribute__((sda));
-extern float beam_origin_quad_second_pass_corner_scale_gp __asm__("D_L00_001617B0")
-    __attribute__((sda));
-extern int beam_origin_quad_first_pass_vertex_color_gp __asm__("D_L00_001617B8")
-    __attribute__((sda));
+int                  beam_rail_first_pass_base_vertex_color_gp __asm__("D_L00_00161780") = 0x7f7f7f;
+int                  beam_rail_first_pass_texture_index_gp __asm__("D_L00_001617A4") = 0xe;
+int                  beam_rail_second_pass_texture_index_gp __asm__("D_L00_001617A8") = 0x10;
+int                  beam_pulse_default_rgb_gp __asm__("D_L00_00161760") = 0x407f207f;
+extern int           D_L00_00161764 __attribute__((sda));
+extern float         D_L00_001617E8_macro[3] __asm__("D_L00_001617E8") MACRO_ADDR;
+extern float         D_L00_00161808_macro[3] __asm__("D_L00_00161808") MACRO_ADDR;
+extern int           D_L00_00161818_macro[3] __asm__("D_L00_00161818") MACRO_ADDR;
+extern OvlVec4       D_L00_001DBF20[] NOT_SDA;
+float                beam_origin_quad_basis_offset_length_gp __asm__("D_L00_001617B4") = -0.5f;
+float                beam_origin_quad_first_pass_corner_scale_gp __asm__("D_L00_001617AC") = 0.4f;
+float                beam_origin_quad_second_pass_corner_scale_gp __asm__("D_L00_001617B0") = 0.1f;
+int        beam_origin_quad_first_pass_vertex_color_gp __asm__("D_L00_001617B8") = 0x7f207f7f;
 extern int D_L00_00173E40[] NOT_SDA;
 
 Vec_2BE3A8 D_L00_001DC1A0_2BE3A8[12][20] __asm__("D_L00_001DC1A0") = {0};
@@ -1380,6 +1374,23 @@ char *select_morphoray_target_and_adjust_aim(char  *self,
                                              float *position,
                                              float *heading,
                                              float *pitch) __asm__("FUN_L00_002bc3b0");
+
+float morphoray_target_angle_threshold_degrees_gp = 1e+01f;
+float beam_ring_band_texture_u_step_gp = 0.066667f;
+float beam_ring_face_texture_v_step_gp = 0.05f;
+float beam_ring_texture_u_scroll_speed_gp = 0.04f;
+float beam_ring_texture_v_scroll_speed_gp = 0.01f;
+int   beam_pulse_spawn_interval_frames_gp = 0x2d;
+int   beam_rail_first_pass_alpha_gp = 0x80;
+int   beam_rail_second_pass_alpha_gp = 0x40;
+float beam_rail_first_pass_half_width_gp = 0.05f;
+float beam_rail_second_pass_half_width_gp = 0.4f;
+float beam_rail_second_pass_segment_extension_factor_gp = 0.9f;
+int   beam_first_rail_second_pass_base_vertex_color_gp = 0x7f2020;
+int   beam_second_rail_second_pass_base_vertex_color_gp = 0x20207f;
+float beam_rail_first_pass_texture_u_scroll_speed_gp = 0.3f;
+int   beam_ring_default_vertex_color_gp = 0x407f207f;
+int   beam_ring_texture_index_gp = 0xd;
 
 char *
 

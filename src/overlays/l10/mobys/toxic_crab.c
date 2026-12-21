@@ -182,7 +182,7 @@ extern int   D_L10_0015F5CC;
 extern int   D_L10_0015FFD8;
 extern int   move_moby_with_ground_and_collision_checks(
       void *, void *, void *, void *, float) __asm__("FUN_L00_00258b50");
-extern float l10_toxic_crab_size_scale __asm__("D_L10_00161E24") __attribute__((sda));
+float l10_toxic_crab_size_scale __asm__("D_L10_00161E24") = 0.8f;
 
 #include "rnc/overlay/l10/mobys/toxic_crab_data/toxic_crab_update_2.h"
 
@@ -219,6 +219,11 @@ extern void  trooper_set_knockback(float *, float, float) __asm__("FUN_L03_00250
 /* Ported from rac1-decomp (src/overlays/l10_orxon/vendor_002E30F8.c: func_L10_002E5C00), where it is exact; names translated to the US level program. */
 
 extern float fast_vec_dist(void *, void *);
+
+float toxic_crab_death_knockback_gravity_gp = 37.5f;
+float toxic_crab_obstacle_pause_distance_gp = 3.0f;
+float toxic_crab_back_away_distance_limit_gp = 5.0f;
+float toxic_crab_pursuit_heading_threshold_degrees_gp = 45.0f;
 
 /* Moby class 1202 */
 void toxic_crab_update(Moby2E30F8 *m) {
@@ -871,35 +876,27 @@ void toxic_crab_update(Moby2E30F8 *m) {
     }
 }
 
-extern int   l10_toxic_crab_particle_group_count __asm__("D_L10_00161E74") __attribute__((sda));
-extern int   l10_toxic_crab_particles_per_group __asm__("D_L10_00161E78") __attribute__((sda));
-extern float l10_toxic_crab_particle_group_position_jitter __asm__("D_L10_00161E7C")
-    __attribute__((sda));
-extern float l10_toxic_crab_particle_position_jitter __asm__("D_L10_00161E80") __attribute__((sda));
-extern float l10_toxic_crab_particle_adjusted_velocity_jitter __asm__("D_L10_00161E84")
-    __attribute__((sda));
-extern float l10_toxic_crab_particle_speed_lower_bound __asm__("D_L10_00161E88")
-    __attribute__((sda));
-extern float l10_toxic_crab_particle_speed_upper_bound __asm__("D_L10_00161E8C")
-    __attribute__((sda));
-extern float l10_toxic_crab_particle_rise_lower_bound __asm__("D_L10_00161E90")
-    __attribute__((sda));
-extern float l10_toxic_crab_particle_rise_upper_bound __asm__("D_L10_00161E94")
-    __attribute__((sda));
-extern float l10_toxic_crab_particle_vertical_velocity_drop_scale __asm__("D_L10_00161E98")
-    __attribute__((sda));
+int   l10_toxic_crab_particle_group_count __asm__("D_L10_00161E74") = 0xa;
+int   l10_toxic_crab_particles_per_group __asm__("D_L10_00161E78") = 8;
+float l10_toxic_crab_particle_group_position_jitter __asm__("D_L10_00161E7C") = 0.5f;
+float l10_toxic_crab_particle_position_jitter __asm__("D_L10_00161E80") = 0.2f;
+float l10_toxic_crab_particle_adjusted_velocity_jitter __asm__("D_L10_00161E84") = 0.5f;
+float l10_toxic_crab_particle_speed_lower_bound __asm__("D_L10_00161E88") = 1.0f;
+float l10_toxic_crab_particle_speed_upper_bound __asm__("D_L10_00161E8C") = 5.0f;
+float l10_toxic_crab_particle_rise_lower_bound __asm__("D_L10_00161E90") = 2.0f;
+float l10_toxic_crab_particle_rise_upper_bound __asm__("D_L10_00161E94") = 5.0f;
+float l10_toxic_crab_particle_vertical_velocity_drop_scale __asm__("D_L10_00161E98") = 2e+01f;
 extern float D_L10_00161E9C __attribute__((sda));
 extern float D_L10_00161EA0 __attribute__((sda));
-extern int   l10_toxic_crab_particle_start_color_a __asm__("D_L10_00161EA4") __attribute__((sda));
-extern int   l10_toxic_crab_particle_end_color_a __asm__("D_L10_00161EA8") __attribute__((sda));
-extern int   l10_toxic_crab_particle_start_color_b __asm__("D_L10_00161EAC") __attribute__((sda));
-extern int   l10_toxic_crab_particle_end_color_b __asm__("D_L10_00161EB0") __attribute__((sda));
-extern int   l10_toxic_crab_particle_life_frames __asm__("D_L10_00161EB4") __attribute__((sda));
-extern int   l10_toxic_crab_particle_fade_frames __asm__("D_L10_00161EB8") __attribute__((sda));
-extern int   l10_toxic_crab_particle_random_duration_base __asm__("D_L10_00161EBC")
-    __attribute__((sda));
-extern void add_random_offset_to_vector_xyz(void *, float) __asm__("FUN_L00_0025f8e0");
-extern int  fast_tween_color_3a90(int, int, float) __asm__("FUN_001fa6e0");
+int          l10_toxic_crab_particle_start_color_a __asm__("D_L10_00161EA4") = 0x8000eeee;
+int          l10_toxic_crab_particle_end_color_a __asm__("D_L10_00161EA8") = 0xffee;
+int          l10_toxic_crab_particle_start_color_b __asm__("D_L10_00161EAC") = 0x8000ff90;
+int          l10_toxic_crab_particle_end_color_b __asm__("D_L10_00161EB0") = 0xffee;
+int          l10_toxic_crab_particle_life_frames __asm__("D_L10_00161EB4") = 0xa;
+int          l10_toxic_crab_particle_fade_frames __asm__("D_L10_00161EB8") = 0x1e;
+int          l10_toxic_crab_particle_random_duration_base __asm__("D_L10_00161EBC") = 0xa;
+extern void  add_random_offset_to_vector_xyz(void *, float) __asm__("FUN_L00_0025f8e0");
+extern int   fast_tween_color_3a90(int, int, float) __asm__("FUN_001fa6e0");
 
 void emit_moby_particles(struct Moby *moby) __asm__("FUN_L10_002e3a90");
 
@@ -1029,7 +1026,7 @@ typedef struct Hit_2E52B0 {
 
 #include "rnc/overlay/l10/mobys/toxic_crab_globals.h"
 
-extern float toxic_crab_hit_knockback_gravity_gp __asm__("D_L10_00161E2C") __attribute__((sda));
+float        toxic_crab_hit_knockback_gravity_gp __asm__("D_L10_00161E2C") = 3e+01f;
 extern void  func_L10_002E14F8_2E52B0(void *) __asm__("FUN_L10_002e0138");
 extern float func_001F9878_2E52B0(float) __asm__("FUN_001f96b0");
 extern void
@@ -1269,8 +1266,7 @@ void update_toxic_crab_hit_reactions_and_targeting(void *mv) {
         moby_data->selected_target_moby = ((Hero *)(((char *)&hero)))->moby;
 }
 
-extern float toxic_crab_group_approach_angle_limit_degrees_gp __asm__("D_L10_00161E48")
-    __attribute__((sda));
+float toxic_crab_group_approach_angle_limit_degrees_gp __asm__("D_L10_00161E48") = 9e+01f;
 
 float compute_toxic_crab_group_approach_angle(struct Moby *toxic_crab) {
     char  *pursuit_target = *(char **)(toxic_crab->pvars + 0x160);

@@ -1,7 +1,6 @@
 #include "types.h"
 
 #include "rnc/audio/music/music_stream_state.h"
-#include "sda.h"
 
 extern s32 snd_flush_sound_commands() __asm__("func_0012DC80");
 extern s32 snd_init_vag_streaming_ex() __asm__("func_0012EB20");
@@ -29,7 +28,3 @@ void reset_music(void) {
     }
     register_audio_stream_callback();
 }
-
-u32 D_00151700[2] NOT_SDA = {0};
-
-u32 D_00151708[2] NOT_SDA = {0};

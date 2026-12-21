@@ -11,6 +11,3 @@ void report_unknown_mpeg_extension(MpegVideoDecoderState *pState) __asm__("FUN_0
 void report_unknown_mpeg_extension(MpegVideoDecoderState *pState) {
     _Error(pState, D_00153B78);
 }
-
-const u16 D_00153B8A __attribute__((section(".rodata"))) = 0;
-const u32 D_00153B8C __attribute__((section(".rodata"))) = 0;

@@ -108,6 +108,9 @@ f32 glow_moby_phase_rate_gp __asm__("D_L18_001622E0") = 2.0f;
 
 #include "rnc/overlay/l18/mobys/trespasser_barrier_data/draw_trespasser_barrier_quads.h"
 
+int glow_moby_blend_subtrahend_selector_gp = 2;
+int glow_moby_blend_addend_selector_gp = 1;
+
 int glow_moby_phase_blend_start_color_gp __asm__("D_L18_001622C8") =
     0x3000ff00; /* RGBA, 0xAABBGGRR */
 int        glow_moby_phase_blend_end_color_gp __asm__("D_L18_001622CC") = 0xc0ff;

@@ -16,7 +16,6 @@ extern RotatedSpriteQueue rotated_sprite_queue __asm__("D_00189300");
 
 #include "rnc/hero/hero.h"
 #include "rnc/rendering/screen.h"
-#include "sda.h"
 
 extern void project_to_screen(f32 *, void *) __asm__("func_001F2070");
 extern void spawn_particle_burst(QueuedRotatedSprite *, f32, f32) __asm__("func_001EE008");
@@ -71,6 +70,3 @@ extern __typeof__(render_queued_rotated_sprites) func_001EE338
     __attribute__((alias("FUN_001ee338")));
 
 RotatedSpriteQueue rotated_sprite_queue = {0};
-
-u32 D_001893C4 NOT_SDA = 0;
-u32            D_001893C8[2] NOT_SDA = {0};

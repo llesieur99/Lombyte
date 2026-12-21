@@ -33,14 +33,17 @@ extern char             D_0013F3D0[];
 extern f32              D_0015ED6C;
 extern Moby            *D_L06_0015FFD8;
 extern float            D_0015ED70;
-extern float            rotation_group_position_offset_distance_gp __asm__("D_L06_00161D48")
-    __attribute__((sda));
+float rotation_group_position_offset_distance_gp __asm__("D_L06_00161D48") = 3.109f;
 
 float D_L17_00161DE0 = 3.109f;
 float D_L18_001620FC = 3.109f;
 
 /* Ported from rac1-decomp (src/overlays/shared/vendor_002D9548.c: func_L06_002F6330), where it is exact; names translated to the US level program. */
 void moby_rotation_group_update(Moby *moby) __asm__("FUN_L06_002f4f00");
+
+float rotation_group_angular_velocity_adjustment_degrees_gp = 2.7e+02f;
+float rotation_group_angular_deceleration_degrees_gp = 3.6e+02f;
+float rotation_group_max_angular_speed_degrees_gp = 1.8e+02f;
 
 /* Moby class 1021 */
 void moby_rotation_group_update(Moby *moby) {

@@ -24,7 +24,6 @@ extern char                     hud_file_str[] __asm__("D_0015F6D8");
 extern struct Globals_0015FA00 *hud_bank_main __asm__("D_0015FA00");
 
 #include "rnc/ui/hud/init_hud_globals.h"
-#include "sda.h"
 
 extern s32 hud_bank_main_start_gp __asm__("D_0015FA04") __attribute__((sda));
 extern s32 hud_bank_end __asm__("D_0015FA08");
@@ -72,29 +71,3 @@ void init_hud(void) {
 
 /* Small data reached with lui/addiu: the allocation tag. */
 char hud_file_str[] __asm__("D_0015F6D8") __attribute__((section(".sdata"))) = "hud.cpp";
-
-u32 D_00199B60_lui[8] __asm__("D_00199B60") NOT_SDA = {
-#include "data_inc/D_00199B60.inc"
-};
-
-u32 D_00199B80[538] = {
-#include "data_inc/D_00199B80.inc"
-};
-
-u32 D_0019A3E8_lui[4] __asm__("D_0019A3E8") NOT_SDA = {0};
-
-struct {
-    u32  m0[6];
-    u16  m18[1];
-    u8   m1A[1];
-    char m1B[9];
-    u32  m24[1];
-    char m28[8];
-    u32  m30[80];
-    char m170[12];
-    u32  m17C[3];
-    char m188[16];
-    u32  m198[32];
-} D_0015F6E0 __attribute__((section(".sdata"))) = {
-#include "data_inc/D_0015F6E0.inc"
-};

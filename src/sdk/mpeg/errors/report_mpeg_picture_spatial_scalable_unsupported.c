@@ -9,6 +9,3 @@ void report_mpeg_picture_spatial_scalable_unsupported(void *pState) __asm__("FUN
 void report_mpeg_picture_spatial_scalable_unsupported(void *pState) {
     _Error(pState, D_00153B90);
 }
-
-const u16 D_00153BC2 __attribute__((section(".rodata"))) = 0;
-const u32 D_00153BC4 __attribute__((section(".rodata"))) = 0;

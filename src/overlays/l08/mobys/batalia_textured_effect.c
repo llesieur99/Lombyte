@@ -2566,3 +2566,9 @@ int batalia_offset_batch_1_colours[35] __asm__("D_L08_001F0138") = {
     0x300ff,    0x90ff000c, 0x300ff,    0xff7f0078, 0x90ff000c, 0xff7f0078, 0xff7f0078,
     0xff7f0078, 0xff7f0078, 0xff7f0078, 0x90ff000c, 0xff7f0078, 0x90ff000c, 0xff7f0078,
     0xff7f0078, 0xff7f0078, 0x90ff000c, 0xff7f0078, 0x90ff000c, 0xff7f0078, 0x90ff000c};
+
+float batalia_effect_reference_position_y = 145.0f;
+
+float batalia_effect_reference_position_z = 38.0f;
+
+float batalia_effect_culling_radius = 75.0f;

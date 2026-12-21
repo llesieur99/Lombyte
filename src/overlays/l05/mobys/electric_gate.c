@@ -100,16 +100,15 @@ void electric_gate_update(char *gate_moby) {
 
 extern int  fast_tween_color(int, int, float) __asm__("FUN_001fa6e0");
 extern void draw_geometry_quad(void *, void *, int) __asm__("FUN_001f7d30");
-extern int l05_electric_gate_outer_color_blend_start __asm__("D_L05_00161D3C") __attribute__((sda));
-extern int l05_electric_gate_outer_color_blend_end __asm__("D_L05_00161D40") __attribute__((sda));
-extern int l05_electric_gate_inner_color_blend_start __asm__("D_L05_00161D44") __attribute__((sda));
-extern int l05_electric_gate_inner_color_blend_end __asm__("D_L05_00161D48") __attribute__((sda));
-extern int l05_electric_gate_blend_minuend_selector __asm__("D_L05_00161D70") __attribute__((sda));
-extern int l05_electric_gate_blend_subtrahend_selector __asm__("D_L05_00161D74")
+int         l05_electric_gate_outer_color_blend_start __asm__("D_L05_00161D3C") = 0x300000ff;
+int         l05_electric_gate_outer_color_blend_end __asm__("D_L05_00161D40") = 0x30000080;
+int         l05_electric_gate_inner_color_blend_start __asm__("D_L05_00161D44") = 0x200000ff;
+int         l05_electric_gate_inner_color_blend_end __asm__("D_L05_00161D48") = 0x20000080;
+extern int  l05_electric_gate_blend_minuend_selector __asm__("D_L05_00161D70") __attribute__((sda));
+int         l05_electric_gate_blend_subtrahend_selector __asm__("D_L05_00161D74") = 2;
+extern int  l05_electric_gate_blend_alpha_factor_selector __asm__("D_L05_00161D78")
     __attribute__((sda));
-extern int l05_electric_gate_blend_alpha_factor_selector __asm__("D_L05_00161D78")
-    __attribute__((sda));
-extern int l05_electric_gate_blend_addend_selector __asm__("D_L05_00161D7C") __attribute__((sda));
+int        l05_electric_gate_blend_addend_selector __asm__("D_L05_00161D7C") = 1;
 extern int l05_electric_gate_beam_effect_texture_index __asm__("D_L05_00161D98")
     __attribute__((sda));
 extern float  D_L05_0020B740[4][2];

@@ -13,7 +13,3 @@ void memcard_initialize(void) {
 
 extern void func_0020AC58(void) __attribute__((alias("FUN_0020ac58")));
 extern void memcard_Init(void) __attribute__((alias("FUN_0020ac58")));
-
-const u8  D_001E8383 __attribute__((section(".rodata"))) = 0;
-const u32 D_001E8384 __attribute__((section(".rodata"))) = 0;
-const u32 D_001E8388[2] __attribute__((section(".rodata"))) = {0};

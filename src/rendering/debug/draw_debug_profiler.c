@@ -334,10 +334,3 @@ const char screen_overlays_label[] __asm__("D_0015F400") = "screen overlays";
 const char dma_sync_empty_label[] __asm__("D_0015F410") __attribute__((section(".rodata"))) = "";
 const char tie_patch_light_label[] __asm__("D_0015F418") = "tie patch-light";
 const char moby_patch_label[] __asm__("D_0015F428") = "moby patch";
-
-u8  D_0015EE41 __attribute__((section(".sdata"))) = 0;
-u16 D_0015EE42 __attribute__((section(".sdata"))) = 0;
-u32 D_0015EE44 __attribute__((section(".sdata"))) = 0;
-u32 D_0015EE48[2] __attribute__((section(".sdata"))) = {0};
-
-const u8 D_0015F433 __attribute__((section(".rodata"))) = 0;

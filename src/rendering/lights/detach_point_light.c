@@ -159,21 +159,3 @@ const u8
     tfrag_point_light_missing_message[] __asm__("D_001E7B70") = "screwed up point light on tfrag\n";
 const u8
     shrub_point_light_missing_message[] __asm__("D_001E7B98") = "screwed up point light on shrub\n";
-
-const u8  D_001E7BB9 __attribute__((section(".rodata"))) = 0;
-const u16 D_001E7BBA __attribute__((section(".rodata"))) = 0;
-const u32 D_001E7BBC __attribute__((section(".rodata"))) = 0;
-
-const struct {
-    char m0[24];
-    char m18[80];
-    char m68[52];
-    u32  m9C[1];
-    char mA0[40];
-    char mC8[52];
-    u32  mFC[1];
-    char m100[24];
-    u32  m118[2];
-} D_001E7BC0 __attribute__((section(".rodata"))) = {
-#include "data_inc/D_001E7BC0.inc"
-};

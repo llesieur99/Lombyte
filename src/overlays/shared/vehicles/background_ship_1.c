@@ -118,6 +118,9 @@ short D_L09_00161D28 = 0x1020;
 /* Ported from rac1-decomp (src/overlays/shared/vendor_002A5218.c: func_L02_002ED740), where it is exact; names translated to the US level program. */
 void draw_background_ship_1_joint_billboards(char *self) __asm__("FUN_L02_002ec308");
 
+float background_ship_1_removal_effect_vector_scale_gp = 0.15f;
+float background_ship_1_removal_effect_vector_z_bias_gp = 0.08f;
+
 void draw_background_ship_1_joint_billboards(char *reference_moby) {
     struct Moby *current_moby;
     get_first_moby_in_group((int *)&current_moby, *(unsigned char *)(reference_moby + 0x21), 0, 0);

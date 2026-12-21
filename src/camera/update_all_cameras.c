@@ -48,7 +48,3 @@ s32 update_all_cameras(void) {
 extern __typeof__(update_all_cameras) func_001EC420 __attribute__((alias("FUN_001ec420")));
 
 struct UpdateCam camera_selection_records[48] = {0};
-
-u32 D_00189210[28] = {0};
-
-u32 D_00189280[12] = {0};

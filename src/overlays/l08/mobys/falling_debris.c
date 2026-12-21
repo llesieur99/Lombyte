@@ -42,10 +42,8 @@ extern float                      FUN_001f96b0_c(float) __asm__("FUN_001f96b0");
 
 #include "rnc/overlay/l08/mobys/falling_debris_data/update_falling_debris_2.h"
 
-extern int l08_falling_debris_burst_initial_particle_word __asm__("D_L08_00161C04")
-    __attribute__((sda));
-extern int l08_falling_debris_burst_second_particle_word __asm__("D_L08_00161C08")
-    __attribute__((sda));
+int l08_falling_debris_burst_initial_particle_word __asm__("D_L08_00161C04") = 0x40c4c889;
+int l08_falling_debris_burst_second_particle_word __asm__("D_L08_00161C08") = 0x40c4c889;
 
 #include "rnc/overlay/l08/mobys/falling_debris_data/falling_debris_update.h"
 
@@ -55,6 +53,16 @@ void       falling_debris_update(Moby_2E2A38 *debris_moby) __asm__("FUN_L08_002e
 Pair_2E2A38 D_L08_00161C30 = {
     {0x2f000000, 0x3f000000}
 };
+
+int   falling_debris_burst_particle_count = 0x32;
+float falling_debris_burst_primary_vertical_scale = 4.0f;
+float falling_debris_burst_secondary_vertical_scale = -1.0f;
+float falling_debris_burst_secondary_planar_scale = 2.0f;
+int   falling_debris_burst_frame_count_random_min = 0x1e;
+int   falling_debris_burst_secondary_frame_count_random_min = 0x1e;
+int   falling_debris_burst_tertiary_frame_count_random_min = 0x1e;
+float falling_debris_burst_primary_vector_w = 3.0f;
+float falling_debris_burst_secondary_vector_w = 6.0f;
 
 /* Moby classes 441-443, 445, 448-451, 464, 465 */
 void falling_debris_update(Moby_2E2A38 *debris_moby) {

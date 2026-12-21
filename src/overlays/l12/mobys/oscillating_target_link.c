@@ -45,8 +45,7 @@ extern float oscillating_link_strip_transform_rotations[][4] __asm__("D_L12_001F
 #include "rnc/overlay/l12/mobys/oscillating_target_link_globals.h"
 #include "rnc/overlay/shared/world/level_path.h"
 
-extern float oscillating_link_strip_segment_u_step_gp __asm__("D_L12_00161DF4")
-    __attribute__((sda));
+float        oscillating_link_strip_segment_u_step_gp __asm__("D_L12_00161DF4") = 0.25f;
 extern float oscillating_link_strip_scroll_phase_gp __asm__("D_L12_00161DF8") __attribute__((sda));
 extern int   fast_tween_color(int, int, float) __asm__("FUN_001fa6e0");
 extern s64   get_effect_texture(s32) __asm__("func_001F44B8");
@@ -55,6 +54,11 @@ extern void  func_L00_001FD1D8_303CA8(void *, void *, int) __asm__("FUN_001f7d30
 extern float D_L12_001FB7D0_303CA8[] __asm__("D_L12_001FB510");
 
 void draw_oscillating_target_link_strips(Moby *moby) __asm__("FUN_L12_003028c8");
+
+int oscillating_link_strip_blend_subtrahend_color_selector = 2;
+int oscillating_link_strip_blend_addend_color_selector = 1;
+int oscillating_link_strip_fade_source_color = 0x80c04070;
+int oscillating_link_strip_fade_target_color = 0xff0000;
 
 void draw_oscillating_target_link_strips(Moby *moby) {
     Quad         quad[2];
@@ -139,10 +143,9 @@ void draw_oscillating_target_link_strips(Moby *moby) {
     }
 }
 
-extern void  random_vector(float *, float, float) __asm__("FUN_L00_00257d78");
-extern float oscillating_link_strip_scroll_rate_gp __asm__("D_L12_00161DFC") __attribute__((sda));
-extern float oscillating_link_strip_random_delta_magnitude_rate_gp __asm__("D_L12_00161E00")
-    __attribute__((sda));
+extern void random_vector(float *, float, float) __asm__("FUN_L00_00257d78");
+float       oscillating_link_strip_scroll_rate_gp __asm__("D_L12_00161DFC") = 2.0f;
+float       oscillating_link_strip_random_delta_magnitude_rate_gp __asm__("D_L12_00161E00") = 0.4f;
 extern void draw_oscillating_target_link_strips(struct Moby *) __asm__("FUN_L12_003028c8");
 
 void update_oscillating_target_link_strips(struct Moby *moby) __asm__("FUN_L12_00302c58");
@@ -357,3 +360,5 @@ void oscillating_target_link_update(Moby *moby) {
         break;
     }
 }
+
+int oscillating_link_strip_fade_pivot_ticks = 0;

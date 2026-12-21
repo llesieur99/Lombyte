@@ -193,21 +193,3 @@ ColorPair warp_trail_colors[3] = {
     {0x3880a0c0, 0x2058b0},
     {0x3880c080, 0x308030},
 };
-
-u32 D_001D9A48[2] NOT_SDA = {0};
-
-u32 D_001604DC __attribute__((section(".sdata"))) = 0;
-
-f32 D_001604E0[4] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_001604E0.inc"
-};
-
-u32 D_001604F0[4] __attribute__((section(".sdata"))) = {0};
-
-f32 D_00160500[4] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_00160500.inc"
-};
-
-u32 D_00160510[4] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_00160510.inc"
-};

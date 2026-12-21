@@ -17,13 +17,3 @@ void add_draw_callback(void *callback, void *callback_argument) {
 void (*draw_callback_funcs[0x40])(s32) = {0};
 
 s32 draw_callback_args[0x40] = {0};
-
-u32 D_0015ED80[2] __attribute__((section(".sdata"))) = {0};
-
-u32 D_0015ED88[2] __attribute__((section(".sdata"))) = {0};
-
-u32 D_0015ED90[2] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_0015ED90.inc"
-};
-
-u32 D_0015ED98[2] __attribute__((section(".sdata"))) = {0};

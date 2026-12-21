@@ -64,8 +64,3 @@ extern __typeof__(refresh_camera_control_flags) func_001ED940
 s32 cam_coll_mode __asm__("D_0015EF98") MACRO_ADDR = 0;
 s32 cam_coll_flag __asm__("D_0015EF9C") MACRO_ADDR = 0;
 s32 cam_coll_flag_prev __asm__("D_0015EFA0") MACRO_ADDR = 0;
-
-u32 D_001413D0[4] = {0};
-
-u32 D_0015EFA4 __attribute__((section(".sdata"))) = 0;
-u32 D_0015EFA8[22] __attribute__((section(".sdata"))) = {0};

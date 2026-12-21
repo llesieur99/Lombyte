@@ -201,8 +201,8 @@ void initialize_plasmabot_path_state(char *moby) {
 
 #include "rnc/overlay/shared/enemies/plasmabot_globals.h"
 
-extern float plasmabot_planar_velocity_base_scale_gp __asm__("D_L14_001614DC") __attribute__((sda));
-void         scale_and_apply_plasmabot_planar_velocity(char *moby) __asm__("FUN_L14_002b3578");
+float plasmabot_planar_velocity_base_scale_gp __asm__("D_L14_001614DC") = 0.92f;
+void  scale_and_apply_plasmabot_planar_velocity(char *moby) __asm__("FUN_L14_002b3578");
 
 void scale_and_apply_plasmabot_planar_velocity(char *moby) {
     float planar_velocity_scale =
@@ -298,39 +298,37 @@ extern int   D_L14_0015F5C4;
 extern int   test_path_segment_strict_crossing(int, void *, void *) __asm__("FUN_L00_00261968");
 extern int   release_beam_slot_by_id(char *) __asm__("FUN_L00_002e2040");
 extern int   FUN_L14_002b39a0_c(unsigned char *) __asm__("FUN_L14_002b39a0");
-extern float l14_plasmabot_beam_trace_endpoint_distance __asm__("D_L14_001614E4")
-    __attribute__((sda));
-extern float l14_plasmabot_aim_sweep_half_angle __asm__("D_L14_001614E8") __attribute__((sda));
-extern int   l14_plasmabot_aim_sweep_duration_frames __asm__("D_L14_001614EC") __attribute__((sda));
-extern float l14_plasmabot_beam_origin_offset_distance __asm__("D_L14_001614F4")
-    __attribute__((sda));
-extern u8   D_L14_00174560[];
-extern void FUN_L00_0024f7c8(char *, int, void *);
-extern void FUN_L00_00257470(void *, int, int);
-extern void FUN_L00_0025e450_c(struct Moby *,
-                               void *,
-                               void *,
-                               float,
-                               float,
-                               int,
-                               int,
-                               int,
-                               float,
-                               float,
-                               float,
-                               float,
-                               int,
-                               float,
-                               int,
-                               int,
-                               int,
-                               int) __asm__("FUN_L00_0025e450");
-extern void FUN_L00_00263ac8(float, char *, int, char *);
-extern void build_moby_bone_transform_c(char *, int, void *) __asm__("build_moby_bone_transform");
-float       update_plasmabot_aim_quaternion(char *moby,
-                                            int   flag,
-                                            float angle) __asm__("FUN_L14_002b35d8");
-int         follow_plasmabot_path(char *moby) __asm__("FUN_L14_002b3418");
+float        l14_plasmabot_beam_trace_endpoint_distance __asm__("D_L14_001614E4") = 25.0f;
+float        l14_plasmabot_aim_sweep_half_angle __asm__("D_L14_001614E8") = 0.5235988f;
+int          l14_plasmabot_aim_sweep_duration_frames __asm__("D_L14_001614EC") = 0x78;
+float        l14_plasmabot_beam_origin_offset_distance __asm__("D_L14_001614F4") = 0.25f;
+extern u8    D_L14_00174560[];
+extern void  FUN_L00_0024f7c8(char *, int, void *);
+extern void  FUN_L00_00257470(void *, int, int);
+extern void  FUN_L00_0025e450_c(struct Moby *,
+                                void *,
+                                void *,
+                                float,
+                                float,
+                                int,
+                                int,
+                                int,
+                                float,
+                                float,
+                                float,
+                                float,
+                                int,
+                                float,
+                                int,
+                                int,
+                                int,
+                                int) __asm__("FUN_L00_0025e450");
+extern void  FUN_L00_00263ac8(float, char *, int, char *);
+extern void  build_moby_bone_transform_c(char *, int, void *) __asm__("build_moby_bone_transform");
+float        update_plasmabot_aim_quaternion(char *moby,
+                                             int   flag,
+                                             float angle) __asm__("FUN_L14_002b35d8");
+int          follow_plasmabot_path(char *moby) __asm__("FUN_L14_002b3418");
 int  count_listed_plasmabots_preparing_or_sweeping_beam(int index) __asm__("FUN_L14_002b3920");
 void FUN_L14_002b2600_c(struct Moby *m) __asm__("FUN_L14_002b2600");
 void FUN_L14_002b2ed8_c(struct Moby *m) __asm__("FUN_L14_002b2ed8");
@@ -865,6 +863,11 @@ extern u8                  D_L14_0015F580[] MACRO_ADDR;
 
 #include "rnc/overlay/shared/enemies/plasmabot_data/update_plasmabot_visual_effects.h"
 
+f32 plasmabot_nozzle_bone_x_offset_gp = 0.3f;
+f32 plasmabot_beam_bone_x_offset_gp = 0.4f;
+f32 plasmabot_beam_endpoint_bone_y_offset_gp = 0.1f;
+f32 plasmabot_beam_bone_z_offset_gp = 0.125f;
+
 extern void FUN_L14_002b3a20_c(struct Moby *) __asm__("FUN_L14_002b3a20");
 extern void FUN_L14_002b2928_u(struct Moby *) __asm__("FUN_L14_002b2928");
 
@@ -1085,8 +1088,8 @@ typedef struct {
 
 extern f32 scale_time(f32) __asm__("FUN_001f96b0");
 
-extern f32 plasmabot_base_target_range_gp __asm__("D_L14_001614C4") __attribute__((sda));
-void       update_plasmabot_target_range(struct Moby *moby) __asm__("FUN_L14_002b2ed8");
+f32  plasmabot_base_target_range_gp __asm__("D_L14_001614C4") = 4e+01f;
+void update_plasmabot_target_range(struct Moby *moby) __asm__("FUN_L14_002b2ed8");
 
 void update_plasmabot_target_range(struct Moby *moby) {
     DelayVars *delay_state = (DelayVars *)moby->pvars;
@@ -1109,10 +1112,10 @@ void update_plasmabot_target_range(struct Moby *moby) {
 
 extern int
 hit_reaction(void *, void *, void *, int, int *, float *, int, int) __asm__("FUN_L00_0025a478");
-extern float plasmabot_stagger_motion_z_scale_gp __asm__("D_L14_001614C8") __attribute__((sda));
-extern void  start_hit_color_flash(void *m, short *p) __asm__("FUN_L00_0025d458");
-extern void  update_hit_color_flash(void *, void *) __asm__("FUN_L00_0025d538");
-extern void  func_L00_0025D5B0_i(void *, void *, float, int, int, int) __asm__("FUN_L00_0025c558");
+float       plasmabot_stagger_motion_z_scale_gp __asm__("D_L14_001614C8") = 3.0f;
+extern void start_hit_color_flash(void *m, short *p) __asm__("FUN_L00_0025d458");
+extern void update_hit_color_flash(void *, void *) __asm__("FUN_L00_0025d538");
+extern void func_L00_0025D5B0_i(void *, void *, float, int, int, int) __asm__("FUN_L00_0025c558");
 
 void process_plasmabot_hit_reaction(struct Moby *moby) {
     enum {
@@ -1225,7 +1228,7 @@ void process_plasmabot_hit_reaction(struct Moby *moby) {
 extern float func_L00_0025CE58_2B4668(
     float *p, float a, float *v, float b, float c, float d) __asm__("FUN_L00_0025be00");
 
-extern float plasmabot_path_traversal_speed_gp __asm__("D_L14_001614D8") __attribute__((sda));
+float plasmabot_path_traversal_speed_gp __asm__("D_L14_001614D8") = 6.0f;
 
 int follow_plasmabot_path(char *moby) {
     float          path_target_position[4];
@@ -1378,14 +1381,12 @@ typedef struct {
 } Pk;
 
 extern float plasmabot_glow_quad_vertex_offsets[4][4] __asm__("D_L14_001D8890");
-extern float plasmabot_glow_quad_scale_gp __asm__("D_L14_001614F8") __attribute__((sda));
-extern float plasmabot_glow_camera_pull_distance_limit_gp __asm__("D_L14_001614FC")
-    __attribute__((sda));
-extern float plasmabot_glow_camera_clearance_distance_gp __asm__("D_L14_00161500")
-    __attribute__((sda));
-extern u32  plasmabot_glow_vertex_color_gp __asm__("D_L14_00161504") __attribute__((sda));
-extern void draw_geometry_quad(void *, void *, int);
-extern void vu1_add_g_sregister(s32, unsigned long) __asm__("func_00233980");
+float        plasmabot_glow_quad_scale_gp __asm__("D_L14_001614F8") = 2.0f;
+float        plasmabot_glow_camera_pull_distance_limit_gp __asm__("D_L14_001614FC") = 0.4f;
+float        plasmabot_glow_camera_clearance_distance_gp __asm__("D_L14_00161500") = 2.0f;
+u32          plasmabot_glow_vertex_color_gp __asm__("D_L14_00161504") = 0x207f6060;
+extern void  draw_geometry_quad(void *, void *, int);
+extern void  vu1_add_g_sregister(s32, unsigned long) __asm__("func_00233980");
 
 void draw_plasmabot_glow_quad(char *m) __asm__("FUN_L14_002b3a20");
 
@@ -1471,3 +1472,7 @@ float plasmabot_glow_quad_vertex_offsets[4][4] __asm__("D_L14_001D8890") = {
     { 1.0f,  1.0f, 0.0f, 1.0f},
     { 1.0f, -1.0f, 0.0f, 1.0f},
 };
+
+int plasmabot_beam_cooldown_frames = 0x2d;
+
+int plasmabot_path_traversal_delay_frames = 0x3c;

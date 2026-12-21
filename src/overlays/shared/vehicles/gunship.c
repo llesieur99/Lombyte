@@ -600,3 +600,5 @@ void gunship_update(struct Moby *moby) {
     v->voice = -1;
     moby->flags &= 0xEFFF;
 }
+
+s32 gunship_path_updates_disabled = 0;

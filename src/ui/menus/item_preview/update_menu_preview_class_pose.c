@@ -7,7 +7,6 @@
 #include "rnc/ui/menus/menu_globals.h"
 #include "rnc/mobys/refresh_moby_spatial_bounds_from_basis.h"
 #include "rnc/mobys/refresh_moby_spatial_bounds.h"
-#include "sda.h"
 
 extern void copy_matrix3x4(void *, void *) __asm__("func_001FA2B8");
 extern char preview_binding_table_alias[] __asm__("D_001863D0");
@@ -91,9 +90,3 @@ void update_menu_preview_class_pose(void *preview) {
 
 extern __typeof__(update_menu_preview_class_pose) func_00224B70
     __attribute__((alias("FUN_00224b70")));
-
-u32 D_001863E0[728] = {
-#include "data_inc/D_001863E0.inc"
-};
-
-u32 D_00186F40_lui[16] __asm__("D_00186F40") NOT_SDA = {0};

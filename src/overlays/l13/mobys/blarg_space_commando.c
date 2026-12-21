@@ -170,11 +170,9 @@ func_L00_0025A8C0_30A9B0(void *, void *, int, void *, float) __asm__("FUN_L13_00
 
 extern float D_L13_00161E58_gp __asm__("D_L13_00161E58") __attribute__((sda));
 
-extern float l13_blarg_space_commando_probe_trigger_distance_xy __asm__("D_L13_00161E74")
-    __attribute__((sda));
+float l13_blarg_space_commando_probe_trigger_distance_xy __asm__("D_L13_00161E74") = 4.0f;
 
-extern float l13_blarg_space_commando_horizontal_speed_limit_base __asm__("D_L13_00161E78")
-    __attribute__((sda));
+float l13_blarg_space_commando_horizontal_speed_limit_base __asm__("D_L13_00161E78") = 4.0f;
 
 extern void func_L00_002592B0_309330(struct Moby *, float, float *, float, float, float) __asm__("FUN_L13_00263fc8");
 
@@ -581,6 +579,11 @@ extern f32 D_L13_00161E58 __attribute__((sda));
 
 #include "rnc/overlay/l13/mobys/blarg_space_commando_data/update_blarg_space_commando_damage_targeting_and_ground_motion.h"
 
+f32 blarg_space_commando_stun_horizontal_knockback_speed = 11.0f;
+f32 blarg_space_commando_stun_vertical_knockback_speed = 5.5f;
+f32 blarg_space_commando_dying_horizontal_knockback_speed = 19.0f;
+f32 blarg_space_commando_dying_vertical_knockback_speed = 5.7f;
+
 #include "rnc/overlay/shared/world/level_labels.h"
 
 extern char D_L13_00160680[] MACRO_ADDR;
@@ -801,7 +804,7 @@ void update_blarg_space_commando_damage_targeting_and_ground_motion(struct Moby 
 
 extern char gemlik_trail_direction_source[] __asm__("D_L13_00174180");
 
-extern float gemlik_trail_spread_degrees_gp __asm__("D_L13_00161E80") __attribute__((sda));
+float gemlik_trail_spread_degrees_gp __asm__("D_L13_00161E80") = 45.0f;
 
 int l13_gemlik_trail_lifetime_frames __asm__("D_L13_00161E84") = 150;
 
@@ -836,7 +839,7 @@ void spawn_point_table_sparks(struct Moby *moby) __asm__("FUN_L13_00309bc8");
 
 void draw_point_table_quads(struct Moby *moby) __asm__("FUN_L13_003098d0");
 
-extern float gemlik_trail_point_radial_speed_gp __asm__("D_L13_00161E7C") __attribute__((sda));
+float gemlik_trail_point_radial_speed_gp __asm__("D_L13_00161E7C") = 6.0f;
 
 typedef struct {
     float x, y, z, w;

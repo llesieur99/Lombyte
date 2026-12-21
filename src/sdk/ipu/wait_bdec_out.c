@@ -72,6 +72,3 @@ s32 _waitBdecOut(MpegDec *decoder) {
     }
     return bdec_succeeded;
 }
-
-const u16 D_001537A2 __attribute__((section(".rodata"))) = 0;
-const u32 D_001537A4 __attribute__((section(".rodata"))) = 0;

@@ -76,12 +76,10 @@ typedef struct {
 } L16PlatformMoby;
 
 extern char *elevator_reference_transform_table __asm__("D_L16_001600FC");
-extern float elevator_height_offset __asm__("D_L16_00161EAC")
-    __attribute__((sda)); /* no foreign declaration */
-extern float elevator_height_acceleration __asm__("D_L16_00161EBC")
-    __attribute__((sda)); /* no foreign declaration */
-extern f32 D_L16_00161EB8_gp __asm__("D_L16_00161EB8") __attribute__((sda));
-void       draw_elevator_rotating_rings(struct Moby *elevator_moby) __asm__("FUN_L16_002e84e8");
+float        elevator_height_offset __asm__("D_L16_00161EAC") = 0.5f;
+float        elevator_height_acceleration __asm__("D_L16_00161EBC") = 12.0f;
+extern f32   D_L16_00161EB8_gp __asm__("D_L16_00161EB8") __attribute__((sda));
+void         draw_elevator_rotating_rings(struct Moby *elevator_moby) __asm__("FUN_L16_002e84e8");
 
 extern void draw_elevator_rotating_rings(struct Moby *) __asm__("FUN_L16_002e84e8");
 
@@ -247,17 +245,17 @@ extern float D_L16_00161EB8_gp __asm__("D_L16_00161EB8") __attribute__((sda));
 
 #include "rnc/overlay/l16/mobys/elevator_globals.h"
 
-extern float elevator_ring_outer_radius_gp __asm__("D_L16_00161EC4") __attribute__((sda));
-extern float elevator_ring_half_height_gp __asm__("D_L16_00161EC8") __attribute__((sda));
-extern float elevator_ring_segment_angle_degrees_gp __asm__("D_L16_00161EE8") __attribute__((sda));
-int          l16_elevator_ring_blend_color_a_selector __asm__("D_L16_00161ECC") = 0;
-int          l16_elevator_ring_blend_color_b_selector __asm__("D_L16_00161ED0") = 2;
-int          l16_elevator_ring_blend_alpha_selector __asm__("D_L16_00161ED4") = 0;
-int          l16_elevator_ring_blend_color_d_selector __asm__("D_L16_00161ED8") = 1;
-int          l16_elevator_ring_tint_start_color __asm__("D_L16_00161EDC") = 0x408000;
-int          l16_elevator_ring_tint_end_color __asm__("D_L16_00161EE0") = 0x40c08030;
-extern int   fast_tween_color(int, int, float) __asm__("FUN_001fa6e0");
-extern void  draw_geometry_quad(void *, void *, int);
+float       elevator_ring_outer_radius_gp __asm__("D_L16_00161EC4") = 2.9f;
+float       elevator_ring_half_height_gp __asm__("D_L16_00161EC8") = 0.5f;
+float       elevator_ring_segment_angle_degrees_gp __asm__("D_L16_00161EE8") = 15.0f;
+int         l16_elevator_ring_blend_color_a_selector __asm__("D_L16_00161ECC") = 0;
+int         l16_elevator_ring_blend_color_b_selector __asm__("D_L16_00161ED0") = 2;
+int         l16_elevator_ring_blend_alpha_selector __asm__("D_L16_00161ED4") = 0;
+int         l16_elevator_ring_blend_color_d_selector __asm__("D_L16_00161ED8") = 1;
+int         l16_elevator_ring_tint_start_color __asm__("D_L16_00161EDC") = 0x408000;
+int         l16_elevator_ring_tint_end_color __asm__("D_L16_00161EE0") = 0x40c08030;
+extern int  fast_tween_color(int, int, float) __asm__("FUN_001fa6e0");
+extern void draw_geometry_quad(void *, void *, int);
 
 void draw_elevator_rotating_rings(struct Moby *elevator_moby) {
     L16RingPacket packet;

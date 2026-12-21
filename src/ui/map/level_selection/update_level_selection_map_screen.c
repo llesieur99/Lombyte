@@ -16,5 +16,3 @@ int update_level_selection_map_screen(void) {
 
 extern __typeof__(update_level_selection_map_screen) func_00221908
     __attribute__((alias("FUN_00221908")));
-
-u32 D_0013CAF0[104] = {0};

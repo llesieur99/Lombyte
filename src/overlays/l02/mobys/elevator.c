@@ -53,12 +53,11 @@ typedef struct {
 } L16PlatformMoby;
 
 extern char *level02_elevator_transform_table __asm__("D_L02_001600FC");
-extern float level02_elevator_stop_height_offset_gp __asm__("D_L02_00161BD0") __attribute__((sda));
+float        level02_elevator_stop_height_offset_gp __asm__("D_L02_00161BD0") = 0.5f;
 extern unsigned char D_0013D4DA NOT_SDA;
-extern float level02_elevator_max_vertical_speed_gp __asm__("D_L02_00161BDC") __attribute__((sda));
-extern float level02_elevator_vertical_acceleration_gp __asm__("D_L02_00161BE0")
-    __attribute__((sda));
-void draw_elevator_rotating_rings(struct Moby *moby) __asm__("FUN_L02_002dc2c8");
+float level02_elevator_max_vertical_speed_gp __asm__("D_L02_00161BDC") = 6.0f;
+float level02_elevator_vertical_acceleration_gp __asm__("D_L02_00161BE0") = 12.0f;
+void  draw_elevator_rotating_rings(struct Moby *moby) __asm__("FUN_L02_002dc2c8");
 
 extern void draw_elevator_rotating_rings(struct Moby *) __asm__("FUN_L02_002dc2c8");
 
@@ -242,21 +241,18 @@ extern float level02_elevator_ring_segment_uvs[][2] __asm__("D_L02_001D3F50");
 extern float fast_cos(float);
 extern float fast_sin(float);
 extern int   D_L02_0015F5CC;
-extern float level02_elevator_ring_outer_radius_gp __asm__("D_L02_00161BEC") __attribute__((sda));
-extern float level02_elevator_ring_vertical_spacing_gp __asm__("D_L02_00161BE8")
-    __attribute__((sda));
-extern float level02_elevator_ring_segment_half_height_gp __asm__("D_L02_00161BF0")
-    __attribute__((sda));
-extern float level02_elevator_ring_segment_angle_degrees_gp __asm__("D_L02_00161C10")
-    __attribute__((sda));
-int         level02_elevator_ring_blend_color_a_selector __asm__("D_L02_00161BF4") = 0;
-int         level02_elevator_ring_blend_color_b_selector __asm__("D_L02_00161BF8") = 2;
-int         level02_elevator_ring_blend_alpha_selector __asm__("D_L02_00161BFC") = 0;
-int         level02_elevator_ring_blend_color_d_selector __asm__("D_L02_00161C00") = 1;
-int         level02_elevator_ring_zero_speed_color __asm__("D_L02_00161C04") = 0x206068;
-int         level02_elevator_ring_max_speed_color __asm__("D_L02_00161C08") = 0x40107020;
-extern int  fast_tween_color(int, int, float) __asm__("FUN_001fa6e0");
-extern void draw_geometry_quad(void *, void *, int);
+float        level02_elevator_ring_outer_radius_gp __asm__("D_L02_00161BEC") = 1.8f;
+float        level02_elevator_ring_vertical_spacing_gp __asm__("D_L02_00161BE8") = 2.0f;
+float        level02_elevator_ring_segment_half_height_gp __asm__("D_L02_00161BF0") = 0.2f;
+float        level02_elevator_ring_segment_angle_degrees_gp __asm__("D_L02_00161C10") = 15.0f;
+int          level02_elevator_ring_blend_color_a_selector __asm__("D_L02_00161BF4") = 0;
+int          level02_elevator_ring_blend_color_b_selector __asm__("D_L02_00161BF8") = 2;
+int          level02_elevator_ring_blend_alpha_selector __asm__("D_L02_00161BFC") = 0;
+int          level02_elevator_ring_blend_color_d_selector __asm__("D_L02_00161C00") = 1;
+int          level02_elevator_ring_zero_speed_color __asm__("D_L02_00161C04") = 0x206068;
+int          level02_elevator_ring_max_speed_color __asm__("D_L02_00161C08") = 0x40107020;
+extern int   fast_tween_color(int, int, float) __asm__("FUN_001fa6e0");
+extern void  draw_geometry_quad(void *, void *, int);
 
 typedef struct ElevatorVars {
     u8  pad_0[0xA0];

@@ -21,17 +21,13 @@ typedef struct {
 
 #include "rnc/overlay/l06/mobys/dual_texture_meshes_data/draw_dual_texture_50_quad_mesh.h"
 
-extern int dual_texture_mesh_first_pass_texture_index_gp __asm__("D_L06_00161F90")
-    __attribute__((sda));
+int                 dual_texture_mesh_first_pass_texture_index_gp __asm__("D_L06_00161F90") = 0x15;
 extern unsigned int l06_dual_texture_mesh_first_pass_vertex_color __asm__("D_L06_00161F94")
     __attribute__((sda));
-extern int dual_texture_mesh_second_pass_vertex_color_gp __asm__("D_L06_00161F98")
-    __attribute__((sda));
-extern float dual_texture_mesh_position_scale_gp __asm__("D_L06_00161F9C") __attribute__((sda));
-extern float dual_texture_mesh_first_pass_u_offset_multiplier_gp __asm__("D_L06_00161FA0")
-    __attribute__((sda));
-extern float dual_texture_mesh_first_pass_v_offset_multiplier_gp __asm__("D_L06_00161FA4")
-    __attribute__((sda));
+int          dual_texture_mesh_second_pass_vertex_color_gp __asm__("D_L06_00161F98") = 0x60ffffff;
+float        dual_texture_mesh_position_scale_gp __asm__("D_L06_00161F9C") = 0.01f;
+float        dual_texture_mesh_first_pass_u_offset_multiplier_gp __asm__("D_L06_00161FA0") = 0.5f;
+float        dual_texture_mesh_first_pass_v_offset_multiplier_gp __asm__("D_L06_00161FA4") = 0.5f;
 extern float D_L06_00167540[];
 
 float D_L06_001F1540[146][2] = {
@@ -5387,6 +5383,10 @@ extern char D_0013E533[];
 /* Registers the moby's draw callbacks, choosing by its four slot ids. */
 /* Ported from rac1-decomp (src/overlays/l06_blarg/vendor_002B5990.c: func_L06_002FE4B8), where it is exact; names translated to the US level program. */
 void dual_texture_mesh_update(char *moby) __asm__("FUN_L06_002fd088");
+
+int dual_texture_mesh_blend_color_b_selector_gp = 1;
+int dual_texture_mesh_blend_color_d_selector_gp = 1;
+int dual_texture_mesh_blend_fixed_alpha_gp = 0x80;
 
 /* Moby class 1062 */
 void dual_texture_mesh_update(char *moby) {

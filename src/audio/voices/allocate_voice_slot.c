@@ -9,7 +9,6 @@
 #include "rnc/audio/voice_pool.h"
 #include "rnc/math/random.h"
 #include "rnc/audio/sound/calculate_voice_volume.h"
-#include "sda.h"
 
 typedef struct {
     VoiceVector value;
@@ -153,5 +152,3 @@ return_result:
 }
 
 extern __typeof__(allocate_voice_slot) func_0022D7F0 __attribute__((alias("FUN_0022d7f0")));
-
-u32 D_0013F350_lui[32] __asm__("D_0013F350") NOT_SDA = {0};

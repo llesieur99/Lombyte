@@ -234,6 +234,3 @@ void update_help_state(void) {
 extern __typeof__(update_help_state) func_001FDE90 __attribute__((alias("FUN_001fde90")));
 
 HelpRecord D_00141968[HELP_RECORD_COUNT] = {{0}};
-
-const u32 D_001E7A64 __attribute__((section(".rodata"))) = 0;
-const u32 D_001E7A68[2] __attribute__((section(".rodata"))) = {0};

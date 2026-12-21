@@ -19,18 +19,3 @@ extern __typeof__(format_scaled_display_value) func_00238688 __attribute__((alia
 char thousands_grouped_integer_format[] __asm__("D_00161078")
     __attribute__((section(".sdata"))) = "%d,%03d";
 char plain_integer_format[] __asm__("D_00161080") __attribute__((section(".sdata"))) = "%d";
-
-u8  D_00161083 __attribute__((section(".sdata"))) = 0;
-u32 D_00161084 __attribute__((section(".sdata"))) = 0;
-
-u32 D_00161088[8] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_00161088.inc"
-};
-
-u32 D_001610A8[2] __attribute__((section(".sdata"))) = {0};
-
-u32 D_001610B0[4] __attribute__((section(".sdata"))) = {0};
-
-u32 D_001610C0[1] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_001610C0.inc"
-};

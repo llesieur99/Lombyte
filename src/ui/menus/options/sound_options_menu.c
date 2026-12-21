@@ -103,14 +103,3 @@ s32 playback_mode = 1;
 s32 music_volume = 0x2cc;
 
 s32 sound_volume = 0x400;
-
-u32 D_0015EDF4 __attribute__((section(".sdata"))) = 0;
-u32 D_0015EDF8[2] __attribute__((section(".sdata"))) = {0};
-
-u32 D_0015EE00[2] __attribute__((section(".sdata"))) = {0};
-
-u32 D_0015EE08[2] __attribute__((section(".sdata"))) = {0};
-
-u32 D_0015EE10[4] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_0015EE10.inc"
-};

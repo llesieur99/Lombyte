@@ -43,11 +43,9 @@ extern float random_float_between(float, float) __asm__("FUN_002132a8");
 extern float fast_add_rotations(float, float);
 extern int   scale_game_frames(int);
 
-extern char  D_L16_001671C0[];
-extern float class_32_symmetric_angle_bound_degrees_gp __asm__("D_L16_001613E0")
-    __attribute__((sda));
-extern float class_32_zero_based_angle_bound_degrees_gp __asm__("D_L16_001613E4")
-    __attribute__((sda));
+extern char D_L16_001671C0[];
+float       class_32_symmetric_angle_bound_degrees_gp __asm__("D_L16_001613E0") = 3e+01f;
+float       class_32_zero_based_angle_bound_degrees_gp __asm__("D_L16_001613E4") = 2e+01f;
 extern char D_L16_001671C0[], D_0013E633[];
 
 float D_L18_001613E0 = 3e+01f;

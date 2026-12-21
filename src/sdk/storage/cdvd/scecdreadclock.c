@@ -3,7 +3,6 @@
 #include "rnc/sdk/libcdvd.h"
 #include "rnc/sdk/deci2.h"
 #include "rnc/sdk/rpc/rpc.h"
-#include "sda.h"
 
 struct unaligned64 {
     u64 v;
@@ -38,13 +37,3 @@ s32 sceCdReadClock(u64 *clock) {
     SignalSema(cd_scmd_sema);
     return rpc_response_result;
 }
-
-u32 D_001324C0_lui[272] __asm__("D_001324C0") NOT_SDA = {0};
-
-const u8 D_0015302B __attribute__((section(".rodata"))) = {
-#include "data_inc/D_0015302B.inc"
-};
-
-const u32 D_0015302C __attribute__((section(".rodata"))) = {
-#include "data_inc/D_0015302C.inc"
-};

@@ -7,7 +7,3 @@ void snd_hold_command_batches(void) __asm__("ReadGlobalTableEntry");
 void snd_hold_command_batches(void) {
     snd_batches_held = 1;
 }
-
-unsigned int D_0015EC90[2] __attribute__((section(".sdata"))) = {0};
-
-unsigned int D_0015EC98[2] __attribute__((section(".sdata"))) = {0};

@@ -84,8 +84,7 @@ extern int   D_L02_0015F5CC_i __asm__("D_L02_0015F5CC");
 int          D_L02_00161A88 = 0x40808080;
 int          l02_constructorbot_wake_spray_frame_count_min __asm__("D_L02_00161A90") = 0x3c;
 int          l02_constructorbot_wake_spray_frame_count_max __asm__("D_L02_00161A94") = 0x78;
-extern float constructorbot_wake_spray_planar_magnitude_max_gp __asm__("D_L02_00161A98")
-    __attribute__((sda));
+float        constructorbot_wake_spray_planar_magnitude_max_gp __asm__("D_L02_00161A98") = 1.5f;
 extern float approach_value(float *p, float target, float maxstep) __asm__("FUN_00213ed8");
 extern int   step_mover_2e3f20(char *m, char *p, float *pos, char *v) __asm__("FUN_L00_00259028");
 extern s32   rand(void);
@@ -136,6 +135,9 @@ void handle_constructorbot_damage_and_retargeting(void *owner_moby) __asm__("FUN
 extern void handle_constructorbot_damage_and_retargeting(void *) __asm__("FUN_L02_002d85b8");
 
 void constructorbot_update(struct Moby *moby) __asm__("FUN_L02_002d7748");
+
+float constructorbot_attack_shot_nominal_length_gp = 4.0f;
+float constructorbot_gravity_gp = 25.0f;
 
 /* Moby class 612 */
 void constructorbot_update(struct Moby *moby) {
@@ -548,16 +550,16 @@ void constructorbot_update(struct Moby *moby) {
     FUN_L00_0025a120(moby);
 }
 
-extern float constructorbot_death_knockback_horizontal_speed_gp __asm__("D_L02_00161A64")
-    __attribute__((sda));
-extern float constructorbot_death_knockback_vertical_speed_gp __asm__("D_L02_00161A68")
-    __attribute__((sda));
-extern float constructorbot_hit_knockback_horizontal_speed_gp __asm__("D_L02_00161A6C")
-    __attribute__((sda));
-extern float constructorbot_hit_knockback_vertical_speed_gp __asm__("D_L02_00161A70")
-    __attribute__((sda));
+float constructorbot_death_knockback_horizontal_speed_gp __asm__("D_L02_00161A64") = 1e+01f;
+float constructorbot_death_knockback_vertical_speed_gp __asm__("D_L02_00161A68") = 12.0f;
+float constructorbot_hit_knockback_horizontal_speed_gp __asm__("D_L02_00161A6C") = 6.0f;
+float constructorbot_hit_knockback_vertical_speed_gp __asm__("D_L02_00161A70") = 6.0f;
 
 #include "rnc/overlay/l02/mobys/constructorbot_data/handle_constructorbot_damage_and_retargeting.h"
+
+float constructorbot_death_knockback_horizontal_speed_approach_rate_gp = 2e+01f;
+float constructorbot_hit_knockback_horizontal_speed_approach_rate_gp = 2e+01f;
+float constructorbot_knockback_horizontal_target_speed_gp = 2.0f;
 
 extern int select_moby_target_goal(char *a, char *o, float best) __asm__("FUN_L02_00261c80");
 

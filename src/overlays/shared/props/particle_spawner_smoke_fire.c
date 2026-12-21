@@ -80,8 +80,7 @@ extern void draw_geometry_quad(void *, int, int) __asm__("func_001F7D30");
 
 extern T *D_L00_001600EC;
 
-extern int smoke_fire_emission_attempts_per_update_gp __asm__("D_L00_001619BC")
-    __attribute__((sda));
+int smoke_fire_emission_attempts_per_update_gp __asm__("D_L00_001619BC") = 1;
 
 extern V D_L00_00166DC0;
 void     mark_moby_for_removal(P *) __asm__("FUN_0020c828");
@@ -105,19 +104,19 @@ extern float          D_L00_00161374;
 extern float          D_L00_00161384;
 extern float          D_L00_0016138C;
 extern unsigned short D_L00_00161388_gp __asm__("D_L00_00161388") __attribute__((sda));
-extern int   smoke_fire_particle_steady_alpha_gp __asm__("D_L00_00161998") __attribute__((sda));
-extern float D_L00_0016199C __attribute__((sda));
-extern u8    D_L00_001619A0[4] __attribute__((sda));
-extern u8    D_L00_001619A8[8] __attribute__((sda));
-extern int   smoke_fire_mesh_quad_vertex_indices[][4] __asm__("D_L00_001E1380");
-extern float smoke_fire_mesh_particle_local_positions[][4] __asm__("D_L00_001E12C0");
-extern float smoke_fire_mesh_particle_v_coordinates[] __asm__("D_L00_001E1440");
-extern float smoke_fire_mesh_particle_u_coordinates[] __asm__("D_L00_001E1444");
-extern float smoke_fire_particle_quad_local_positions[][4] __asm__("D_L00_001E11A0");
-extern float smoke_fire_particle_quad_texture_coordinates[] __asm__("D_L00_001E11E0");
-extern float smoke_fire_base_mesh_local_positions[][4] __asm__("D_L00_001E1200");
-extern float smoke_fire_base_mesh_v_coordinates[] __asm__("D_L00_001E13E0");
-extern float smoke_fire_base_mesh_u_coordinates[] __asm__("D_L00_001E13E4");
+int                   smoke_fire_particle_steady_alpha_gp __asm__("D_L00_00161998") = 0x7f;
+extern float          D_L00_0016199C __attribute__((sda));
+extern u8             D_L00_001619A0[4] __attribute__((sda));
+extern u8             D_L00_001619A8[8] __attribute__((sda));
+extern int            smoke_fire_mesh_quad_vertex_indices[][4] __asm__("D_L00_001E1380");
+extern float          smoke_fire_mesh_particle_local_positions[][4] __asm__("D_L00_001E12C0");
+extern float          smoke_fire_mesh_particle_v_coordinates[] __asm__("D_L00_001E1440");
+extern float          smoke_fire_mesh_particle_u_coordinates[] __asm__("D_L00_001E1444");
+extern float          smoke_fire_particle_quad_local_positions[][4] __asm__("D_L00_001E11A0");
+extern float          smoke_fire_particle_quad_texture_coordinates[] __asm__("D_L00_001E11E0");
+extern float          smoke_fire_base_mesh_local_positions[][4] __asm__("D_L00_001E1200");
+extern float          smoke_fire_base_mesh_v_coordinates[] __asm__("D_L00_001E13E0");
+extern float          smoke_fire_base_mesh_u_coordinates[] __asm__("D_L00_001E13E4");
 
 extern u16 D_L00_00161380_2d7bf0 __asm__("D_L00_00161380");
 extern int D_L00_0016137C __asm__("D_L00_0016137C");
@@ -138,6 +137,12 @@ s16 l00_smoke_fire_particle_fade_in_timers[1200] __asm__("D_L00_001D5740") = {0}
 /* Particle pool of 1200 entries, one array per field (more fields below FUN_L00_002d73e8). */
 
 void particle_spawner_smoke_fire_update(P *p) __asm__("FUN_L00_002d6f28");
+
+float smoke_fire_emitted_particle_position_spread_gp = 0.5f;
+float smoke_fire_emitted_particle_random_scalar_upper_bound_gp = 1.01f;
+int   smoke_fire_emitted_particle_sign_randomized_sample_max_gp = 2;
+int   smoke_fire_emitted_particle_base_color_gp = 0x606060;
+float smoke_fire_far_culling_distance_gp = 255.0f;
 
 /* Moby class 760 */
 void particle_spawner_smoke_fire_update(P *spawner) {

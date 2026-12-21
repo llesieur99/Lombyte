@@ -27,7 +27,6 @@ typedef struct {
 extern ItemInfo menu_grid_item_slot_records[] __asm__("D_001863D8");
 
 #include "rnc/game/item_state.h"
-#include "sda.h"
 
 extern f32 D_00160290 __attribute__((sda));
 extern f32 D_00160294 __attribute__((sda));
@@ -147,5 +146,3 @@ s32 draw_menu_item_grid(struct MenuScreen *grid) {
 }
 
 extern __typeof__(draw_menu_item_grid) func_0021D948 __attribute__((alias("FUN_0021d948")));
-
-u32 D_001863D8_lui[2] __asm__("D_001863D8") NOT_SDA = {0};

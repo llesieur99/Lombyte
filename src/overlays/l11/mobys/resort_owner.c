@@ -322,12 +322,9 @@ extern char resort_owner_completion_dialogue_pose[] __asm__("D_L11_0016D270");
 
 #include "rnc/overlay/l11/mobys/resort_owner_globals.h"
 
-extern float resort_owner_gate_jump_target_local_z_offset_gp __asm__("D_L11_00161410")
-    __attribute__((sda));
-extern float resort_owner_gate_jump_target_local_y_offset_gp __asm__("D_L11_00161414")
-    __attribute__((sda));
-extern float resort_owner_gate_jump_target_local_x_offset_gp __asm__("D_L11_00161418")
-    __attribute__((sda));
+float resort_owner_gate_jump_target_local_z_offset_gp __asm__("D_L11_00161410") = 1.0f;
+float resort_owner_gate_jump_target_local_y_offset_gp __asm__("D_L11_00161414") = 2.0f;
+float resort_owner_gate_jump_target_local_x_offset_gp __asm__("D_L11_00161418") = 0;
 
 /* Pvars of the path-walking NPC run by resort_owner_update. */
 struct PokKeeperVars {
@@ -594,9 +591,8 @@ void update_resort_owner_state_transitions(void *resort_owner_moby) {
     }
 }
 
-extern float resort_owner_follow_hero_speed_gp __asm__("D_L11_001613D0") __attribute__((sda));
-extern float resort_owner_distant_follow_and_path_speed_gp __asm__("D_L11_001613D4")
-    __attribute__((sda));
+float resort_owner_follow_hero_speed_gp __asm__("D_L11_001613D0") = 1.5f;
+float resort_owner_distant_follow_and_path_speed_gp __asm__("D_L11_001613D4") = 5.0f;
 float l11_resort_owner_gate_departure_target_local_x_offset __asm__("D_L11_00161400") = -3.0f;
 
 void set_resort_owner_state(struct Moby *moby, unsigned char state) __asm__("FUN_L11_002d2088");

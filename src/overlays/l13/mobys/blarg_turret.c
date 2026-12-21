@@ -264,8 +264,7 @@ void blarg_turret_update(Moby_2B5368 *turret_moby) {
     }
 }
 
-extern float blarg_turret_launch_displacement_scale_gp __asm__("D_L13_00161388")
-    __attribute__((sda));
+float blarg_turret_launch_displacement_scale_gp __asm__("D_L13_00161388") = 4e+01f;
 
 int l13_blarg_turret_fire_interval_frames __asm__("D_L13_0016138C") = 2;
 

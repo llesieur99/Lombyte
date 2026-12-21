@@ -29,11 +29,11 @@ typedef struct {
     s32 timer;  /* 0xC */
 } FlyerVars;
 
-extern s32 rocket_initial_timer_frames_gp __asm__("D_L14_00161FB0") __attribute__((sda));
+s32 rocket_initial_timer_frames_gp __asm__("D_L14_00161FB0") = 0x1e;
 
-extern f32 rocket_travel_speed_gp __asm__("D_L14_00161FA8") __attribute__((sda));
+f32 rocket_travel_speed_gp __asm__("D_L14_00161FA8") = 24.0f;
 
-extern f32 rocket_steering_blend_fraction_gp __asm__("D_L14_00161FAC") __attribute__((sda));
+f32 rocket_steering_blend_fraction_gp __asm__("D_L14_00161FAC") = 0.025f;
 
 extern void spawn_explosion(void *,
                             void *,
@@ -151,16 +151,15 @@ typedef float PuffVec[4] __attribute__((aligned(16)));
 
 extern float D_L14_0015F580;
 
-extern float rocket_puff_initial_right_offset_gp __asm__("D_L14_00161F90") __attribute__((sda));
+float rocket_puff_initial_right_offset_gp __asm__("D_L14_00161F90") = -0.3f;
 
 extern float rocket_puff_forward_offset_gp __asm__("D_L14_00161F94") __attribute__((sda));
 
 extern float rocket_puff_up_offset_gp __asm__("D_L14_00161F98") __attribute__((sda));
 
-extern float rocket_puff_middle_right_offset_delta_gp __asm__("D_L14_00161F9C")
-    __attribute__((sda));
+float rocket_puff_middle_right_offset_delta_gp __asm__("D_L14_00161F9C") = 0.25f;
 
-extern float rocket_puff_final_right_offset_gp __asm__("D_L14_00161FA0") __attribute__((sda));
+float rocket_puff_final_right_offset_gp __asm__("D_L14_00161FA0") = -0.5f;
 
 int l14_rocket_initial_exhaust_puff_color __asm__("D_L14_00161FA4") = 0x7f204080;
 

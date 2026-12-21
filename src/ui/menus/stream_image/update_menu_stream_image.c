@@ -144,7 +144,3 @@ s32 update_menu_stream_image(struct MenuScreen *stream) {
 }
 
 extern __typeof__(update_menu_stream_image) func_0021F990 __attribute__((alias("FUN_0021f990")));
-
-u32 D_001A0338[4] = {0};
-
-u32 D_001A0348[8] = {0};

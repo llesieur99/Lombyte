@@ -74,5 +74,3 @@ void setup_gif_paging(int skip_paging_entry_reset) {
 }
 
 extern __typeof__(setup_gif_paging) func_001F4280 __attribute__((alias("FUN_001f4280")));
-
-u32 D_0018D450[444] = {0};

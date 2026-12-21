@@ -33,21 +33,17 @@ extern void
 spawn_spark(void *, void *, void *, int, int, int, int, int, int) __asm__("FUN_00218888");
 extern int D_L08_0015F5CC __asm__("D_L08_0015F5CC");
 
-extern int l08_turret_rocket_spark_first_frame_count_base __asm__("D_L08_00161D08")
-    __attribute__((sda));
-extern int l08_turret_rocket_spark_second_frame_count_base __asm__("D_L08_00161D0C")
-    __attribute__((sda));
-extern int l08_turret_rocket_spark_third_frame_count_base __asm__("D_L08_00161D10")
-    __attribute__((sda));
+int l08_turret_rocket_spark_first_frame_count_base __asm__("D_L08_00161D08") = 7;
+int l08_turret_rocket_spark_second_frame_count_base __asm__("D_L08_00161D0C") = 8;
+int l08_turret_rocket_spark_third_frame_count_base __asm__("D_L08_00161D10") = 0xf;
 
-extern float moby_creation_default_timer_frames_gp __asm__("D_L08_00161CD8") __attribute__((sda));
-extern float moby_creation_particle_count_limit_gp __asm__("D_L08_00161CE0") __attribute__((sda));
-extern int   moby_creation_initial_spark_word_gp __asm__("D_L08_00161CF0") __attribute__((sda));
-extern int   moby_creation_second_spark_word_gp __asm__("D_L08_00161CF4") __attribute__((sda));
-extern int   moby_creation_initial_particle_word_gp __asm__("D_L08_00161CF8") __attribute__((sda));
-extern int   moby_creation_second_particle_word_gp __asm__("D_L08_00161CFC") __attribute__((sda));
-extern float moby_creation_particle_spread_speed_base_gp __asm__("D_L08_00161D04")
-    __attribute__((sda));
+float moby_creation_default_timer_frames_gp __asm__("D_L08_00161CD8") = 2.4e+02f;
+float moby_creation_particle_count_limit_gp __asm__("D_L08_00161CE0") = 1e+01f;
+int   moby_creation_initial_spark_word_gp __asm__("D_L08_00161CF0") = 0x10b0c0c0;
+int   moby_creation_second_spark_word_gp __asm__("D_L08_00161CF4") = 0x8708080;
+int   moby_creation_initial_particle_word_gp __asm__("D_L08_00161CF8") = 0x4f0090f0;
+int   moby_creation_second_particle_word_gp __asm__("D_L08_00161CFC") = 0x4f0000f0;
+float moby_creation_particle_spread_speed_base_gp __asm__("D_L08_00161D04") = 2.0f;
 
 extern float scale_game_frames_002e8210(float) __asm__("FUN_L08_00211a20");
 extern void  scale_vector_in_place_002e8210(float, void *) __asm__("FUN_L00_0025f730");
@@ -69,15 +65,11 @@ extern void  FUN_L00_0025e450_002e8210(void *,
                                        int,
                                        int,
                                        int) __asm__("FUN_L00_0025e450");
-extern float homing_projectile_trail_particle_count_limit_gp __asm__("D_L08_00161CDC")
-    __attribute__((sda));
-extern float homing_projectile_spin_rate_degrees_gp __asm__("D_L08_00161CE4") __attribute__((sda));
-extern int   homing_projectile_trail_initial_spark_word_gp __asm__("D_L08_00161CE8")
-    __attribute__((sda));
-extern int homing_projectile_trail_second_spark_word_gp __asm__("D_L08_00161CEC")
-    __attribute__((sda));
-extern float homing_projectile_trail_spread_speed_limit_gp __asm__("D_L08_00161D00")
-    __attribute__((sda));
+float        homing_projectile_trail_particle_count_limit_gp __asm__("D_L08_00161CDC") = 2.0f;
+float        homing_projectile_spin_rate_degrees_gp __asm__("D_L08_00161CE4") = 3.2e+02f;
+int          homing_projectile_trail_initial_spark_word_gp __asm__("D_L08_00161CE8") = 0x30e0ffff;
+int          homing_projectile_trail_second_spark_word_gp __asm__("D_L08_00161CEC") = 0x1080c0c0;
+float        homing_projectile_trail_spread_speed_limit_gp __asm__("D_L08_00161D00") = 1.0f;
 
 extern float D_L08_00174660[4];
 
@@ -88,6 +80,11 @@ char *spawn_turret_rocket(int    owner,
                           float *position,
                           float *rotation,
                           int    value) __asm__("FUN_L08_002e7eb0");
+
+float moby_creation_particle_primary_motion_w_gp = 2.0f;
+float moby_creation_particle_secondary_motion_w_gp = 3.0f;
+float homing_projectile_trail_primary_motion_w_gp = 0.5f;
+float homing_projectile_trail_secondary_motion_w_gp = 0.5f;
 
 char *spawn_turret_rocket(int firing_moby, float *position, float *rotation, int target_moby) {
     float position_copy[4] __attribute__((aligned(16)));

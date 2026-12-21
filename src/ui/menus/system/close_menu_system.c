@@ -4,7 +4,6 @@
 #include "rnc/ui/menus/menu_system.h"
 #include "rnc/ui/menus/menu_screen.h"
 #include "rnc/mobys/delete_moby.h"
-#include "sda.h"
 
 void close_menu_system(void) __asm__("FUN_002191b8");
 
@@ -40,25 +39,3 @@ extern __typeof__(close_menu_system) func_002191B8 __attribute__((alias("FUN_002
 
 /* The 14 menu mobys; close_menu_system deletes and clears every slot. */
 void *panel_slots[14] = {0};
-
-u32 D_001D5DC8[2] NOT_SDA = {0};
-
-u32 D_001D5DD0_lui[8] __asm__("D_001D5DD0") NOT_SDA = {0};
-
-u32 D_001D5DF0[2] NOT_SDA = {0};
-
-u32 D_001D5DF8[6] = {0};
-
-u32 D_001D5E10[8] = {0};
-
-u32 D_001D5E30[2] NOT_SDA = {0};
-
-u32 D_001D5E38[6] = {0};
-
-u32 D_001D5E50[8] = {0};
-
-u32 D_001D5E70[2] NOT_SDA = {0};
-
-u32 D_001D5E78[4] = {0};
-
-u32 D_001D5E88[2] NOT_SDA = {0};

@@ -2,7 +2,6 @@
 #include "rnc/audio/rpc.h"
 #include "rnc/sdk/libc/stdio.h"
 #include "rnc/sdk/rpc/rpc.h"
-#include "sda.h"
 
 extern s32 *snd_current_buffer __asm__("D_0015EC80") __attribute__((sda));
 extern s32  snd_batch_index __asm__("D_0015ECC0") __attribute__((sda));
@@ -61,17 +60,3 @@ s32 snd_send_iop_command_and_wait(s32 cmd, s32 payload_byte_count, u8 *command_p
 
 extern __typeof__(snd_send_iop_command_and_wait) func_0012E548
     __attribute__((alias("FUN_0012e548")));
-
-u32 D_00133140_lui[80] __asm__("D_00133140") NOT_SDA = {0};
-
-const u16 D_00153D3A __attribute__((section(".rodata"))) = 0;
-const u32 D_00153D3C __attribute__((section(".rodata"))) = 0;
-
-const struct {
-    char m0[52];
-    u32  m34[1];
-    char m38[44];
-    u32  m64[1];
-} D_00153D40 __attribute__((section(".rodata"))) = {
-#include "data_inc/D_00153D40.inc"
-};

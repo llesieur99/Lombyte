@@ -47,12 +47,3 @@ s32 num_spawnable_mobys __asm__("D_0015FEFC") MACRO_ADDR = 0;
 
 const char s_tried_to_create_moby[] __asm__("D_001E83C0") =
     "Tried to create moby and couldn't. Time: %d, oClass: %d\n";
-
-u32 D_0015FF00 __attribute__((section(".sdata"))) = 0;
-u32 D_0015FF04[2] __attribute__((section(".sdata"))) = {0};
-
-u32 D_0015FF0C[2] __attribute__((section(".sdata"))) = {0};
-
-const u8  D_001E83F9 __attribute__((section(".rodata"))) = 0;
-const u16 D_001E83FA __attribute__((section(".rodata"))) = 0;
-const u32 D_001E83FC __attribute__((section(".rodata"))) = 0;

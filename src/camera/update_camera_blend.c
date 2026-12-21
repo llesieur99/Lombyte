@@ -42,5 +42,3 @@ void update_camera_blend(char *to_cam) {
 }
 
 extern __typeof__(update_camera_blend) func_001ED2B0 __attribute__((alias("FUN_001ed2b0")));
-
-u32 D_001871C0[16] = {0};

@@ -903,34 +903,3 @@ Vec4 environment_mapping_transformed_vertex_positions[102] = {0};
 float environment_mapping_vertex_uvs[102][2] = {0};
 
 float environment_mapping_saved_vertex_uvs[102][2] = {0};
-
-u32 D_00160580[2] __attribute__((section(".sdata"))) = {0};
-
-struct {
-    u32  m0[18];
-    char m48[16];
-    char m58[16];
-    char m68[16];
-    char m78[16];
-    char m88[16];
-    char m98[16];
-    char mA8[16];
-    char mB8[16];
-    char mC8[16];
-    char mD8[16];
-    u32  mE8[12];
-} D_00160588 __attribute__((section(".sdata"))) = {
-#include "data_inc/D_00160588.inc"
-};
-
-u32 D_001606A0[8] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_001606A0.inc"
-};
-
-u32 D_001606C0[4] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_001606C0.inc"
-};
-
-u32 D_001606D0[20] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_001606D0.inc"
-};

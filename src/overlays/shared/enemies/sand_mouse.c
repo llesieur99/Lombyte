@@ -107,15 +107,11 @@ extern void *select_sand_mouse_spawn_target(
 extern void
 spawn_sandmouse_projectile(void *, void *, float, float, float, float) __asm__("FUN_L01_0030c898");
 
-extern float sand_mouse_spawn_target_range_gp __asm__("D_L01_00161904") __attribute__((sda));
-extern float sand_mouse_spawn_target_yaw_limit_degrees_gp __asm__("D_L01_00161908")
-    __attribute__((sda));
-extern float sand_mouse_spawn_target_pitch_limit_degrees_gp __asm__("D_L01_0016190C")
-    __attribute__((sda));
-extern float sand_mouse_spawn_offset_toward_target_distance_gp __asm__("D_L01_00161910")
-    __attribute__((sda));
-extern float sand_mouse_spawn_and_fallback_aim_height_offset_gp __asm__("D_L01_00161914")
-    __attribute__((sda));
+float      sand_mouse_spawn_target_range_gp __asm__("D_L01_00161904") = 2e+01f;
+float      sand_mouse_spawn_target_yaw_limit_degrees_gp __asm__("D_L01_00161908") = 1.8e+02f;
+float      sand_mouse_spawn_target_pitch_limit_degrees_gp __asm__("D_L01_0016190C") = 9e+01f;
+float      sand_mouse_spawn_offset_toward_target_distance_gp __asm__("D_L01_00161910") = 0.3f;
+float      sand_mouse_spawn_and_fallback_aim_height_offset_gp __asm__("D_L01_00161914") = 0.3f;
 extern int sand_mouse_projectile_spawn_interval_frames_gp __asm__("D_L01_00161900")
     __attribute__((sda));
 
@@ -145,6 +141,21 @@ extern unsigned char D_0013D4C5 NOT_SDA;
 /* Ported from rac1-decomp (src/overlays/shared/vendor_002B90A8.c: func_L01_002E4430), where it is exact; names translated to the US level program. */
 
 void compute_sand_mouse_approach_target(int unused, void *out) __asm__("FUN_L01_002e30b8");
+
+int   sand_mouse_follow_duration_frames_gp = 0x1518;
+int   sand_mouse_follow_projectile_count_limit_gp = 0x64;
+f32   hover_ground_animation_height_threshold_gp = 0.5f;
+int   sand_mouse_fade_duration_frames_gp = 0x1e;
+int   sand_mouse_fade_particle_random_integer_min_gp = 0x14;
+int   sand_mouse_fade_particle_random_integer_max_gp = 0x28;
+float sand_mouse_fade_particle_position_jitter_gp = 0.3f;
+float sand_mouse_fade_particle_random_float_range_start_gp = 0.5f;
+float sand_mouse_fade_particle_random_float_range_end_gp = 3.0f;
+int   sand_mouse_fade_particle_color_alpha_gp = 0xff;
+float sand_mouse_fade_particle_time_squared_coefficient_gp = -4.5f;
+f32   hover_target_yaw_spring_strength_degrees_gp = 1.22e+03f;
+f32   hover_target_yaw_damping_degrees_gp = 9e+01f;
+f32   hover_target_yaw_turn_rate_limit_degrees_gp = 1.22e+03f;
 
 void compute_sand_mouse_approach_target(int unused, void *approach_target) {
     char         unit_approach_offset[16];

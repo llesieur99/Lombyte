@@ -232,15 +232,3 @@ volatile SoundDef boot_sound_defs_b[5] = {
 s32 boot_image_buffer __asm__("D_0015EF5C") MACRO_ADDR = 0;
 
 const char loading_boot_sound_bank_message[] __asm__("D_001E76C0") = "loading sound bank...\n";
-
-u32 D_00186280[12] = {
-#include "data_inc/D_00186280.inc"
-};
-
-u32 D_0015EF60 __attribute__((section(".sdata"))) = 0;
-
-u32 D_0015EF64[10] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_0015EF64.inc"
-};
-
-const u8 D_001E76D7 __attribute__((section(".rodata"))) = 0;

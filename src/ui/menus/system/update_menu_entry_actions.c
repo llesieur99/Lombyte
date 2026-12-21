@@ -189,7 +189,3 @@ s32 update_menu_entry_actions(struct MenuScreen *menu) {
 }
 
 extern __typeof__(update_menu_entry_actions) func_0021ABF8 __attribute__((alias("FUN_0021abf8")));
-
-u32 D_00199478_lui[150] __asm__("D_00199478") NOT_SDA = {
-#include "data_inc/D_00199478.inc"
-};

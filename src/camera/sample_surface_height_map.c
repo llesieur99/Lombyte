@@ -1,7 +1,6 @@
 #include "types.h"
 #include "rnc/world/collision/surface_height_grid.h"
 #include "rnc/math/asm_helpers.h"
-#include "sda.h"
 
 /* Small data, defined above the code so it is reached $gp-relative. */
 s32 surface_height_layer __asm__("D_001610E0") = 2;
@@ -100,27 +99,3 @@ s32 sample_surface_height_map(f32 *height, f32 *normal, f32 x, f32 y, f32 z) {
 }
 
 extern __typeof__(sample_surface_height_map) func_00239F58 __attribute__((alias("FUN_00239f58")));
-
-f32 D_001E66E0_lui[2] __asm__("D_001E66E0") NOT_SDA = {
-#include "data_inc/D_001E66E0.inc"
-};
-
-f32 D_001E66E8[2] NOT_SDA = {
-#include "data_inc/D_001E66E8.inc"
-};
-
-f32 D_001E66F0[288] = {
-#include "data_inc/D_001E66F0.inc"
-};
-
-f32 D_001E6B70[692] = {
-#include "data_inc/D_001E6B70.inc"
-};
-
-u32 D_001610E4 __attribute__((section(".sdata"))) = {
-#include "data_inc/D_001610E4.inc"
-};
-
-u32 D_001610E8[42] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_001610E8.inc"
-};

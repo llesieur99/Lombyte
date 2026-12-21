@@ -143,7 +143,3 @@ void sceGsSetDefDispEnv(struct sceGsDispEnv *output,
     }
     output->bgcolor = 0;
 }
-
-const u32 D_00153074 __attribute__((section(".rodata"))) = {
-#include "data_inc/D_00153074.inc"
-};

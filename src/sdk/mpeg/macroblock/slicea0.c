@@ -66,6 +66,3 @@ s32 _sliceA0(struct MpegSliceDecoder *decoder,
 }
 
 const char slice_setup_error_message[] __asm__("D_00153828") = "_sliceA0(): error happens";
-
-const u16 D_00153842 __attribute__((section(".rodata"))) = 0;
-const u32 D_00153844 __attribute__((section(".rodata"))) = 0;

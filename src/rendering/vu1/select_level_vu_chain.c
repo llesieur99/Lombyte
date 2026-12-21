@@ -3,7 +3,6 @@
 #include "rnc/data_labels.h"
 #include "rnc/rendering/render_globals.h"
 #include "rnc/world/level_id.h"
-#include "sda.h"
 
 extern s32 vu_chain_table[LEVEL_COUNT] __asm__("D_001DDFB8");
 
@@ -24,22 +23,4 @@ s32 vu_chain_table[LEVEL_COUNT] = {
     0x1C0000, 0x160000, 0x1A0000, 0x170000, 0x1A0000, 0x160000, 0x160000,
     0x1A0000, 0x1A0000, 0x1A0000, 0x1A0000, 0x170000, 0x170000, 0x170000,
     0x180000, 0x170000, 0x170000, 0x1A0000, 0x170000,
-};
-
-u32 D_001DE004 NOT_SDA = 0;
-
-u32 D_001DE008[198] = {
-#include "data_inc/D_001DE008.inc"
-};
-
-u32 D_001DE320[8] = {
-#include "data_inc/D_001DE320.inc"
-};
-
-u32 D_001DE340[16] = {
-#include "data_inc/D_001DE340.inc"
-};
-
-u32 D_001DE380[16] = {
-#include "data_inc/D_001DE380.inc"
 };

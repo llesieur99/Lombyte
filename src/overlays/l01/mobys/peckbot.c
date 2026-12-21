@@ -189,6 +189,11 @@ extern s32 reserve_expired_frame_slot(void *, s32, s32) __asm__("FUN_L01_002efbf
 
 void peckbot_update(Mob577 *self) __asm__("FUN_L01_002efc60");
 
+f32 peckbot_nonfatal_knockback_vertical_speed_gp = 7.0f;
+f32 peckbot_nonfatal_knockback_horizontal_speed_gp = 4.4f;
+f32 peckbot_home_knockback_speed_gp = 7.0f;
+f32 peckbot_home_knockback_acceleration_gp = 0.008f;
+
 /* Moby class 577 */
 void peckbot_update(Mob577 *peckbot_moby) {
     enum {

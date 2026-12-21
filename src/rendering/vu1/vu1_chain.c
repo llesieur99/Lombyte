@@ -78,12 +78,3 @@ extern __typeof__(vu1_sync_chain) func_002337B0 __attribute__((alias("FUN_002337
 const char vu1_chain_overflow_message[] __asm__("D_001E89C8") = "vu1 chain overflow\n";
 const char vu1_chain_sync_timeout_message[] __asm__("D_001E89E0") =
     "vu1 syncChain sit-and-spin timeout.\n";
-
-u32 D_00160EE4 __attribute__((section(".sdata"))) = 0;
-
-char D_00160EE8[16] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_00160EE8.inc"
-};
-
-const u8  D_001E8A05 __attribute__((section(".rodata"))) = 0;
-const u16 D_001E8A06 __attribute__((section(".rodata"))) = 0;

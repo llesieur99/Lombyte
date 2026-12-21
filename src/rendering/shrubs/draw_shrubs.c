@@ -2,7 +2,6 @@
 #include "rnc/globals.h"
 #include "rnc/rendering/dma_tag.h"
 #include "rnc/data_labels.h"
-#include "sda.h"
 
 extern const char shrub_textures_label[] __asm__("D_001603B0");
 extern const char shrub_draw_label[] __asm__("D_001603C0");
@@ -45,12 +44,3 @@ extern __typeof__(draw_shrubs) func_00228B38 __attribute__((alias("FUN_00228b38"
 
 const char shrub_textures_label[] __asm__("D_001603B0") = "shrub texs";
 const char shrub_draw_label[] __asm__("D_001603C0") = "shrub draw";
-
-u32 D_001D8EB0_lui[256] __asm__("D_001D8EB0") NOT_SDA = {0};
-
-f32 D_001D92B0[268] = {
-#include "data_inc/D_001D92B0.inc"
-};
-
-const u8  D_001603CB __attribute__((section(".rodata"))) = 0;
-const u32 D_001603CC __attribute__((section(".rodata"))) = 0;

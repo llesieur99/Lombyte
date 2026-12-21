@@ -50,6 +50,17 @@ extern char             D_L05_0015F580_macro[] __asm__("D_L05_0015F580") MACRO_A
 
 void moby_855_update(struct Moby *emitter_moby) __asm__("FUN_L05_003150f0");
 
+int   spray_big_particle_kind_gp = 0x60f0a0a0;
+int   spray_small_particle_kind_gp = 0x20404030;
+float spray_big_particle_base_scale_gp = 0.15f;
+float spray_small_particle_base_scale_gp = 0.5f;
+float spray_particle_speed_upper_bound_gp = 4.0f;
+float spray_big_particle_speed_lower_bound_gp = 1.5f;
+float spray_small_particle_speed_lower_bound_gp = 2.5f;
+float spray_particle_lateral_spread_and_height_offset_gp = 0.2f;
+float spray_particle_count_limit_per_update_gp = 3.0f;
+float spray_big_particle_selection_threshold_percent_gp = 3e+01f;
+
 /* Moby class 855 */
 void moby_855_update(struct Moby *emitter_moby) {
     enum {

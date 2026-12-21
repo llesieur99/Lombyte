@@ -88,14 +88,16 @@ extern int is_pokitaru_boat_target_group_clear(struct Moby *) __asm__("FUN_L11_0
 
 #include "rnc/overlay/l11/mobys/pokitaru_boat_globals.h"
 
-extern float pokitaru_boat_path_speed_gp __asm__("D_L11_00161DD4") __attribute__((sda));
-extern float pokitaru_boat_turn_acceleration_degrees_gp __asm__("D_L11_00161DD8")
-    __attribute__((sda));
-extern float pokitaru_boat_max_turn_speed_degrees_gp __asm__("D_L11_00161DDC") __attribute__((sda));
+float pokitaru_boat_path_speed_gp __asm__("D_L11_00161DD4") = 6.0f;
+float pokitaru_boat_turn_acceleration_degrees_gp __asm__("D_L11_00161DD8") = 3e+01f;
+float pokitaru_boat_max_turn_speed_degrees_gp __asm__("D_L11_00161DDC") = 1.8e+02f;
 
 #include "rnc/overlay/l11/mobys/pokitaru_boat_data/pokitaru_boat_update.h"
 
 void pokitaru_boat_update(struct Moby *moby) __asm__("FUN_L11_00309ac0");
+
+float pokitaru_boat_camera_distance_gp = 7.0f;
+float pokitaru_boat_camera_height_gp = 5.0f;
 
 /* Moby class 1075 */
 void pokitaru_boat_update(struct Moby *moby) {

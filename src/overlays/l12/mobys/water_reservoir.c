@@ -43,6 +43,13 @@ float water_reservoir_height_approach_rate_gp __asm__("D_L12_00161A08") = 6.0f;
 
 void water_reservoir_update(struct Moby *moby) __asm__("FUN_L12_002ec720");
 
+float water_reservoir_effect_delta_fourth_component_range_start_gp = 0.05f;
+float water_reservoir_effect_delta_fourth_component_range_end_gp = 0.1f;
+int   water_reservoir_effect_delta_scale_divisor_gp = 0x28;
+float water_reservoir_unmirrored_effect_spawn_z_offset_gp = -1.0f;
+float water_reservoir_effect_delta_z_reference_gp = 1.0f;
+float water_reservoir_mirrored_effect_spawn_z_offset_gp = 3.0f;
+
 /* Moby class 384 */
 void water_reservoir_update(struct Moby *moby) {
     enum {

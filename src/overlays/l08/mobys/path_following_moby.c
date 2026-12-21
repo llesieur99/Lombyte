@@ -64,32 +64,21 @@ extern void          FUN_L08_002dec90_c(char *m, char *pos) __asm__("FUN_L08_002
 void                 path_following_moby_update(char *moby) __asm__("FUN_L08_002de848");
 
 /* Spawns a burst of particles at an offset from the moby, with random sizes and colours from level tuning values. */
-extern int   fast_tween_color(int, int, float) __asm__("FUN_001fa6e0");
-extern float moby_motion_spark_first_displacement_scale_gp __asm__("D_L08_00161A48")
-    __attribute__((sda));
-extern float moby_motion_spark_second_displacement_scale_gp __asm__("D_L08_00161A4C")
-    __attribute__((sda));
-extern float moby_motion_spark_jitter_magnitude_range_end_gp __asm__("D_L08_00161A50")
-    __attribute__((sda));
-extern int moby_motion_spark_frame_count_random_span_gp __asm__("D_L08_00161A54")
-    __attribute__((sda));
-extern int moby_motion_spark_second_frame_count_base_gp __asm__("D_L08_00161A58")
-    __attribute__((sda));
-extern int moby_motion_spark_third_frame_count_base_gp __asm__("D_L08_00161A5C")
-    __attribute__((sda));
-extern float moby_motion_spark_frame_count_variation_extent_gp __asm__("D_L08_00161A60")
-    __attribute__((sda));
-extern float moby_motion_spark_first_vector_w_range_start_gp __asm__("D_L08_00161A64")
-    __attribute__((sda));
-extern float moby_motion_spark_first_vector_w_range_end_gp __asm__("D_L08_00161A68")
-    __attribute__((sda));
-extern float moby_motion_spark_second_vector_w_range_start_gp __asm__("D_L08_00161A6C")
-    __attribute__((sda));
-extern float moby_motion_spark_second_vector_w_range_end_gp __asm__("D_L08_00161A70")
-    __attribute__((sda));
-extern int moby_motion_spark_initial_color_start_gp __asm__("D_L08_00161A74") __attribute__((sda));
+extern int fast_tween_color(int, int, float) __asm__("FUN_001fa6e0");
+float      moby_motion_spark_first_displacement_scale_gp __asm__("D_L08_00161A48") = 0.75f;
+float      moby_motion_spark_second_displacement_scale_gp __asm__("D_L08_00161A4C") = 0.5f;
+float      moby_motion_spark_jitter_magnitude_range_end_gp __asm__("D_L08_00161A50") = 1.5f;
+int        moby_motion_spark_frame_count_random_span_gp __asm__("D_L08_00161A54") = 0x17;
+int        moby_motion_spark_second_frame_count_base_gp __asm__("D_L08_00161A58") = 0xa;
+int        moby_motion_spark_third_frame_count_base_gp __asm__("D_L08_00161A5C") = 7;
+float      moby_motion_spark_frame_count_variation_extent_gp __asm__("D_L08_00161A60") = 0.5f;
+float      moby_motion_spark_first_vector_w_range_start_gp __asm__("D_L08_00161A64") = 0.333f;
+float      moby_motion_spark_first_vector_w_range_end_gp __asm__("D_L08_00161A68") = 0.8f;
+float      moby_motion_spark_second_vector_w_range_start_gp __asm__("D_L08_00161A6C") = 1.0f;
+float      moby_motion_spark_second_vector_w_range_end_gp __asm__("D_L08_00161A70") = 1.7f;
+int        moby_motion_spark_initial_color_start_gp __asm__("D_L08_00161A74") = 0x600080ff;
 extern int moby_motion_spark_initial_color_end_gp __asm__("D_L08_00161A78") __attribute__((sda));
-extern int moby_motion_spark_second_color_start_gp __asm__("D_L08_00161A7C") __attribute__((sda));
+int        moby_motion_spark_second_color_start_gp __asm__("D_L08_00161A7C") = 0x20802040;
 extern int moby_motion_spark_second_color_end_gp __asm__("D_L08_00161A80") __attribute__((sda));
 void       spawn_moby_motion_spark(struct Moby *moby, char *pos) __asm__("FUN_L08_002dec90");
 
@@ -106,6 +95,8 @@ typedef struct PathFollowingMobyVars {
     u8  pad_11[0x7];
     f32 falling_velocity_z;
 } PathFollowingMobyVars;
+
+float path_following_moby_speed_gp = 45.0f;
 
 /* Moby class 438 */
 void path_following_moby_update(char *moby) {

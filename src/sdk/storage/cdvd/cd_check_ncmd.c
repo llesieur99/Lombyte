@@ -4,7 +4,6 @@
 #include "rnc/sdk/deci2.h"
 #include "rnc/sdk/rpc/rpc.h"
 #include "rnc/sdk/storage/cdvd.h"
-#include "sda.h"
 
 extern s32        D_001312F8[];
 const u8          D_00152EB0[] = "Ncmd fail sema cur_cmd:%d keep_cmd:%d\n";
@@ -59,7 +58,3 @@ s32 cd_check_ncmd(s32 cmd) {
 extern __typeof__(cd_check_ncmd) func_00120A28 __attribute__((alias("FUN_00120a28")));
 
 const char cd_ncmd_bind_error_message[] __asm__("D_00152ED8") = "Libcdvd bind err N CMD\n";
-
-u32 D_001312D0_lui[2] __asm__("D_001312D0") NOT_SDA = {0};
-
-u32 D_001312D8_lui[2] __asm__("D_001312D8") NOT_SDA = {0};

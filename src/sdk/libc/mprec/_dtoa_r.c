@@ -726,7 +726,3 @@ if (rve)
     *rve = s;
 return s0;
 }
-
-const u32 D_00152368[2] __attribute__((section(".rodata"))) = {
-#include "data_inc/D_00152368.inc"
-};

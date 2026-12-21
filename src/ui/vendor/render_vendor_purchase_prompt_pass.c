@@ -21,7 +21,6 @@ struct Shop {
 extern struct Shop D_001E63C0;
 
 #include "rnc/game/item_state.h"
-#include "sda.h"
 
 extern void draw_framebuffer_rect(s32, s32, s32, s32, s32, s32, u32) __asm__("func_001FB8F0");
 extern s32  get_help_message_text(s32) __asm__("func_001FDD10");
@@ -74,15 +73,3 @@ void render_vendor_purchase_prompt_pass(void) {
 
 extern __typeof__(render_vendor_purchase_prompt_pass) func_00239160
     __attribute__((alias("FUN_00239160")));
-
-u32 D_001E6418[30] = {0};
-
-u32 D_001E6490[80] = {0};
-
-u32 D_001E65D0[4] = {0};
-
-u32 D_001E65E0[8] = {0};
-
-u32 D_001E6600[2] NOT_SDA = {0};
-
-u32 D_001E6608[6] = {0};

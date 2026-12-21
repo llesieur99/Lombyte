@@ -61,13 +61,3 @@ s32 sceMcInit(void) {
     }
     return mc_rpc_result[0];
 }
-
-const u8  D_001534B5 __attribute__((section(".rodata"))) = 0;
-const u16 D_001534B6 __attribute__((section(".rodata"))) = 0;
-
-const struct {
-    char m0[31];
-    u8   m1F[1];
-} D_001534B8 __attribute__((section(".rodata"))) = {
-#include "data_inc/D_001534B8.inc"
-};

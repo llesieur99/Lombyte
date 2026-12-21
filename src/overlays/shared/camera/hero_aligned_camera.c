@@ -124,10 +124,9 @@ extern u128              D_0013F3D0_2e9dd0 __asm__("D_0013F3D0");
 extern FollowCamSideRef *D_L00_00166E04 __asm__("D_L00_00166E04") NOT_SDA;
 extern float hero_aligned_camera_rotation_gain_at_zero_input_gp __asm__("D_L00_00161DC0")
     __attribute__((sda));
-extern float hero_aligned_camera_rotation_gain_at_unit_input_gp __asm__("D_L00_00161DC4")
-    __attribute__((sda));
-extern float hero_aligned_camera_input_stiffness_gp __asm__("D_L00_00161DC8") __attribute__((sda));
-extern float hero_aligned_camera_input_damping_gp __asm__("D_L00_00161DCC") __attribute__((sda));
+float hero_aligned_camera_rotation_gain_at_unit_input_gp __asm__("D_L00_00161DC4") = 0.02617994f;
+float hero_aligned_camera_input_stiffness_gp __asm__("D_L00_00161DC8") = 0.03f;
+float hero_aligned_camera_input_damping_gp __asm__("D_L00_00161DCC") = 0.4f;
 extern float hero_aligned_camera_input_step_limit_gp __asm__("D_L00_00161DD0") __attribute__((sda));
 extern P_2ea488    D_0013F350_lui __asm__("D_0013F350") NOT_SDA;
 extern OvlQuad     D_0013F3D0_lui __asm__("D_0013F3D0") NOT_SDA;

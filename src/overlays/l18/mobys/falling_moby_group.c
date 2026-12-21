@@ -102,6 +102,18 @@ extern void remove_child_carrier_and_child(void *) __asm__("FUN_L18_002fa8e0");
 
 void falling_moby_group_update(struct Moby *moby) __asm__("FUN_L18_002f16f0");
 
+int   group_transform_advance_enabled_gp = 1;
+float group_transform_initial_acceleration_gp = 3.0f;
+float group_transform_initial_braking_gp = 3.0f;
+float group_transform_initial_maximum_speed_gp = 2.0f;
+float group_transform_later_acceleration_gp = 0.1f;
+float group_transform_later_braking_gp = 0.1f;
+float group_transform_later_maximum_speed_gp = 0.2f;
+float group_transform_fall_progress_threshold_gp = 1.0f;
+float group_transform_debris_start_progress_threshold_gp = 0.1525f;
+int   group_transform_debris_initial_random_bound_gp = 0xa;
+float group_transform_debris_scale_multiplier_gp = 0.1f;
+
 /* Moby class 1381 */
 void falling_moby_group_update(struct Moby *moby) {
     VData *moby_vars = (VData *)moby->pvars;

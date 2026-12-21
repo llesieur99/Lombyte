@@ -18,7 +18,3 @@ s32 load_level_chunk_from_disc(void) {
 }
 
 extern __typeof__(load_level_chunk_from_disc) func_002043B0 __attribute__((alias("FUN_002043b0")));
-
-u32 D_00138078[164] = {0};
-
-u32 D_00138308[38] = {0};

@@ -91,9 +91,3 @@ s32 snd_sync_buffer[4] = {0};
 
 const char snd_no_wait_continuing_string[] __asm__("D_00154070") =
     "snd_SendIOPCommandNoWait: continueing (%d).\n";
-
-u32 D_00133110[12] = {0};
-
-const u8  D_0015409D __attribute__((section(".rodata"))) = 0;
-const u16 D_0015409E __attribute__((section(".rodata"))) = 0;
-const u32 D_001540A0[24] __attribute__((section(".rodata"))) = {0};

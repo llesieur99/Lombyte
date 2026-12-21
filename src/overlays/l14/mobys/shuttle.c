@@ -52,8 +52,7 @@ extern s32 shuttle_enter_riding_transition_frames_gp __asm__("D_L14_00161B8C") _
 
 extern s32 shuttle_exit_riding_transition_frames_gp __asm__("D_L14_00161B90") __attribute__((sda));
 
-extern f32 shuttle_horizontal_rider_correction_limit_scale_gp __asm__("D_L14_00161B88")
-    __attribute__((sda));
+f32 shuttle_horizontal_rider_correction_limit_scale_gp __asm__("D_L14_00161B88") = 3.0f;
 
 extern void debug_print(const char *, short) __asm__("FUN_001e93b0");
 

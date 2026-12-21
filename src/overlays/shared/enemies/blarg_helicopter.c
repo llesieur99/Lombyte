@@ -161,17 +161,15 @@ extern char *D_L03_0015FFD8_c __asm__("D_L03_0015FFD8") __attribute__((sda));
 extern float D_0015ED6C;
 extern float D_0015ED70;
 extern int   frame_scale_inv_macro[] __asm__("D_0015ED68") MACRO_ADDR;
-extern float blarg_helicopter_bob_period __asm__("D_L03_00161994")
-    __attribute__((sda)); /* no foreign declaration */
-extern float blarg_helicopter_bob_amplitude __asm__("D_L03_00161998")
-    __attribute__((sda)); /* no foreign declaration */
+float        blarg_helicopter_bob_period __asm__("D_L03_00161994") = 2.0f;
+float        blarg_helicopter_bob_amplitude __asm__("D_L03_00161998") = 0.17f;
 
-extern float blarg_helicopter_path_min_speed_gp __asm__("D_L03_0016199C") __attribute__((sda));
-extern void  attach_manipulator(int, int, void *) __asm__("FUN_0020cb10");
-extern void  detach_manipulator(int, void *) __asm__("func_0020CB88");
-void         record_moby_hit(unsigned char *m, void *src) __asm__("FUN_L00_00259a88");
-void         handle_blarg_helicopter_hits(char *m) __asm__("FUN_L03_002ce238");
-extern int   D_L03_001BA5D0[] __asm__("D_L03_001BA5D0");
+float       blarg_helicopter_path_min_speed_gp __asm__("D_L03_0016199C") = 0.1f;
+extern void attach_manipulator(int, int, void *) __asm__("FUN_0020cb10");
+extern void detach_manipulator(int, void *) __asm__("func_0020CB88");
+void        record_moby_hit(unsigned char *m, void *src) __asm__("FUN_L00_00259a88");
+void        handle_blarg_helicopter_hits(char *m) __asm__("FUN_L03_002ce238");
+extern int  D_L03_001BA5D0[] __asm__("D_L03_001BA5D0");
 extern int select_moby_target_with_hero_fallback(void *, void *, float) __asm__("FUN_L03_0024e830");
 extern void func_L00_00263950_2CDDC8(char *, char *, int, float, float) __asm__("FUN_L00_002628d8");
 extern void handle_blarg_helicopter_hits(char *) __asm__("FUN_L03_002ce238");

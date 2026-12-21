@@ -4,7 +4,6 @@
 #include "rnc/sdk/libmc.h"
 #include "rnc/sdk/rpc/rpc.h"
 #include "rnc/sdk/storage/memory_card.h"
-#include "sda.h"
 
 /* RPC parameters of a name call (mcNameParam in the open-source PS2 SDK). */
 struct McChdirRequest {
@@ -63,7 +62,3 @@ s32 sceMcChdir(s32 port, s32 slot, s8 *path, s32 pwd) {
     }
     return chdir_request_status;
 }
-
-u32 D_00132DA8_lui[10] __asm__("D_00132DA8") NOT_SDA = {
-#include "data_inc/D_00132DA8.inc"
-};

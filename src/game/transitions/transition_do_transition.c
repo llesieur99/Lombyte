@@ -232,17 +232,3 @@ SoundCue transition_sound_cues[6] = {
 };
 
 s32 space_load_pending = 0;
-
-u32 D_0015F5B4 __attribute__((section(".sdata"))) = {
-#include "data_inc/D_0015F5B4.inc"
-};
-
-u32 D_0015F5B8[6] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_0015F5B8.inc"
-};
-
-u32 D_0015F5D0[6] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_0015F5D0.inc"
-};
-
-u32 D_0015F5E8[1] __attribute__((section(".sdata"))) = {0};

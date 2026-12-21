@@ -131,20 +131,22 @@ void electric_beam_update(unsigned char *moby) {
     }
 }
 
-extern int electric_beam_min_pulse_duration_frames_gp __asm__("D_L14_001620BC")
-    __attribute__((sda));
-extern int electric_beam_max_pulse_duration_frames_gp __asm__("D_L14_001620C0")
-    __attribute__((sda));
-extern float electric_beam_displacement_radius_gp __asm__("D_L14_001620FC") __attribute__((sda));
-extern float electric_beam_max_point_speed_gp __asm__("D_L14_00162100") __attribute__((sda));
-extern int   electric_beam_spark_initial_word_gp __asm__("D_L14_00162108") __attribute__((sda));
-extern int   electric_beam_spark_second_word_gp __asm__("D_L14_0016210C") __attribute__((sda));
+int   electric_beam_min_pulse_duration_frames_gp __asm__("D_L14_001620BC") = 0xa;
+int   electric_beam_max_pulse_duration_frames_gp __asm__("D_L14_001620C0") = 0x28;
+float electric_beam_displacement_radius_gp __asm__("D_L14_001620FC") = 0.3f;
+float electric_beam_max_point_speed_gp __asm__("D_L14_00162100") = 1.0f;
+int   electric_beam_spark_initial_word_gp __asm__("D_L14_00162108") = 0x10806080;
+int   electric_beam_spark_second_word_gp __asm__("D_L14_0016210C") = 0x10806060;
 
 #include "rnc/overlay/shared/props/electric_beam_data/start_electric_beam_pulse_2.h"
+
+float electric_beam_spark_step_w_gp = 2.0f;
 
 extern int D_L14_0016211C __attribute__((sda));
 
 #include "rnc/overlay/shared/props/electric_beam_data/start_electric_beam_pulse.h"
+
+int electric_beam_branch_end_spark_color_gp = 0x35;
 
 extern char D_L14_001674C0[];
 
@@ -289,11 +291,10 @@ void start_electric_beam_pulse(char *moby) {
     }
 }
 
-extern int electric_beam_color_transition_countdown_gp __asm__("D_L14_001620C4")
-    __attribute__((sda));
+int        electric_beam_color_transition_countdown_gp __asm__("D_L14_001620C4") = 0xf;
 extern int electric_beam_initial_color_gp __asm__("D_L14_001620F0") __attribute__((sda));
-extern int electric_beam_transition_color_gp __asm__("D_L14_001620F4") __attribute__((sda));
-extern int electric_beam_final_color_gp __asm__("D_L14_001620F8") __attribute__((sda));
+int        electric_beam_transition_color_gp __asm__("D_L14_001620F4") = 0x80403040;
+int        electric_beam_final_color_gp __asm__("D_L14_001620F8") = 0x400000;
 extern int fast_tween_color(int, int, float) __asm__("FUN_001fa6e0");
 
 void update_electric_beam_animation(char *moby) {
@@ -366,6 +367,9 @@ extern void draw_geometry_quad(void *, void *, int) __asm__("FUN_001f7d30");
 extern int electric_beam_effect_texture_index_gp __asm__("D_L14_001620DC") __attribute__((sda));
 
 #include "rnc/overlay/shared/props/electric_beam_data/draw_electric_beam.h"
+
+int electric_beam_blend_subtrahend_selector_gp = 2;
+int electric_beam_blend_addend_selector_gp = 1;
 
 extern float electric_beam_base_uv[4][2] __asm__("D_L14_001E5FD0");
 

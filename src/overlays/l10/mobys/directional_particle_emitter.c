@@ -21,22 +21,23 @@ extern float        fast_sin(float);
 
 #include "rnc/overlay/l10/mobys/directional_particle_emitter_globals.h"
 
-extern s32 directional_particle_color_range_start_gp __asm__("D_L10_00161EF0") __attribute__((sda));
-extern s32 directional_particle_color_range_end_gp __asm__("D_L10_00161EF4") __attribute__((sda));
-extern f32 directional_particle_speed_range_end_gp __asm__("D_L10_00161EF8") __attribute__((sda));
-extern f32 directional_particle_speed_range_start_gp __asm__("D_L10_00161EFC") __attribute__((sda));
+s32 directional_particle_color_range_start_gp __asm__("D_L10_00161EF0") = 0x8020ff40;
+s32 directional_particle_color_range_end_gp __asm__("D_L10_00161EF4") = 0x6020ffc0;
+f32 directional_particle_speed_range_end_gp __asm__("D_L10_00161EF8") = 2.0f;
+f32 directional_particle_speed_range_start_gp __asm__("D_L10_00161EFC") = 0.5f;
 
 #include "rnc/overlay/l10/mobys/directional_particle_emitter_data/directional_particle_emitter_update.h"
 
-extern s32 directional_particle_variant_threshold_percent_gp __asm__("D_L10_00161F04")
-    __attribute__((sda));
-extern f32            frame_time_absolute __asm__("D_L10_0015ED6C") MACRO_ADDR;
-extern f32            multiply_global_factor_ed64(f32) __asm__("FUN_L10_001f2578");
-extern s32            fast_tween_color(f32, s32, s32) __asm__("FUN_001fa6e0");
+s32        directional_particle_variant_threshold_percent_gp __asm__("D_L10_00161F04") = 0x1e;
+extern f32 frame_time_absolute __asm__("D_L10_0015ED6C") MACRO_ADDR;
+extern f32 multiply_global_factor_ed64(f32) __asm__("FUN_L10_001f2578");
+extern s32 fast_tween_color(f32, s32, s32) __asm__("FUN_001fa6e0");
 extern unsigned char *spawn_gravity_floor_burst_particle(
     void *, void *, s32, f32, f32, f32, s32, s32, s32) __asm__("FUN_L00_002738e8");
 
 void directional_particle_emitter_update(struct Moby *moby) __asm__("FUN_L10_002e5be0");
+
+f32 directional_particle_gravity_gp = 12.5f;
 
 /* Moby class 1240 */
 void directional_particle_emitter_update(struct Moby *moby) {

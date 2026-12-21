@@ -85,6 +85,8 @@ extern void spawn_explosion(void *,
 
 void bouncing_spark_update(struct Moby *spark_moby) __asm__("FUN_L14_00300e00");
 
+float spark_first_bounce_horizontal_speed_gp = 6.0f;
+
 /* Moby class 1193 */
 void bouncing_spark_update(struct Moby *spark_moby) {
     enum {

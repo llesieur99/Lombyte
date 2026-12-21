@@ -882,10 +882,9 @@ void emit_level11_layered_effect_batches_with_pair_offset(int pair_offset_index)
     }
 }
 
-extern int layered_effect_texture_2c_fixed_alpha_gp __asm__("D_L11_001624F8") __attribute__((sda));
-extern int layered_effect_texture_2a_pair_zero_fixed_alpha_gp __asm__("D_L11_00162518")
-    __attribute__((sda));
-extern int  layered_effect_texture_2b_fixed_alpha_gp __asm__("D_L11_00162528") __attribute__((sda));
+int         layered_effect_texture_2c_fixed_alpha_gp __asm__("D_L11_001624F8") = 0x40;
+int         layered_effect_texture_2a_pair_zero_fixed_alpha_gp __asm__("D_L11_00162518") = 0x20;
+int         layered_effect_texture_2b_fixed_alpha_gp __asm__("D_L11_00162528") = 0x30;
 extern int  get_effect_texture(int) __asm__("FUN_001f44b8");
 extern void draw_eleven_entry_scrolled_texture_batch(int) __asm__("FUN_L08_002f0c18");
 extern void emit_pair_offset_render_batch(int) __asm__("FUN_L08_002f0cf0");
@@ -939,15 +938,15 @@ typedef struct {
     int   pad;
 } Fl;
 
-extern Fl    D_L11_0016259C[] MACRO_ADDR;
-extern Fl    D_L11_001625AC[] MACRO_ADDR;
-extern Pair  D_L11_00162598[] MACRO_ADDR;
-extern Pair  D_L11_001625A8[] MACRO_ADDR;
-extern Pair  D_L11_001FF750[];
-extern char  D_L11_00162530[4] __attribute__((sda));
-extern char  D_L11_00162570[4] __attribute__((sda));
-extern char  layered_effect_sine_output_pair[] __asm__("D_L11_001FF758");
-extern float layered_effect_position_x_gp __asm__("D_L11_001624E8") __attribute__((sda));
+extern Fl   D_L11_0016259C[] MACRO_ADDR;
+extern Fl   D_L11_001625AC[] MACRO_ADDR;
+extern Pair D_L11_00162598[] MACRO_ADDR;
+extern Pair D_L11_001625A8[] MACRO_ADDR;
+extern Pair D_L11_001FF750[];
+extern char D_L11_00162530[4] __attribute__((sda));
+extern char D_L11_00162570[4] __attribute__((sda));
+extern char layered_effect_sine_output_pair[] __asm__("D_L11_001FF758");
+float       layered_effect_position_x_gp __asm__("D_L11_001624E8") = 454.0f;
 
 #include "rnc/overlay/l11/mobys/layered_scroll_effect_data/layered_scroll_effect_update.h"
 
@@ -1057,3 +1056,13 @@ void layered_scroll_effect_update(struct Moby *moby) {
 int D_L11_001625B0[2] = {0};
 
 unsigned char l11_layered_effect_texture_29_distance_fade_alpha __asm__("D_L11_00162590") = 0;
+
+float layered_effect_position_y = 5.6e+02f;
+
+float layered_effect_position_z = 237.0f;
+
+float layered_effect_bounds_radius = 6e+01f;
+
+int layered_effect_texture_29_fixed_alpha_scale = 0xa;
+
+int layered_effect_texture_2a_pair_one_fixed_alpha = 0x22;

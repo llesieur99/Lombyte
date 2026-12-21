@@ -103,5 +103,3 @@ QuadOffset quad_corners[10] = {{{0.0f, -1.0f, 1.0f, 0.0f}},
                                {{-3.5f, -1.8f, 2.6f, 0.0f}},
                                {{-3.5f, 1.2f, 1.2f, 0.0f}},
                                {{-3.5f, -1.2f, 1.2f, 0.0f}}};
-
-u32 D_001604CC __attribute__((section(".sdata"))) = 0;

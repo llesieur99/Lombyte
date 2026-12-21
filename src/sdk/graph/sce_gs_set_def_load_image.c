@@ -67,7 +67,3 @@ s32 sceGsSetDefLoadImage(sceGsLoadImage *image,
     CpuSync();
     return 6;
 }
-
-const u32 D_001531CC __attribute__((section(".rodata"))) = {
-#include "data_inc/D_001531CC.inc"
-};

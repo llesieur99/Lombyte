@@ -107,8 +107,7 @@ extern float probe_ground_height(void *, int, float);
 extern int   D_L16_0015F580_c __asm__("D_L16_0015F580");
 extern char *D_L16_001600EC_c __asm__("D_L16_001600EC");
 extern int   D_L16_001619C8_gp __asm__("D_L16_001619C8") __attribute__((sda));
-extern float test_dummy_bomb_horizontal_launch_speed_gp __asm__("D_L16_001619CC")
-    __attribute__((sda));
+float        test_dummy_bomb_horizontal_launch_speed_gp __asm__("D_L16_001619CC") = 6.0f;
 
 #include "rnc/overlay/l16/mobys/test_dummy_data/test_dummy_update.h"
 
@@ -139,6 +138,9 @@ extern int func_L00_0025A8E8_2cf180(
     void *, float, void *, int, float, float, int, int, int) __asm__("FUN_L00_002598b0");
 
 void test_dummy_update(unsigned char *m) __asm__("FUN_L16_002cddb8");
+
+float test_dummy_path_movement_speed_limit_gp = 2e+01f;
+float test_dummy_spray_range_gp = 3.0f;
 
 /* Moby class 541 */
 void test_dummy_update(unsigned char *moby) {
@@ -750,8 +752,8 @@ float D_L16_001D3130[4][4] = {
     {0.0f,  1.0f, -1.0f, 1.0f},
 };
 
-extern int  test_dummy_glow_pulse_color_start_gp __asm__("D_L16_001619E0") __attribute__((sda));
-extern int  test_dummy_glow_pulse_color_end_gp __asm__("D_L16_001619E4") __attribute__((sda));
+int         test_dummy_glow_pulse_color_start_gp __asm__("D_L16_001619E0") = 0x80804040;
+int         test_dummy_glow_pulse_color_end_gp __asm__("D_L16_001619E4") = 0x40802020;
 extern void draw_geometry_quad_alt(void *, void *, int) __asm__("FUN_001f7d30");
 
 void draw_test_dummy_group_glows(char *moby) {
@@ -808,3 +810,5 @@ void draw_test_dummy_group_glows(char *moby) {
             return;
     }
 }
+
+float test_dummy_glow_phase_rate_degrees = 3.6e+02f;

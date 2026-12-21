@@ -83,36 +83,32 @@ extern char camera_pos[] __asm__("D_L01_00167240");
 extern int  D_0015ED84; /* no foreign declaration */
 extern int  cutscene_active __asm__("D_L01_0015F404");
 /* MACRO_ADDR aliases: retail loads these with the one-register lui form */
-extern f32 frame_time_macro __asm__("D_0015ED6C");
-extern s32 current_level_index_macro __asm__("D_0015ED84");
-extern s32 D_L01_0015F640;
-extern s32 cutscene_active __asm__("D_L01_0015F404");
-extern f32 D_L01_00161F10_gp __asm__("D_L01_00161F10") __attribute__((sda));
-extern f32 l01_gold_bolt_bobbing_height_offset_gp __asm__("D_L01_00161F14") __attribute__((sda));
-extern f32 l01_gold_bolt_bobbing_amplitude_gp __asm__("D_L01_00161F18") __attribute__((sda));
-extern f32 l01_gold_bolt_bobbing_phase_degrees_per_second_gp __asm__("D_L01_00161F2C")
-    __attribute__((sda));
-extern s32 D_L01_00161F50_gp __asm__("D_L01_00161F50") __attribute__((sda));
-extern f32 gold_bolt_spin_x_degrees_per_second_gp __asm__("D_L01_00161F20") __attribute__((sda));
-extern f32 gold_bolt_spin_y_degrees_per_second_gp __asm__("D_L01_00161F24") __attribute__((sda));
-extern f32 gold_bolt_spin_z_degrees_per_second_gp __asm__("D_L01_00161F28") __attribute__((sda));
-extern int gold_bolt_glow_ring_tween_start_color_gp __asm__("D_L01_00161F3C") __attribute__((sda));
-extern int gold_bolt_glow_ring_tween_end_color_gp __asm__("D_L01_00161F40") __attribute__((sda));
-extern int gold_bolt_glow_ring_particle_use_flags_44_gp __asm__("D_L01_00161F48")
-    __attribute__((sda));
-extern int gold_bolt_glow_ring_particle_texture_index_gp __asm__("D_L01_00161F4C")
-    __attribute__((sda));
-extern float gold_bolt_particle_initial_speed_min_gp __asm__("D_L01_00161F54") __attribute__((sda));
-extern float gold_bolt_particle_initial_speed_max_gp __asm__("D_L01_00161F58") __attribute__((sda));
+extern f32   frame_time_macro __asm__("D_0015ED6C");
+extern s32   current_level_index_macro __asm__("D_0015ED84");
+extern s32   D_L01_0015F640;
+extern s32   cutscene_active __asm__("D_L01_0015F404");
+extern f32   D_L01_00161F10_gp __asm__("D_L01_00161F10") __attribute__((sda));
+f32          l01_gold_bolt_bobbing_height_offset_gp __asm__("D_L01_00161F14") = 1.0f;
+f32          l01_gold_bolt_bobbing_amplitude_gp __asm__("D_L01_00161F18") = 0.3f;
+f32          l01_gold_bolt_bobbing_phase_degrees_per_second_gp __asm__("D_L01_00161F2C") = 9e+01f;
+extern s32   D_L01_00161F50_gp __asm__("D_L01_00161F50") __attribute__((sda));
+f32          gold_bolt_spin_x_degrees_per_second_gp __asm__("D_L01_00161F20") = 1.2e+02f;
+f32          gold_bolt_spin_y_degrees_per_second_gp __asm__("D_L01_00161F24") = 4e+01f;
+f32          gold_bolt_spin_z_degrees_per_second_gp __asm__("D_L01_00161F28") = 2e+01f;
+int          gold_bolt_glow_ring_tween_start_color_gp __asm__("D_L01_00161F3C") = 0x4040ffff;
+extern int   gold_bolt_glow_ring_tween_end_color_gp __asm__("D_L01_00161F40") __attribute__((sda));
+int          gold_bolt_glow_ring_particle_use_flags_44_gp __asm__("D_L01_00161F48") = 1;
+int          gold_bolt_glow_ring_particle_texture_index_gp __asm__("D_L01_00161F4C") = 0x35;
+float        gold_bolt_particle_initial_speed_min_gp __asm__("D_L01_00161F54") = 1.0f;
+float        gold_bolt_particle_initial_speed_max_gp __asm__("D_L01_00161F58") = 2.0f;
 extern float gold_bolt_particle_velocity_jitter_speed_min_gp __asm__("D_L01_00161F5C")
     __attribute__((sda));
-extern float gold_bolt_particle_velocity_jitter_speed_max_gp __asm__("D_L01_00161F60")
-    __attribute__((sda));
+float        gold_bolt_particle_velocity_jitter_speed_max_gp __asm__("D_L01_00161F60") = 0.333f;
 extern short gold_bolt_particle_lifetime_gp __asm__("D_L01_00161F64") __attribute__((sda));
-extern int   gold_bolt_particle_initial_color_gp __asm__("D_L01_00161F68") __attribute__((sda));
-extern int   gold_bolt_particle_loop_color_gp __asm__("D_L01_00161F6C") __attribute__((sda));
-extern float gold_bolt_particle_initial_scale_gp __asm__("D_L01_00161F70") __attribute__((sda));
-extern float gold_bolt_particle_loop_scale_gp __asm__("D_L01_00161F74") __attribute__((sda));
+int          gold_bolt_particle_initial_color_gp __asm__("D_L01_00161F68") = 0x50408080;
+int          gold_bolt_particle_loop_color_gp __asm__("D_L01_00161F6C") = 0x40408080;
+float        gold_bolt_particle_initial_scale_gp __asm__("D_L01_00161F70") = 0.5f;
+float        gold_bolt_particle_loop_scale_gp __asm__("D_L01_00161F74") = 0.3f;
 
 f32   D_L02_00161ECC = 1.0f;
 f32   D_L02_00161ED0 = 1.0f;

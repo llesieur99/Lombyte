@@ -1,6 +1,5 @@
 #include "types.h"
 #include "rnc/rendering/fs_aa_buffer.h"
-#include "sda.h"
 
 struct Metrics {
     u8  pad0[4];
@@ -87,7 +86,3 @@ void draw_screen_effect(void) {
 extern __typeof__(draw_screen_effect) func_001F4FB8 __attribute__((alias("FUN_001f4fb8")));
 /* Recovered original symbol name. */
 extern __typeof__(draw_screen_effect) DrawScreenEffect__Fv __attribute__((alias("FUN_001f4fb8")));
-
-u32 D_001518D0[2] NOT_SDA = {0};
-
-u32 D_001518D8[2] NOT_SDA = {0};

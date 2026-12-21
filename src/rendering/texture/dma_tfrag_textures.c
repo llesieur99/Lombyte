@@ -51,9 +51,3 @@ extern __typeof__(dma_tfrag_textures) func_002331C0 __attribute__((alias("FUN_00
 s32 max_tfrag_texture_dma_size = 0;
 
 const char tfrag_texture_overflow_message[] __asm__("D_001E89B0") = "tfrag texture overflow\n";
-
-u32 D_00160EC8 __attribute__((section(".sdata"))) = 0;
-
-u32 D_00160ECC[5] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_00160ECC.inc"
-};

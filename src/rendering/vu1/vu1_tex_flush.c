@@ -22,5 +22,3 @@ u64 vu1_gs_regs_tex_flush[3][2] = {
     {0x0000000000000001ULL, 0x3FULL}, /* TEXFLUSH */
     {0x8000000511304000ULL, 0x06ULL}, /* TEX0_1 */
 };
-
-u32 D_001DEE30[128] = {0};

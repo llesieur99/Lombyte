@@ -1493,6 +1493,9 @@ extern float D_L03_001618E0 __attribute__((sda));
 
 #include "rnc/overlay/l03/mobys/kerwan_path_enemy_data/update_kerwan_path_enemy_hit_reaction.h"
 
+float kerwan_path_enemy_knockback_horizontal_distance = 2.5f;
+float kerwan_path_enemy_knockback_horizontal_deceleration = 1e+02f;
+
 extern int resolve_moby_hit_response(void *, void *, void *, int, int *, float *, int, int) __asm__("FUN_00213928");
 extern void set_moby_animation(void *, int, int) __asm__("FUN_00212ed8");
 

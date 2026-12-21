@@ -153,15 +153,13 @@ typedef struct {
 extern float D_0015ED70;
 extern float scale_time(float) __asm__("FUN_001f96b0");
 extern float D_L06_00161EB0 __attribute__((sda));
-extern float l06_alien_snapper_gravity __asm__("D_L06_00161EB4") __attribute__((sda));
-extern float l06_alien_snapper_bite_approach_radius __asm__("D_L06_00161EC4") __attribute__((sda));
-extern float l06_alien_snapper_max_home_distance __asm__("D_L06_00161EC8") __attribute__((sda));
-extern float l06_alien_snapper_base_targeting_radius __asm__("D_L06_00161ED0") __attribute__((sda));
-extern float l06_alien_snapper_retreat_distance_limit __asm__("D_L06_00161ED4")
-    __attribute__((sda));
-extern int l06_alien_snapper_retreat_bite_override_enabled __asm__("D_L06_00161EDC")
-    __attribute__((sda));
-extern int l06_alien_snapper_retreat_bite_start_frame __asm__("D_L06_00161EE0")
+float        l06_alien_snapper_gravity __asm__("D_L06_00161EB4") = 2e+01f;
+float        l06_alien_snapper_bite_approach_radius __asm__("D_L06_00161EC4") = 2.5f;
+float        l06_alien_snapper_max_home_distance __asm__("D_L06_00161EC8") = 3e+01f;
+float        l06_alien_snapper_base_targeting_radius __asm__("D_L06_00161ED0") = 3e+01f;
+float        l06_alien_snapper_retreat_distance_limit __asm__("D_L06_00161ED4") = 5.0f;
+int          l06_alien_snapper_retreat_bite_override_enabled __asm__("D_L06_00161EDC") = 1;
+extern int   l06_alien_snapper_retreat_bite_start_frame __asm__("D_L06_00161EE0")
     __attribute__((sda));
 void        update_alien_snapper_hit_response_and_targeting(Moby *moby) __asm__("FUN_L06_002f91e8");
 extern char D_0013F3D0[];
@@ -267,6 +265,8 @@ extern int *D_L06_001B0FB0_2FA618[] __asm__("D_L06_001B0C30");
 
 extern f32
 approach_angle(f32 *angle, f32 target, f32 *vel, f32, f32, f32) __asm__("FUN_L00_0025be00");
+
+float alien_snapper_glow_phase_speed_degrees_gp = 1.8e+02f;
 
 /* Moby class 1048 */
 void alien_snapper_update(Moby *moby) {

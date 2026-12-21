@@ -2,7 +2,6 @@
 #include "rnc/ui/map/map_state.h"
 #include "rnc/ui/menus/menu_system.h"
 #include "rnc/audio/music/music_stream_state.h"
-#include "sda.h"
 
 extern void request_audio_stream_break() __asm__("FUN_002166e8");
 
@@ -31,7 +30,3 @@ s32 leave_map_screen(void) {
 }
 
 extern __typeof__(leave_map_screen) func_0021BDA0 __attribute__((alias("FUN_0021bda0")));
-
-u32 D_001A0390[6] = {0};
-
-u32 D_001A03A8[2] NOT_SDA = {0};

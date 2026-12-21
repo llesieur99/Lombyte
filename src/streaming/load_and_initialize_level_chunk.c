@@ -26,13 +26,3 @@ void load_and_initialize_level_chunk(void) {
 
 extern __typeof__(load_and_initialize_level_chunk) func_00209370
     __attribute__((alias("FUN_00209370")));
-
-u32 D_00137B90[198] = {0};
-
-u32 D_00137EA8[30] = {0};
-
-u32 D_00137F20[30] = {0};
-
-u32 D_00137F98[42] = {0};
-
-u32 D_00138040[14] = {0};

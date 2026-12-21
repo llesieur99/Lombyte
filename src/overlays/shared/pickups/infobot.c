@@ -182,6 +182,8 @@ void update_infobot_slot_path_motion(Obj         *moby,
                                      Path_2d5988 *path,
                                      s32          arrival_state) __asm__("FUN_L00_002d5988");
 
+float infobot_slot_path_minimum_speed_gp = 0.1f;
+
 void update_infobot_slot_path_motion(Obj *moby, Path_2d5988 *path, s32 arrival_state) {
     St         *st;
     s32         path_segment_index;

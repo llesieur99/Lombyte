@@ -178,21 +178,20 @@ extern unsigned char      D_L00_0015F444;
 extern OvlQuad            D_L00_00173E60_lui __asm__("D_L00_00173E60") NOT_SDA;
 extern int D_L00_0017E508 NOT_SDA;
 extern int                D_L00_0015F608;
-extern float visibomb_missile_default_speed_gp __asm__("D_L00_0016149C") __attribute__((sda));
-extern int   D_00141330[];
-extern V6 D_L00_001E9A58 NOT_SDA;
-extern V6 D_L00_001E9A70 NOT_SDA;
-extern char              D_L00_00166DC0[] NOT_SDA;
-extern float             frame_time_macro __asm__("D_0015ED6C") MACRO_ADDR;
-extern char              D_L00_00173E40_2b6140[] __asm__("D_L00_00173E40");
-extern char              D_L00_00177F00_2b6140[] __asm__("D_L00_00177F00");
-extern float             frame_scale_macro __asm__("D_0015ED60") MACRO_ADDR;
-extern int               D_L00_0015F458 __attribute__((sda));
-extern float visibomb_missile_max_speed_gp __asm__("D_L00_001614A0") __attribute__((sda));
-extern float visibomb_missile_speed_target_blend_factor_gp __asm__("D_L00_001614A4")
-    __attribute__((sda));
-extern float visibomb_missile_speed_blend_factor_gp __asm__("D_L00_001614A8") __attribute__((sda));
-extern int   D_L00_0015F608_macro __asm__("D_L00_0015F608") MACRO_ADDR;
+float                     visibomb_missile_default_speed_gp __asm__("D_L00_0016149C") = 24.0f;
+extern int                D_00141330[];
+extern V6 D_L00_001E9A58  NOT_SDA;
+extern V6 D_L00_001E9A70  NOT_SDA;
+extern char               D_L00_00166DC0[] NOT_SDA;
+extern float              frame_time_macro __asm__("D_0015ED6C") MACRO_ADDR;
+extern char               D_L00_00173E40_2b6140[] __asm__("D_L00_00173E40");
+extern char               D_L00_00177F00_2b6140[] __asm__("D_L00_00177F00");
+extern float              frame_scale_macro __asm__("D_0015ED60") MACRO_ADDR;
+extern int                D_L00_0015F458 __attribute__((sda));
+float                     visibomb_missile_max_speed_gp __asm__("D_L00_001614A0") = 34.0f;
+float      visibomb_missile_speed_target_blend_factor_gp __asm__("D_L00_001614A4") = 0.1f;
+float      visibomb_missile_speed_blend_factor_gp __asm__("D_L00_001614A8") = 0.01f;
+extern int D_L00_0015F608_macro __asm__("D_L00_0015F608") MACRO_ADDR;
 
 float              D_L01_0015F448 = 0;
 unsigned char      D_L01_0015F444 = 0;
@@ -520,6 +519,8 @@ float D_L18_00161518 = 0.01f;
 
 /* Ported from rac1-decomp (src/overlays/shared/vendor_002B33E8.c: func_L00_002B69C0), where it is exact; names translated to the US level program. */
 void moby_save_globals_state(void *m_) __asm__("FUN_L00_002b56d0");
+
+float visibomb_missile_speed_voice_control_scale_gp = 1e+02f;
 
 void moby_save_globals_state(void *m_) {
     char *render_state_owner_moby = (char *)m_;

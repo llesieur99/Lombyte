@@ -52,6 +52,3 @@ s32 _mbAddressIncrement(MbCtx *ctx) {
     } while (ret != 0);
     return total;
 }
-
-const u16 D_001537DA __attribute__((section(".rodata"))) = 0;
-const u32 D_001537DC __attribute__((section(".rodata"))) = 0;

@@ -73,6 +73,15 @@ void         group_trigger_nearest(int moby_list_index) __asm__("FUN_L16_002e5d3
 
 void grindrail_barrier_update(struct Moby *m) __asm__("FUN_L16_002e5708");
 
+int grindrail_barrier_ring_blend_start_color = 0x60e08010;
+int grindrail_barrier_ring_base_color = 0x20801030;
+int grindrail_barrier_accent_color = 0x60e04010;
+int grindrail_barrier_blend_subtrahend_selector = 1;
+int grindrail_barrier_blend_addend_selector = 1;
+int grindrail_barrier_ring_texture_id = 0x10;
+int grindrail_barrier_accent_texture_id = 0x14;
+int grindrail_barrier_ring_quad_count = 0x1e;
+
 /* Moby classes 1443, 1890 */
 void grindrail_barrier_update(struct Moby *barrier_moby) {
     enum {

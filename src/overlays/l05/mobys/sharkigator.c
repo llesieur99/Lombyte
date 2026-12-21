@@ -11,8 +11,7 @@
 #include "qcopy.h"
 
 extern int   scale_game_frames(int) __asm__("FUN_001f96f8");
-extern float l05_sharkigator_position_offset_distance __asm__("D_L05_00161388")
-    __attribute__((sda));
+float        l05_sharkigator_position_offset_distance __asm__("D_L05_00161388") = 1.0f;
 extern float D_L05_001612E0_macro[4] __asm__("D_L05_001612E0") MACRO_ADDR;
 extern char  D_L05_001671C0[] __asm__("D_L05_001671C0");
 

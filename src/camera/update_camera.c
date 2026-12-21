@@ -91,5 +91,3 @@ frozen:
 }
 
 extern __typeof__(update_camera) func_001EDAA8 __attribute__((alias("FUN_001edaa8")));
-
-u32 D_00187090[2] NOT_SDA = {0};

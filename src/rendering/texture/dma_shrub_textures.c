@@ -49,18 +49,3 @@ extern __typeof__(dma_shrub_textures) func_002288F0 __attribute__((alias("FUN_00
 s32 max_shrub_texture_dma_size = 0;
 
 const char shrub_texture_overflow_message[] __asm__("D_001E88D0") = "shrub texture overflow\n";
-
-u32 D_001603FC __attribute__((section(".sdata"))) = 0;
-u32 D_00160400[2] __attribute__((section(".sdata"))) = {0};
-
-u32 D_00160408[2] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_00160408.inc"
-};
-
-u32 D_00160410[16] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_00160410.inc"
-};
-
-const u32 D_001E88E8[2] __attribute__((section(".rodata"))) = {
-#include "data_inc/D_001E88E8.inc"
-};

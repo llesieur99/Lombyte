@@ -1,7 +1,6 @@
 #include "types.h"
 #include "rnc/rendering/tex_remap.h"
 #include "rnc/rendering/shrub_render_class.h"
-#include "sda.h"
 
 struct GifPacket {
     s32 count;
@@ -42,9 +41,3 @@ void patch_shrub_gifs(void) {
 }
 
 extern __typeof__(patch_shrub_gifs) func_00228A30 __attribute__((alias("FUN_00228a30")));
-
-u32 D_001D88B0_lui[256] __asm__("D_001D88B0") NOT_SDA = {0};
-
-u32 D_001D8CB0_lui[64] __asm__("D_001D8CB0") NOT_SDA = {0};
-
-u32 D_001D8DB0_lui[64] __asm__("D_001D8DB0") NOT_SDA = {0};

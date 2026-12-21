@@ -130,11 +130,10 @@ void process_helicopter_hits_and_reactivation(struct Moby *moby, int flag) {
 extern void FUN_L12_002ebca8_c(char *m, int flag) __asm__("FUN_L12_002ebca8");
 extern int  func_L01_00276680_i(char *vec, float scale) __asm__("FUN_L01_00275690");
 
-extern float helicopter_path_speed_gp __asm__("D_L12_001619A8") __attribute__((sda));
+float        helicopter_path_speed_gp __asm__("D_L12_001619A8") = 3e+01f;
 extern float D_L12_001619AC __attribute__((sda));
-extern float helicopter_rotation_smoothing_divisor_gp __asm__("D_L12_001619B0")
-    __attribute__((sda));
-void helicopter_update(char *m) __asm__("FUN_L12_002ebea8");
+float        helicopter_rotation_smoothing_divisor_gp __asm__("D_L12_001619B0") = 2e+01f;
+void         helicopter_update(char *m) __asm__("FUN_L12_002ebea8");
 
 /* Moby class 336 */
 void helicopter_update(char *moby) {

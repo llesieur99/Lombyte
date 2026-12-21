@@ -57,10 +57,8 @@ enum SandSharkTargetSelectionStatus {
     SAND_SHARK_TARGET_SELECTION_EXCLUDED = 2
 };
 
-extern float sand_shark_dust_vertical_velocity_scale_gp __asm__("D_L02_001619D4")
-    __attribute__((sda));
-extern float sand_shark_dust_position_jitter_radius_gp __asm__("D_L02_001619DC")
-    __attribute__((sda));
+float          sand_shark_dust_vertical_velocity_scale_gp __asm__("D_L02_001619D4") = 0.005f;
+float          sand_shark_dust_position_jitter_radius_gp __asm__("D_L02_001619DC") = 0.1f;
 unsigned short D_L02_001619E0 = 0;
 /* Dust puff emitter, declared in the argument order the other levels use (pos, three floats, n, vel, size, colour). */
 extern unsigned char *
@@ -294,6 +292,8 @@ int           l02_sand_shark_update_disabled __asm__("D_L02_001619A8") = 0;
 unsigned char D_L02_00161900 = 0xa;
 
 #include "rnc/overlay/l02/mobys/sand_shark_data/sand_shark_update.h"
+
+float sand_shark_height_offset_gp = 1.0f;
 
 int D_L02_001619B0 = 0xa000000;
 int l02_sand_shark_ballistic_particle_initial_color __asm__("D_L02_001619E4") = 0x40306058;
@@ -1028,34 +1028,24 @@ spawn_spark(void *, void *, void *, int, int, int, int, int, int) __asm__("FUN_0
 
 #include "rnc/overlay/l02/mobys/sand_shark_data/emit_sand_shark_radial_particles.h"
 
-extern float sand_shark_vertical_motion_z_range_start_gp __asm__("D_L02_00161920")
-    __attribute__((sda));
-extern float sand_shark_vertical_motion_z_range_end_gp __asm__("D_L02_00161924")
-    __attribute__((sda));
-extern float sand_shark_radial_motion_z_range_start_gp __asm__("D_L02_00161928")
-    __attribute__((sda));
-extern float sand_shark_radial_motion_z_range_end_gp __asm__("D_L02_0016192C") __attribute__((sda));
+float        sand_shark_vertical_motion_z_range_start_gp __asm__("D_L02_00161920") = 1.0f;
+float        sand_shark_vertical_motion_z_range_end_gp __asm__("D_L02_00161924") = 1e+01f;
+float        sand_shark_radial_motion_z_range_start_gp __asm__("D_L02_00161928") = -0.1f;
+float        sand_shark_radial_motion_z_range_end_gp __asm__("D_L02_0016192C") = -1.0f;
 extern float sand_shark_radial_motion_xy_range_start_gp __asm__("D_L02_00161930")
     __attribute__((sda));
-extern float sand_shark_radial_motion_xy_range_end_gp __asm__("D_L02_00161934")
-    __attribute__((sda));
-extern float sand_shark_vertical_motion_w_gp __asm__("D_L02_00161938") __attribute__((sda));
-extern float sand_shark_radial_motion_w_gp __asm__("D_L02_0016193C") __attribute__((sda));
-extern int   sand_shark_particle_frame_count_range_start_gp __asm__("D_L02_00161940")
-    __attribute__((sda));
-extern int sand_shark_particle_frame_count_range_end_gp __asm__("D_L02_00161944")
-    __attribute__((sda));
-extern int sand_shark_particle_second_frame_count_range_start_gp __asm__("D_L02_00161948")
-    __attribute__((sda));
-extern int sand_shark_particle_second_frame_count_range_end_gp __asm__("D_L02_0016194C")
-    __attribute__((sda));
-extern int sand_shark_particle_third_frame_count_range_start_gp __asm__("D_L02_00161950")
-    __attribute__((sda));
-extern int sand_shark_particle_third_frame_count_range_end_gp __asm__("D_L02_00161954")
-    __attribute__((sda));
-int l02_sand_shark_radial_particle_initial_color __asm__("D_L02_00161958") = 0x60306058;
-int l02_sand_shark_radial_particle_secondary_color __asm__("D_L02_0016195C") = 0x20306058;
-int l02_sand_shark_radial_particle_header_selector __asm__("D_L02_00161960") = -1;
+float sand_shark_radial_motion_xy_range_end_gp __asm__("D_L02_00161934") = 4.0f;
+float sand_shark_vertical_motion_w_gp __asm__("D_L02_00161938") = 0.28f;
+float sand_shark_radial_motion_w_gp __asm__("D_L02_0016193C") = 1.0f;
+int   sand_shark_particle_frame_count_range_start_gp __asm__("D_L02_00161940") = 1;
+int   sand_shark_particle_frame_count_range_end_gp __asm__("D_L02_00161944") = 0xa;
+int   sand_shark_particle_second_frame_count_range_start_gp __asm__("D_L02_00161948") = 0xf;
+int   sand_shark_particle_second_frame_count_range_end_gp __asm__("D_L02_0016194C") = 0x19;
+int   sand_shark_particle_third_frame_count_range_start_gp __asm__("D_L02_00161950") = 0x3c;
+int   sand_shark_particle_third_frame_count_range_end_gp __asm__("D_L02_00161954") = 0x5a;
+int   l02_sand_shark_radial_particle_initial_color __asm__("D_L02_00161958") = 0x60306058;
+int   l02_sand_shark_radial_particle_secondary_color __asm__("D_L02_0016195C") = 0x20306058;
+int   l02_sand_shark_radial_particle_header_selector __asm__("D_L02_00161960") = -1;
 
 /* Same routine as FUN_L12_002e19a8: spawns n particles around pos, fewer when D_L02_00160178 is high. */
 void emit_sand_shark_radial_particles(void *particle_origin, int particle_count) {
@@ -1120,37 +1110,23 @@ void emit_sand_shark_radial_particles(void *particle_origin, int particle_count)
 }
 
 /* Spawns one particle above pos unless D_L02_00160178 is already high. */
-extern float sand_shark_single_particle_vertical_motion_z_range_start_gp __asm__("D_L02_00161964")
-    __attribute__((sda));
-extern float sand_shark_single_particle_vertical_motion_z_range_end_gp __asm__("D_L02_00161968")
-    __attribute__((sda));
-extern float sand_shark_single_particle_radial_motion_z_range_start_gp __asm__("D_L02_0016196C")
-    __attribute__((sda));
-extern float sand_shark_single_particle_radial_motion_z_range_end_gp __asm__("D_L02_00161970")
-    __attribute__((sda));
-extern float sand_shark_single_particle_radial_motion_xy_range_start_gp __asm__("D_L02_00161974")
-    __attribute__((sda));
-extern float sand_shark_single_particle_radial_motion_xy_range_end_gp __asm__("D_L02_00161978")
-    __attribute__((sda));
-extern float sand_shark_single_particle_vertical_motion_w_gp __asm__("D_L02_0016197C")
-    __attribute__((sda));
-extern float sand_shark_single_particle_radial_motion_w_gp __asm__("D_L02_00161980")
-    __attribute__((sda));
-extern s32 sand_shark_single_particle_frame_count_range_start_gp __asm__("D_L02_00161984")
-    __attribute__((sda));
-extern s32 sand_shark_single_particle_frame_count_range_end_gp __asm__("D_L02_00161988")
-    __attribute__((sda));
-extern s32 sand_shark_single_particle_second_frame_count_range_start_gp __asm__("D_L02_0016198C")
-    __attribute__((sda));
-extern s32 sand_shark_single_particle_second_frame_count_range_end_gp __asm__("D_L02_00161990")
-    __attribute__((sda));
-extern s32 sand_shark_single_particle_third_frame_count_range_start_gp __asm__("D_L02_00161994")
-    __attribute__((sda));
-extern s32 sand_shark_single_particle_third_frame_count_range_end_gp __asm__("D_L02_00161998")
-    __attribute__((sda));
-s32 l02_sand_shark_single_particle_initial_color __asm__("D_L02_0016199C") = 0x40306058;
-s32 l02_sand_shark_single_particle_secondary_color __asm__("D_L02_001619A0") = 0x10306058;
-s32 l02_sand_shark_single_particle_header_selector __asm__("D_L02_001619A4") = -1;
+float sand_shark_single_particle_vertical_motion_z_range_start_gp __asm__("D_L02_00161964") = 0.5f;
+float sand_shark_single_particle_vertical_motion_z_range_end_gp __asm__("D_L02_00161968") = 0.5f;
+float sand_shark_single_particle_radial_motion_z_range_start_gp __asm__("D_L02_0016196C") = 0.1f;
+float sand_shark_single_particle_radial_motion_z_range_end_gp __asm__("D_L02_00161970") = -1.0f;
+float sand_shark_single_particle_radial_motion_xy_range_start_gp __asm__("D_L02_00161974") = 0.1f;
+float sand_shark_single_particle_radial_motion_xy_range_end_gp __asm__("D_L02_00161978") = 0.1f;
+float sand_shark_single_particle_vertical_motion_w_gp __asm__("D_L02_0016197C") = 0.14f;
+float sand_shark_single_particle_radial_motion_w_gp __asm__("D_L02_00161980") = 0.42f;
+s32   sand_shark_single_particle_frame_count_range_start_gp __asm__("D_L02_00161984") = 0x14;
+s32   sand_shark_single_particle_frame_count_range_end_gp __asm__("D_L02_00161988") = 0x1e;
+s32   sand_shark_single_particle_second_frame_count_range_start_gp __asm__("D_L02_0016198C") = 0x1e;
+s32   sand_shark_single_particle_second_frame_count_range_end_gp __asm__("D_L02_00161990") = 0x3c;
+s32   sand_shark_single_particle_third_frame_count_range_start_gp __asm__("D_L02_00161994") = 0x14;
+s32   sand_shark_single_particle_third_frame_count_range_end_gp __asm__("D_L02_00161998") = 0x1e;
+s32   l02_sand_shark_single_particle_initial_color __asm__("D_L02_0016199C") = 0x40306058;
+s32   l02_sand_shark_single_particle_secondary_color __asm__("D_L02_001619A0") = 0x10306058;
+s32   l02_sand_shark_single_particle_header_selector __asm__("D_L02_001619A4") = -1;
 
 void emit_sand_shark_single_particle(Vec4 *from) __asm__("FUN_L02_002d5a68");
 
@@ -1257,6 +1233,11 @@ typedef struct {
 } SandSharkSpawnerVars;
 
 #include "rnc/overlay/l02/mobys/sand_shark_data/handle_sand_shark_damage_and_targeting.h"
+
+float sand_shark_death_knockback_vertical_speed_gp = 7.0f;
+float sand_shark_death_knockback_horizontal_speed_gp = 15.0f;
+float sand_shark_death_knockback_gravity_gp = 2e+01f;
+float sand_shark_death_knockback_horizontal_speed_approach_rate_gp = 23.0f;
 
 extern int *D_L02_001B0AB0_5c88[] __asm__("D_L02_001B0AB0");
 extern void trooper_knockback_arc(void *, float *, void *, void *) __asm__("FUN_L00_0025ab48");

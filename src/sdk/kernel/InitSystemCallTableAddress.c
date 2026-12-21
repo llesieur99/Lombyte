@@ -1,5 +1,3 @@
-#include "sda.h"
-
 typedef signed char        s8;
 typedef unsigned char      u8;
 typedef signed short       s16;
@@ -53,11 +51,3 @@ void InitSystemCallTableAddress(void) {
     }
     D_00130308[0] = find_addr;
 }
-
-u32 D_00130310_lui[2] __asm__("D_00130310") NOT_SDA = {
-#include "data_inc/D_00130310.inc"
-};
-
-u32 D_00130318[2] NOT_SDA = {
-#include "data_inc/D_00130318.inc"
-};

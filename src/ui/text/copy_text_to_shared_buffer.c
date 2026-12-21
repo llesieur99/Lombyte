@@ -23,17 +23,3 @@ char message_text_buffer[0x50] __asm__("D_0019A440") = {0};
 extern __typeof__(copy_text_to_shared_buffer) func_001FF658 __attribute__((alias("FUN_001ff658")));
 
 const struct Str19 message_too_long_label __asm__("D_001E7AA8") = {"(Message too long)"};
-
-u32 D_0019A490[460] = {
-#include "data_inc/D_0019A490.inc"
-};
-
-const u8  D_001E7ABB __attribute__((section(".rodata"))) = 0;
-const u32 D_001E7ABC __attribute__((section(".rodata"))) = 0;
-
-const struct {
-    char m0[20];
-    u32  m14[3];
-} D_001E7AC0 __attribute__((section(".rodata"))) = {
-#include "data_inc/D_001E7AC0.inc"
-};

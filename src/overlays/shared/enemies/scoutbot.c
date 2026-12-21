@@ -177,8 +177,8 @@ void      FUN_001f7d30_002d4108(void *, s32, s32) __asm__("FUN_001f7d30");
 
 extern float D_L08_001D1D80[4][4] NOT_SDA;
 
-extern float scoutbot_glow_position_offset_scale_gp __asm__("D_L08_00161898") __attribute__((sda));
-extern float scoutbot_glow_quad_vertex_scale_gp __asm__("D_L08_0016189C") __attribute__((sda));
+float scoutbot_glow_position_offset_scale_gp __asm__("D_L08_00161898") = 0.2f;
+float scoutbot_glow_quad_vertex_scale_gp __asm__("D_L08_0016189C") = 0.175f;
 
 /* Scoutbot update: hovers at its post, flies to its target and back, calls reinforcements, shoots, dies. */
 /* Ported from rac1-decomp (src/overlays/shared/vendor_002D3DF8.c: func_L08_002D3DF8), where it is exact; names translated to the US level program. */

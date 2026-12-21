@@ -49,41 +49,33 @@ extern float D_L05_00161AF8 __attribute__((sda));
 
 #include "rnc/overlay/l05/mobys/extermitank_data/extermitank_update_6.h"
 
-extern float l05_extermitank_tracked_particle_paired_frame_count_base_gp __asm__("D_L05_00161B18")
-    __attribute__((sda));
+float l05_extermitank_tracked_particle_paired_frame_count_base_gp __asm__("D_L05_00161B18") = 15.0f;
 extern float D_L05_00161B1C __attribute__((sda));
-extern float extermitank_tracked_particle_vector_a_xy_scale_gp __asm__("D_L05_00161B20")
-    __attribute__((sda));
+float        extermitank_tracked_particle_vector_a_xy_scale_gp __asm__("D_L05_00161B20") = 8.0f;
 
 #include "rnc/overlay/l05/mobys/extermitank_data/extermitank_update_5.h"
 
-extern float extermitank_tracked_particle_vector_b_xy_scale_gp __asm__("D_L05_00161B28")
-    __attribute__((sda));
+float extermitank_tracked_particle_vector_b_xy_scale_gp __asm__("D_L05_00161B28") = 1.0f;
 
 #include "rnc/overlay/l05/mobys/extermitank_data/extermitank_update_4.h"
 
-extern float extermitank_tracked_particle_vector_b_spread_degrees_gp __asm__("D_L05_00161B38")
-    __attribute__((sda));
+float extermitank_tracked_particle_vector_b_spread_degrees_gp __asm__("D_L05_00161B38") = 9e+01f;
 
 #include "rnc/overlay/l05/mobys/extermitank_data/extermitank_update_3.h"
 
-extern float l05_extermitank_secondary_particle_paired_frame_count_base_gp __asm__("D_L05_00161B48")
-    __attribute__((sda));
+float
+    l05_extermitank_secondary_particle_paired_frame_count_base_gp __asm__("D_L05_00161B48") = 15.0f;
 extern float D_L05_00161B4C __attribute__((sda));
-extern float extermitank_secondary_particle_vector_a_xy_scale_gp __asm__("D_L05_00161B50")
-    __attribute__((sda));
+float        extermitank_secondary_particle_vector_a_xy_scale_gp __asm__("D_L05_00161B50") = 8.0f;
 
 #include "rnc/overlay/l05/mobys/extermitank_data/extermitank_update_2.h"
 
-extern float extermitank_secondary_particle_vector_b_xy_scale_gp __asm__("D_L05_00161B58")
-    __attribute__((sda));
+float extermitank_secondary_particle_vector_b_xy_scale_gp __asm__("D_L05_00161B58") = 1.0f;
 
 #include "rnc/overlay/l05/mobys/extermitank_data/extermitank_update.h"
 
-extern float extermitank_secondary_particle_vector_b_spread_degrees_gp __asm__("D_L05_00161B68")
-    __attribute__((sda));
-extern float extermitank_secondary_particle_vector_a_spread_degrees_gp __asm__("D_L05_00161B6C")
-    __attribute__((sda));
+float extermitank_secondary_particle_vector_b_spread_degrees_gp __asm__("D_L05_00161B68") = 9e+01f;
+float extermitank_secondary_particle_vector_a_spread_degrees_gp __asm__("D_L05_00161B6C") = 1e+01f;
 extern short D_L05_00161B78 __attribute__((sda));
 extern float D_L05_00161B7C __attribute__((sda));
 extern void  build_axis_rotation_quaternion(void *, int, float) __asm__("FUN_L00_001fff28");
@@ -145,6 +137,21 @@ typedef struct ExtermitankVars {
     s16                      removal_scaled_frames;
     f32                      particle_slots[4];
 } ExtermitankVars;
+
+int   extermitank_tracked_particle_color_a_gp = 0x30108010;
+int   extermitank_tracked_particle_color_b_gp = 0x10108010;
+float extermitank_tracked_particle_lifetime_base_frames_gp = 2e+01f;
+float extermitank_tracked_particle_vector_a_z_scale_gp = -1.0f;
+float extermitank_tracked_particle_vector_b_z_scale_gp = 2.0f;
+float extermitank_tracked_particle_vector_a_w_gp = 0.75f;
+float extermitank_tracked_particle_vector_b_w_gp = 1.5f;
+int   extermitank_secondary_particle_color_a_gp = 0x8010ff10;
+int   extermitank_secondary_particle_color_b_gp = 0x8010ff10;
+float extermitank_secondary_particle_lifetime_base_frames_gp = 2e+01f;
+float extermitank_secondary_particle_vector_a_z_scale_gp = -1.0f;
+float extermitank_secondary_particle_vector_b_z_scale_gp = 2.0f;
+float extermitank_secondary_particle_vector_a_w_gp = 0.1f;
+float extermitank_secondary_particle_vector_b_w_gp = 0.1f;
 
 /* Moby class 625 */
 void extermitank_update(unsigned char *moby) {
@@ -527,11 +534,9 @@ extern float fast_difference_between_rotations(float, float) __asm__("FUN_001fa6
 extern float fast_vec_length(void *) __asm__("FUN_001f9af0");
 extern void  update_hit_color_flash(void *, void *) __asm__("FUN_L00_0025d538");
 
-int          l05_extermitank_removal_base_frames __asm__("D_L05_00161B74") = 5;
-extern float extermitank_child_animation_speed_divisor_gp __asm__("D_L05_00161AF0")
-    __attribute__((sda));
-extern float extermitank_child_animation_speed_offset_scale_gp __asm__("D_L05_00161AF4")
-    __attribute__((sda));
+int   l05_extermitank_removal_base_frames __asm__("D_L05_00161B74") = 5;
+float extermitank_child_animation_speed_divisor_gp __asm__("D_L05_00161AF0") = 2.5f;
+float extermitank_child_animation_speed_offset_scale_gp __asm__("D_L05_00161AF4") = 3e+01f;
 typedef struct Hero Hero;
 
 void handle_extermitank_hits_and_sync_children(char *moby) {

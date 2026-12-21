@@ -63,5 +63,3 @@ int update_item_preview_moby(struct MenuScreen *menu) {
 }
 
 extern __typeof__(update_item_preview_moby) func_0021DF98 __attribute__((alias("FUN_0021df98")));
-
-u32 D_001863D0_lui[2] __asm__("D_001863D0") NOT_SDA = {0};

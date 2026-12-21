@@ -144,11 +144,10 @@ extern float frame_time_sq_macro __asm__("D_0015ED70") MACRO_ADDR;
 
 #include "rnc/overlay/l08/mobys/rocket_data/update_rocket_3.h"
 
-extern float rocket_guidance_velocity_correction_limit_gp __asm__("D_L08_00161A04")
-    __attribute__((sda));
-extern float rocket_route_speed_gp __asm__("D_L08_00161A08") __attribute__((sda));
-extern float rocket_target_hit_distance_gp __asm__("D_L08_00161A0C") __attribute__((sda));
-extern float rocket_effect_radial_speed_range_end_gp __asm__("D_L08_00161A14") __attribute__((sda));
+float rocket_guidance_velocity_correction_limit_gp __asm__("D_L08_00161A04") = 5.0f;
+float rocket_route_speed_gp __asm__("D_L08_00161A08") = 25.0f;
+float rocket_target_hit_distance_gp __asm__("D_L08_00161A0C") = 1e+01f;
+float rocket_effect_radial_speed_range_end_gp __asm__("D_L08_00161A14") = 1.0f;
 
 #include "rnc/overlay/l08/mobys/rocket_data/update_rocket_2.h"
 
@@ -159,21 +158,28 @@ extern int   D_L08_0015F5C4_macro __asm__("D_L08_0015F5C4") MACRO_ADDR;
 #include "rnc/overlay/l08/mobys/rocket_data/rocket_update.h"
 
 extern unsigned int D_L08_0015FFDC MACRO_ADDR;
-extern void  fast_add_rotations_cf(void *, void *, float, float, float) __asm__("FUN_L00_00262cf0");
-extern void  spawn_effect(void *, void *, int, int, int, int, int, int) __asm__("FUN_L00_00269958");
-extern void  FUN_L08_002de528_u(void *, int, int, int) __asm__("FUN_L08_002de528");
-void         rocket_update(M46 *moby) __asm__("FUN_L08_002dd3c0");
-extern void  set_moby_color(void *, int, int, int) __asm__("FUN_L00_002502f0");
-extern int   rocket_color_red_gp __asm__("D_L08_00161A34") __attribute__((sda));
-extern int   rocket_color_green_gp __asm__("D_L08_00161A38") __attribute__((sda));
-extern int   rocket_color_blue_gp __asm__("D_L08_00161A3C") __attribute__((sda));
-extern float rocket_scale_multiplier_gp __asm__("D_L08_00161A40") __attribute__((sda));
+extern void fast_add_rotations_cf(void *, void *, float, float, float) __asm__("FUN_L00_00262cf0");
+extern void spawn_effect(void *, void *, int, int, int, int, int, int) __asm__("FUN_L00_00269958");
+extern void FUN_L08_002de528_u(void *, int, int, int) __asm__("FUN_L08_002de528");
+void        rocket_update(M46 *moby) __asm__("FUN_L08_002dd3c0");
+extern void set_moby_color(void *, int, int, int) __asm__("FUN_L00_002502f0");
+int         rocket_color_red_gp __asm__("D_L08_00161A34") = 0x80;
+int         rocket_color_green_gp __asm__("D_L08_00161A38") = 0x40;
+int         rocket_color_blue_gp __asm__("D_L08_00161A3C") = 0x50;
+float       rocket_scale_multiplier_gp __asm__("D_L08_00161A40") = 0.75f;
 
 /* Ported from rac1-decomp (src/overlays/l08_batalia/vendor_002B9438.c: func_L08_002DF8A0), where it is exact; names translated to the US level program. */
 void spawn_rocket_explosion_and_debris(char *moby,
                                        int   transform_index,
                                        int   spawn_count,
                                        int   flag) __asm__("FUN_L08_002de528");
+
+float rocket_configured_heading_speed_base_gp = 1e+01f;
+int   rocket_guidance_effect_frame_count_gp = 0x28;
+float rocket_guidance_effect_velocity_w_gp = 1e+02f;
+float rocket_guidance_effect_auxiliary_vector_w_gp = 2e+02f;
+int   rocket_guidance_effect_initial_color_gp = 0x400080ff;
+int   rocket_guidance_effect_second_color_gp = 0x40ff;
 
 /* Moby class 435 */
 void rocket_update(M46 *moby) {

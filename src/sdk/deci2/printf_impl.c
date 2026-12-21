@@ -1,7 +1,6 @@
 #include "types.h"
 #include "rnc/sdk/deci2.h"
 #include "rnc/sdk/interrupts.h"
-#include "sda.h"
 
 extern s32 DIntr(void);
 extern void (*D_0012FC00[])(s32);
@@ -211,15 +210,3 @@ void _printf(const char *fmt, char *ap) {
         EnableInterrupts();
     }
 }
-
-u32 D_0012FC00_lui[2] __asm__("D_0012FC00") NOT_SDA = {
-#include "data_inc/D_0012FC00.inc"
-};
-
-const u32 D_001528D4 __attribute__((section(".rodata"))) = {
-#include "data_inc/D_001528D4.inc"
-};
-
-const u32 D_001528D8[2] __attribute__((section(".rodata"))) = {
-#include "data_inc/D_001528D8.inc"
-};

@@ -1879,6 +1879,8 @@ extern short l18_drek_boss_class_scale_multiplier_gp __asm__("D_L18_00162330") _
 
 #include "rnc/overlay/l18/mobys/drek_final_boss_robot_data/update_drek_boss_damage_and_phase_transitions.h"
 
+int drek_boss_arena_transition_frame_count_gp = 0x3c;
+
 /* Ported from rac1-decomp src/overlays/l18_veldin2/vendor_002F2AE0.c (func_L18_002F72E0) */
 void update_drek_boss_damage_and_phase_transitions(char *moby) {
     enum {
@@ -2269,6 +2271,13 @@ typedef struct {
 
 #include "rnc/overlay/l18/mobys/drek_final_boss_robot_data/update_drek_boss_arena_circling_movement.h"
 
+f32 drek_boss_circling_default_near_hero_speed_gp = 12.0f;
+f32 drek_boss_circling_default_far_hero_speed_gp = 4.0f;
+f32 drek_boss_circling_base_far_hero_distance_gp = 16.0f;
+f32 drek_boss_circling_base_near_hero_distance_gp = 8.0f;
+f32 drek_boss_circle_and_fire_radius_gp = 15.0f;
+f32 drek_boss_default_circling_radius_gp = 26.0f;
+
 /* Steers the boss around its node on the far side from the hero (at most 10
  * degrees per step), faster the closer the hero is, and eases it to the
  * node's height. */
@@ -2539,15 +2548,27 @@ extern int   D_L18_001623A0_gp __asm__("D_L18_001623A0") __attribute__((sda));
 
 #include "rnc/overlay/l18/mobys/drek_final_boss_robot_data/update_drek_boss_state_dependent_scalars_4.h"
 
+float drek_boss_scalar_maximum_speed_gp = 8.0f;
+
 extern short l18_drek_boss_scalar_acceleration_and_braking_gp __asm__("D_L18_001623B4")
     __attribute__((sda));
 
 #include "rnc/overlay/l18/mobys/drek_final_boss_robot_data/update_drek_boss_state_dependent_scalars_3.h"
 
-extern float l18_drek_boss_second_scalar_near_node_follow_target_gp __asm__("D_L18_001623DC")
-    __attribute__((sda));
+float drek_boss_scalar_blend_min_hero_distance_gp = 6.0f;
+float drek_boss_scalar_blend_max_hero_distance_gp = 16.0f;
+float drek_boss_first_scalar_far_hero_target_gp = 9.0f;
+float drek_boss_second_scalar_far_hero_target_gp = 3.0f;
+float drek_boss_first_scalar_near_hero_target_gp = 16.0f;
+float drek_boss_first_scalar_gated_follow_target_gp = 1e+01f;
+float drek_boss_second_scalar_gated_follow_target_gp = 1.0f;
+float drek_boss_first_scalar_near_node_follow_target_gp = 14.0f;
+
+float l18_drek_boss_second_scalar_near_node_follow_target_gp __asm__("D_L18_001623DC") = 4.0f;
 
 #include "rnc/overlay/l18/mobys/drek_final_boss_robot_data/update_drek_boss_state_dependent_scalars_2.h"
+
+float drek_boss_follow_camera_distance_target_gp = 1e+01f;
 
 extern int
 queue_animation_update(int, int, void *, void *, void *, void *, int) __asm__("FUN_001ff308");
@@ -2560,6 +2581,9 @@ extern void reset_numeric_hud_element(void) __asm__("FUN_L00_00235d80");
 extern void FUN_L06_00249738(void);
 
 #include "rnc/overlay/l18/mobys/drek_final_boss_robot_data/update_drek_boss_state_dependent_scalars.h"
+
+float drek_boss_second_scalar_near_hero_target_gp = 5.0f;
+float drek_boss_follow_camera_height_target_gp = 5.0f;
 
 /* Ported from rac1-decomp src/overlays/l18_veldin2/vendor_002F2AE0.c (func_L18_002F86E8) */
 void update_drek_boss_state_dependent_scalars(char *moby) {
@@ -2739,8 +2763,10 @@ extern char drek_boss_firing_particle_increment_range_end_gp[4] __asm__("D_L18_0
     __attribute__((sda));
 extern char drek_boss_firing_particle_lifetime_range_start_frames_gp[4] __asm__("D_L18_00162428")
     __attribute__((sda));
-extern char drek_boss_firing_particle_lifetime_range_end_frames_gp[4] __asm__("D_L18_0016242C")
-    __attribute__((sda));
+
+char drek_boss_firing_particle_lifetime_range_end_frames_gp[4] __asm__("D_L18_0016242C") = {
+    0x28, 0, 0, 0};
+
 extern char drek_boss_firing_particle_velocity_multiplier_gp[4] __asm__("D_L18_00162430")
     __attribute__((sda));
 extern char drek_boss_firing_secondary_effect_count_gp[4] __asm__("D_L18_00162438")
@@ -2754,9 +2780,10 @@ extern char
 extern char
     drek_boss_firing_secondary_effect_lifetime_range_start_frames_gp[4] __asm__("D_L18_00162444")
         __attribute__((sda));
-extern char
-    drek_boss_firing_secondary_effect_lifetime_range_end_frames_gp[4] __asm__("D_L18_00162448")
-        __attribute__((sda));
+
+char drek_boss_firing_secondary_effect_lifetime_range_end_frames_gp[4] __asm__("D_L18_00162448") = {
+    0x28, 0, 0, 0};
+
 extern char drek_boss_firing_secondary_effect_initial_size_gp[4] __asm__("D_L18_0016244C")
     __attribute__((sda));
 extern void    transform_vector_by_basis(void *, void *, void *);

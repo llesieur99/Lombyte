@@ -17,17 +17,13 @@ extern float fast_sin(float);
 extern void update_entity_matrix(char *, void *, void *, void *) __asm__("FUN_L00_00260738");
 extern void fast_vec_sub(void *out, void *a, void *b) __asm__("FUN_001f9a28");
 
-extern float floating_platform_rotation_y_phase_rate_degrees_gp __asm__("D_L05_00161CD4")
-    __attribute__((sda));
-extern float floating_platform_rotation_x_phase_rate_degrees_gp __asm__("D_L05_00161CD8")
-    __attribute__((sda));
-extern float floating_platform_rotation_y_amplitude_degrees_gp __asm__("D_L05_00161CDC")
-    __attribute__((sda));
-extern float floating_platform_rotation_x_amplitude_degrees_gp __asm__("D_L05_00161CE0")
-    __attribute__((sda));
-extern int floating_platform_voice_interval_min_gp __asm__("D_L05_00161CE4") __attribute__((sda));
-extern int floating_platform_voice_interval_max_gp __asm__("D_L05_00161CE8") __attribute__((sda));
-void       floating_platform_update(unsigned char *moby) __asm__("FUN_L05_0030bdd8");
+float floating_platform_rotation_y_phase_rate_degrees_gp __asm__("D_L05_00161CD4") = 47.2f;
+float floating_platform_rotation_x_phase_rate_degrees_gp __asm__("D_L05_00161CD8") = 63.7f;
+float floating_platform_rotation_y_amplitude_degrees_gp __asm__("D_L05_00161CDC") = 1.0f;
+float floating_platform_rotation_x_amplitude_degrees_gp __asm__("D_L05_00161CE0") = 2.0f;
+int   floating_platform_voice_interval_min_gp __asm__("D_L05_00161CE4") = 0xb4;
+int   floating_platform_voice_interval_max_gp __asm__("D_L05_00161CE8") = 0x168;
+void  floating_platform_update(unsigned char *moby) __asm__("FUN_L05_0030bdd8");
 
 typedef struct FloatingPlatformVars {
     u8  pad_0[0x20];

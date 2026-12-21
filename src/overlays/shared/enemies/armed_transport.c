@@ -162,8 +162,7 @@ extern void func_00215CA8_path42_q(float, void *, int, void *, void *, int) __as
 extern float
 func_00214D88_path42_q(float, float, float, float, float *, float *) __asm__("FUN_00213f38");
 
-extern float armed_transport_path_acceleration_coefficient_gp __asm__("D_L16_00161D84")
-    __attribute__((sda));
+float armed_transport_path_acceleration_coefficient_gp __asm__("D_L16_00161D84") = 15.0f;
 
 /* Ported from rac1-decomp (src/overlays/shared/vendor_002A1B58.c: func_L16_002E3740), where it is exact; names translated to the US level program. */
 

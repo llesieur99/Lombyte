@@ -273,16 +273,3 @@ f32 normal_lut[256][2] = {
 };
 
 s32 D_0015F63C = 0;
-
-u32 D_00165D00[956] = {
-#include "data_inc/D_00165D00.inc"
-};
-
-u32 D_00166BF0[4] = {0};
-
-u32 D_00166C00[32064] = {0};
-
-u32 D_0015F640 __attribute__((section(".sdata"))) = 0;
-u32 D_0015F644[2] __attribute__((section(".sdata"))) = {0};
-
-u32 D_0015F64C[10] __attribute__((section(".sdata"))) = {0};

@@ -117,14 +117,13 @@ typedef struct Vars_2e01a8 {
     char                   big_head_manipulator[4];
 } Vars_2e01a8;
 
-extern float l10_darter_attack_distance __asm__("D_L10_00161DFC") __attribute__((sda));
-extern float l10_darter_min_wander_height_offset __asm__("D_L10_00161E04") __attribute__((sda));
-extern float l10_darter_max_wander_height_offset __asm__("D_L10_00161E08") __attribute__((sda));
-extern float l10_darter_bob_amplitude __asm__("D_L10_00161E0C") __attribute__((sda));
-extern float l10_darter_bob_period_seconds __asm__("D_L10_00161E10") __attribute__((sda));
-extern float l10_darter_max_height_offset __asm__("D_L10_00161E14") __attribute__((sda));
-extern float l10_darter_height_change_interval_seconds __asm__("D_L10_00161E18")
-    __attribute__((sda));
+float        l10_darter_attack_distance __asm__("D_L10_00161DFC") = 3.0f;
+float        l10_darter_min_wander_height_offset __asm__("D_L10_00161E04") = 0.5f;
+float        l10_darter_max_wander_height_offset __asm__("D_L10_00161E08") = 6.0f;
+float        l10_darter_bob_amplitude __asm__("D_L10_00161E0C") = 0.125f;
+float        l10_darter_bob_period_seconds __asm__("D_L10_00161E10") = 1.21f;
+float        l10_darter_max_height_offset __asm__("D_L10_00161E14") = 1.5f;
+float        l10_darter_height_change_interval_seconds __asm__("D_L10_00161E18") = 4.43f;
 extern float D_L10_00161E1C __attribute__((sda));
 extern float D_L10_00161E20 __attribute__((sda));
 extern int   coll_sphere_mobys(float, void *, int, void *, void *) __asm__("FUN_L00_001f2868");

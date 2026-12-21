@@ -30,34 +30,25 @@ extern char *create_moby(int);
 
 #include "sda.h"
 
-extern void  set_moby_list_state(int, int) __asm__("FUN_L01_0026e0e0");
-extern float moby_pair_parent_fixed_distance_gp __asm__("D_L06_00161F1C") __attribute__((sda));
-extern float moby_pair_child_fixed_distance_gp __asm__("D_L06_00161F20") __attribute__((sda));
-extern float moby_pair_parent_phase_target_distance_gp __asm__("D_L06_00161F24")
-    __attribute__((sda));
-extern float moby_pair_child_phase_target_distance_gp __asm__("D_L06_00161F28")
-    __attribute__((sda));
-extern float moby_pair_parent_phase_two_target_rotation_y_gp __asm__("D_L06_00161F2C")
-    __attribute__((sda));
-extern float moby_pair_child_phase_two_target_rotation_y_gp __asm__("D_L06_00161F30")
-    __attribute__((sda));
+extern void set_moby_list_state(int, int) __asm__("FUN_L01_0026e0e0");
+float       moby_pair_parent_fixed_distance_gp __asm__("D_L06_00161F1C") = 2.0f;
+float       moby_pair_child_fixed_distance_gp __asm__("D_L06_00161F20") = 2.75f;
+float       moby_pair_parent_phase_target_distance_gp __asm__("D_L06_00161F24") = 1.5f;
+float       moby_pair_child_phase_target_distance_gp __asm__("D_L06_00161F28") = 1.5f;
+float       moby_pair_parent_phase_two_target_rotation_y_gp __asm__("D_L06_00161F2C") = 2e+01f;
+float       moby_pair_child_phase_two_target_rotation_y_gp __asm__("D_L06_00161F30") = -2e+01f;
 
 #include "rnc/overlay/l06/mobys/split_door_data/update_split_door_2.h"
 
-extern float moby_pair_phase_distance_max_speed_gp __asm__("D_L06_00161F3C") __attribute__((sda));
+float moby_pair_phase_distance_max_speed_gp __asm__("D_L06_00161F3C") = 1.0f;
 
 #include "rnc/overlay/l06/mobys/split_door_data/split_door_update.h"
 
-extern float moby_pair_phase_rotation_y_max_speed_degrees_gp __asm__("D_L06_00161F48")
-    __attribute__((sda));
-extern int moby_pair_phase_one_duration_min_frames_gp __asm__("D_L06_00161F4C")
-    __attribute__((sda));
-extern int moby_pair_phase_one_duration_max_frames_gp __asm__("D_L06_00161F50")
-    __attribute__((sda));
-extern int moby_pair_phase_two_duration_min_frames_gp __asm__("D_L06_00161F54")
-    __attribute__((sda));
-extern int moby_pair_phase_two_duration_max_frames_gp __asm__("D_L06_00161F58")
-    __attribute__((sda));
+float        moby_pair_phase_rotation_y_max_speed_degrees_gp __asm__("D_L06_00161F48") = 45.0f;
+int          moby_pair_phase_one_duration_min_frames_gp __asm__("D_L06_00161F4C") = 0xa;
+int          moby_pair_phase_one_duration_max_frames_gp __asm__("D_L06_00161F50") = 0x1e;
+int          moby_pair_phase_two_duration_min_frames_gp __asm__("D_L06_00161F54") = 5;
+int          moby_pair_phase_two_duration_max_frames_gp __asm__("D_L06_00161F58") = 0xf;
 extern float moby_pair_reset_enabled_gp __asm__("D_L06_00161F5C") __attribute__((sda));
 void         split_door_update(char *moby) __asm__("FUN_L06_002fbfb0");
 
@@ -79,6 +70,11 @@ typedef struct SplitDoorVars {
     u8    pad_49[0x3];
     s32   timer_4C;
 } SplitDoorVars;
+
+float moby_pair_phase_distance_acceleration_gp = 1e+01f;
+float moby_pair_phase_distance_deceleration_gp = 5e+01f;
+float moby_pair_phase_rotation_y_acceleration_degrees_gp = 1e+02f;
+float moby_pair_phase_rotation_y_deceleration_degrees_gp = 3e+02f;
 
 /* Moby class 1054 */
 void split_door_update(char *moby) {

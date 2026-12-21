@@ -390,14 +390,12 @@ extern int l18_drek_missile_group_effects_disabled __asm__("D_L18_00162238") __a
 extern int drek_missile_trail_draw_disabled_gp __asm__("D_L18_0016223C") __attribute__((sda));
 extern int drek_missile_trail_blend_minuend_selector_gp __asm__("D_L18_00162240")
     __attribute__((sda));
-extern int drek_missile_trail_blend_subtrahend_selector_gp __asm__("D_L18_00162244")
-    __attribute__((sda));
+int        drek_missile_trail_blend_subtrahend_selector_gp __asm__("D_L18_00162244") = 2;
 extern int drek_missile_trail_blend_factor_selector_gp __asm__("D_L18_00162248")
     __attribute__((sda));
-extern int drek_missile_trail_blend_addend_selector_gp __asm__("D_L18_0016224C")
-    __attribute__((sda));
-extern int   drek_missile_trail_blend_start_color_gp __asm__("D_L18_00162250") __attribute__((sda));
-extern int   drek_missile_trail_blend_end_color_gp __asm__("D_L18_00162254") __attribute__((sda));
+int          drek_missile_trail_blend_addend_selector_gp __asm__("D_L18_0016224C") = 1;
+int          drek_missile_trail_blend_start_color_gp __asm__("D_L18_00162250") = 0x4000ff00;
+int          drek_missile_trail_blend_end_color_gp __asm__("D_L18_00162254") = 0xff80;
 extern int   game_frame __asm__("D_L18_0015F5CC");
 extern float drek_missile_trail_texture_coordinates[4][2] __asm__("D_L18_001DA2F0");
 extern long  get_effect_texture(int) __asm__("FUN_001f44b8");
@@ -486,16 +484,14 @@ extern unsigned char *D_L18_0015FFD8_c7 __asm__("D_L18_0015FFD8");
 extern int            FUN_001fa6e0_c7(float, int, int) __asm__("FUN_001fa6e0");
 extern void draw_offset_textured_effect_quad(void *, int, float, float) __asm__("FUN_L00_00263618");
 
-extern float drek_missile_moving_effect_phase_rate_degrees_gp __asm__("D_L18_00162258")
-    __attribute__((sda));
-extern float drek_missile_wait_to_explode_effect_phase_rate_degrees_gp __asm__("D_L18_0016225C")
-    __attribute__((sda));
-extern int drek_missile_effect_blend_start_color_gp __asm__("D_L18_00162260") __attribute__((sda));
-extern int drek_missile_effect_blend_end_color_gp __asm__("D_L18_00162264") __attribute__((sda));
-extern float drek_missile_effect_quad_scale_gp __asm__("D_L18_00162268") __attribute__((sda));
-extern float drek_missile_effect_position_offset_length_gp __asm__("D_L18_0016226C")
-    __attribute__((sda));
-void render_drek_fight_missile_group_effects(struct Moby *group_moby) __asm__("FUN_L18_002f06c0");
+float drek_missile_moving_effect_phase_rate_degrees_gp __asm__("D_L18_00162258") = 3.6e+02f;
+float
+    drek_missile_wait_to_explode_effect_phase_rate_degrees_gp __asm__("D_L18_0016225C") = 7.2e+02f;
+int drek_missile_effect_blend_start_color_gp __asm__("D_L18_00162260") = 0x80208020;
+int drek_missile_effect_blend_end_color_gp __asm__("D_L18_00162264") = 0x80208080;
+float drek_missile_effect_quad_scale_gp __asm__("D_L18_00162268") = 0.333f;
+float drek_missile_effect_position_offset_length_gp __asm__("D_L18_0016226C") = -0.1f;
+void  render_drek_fight_missile_group_effects(struct Moby *group_moby) __asm__("FUN_L18_002f06c0");
 
 void render_drek_fight_missile_group_effects(struct Moby *group_moby) {
     float          effect_world_position[4];

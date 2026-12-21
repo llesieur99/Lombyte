@@ -133,6 +133,19 @@ extern void FUN_L06_002ff100_u(struct Moby *) __asm__("FUN_L06_002ff100");
 
 void blarg_space_commando_update(struct Moby *moby) __asm__("FUN_L06_002fdbd0");
 
+float base_home_distance_limit_gp = 2e+01f;
+float nonfatal_knockback_horizontal_speed_gp = 11.0f;
+float nonfatal_knockback_vertical_speed_gp = 5.5f;
+float fatal_knockback_horizontal_speed_gp = 18.0f;
+float fatal_knockback_vertical_speed_gp = 10.5f;
+f32   movement_max_horizontal_speed_gp = 7.0f;
+s32   beam_blend_subtrahend_selector_gp = 1;
+s32   beam_blend_addend_selector_gp = 1;
+s32   beam_blend_fixed_alpha_gp = 0x80;
+int   beam_spark_initial_word_gp = 0x800040ff;
+int   beam_spark_second_word_gp = 0x4000cc80;
+int   beam_spark_lookup_index_and_flags_gp = 0x18;
+
 /* Moby class 1068 */
 void blarg_space_commando_update(struct Moby *moby) {
     Moby1068Vars *blarg_commando_state = (Moby1068Vars *)moby->pvars;

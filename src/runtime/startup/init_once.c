@@ -186,20 +186,3 @@ u8 image_clear_buffer[4096] = {0};
 /* Retail keeps this message in small data; init_once reaches it with lui/addiu. */
 const char rebooted_iop_message[] __asm__("D_0015FA88")
     __attribute__((section(".sdata"))) = "Rebooted IOP\n";
-
-u32 D_001951C0[3200] = {0};
-
-u32 D_001983C0[1024] = {0};
-
-const u16 D_0015FA96 __attribute__((section(".sdata"))) = 0;
-
-const u32 D_0015FA98[10] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_0015FA98.inc"
-};
-
-const u32 D_0015FAC0[60] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_0015FAC0.inc"
-};
-
-const u32 D_001E7B44 __attribute__((section(".rodata"))) = 0;
-const u32 D_001E7B48[2] __attribute__((section(".rodata"))) = {0};

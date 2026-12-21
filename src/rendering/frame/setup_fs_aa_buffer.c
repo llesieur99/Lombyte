@@ -219,35 +219,3 @@ void setup_fs_aa_buffer(s32 display_width,
 }
 
 extern __typeof__(setup_fs_aa_buffer) func_001FA978 __attribute__((alias("FUN_001fa978")));
-
-u32 D_0013CC90_lui[16] __asm__("D_0013CC90") NOT_SDA = {
-#include "data_inc/D_0013CC90.inc"
-};
-
-u32 D_0013CCD0[2] NOT_SDA = {
-#include "data_inc/D_0013CCD0.inc"
-};
-
-u32 D_0013CCD8[2] NOT_SDA = {
-#include "data_inc/D_0013CCD8.inc"
-};
-
-u32 D_0013CCE0[60] = {
-#include "data_inc/D_0013CCE0.inc"
-};
-
-u32 D_0013CDD0_lui[16] __asm__("D_0013CDD0") NOT_SDA = {
-#include "data_inc/D_0013CDD0.inc"
-};
-
-u32 D_0013CE10[2] NOT_SDA = {
-#include "data_inc/D_0013CE10.inc"
-};
-
-u32 D_0013CE18[2] NOT_SDA = {
-#include "data_inc/D_0013CE18.inc"
-};
-
-u32 D_0013CE20[60] = {
-#include "data_inc/D_0013CE20.inc"
-};

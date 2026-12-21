@@ -19,6 +19,8 @@ extern float D_L00_0016138C_gp __asm__("D_L00_0016138C") __attribute__((sda));
 
 void smoke_fire_controller_update(unsigned char *state_object) __asm__("FUN_L00_002a4cd8");
 
+int configured_reciprocal_denominator_frames = 0x3c;
+
 /* Moby class 809 */
 void smoke_fire_controller_update(unsigned char *state_object) {
     enum {

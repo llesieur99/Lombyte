@@ -61,8 +61,3 @@ int dec_bs0(struct VideoDec *vd) {
 }
 
 extern __typeof__(dec_bs0) func_0023CEC8 __attribute__((alias("FUN_0023cec8")));
-
-const u8  D_001E8B71 __attribute__((section(".rodata"))) = 0;
-const u16 D_001E8B72 __attribute__((section(".rodata"))) = 0;
-const u32 D_001E8B74 __attribute__((section(".rodata"))) = 0;
-const u32 D_001E8B78[2] __attribute__((section(".rodata"))) = {0};

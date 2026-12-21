@@ -220,6 +220,10 @@ L16ParticleChoices D_L18_001F2710 = {
 /* Ported from rac1-decomp (src/overlays/shared/vendor_002A1B58.c: func_L16_002D40B8), where it is exact; names translated to the US level program. */
 void blarg_elite_commando_update(char *m) __asm__("FUN_L16_002d2cf0");
 
+int blarg_elite_commando_bobbing_and_voice_enabled_gp = 1;
+int blarg_elite_commando_joint_aim_enabled_gp = 1;
+int blarg_elite_commando_joint_sparks_enabled_gp = 1;
+
 /* Moby class 638 */
 void blarg_elite_commando_update(char *commando_moby) {
     float          target[4], scratch_vector[4], delta[4];

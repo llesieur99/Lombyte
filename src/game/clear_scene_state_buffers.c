@@ -43,15 +43,3 @@ void clear_scene_state_buffers(void) {
 }
 
 extern void func_00226F50(void) __attribute__((alias("FUN_00226f50")));
-
-u32 D_0015EDB0[4] __attribute__((section(".sdata"))) = {0};
-
-u32 D_0015EDC0[4] __attribute__((section(".sdata"))) = {0};
-
-u32 D_0015EDD0[4] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_0015EDD0.inc"
-};
-
-u32 D_0015EDE0[2] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_0015EDE0.inc"
-};

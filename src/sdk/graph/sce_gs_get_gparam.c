@@ -10,7 +10,3 @@ void *sceGsGetGParam(void) {
 }
 
 sceGsGParam CoreDataTable = {1, 2, 1, 3, 0, 0};
-
-u32 D_00132D50[8] = {
-#include "data_inc/D_00132D50.inc"
-};

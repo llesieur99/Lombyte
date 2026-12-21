@@ -2,7 +2,6 @@
 #include "rnc/sdk/kernel.h"
 #include "rnc/data_labels.h"
 #include "rnc/sdk/library/sif_file_slot.h"
-#include "sda.h"
 
 extern s32 CreateSema();
 
@@ -17,7 +16,3 @@ void _sceFsIobSemaMK(void) {
         fio_async_table_sema = CreateSema(&semaphore_creation_settings);
     }
 }
-
-u32 D_0012FCA0_lui[2] __asm__("D_0012FCA0") NOT_SDA = {
-#include "data_inc/D_0012FCA0.inc"
-};

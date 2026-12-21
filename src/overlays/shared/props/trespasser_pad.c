@@ -112,45 +112,36 @@ extern float      frame_time_macro __asm__("D_0015ED6C") MACRO_ADDR;
 extern int        D_L02_0017EB08_lui __asm__("D_L02_0017EB08") NOT_SDA;
 extern Idle       D_L02_00179A10;
 extern int        D_L02_001BADE0_2D9F08[] __asm__("D_L02_001BAAD0");
-extern int        l02_tresspasser_puzzle_texture_index_offset __asm__("D_L02_00161B1C")
-    __attribute__((sda));
-extern int l02_tresspasser_pad_no_ground_contact_glow_color __asm__("D_L02_00161AA8")
-    __attribute__((sda));
-extern int l02_tresspasser_pad_without_tool_glow_color __asm__("D_L02_00161AA4")
-    __attribute__((sda));
-extern int l02_tresspasser_pad_tool_equipped_glow_color __asm__("D_L02_00161AA0")
-    __attribute__((sda));
+int               l02_tresspasser_puzzle_texture_index_offset __asm__("D_L02_00161B1C") = 0x40;
+int         l02_tresspasser_pad_no_ground_contact_glow_color __asm__("D_L02_00161AA8") = 0x80808080;
+int         l02_tresspasser_pad_without_tool_glow_color __asm__("D_L02_00161AA4") = 0x804040c0;
+int         l02_tresspasser_pad_tool_equipped_glow_color __asm__("D_L02_00161AA0") = 0x8040c040;
 extern char D_0013E633_2D9F08[] __asm__("D_0013E533");
 
 extern void func_L00_002607A8_d92f0(void *a, float x) __asm__("FUN_L00_0025f730");
 
-extern int  tresspasser_ring_arc_first_vertex_uv_gp __asm__("D_L02_00161B0C") __attribute__((sda));
-extern int  tresspasser_ring_arc_second_vertex_uv_gp __asm__("D_L02_00161B10") __attribute__((sda));
-extern int  tresspasser_ring_arc_third_vertex_uv_gp __asm__("D_L02_00161B14") __attribute__((sda));
-extern int  tresspasser_ring_arc_fourth_vertex_uv_gp __asm__("D_L02_00161B18") __attribute__((sda));
+int         tresspasser_ring_arc_first_vertex_uv_gp __asm__("D_L02_00161B0C") = 0x1000200;
+int         tresspasser_ring_arc_second_vertex_uv_gp __asm__("D_L02_00161B10") = 0x1000000;
+int         tresspasser_ring_arc_third_vertex_uv_gp __asm__("D_L02_00161B14") = 0x1000200;
+int         tresspasser_ring_arc_fourth_vertex_uv_gp __asm__("D_L02_00161B18") = 0x1000000;
 extern void FUN_L02_0020bc88(void *, void *, void *, s64, s32);
 
-extern int tresspasser_arrow_newly_reached_first_vertex_uv_gp __asm__("D_L02_00161ABC")
-    __attribute__((sda));
+int        tresspasser_arrow_newly_reached_first_vertex_uv_gp __asm__("D_L02_00161ABC") = 0x200;
 extern int tresspasser_arrow_newly_reached_second_vertex_uv_gp __asm__("D_L02_00161AC0")
     __attribute__((sda));
-extern int tresspasser_arrow_newly_reached_third_vertex_uv_gp __asm__("D_L02_00161AC4")
-    __attribute__((sda));
+int        tresspasser_arrow_newly_reached_third_vertex_uv_gp __asm__("D_L02_00161AC4") = 0x2000200;
 extern int tresspasser_arrow_newly_reached_fourth_vertex_uv_gp __asm__("D_L02_00161AC8")
     __attribute__((sda));
-extern int tresspasser_arrow_occupied_first_vertex_uv_gp __asm__("D_L02_00161ACC")
-    __attribute__((sda));
-extern int tresspasser_arrow_occupied_second_vertex_uv_gp __asm__("D_L02_00161AD0")
-    __attribute__((sda));
-extern int tresspasser_arrow_occupied_third_vertex_uv_gp __asm__("D_L02_00161AD4")
-    __attribute__((sda));
+int        tresspasser_arrow_occupied_first_vertex_uv_gp __asm__("D_L02_00161ACC") = 0x400;
+int        tresspasser_arrow_occupied_second_vertex_uv_gp __asm__("D_L02_00161AD0") = 0x200;
+int        tresspasser_arrow_occupied_third_vertex_uv_gp __asm__("D_L02_00161AD4") = 0x2000400;
 extern int tresspasser_arrow_occupied_fourth_vertex_uv_gp __asm__("D_L02_00161AD8")
     __attribute__((sda));
 extern int tresspasser_arrow_lit_first_vertex_uv_gp __asm__("D_L02_00161ADC") __attribute__((sda));
-extern int tresspasser_arrow_lit_second_vertex_uv_gp __asm__("D_L02_00161AE0") __attribute__((sda));
-extern int tresspasser_arrow_lit_third_vertex_uv_gp __asm__("D_L02_00161AE4") __attribute__((sda));
-extern int tresspasser_arrow_lit_fourth_vertex_uv_gp __asm__("D_L02_00161AE8") __attribute__((sda));
-extern int tresspasser_arrow_vertex_color_gp __asm__("D_L02_00161B9C") __attribute__((sda));
+int        tresspasser_arrow_lit_second_vertex_uv_gp __asm__("D_L02_00161AE0") = 0x2000000;
+int        tresspasser_arrow_lit_third_vertex_uv_gp __asm__("D_L02_00161AE4") = 0x4000400;
+int        tresspasser_arrow_lit_fourth_vertex_uv_gp __asm__("D_L02_00161AE8") = 0x4000000;
+int        tresspasser_arrow_vertex_color_gp __asm__("D_L02_00161B9C") = 0x60808080;
 
 extern s32   D_L02_0015F5CC;
 extern f32   D_L02_00161B60 __attribute__((sda));
@@ -175,11 +166,11 @@ extern void FUN_L02_0020bc88_u(void *, void *, void *, s32, s32) __asm__("FUN_L0
 
 void append_textured_quad_packet(Q_2dae88 *, int *, int *, int, int) __asm__("FUN_L02_0020bc88");
 extern Q_2dae88 l02_tresspasser_textured_quad_packed_vertices[] __asm__("D_L02_001D3310");
-extern int      tresspasser_textured_quad_color_gp __asm__("D_L02_00161B94") __attribute__((sda));
+int             tresspasser_textured_quad_color_gp __asm__("D_L02_00161B94") = 0x60808080;
 extern int      tresspasser_quad_first_vertex_uv_gp __asm__("D_L02_00161AAC") __attribute__((sda));
-extern int      tresspasser_quad_second_vertex_uv_gp __asm__("D_L02_00161AB0") __attribute__((sda));
-extern int      tresspasser_quad_third_vertex_uv_gp __asm__("D_L02_00161AB4") __attribute__((sda));
-extern int      tresspasser_quad_fourth_vertex_uv_gp __asm__("D_L02_00161AB8") __attribute__((sda));
+int             tresspasser_quad_second_vertex_uv_gp __asm__("D_L02_00161AB0") = 0x8000000;
+int             tresspasser_quad_third_vertex_uv_gp __asm__("D_L02_00161AB4") = 0x800;
+int             tresspasser_quad_fourth_vertex_uv_gp __asm__("D_L02_00161AB8") = 0x8000800;
 extern int      D_L02_0015F5CC; /* no foreign declaration */
 
 extern s32 fast_tween_color(s32, s32, f32) __asm__("func_001FA6E0");
@@ -197,6 +188,28 @@ extern void vu1_add_g_sregister(s32, u64) __asm__("func_00233980");
 void compute_tresspasser_pad_camera_transform(float *pos,
                                               float *camera_rotation_output,
                                               char  *moby) __asm__("FUN_L02_002d8910");
+
+int tresspasser_third_ring_arc_second_boundary_radius_gp = 0x38;
+int tresspasser_third_ring_arc_first_boundary_radius_gp = 0x3d;
+int tresspasser_third_ring_arrow_distance_gp = 0x3b;
+int tresspasser_second_ring_arc_second_boundary_radius_gp = 0x5f;
+int tresspasser_second_ring_arc_first_boundary_radius_gp = 0x64;
+int tresspasser_second_ring_arrow_distance_gp = 0x60;
+int tresspasser_first_ring_arc_second_boundary_radius_gp = 0x84;
+int tresspasser_first_ring_arc_first_boundary_radius_gp = 0x8a;
+int tresspasser_first_ring_arrow_distance_gp = 0x87;
+int tresspasser_marker_arc_second_boundary_radius_gp = 0xb4;
+int tresspasser_marker_arc_first_boundary_radius_gp = 0xb9;
+int tresspasser_unintercepted_strip_endpoint_distance_gp = 0xa0;
+s32 tresspasser_radial_strip_texture_index_gp = 7;
+int tresspasser_selected_ring_base_color_gp = 0x6000d0ff;
+int tresspasser_arrow_unused_argument_gp = 0x80000080;
+int tresspasser_default_radial_strip_color_gp = 0x2000c0ff;
+int tresspasser_reached_marker_strip_color_gp = 0x2000ff40;
+int tresspasser_reverse_radial_strip_color_gp = 0x200000ff;
+int tresspasser_unreached_marker_arc_flag_clear_color_gp = 0x80000080;
+int tresspasser_unreached_marker_arc_flag_set_color_gp = 0x80004080;
+int tresspasser_reached_marker_arc_color_gp = 0x80008000;
 
 void compute_tresspasser_pad_camera_transform(float *pos,
                                               float *camera_rotation_output,

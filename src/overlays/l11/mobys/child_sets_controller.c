@@ -309,13 +309,21 @@ float child_set_base_z_offset_gp __asm__("D_L11_00161EAC") = -14.0f;
 
 #include "rnc/overlay/l11/mobys/child_sets_controller_data/update_child_set_poses_3.h"
 
+float child_set_child_axis2_offset_length_gp = 22.0f;
+
 extern float D_L11_00161EB4 __attribute__((sda));
 
 #include "rnc/overlay/l11/mobys/child_sets_controller_data/update_child_set_poses_2.h"
 
+float child_set_fold_rotation_x_degrees_gp = 9e+01f;
+
 float child_set_base_rotation_y_degrees_gp __asm__("D_L11_00161EBC") = 3e+01f;
 
 #include "rnc/overlay/l11/mobys/child_sets_controller_data/update_child_set_poses.h"
+
+float attached_child_source_axis2_offset_length_gp = -5.32f;
+float attached_child_source_axis1_offset_length_gp = -0.89f;
+float attached_child_rotation_y_degrees_gp = -2.4e+02f;
 
 float final_child_set_z_offset_gp __asm__("D_L11_00161F08") = -0.2f;
 

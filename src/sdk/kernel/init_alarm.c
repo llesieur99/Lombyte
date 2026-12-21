@@ -3,7 +3,6 @@
  * for the loop-test sltiu (retail v0; a2 ties at v1). */
 
 #include "types.h"
-#include "sda.h"
 
 extern void Rfu116SetSyscallTail();
 extern s32  Rfu091Tail();
@@ -35,35 +34,3 @@ void InitAlarm(void) {
         }
     }
 }
-
-struct {
-    u32  m0[216];
-    char m360[8];
-    u32  m368[246];
-} D_00130AF0_lui __asm__("D_00130AF0") NOT_SDA = {
-#include "data_inc/D_00130AF0.inc"
-};
-
-u32 D_00131230_lui[10] __asm__("D_00131230") NOT_SDA = {
-#include "data_inc/D_00131230.inc"
-};
-
-u32 D_00131258_lui[2] __asm__("D_00131258") NOT_SDA = {
-#include "data_inc/D_00131258.inc"
-};
-
-u32 D_00131260[2] NOT_SDA = {
-#include "data_inc/D_00131260.inc"
-};
-
-u32 D_00131268[14] = {
-#include "data_inc/D_00131268.inc"
-};
-
-u32 D_001312A0[4] = {
-#include "data_inc/D_001312A0.inc"
-};
-
-u32 D_001312B0[8] = {
-#include "data_inc/D_001312B0.inc"
-};

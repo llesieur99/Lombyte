@@ -46,7 +46,7 @@ extern char *select_auto_aim_target_moby(
     void *, void *, void *, float *, float *, float *, float) __asm__("FUN_L00_002630c8");
 extern char  D_0013F490[];
 extern void *D_001413D0;
-extern float l00_missile_spawn_scale_multiplier __asm__("D_L00_001613C4") __attribute__((sda));
+float        l00_missile_spawn_scale_multiplier __asm__("D_L00_001613C4") = 3.0f;
 extern short D_L00_001B0770[];
 extern void  append_unique_moby_index(void *, short *, int) __asm__("FUN_L00_0025f780");
 

@@ -8,10 +8,9 @@
 #include "rnc/math/random.h"
 #include "rnc/overlay/shared/rendering/effects/update_three_phase_effect_particle.h"
 
-extern float line_puff_initial_z_velocity_range_end_gp __asm__("D_L08_00161998")
-    __attribute__((sda));
-extern float line_puff_position_jitter_range_end_gp __asm__("D_L08_001619A0") __attribute__((sda));
-extern u16   line_puff_duration_frames_gp __asm__("D_L08_001619A8") __attribute__((sda));
+float      line_puff_initial_z_velocity_range_end_gp __asm__("D_L08_00161998") = 0.005f;
+float      line_puff_position_jitter_range_end_gp __asm__("D_L08_001619A0") = 0.1f;
+extern u16 line_puff_duration_frames_gp __asm__("D_L08_001619A8") __attribute__((sda));
 extern unsigned char *
 spawn_puff(void *, float, float, float, int, void *, float, int) __asm__("FUN_L00_0026d000");
 

@@ -11,7 +11,6 @@ struct AnimSeq {
 };
 
 #include "rnc/mobys/moby.h"
-#include "sda.h"
 
 void update_moby_animation_state(struct Moby *m) __asm__("FUN_0020c880");
 
@@ -29,5 +28,3 @@ void update_moby_animation_state(struct Moby *moby) {
 }
 
 extern __typeof__(update_moby_animation_state) func_0020C880 __attribute__((alias("FUN_0020c880")));
-
-u32 D_001AABC0_lui[8192] __asm__("D_001AABC0") NOT_SDA = {0};

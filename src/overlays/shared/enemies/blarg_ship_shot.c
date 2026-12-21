@@ -21,8 +21,7 @@ extern char D_L11_00174880[];
 extern int projectile_trail_color_start_gp __asm__("D_L11_00161DC0") __attribute__((sda));
 int projectile_trail_color_end_gp __asm__("D_L11_00161DC4") = 0x80808020; /* RGBA, 0xAABBGGRR */
 extern int projectile_trail_frame_count_gp __asm__("D_L11_00161DC8") __attribute__((sda));
-extern int l11_projectile_trail_initial_particle_scalar __asm__("D_L11_00161DCC")
-    __attribute__((sda));
+int        l11_projectile_trail_initial_particle_scalar __asm__("D_L11_00161DCC") = 0x5208;
 float      projectile_trail_velocity_scale_gp __asm__("D_L11_00161DD0") = 0.5f;
 extern int fast_tween_color(int, int, float) __asm__("FUN_001fa6e0");
 

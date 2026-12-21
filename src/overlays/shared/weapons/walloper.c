@@ -75,9 +75,9 @@ extern char                 D_0013F5E0[];
 extern float                D_L00_00166DC0[];
 extern float D_L00_0017AEBC NOT_SDA;
 extern int                  D_L00_001616CC;
-extern float l00_walloper_arc_step_sample_bound __asm__("D_L00_001616A4") __attribute__((sda));
-extern short D_L00_00161660_macro[] __asm__("D_L00_00161660") MACRO_ADDR;
-extern char  walloper_effect_fade_in_duration_frames[4] __asm__("D_L00_001616A8")
+float                       l00_walloper_arc_step_sample_bound __asm__("D_L00_001616A4") = 0.2f;
+extern short                D_L00_00161660_macro[] __asm__("D_L00_00161660") MACRO_ADDR;
+extern char                 walloper_effect_fade_in_duration_frames[4] __asm__("D_L00_001616A8")
     __attribute__((sda));
 extern char walloper_effect_fade_out_duration_frames[4] __asm__("D_L00_001616AC")
     __attribute__((sda));
@@ -85,9 +85,9 @@ extern short          D_L00_001DBEF0[];
 extern short          D_L00_001DBF08[];
 extern SparkleRowC860 l00_walloper_arc_predecessor_rows[] __asm__("D_L00_001DBB90");
 extern f32            D_L00_00161660_f[] __asm__("D_L00_00161660") MACRO_ADDR;
-extern f32  walloper_arc_first_pass_half_width_gp __asm__("D_L00_00161690") __attribute__((sda));
-extern f32  walloper_arc_second_pass_half_width_gp __asm__("D_L00_00161694") __attribute__((sda));
-extern char walloper_arc_first_pass_base_vertex_color_gp[4] __asm__("D_L00_00161680")
+f32                   walloper_arc_first_pass_half_width_gp __asm__("D_L00_00161690") = 0.05f;
+f32                   walloper_arc_second_pass_half_width_gp __asm__("D_L00_00161694") = 0.5f;
+extern char           walloper_arc_first_pass_base_vertex_color_gp[4] __asm__("D_L00_00161680")
     __attribute__((sda));
 extern char walloper_arc_second_pass_base_vertex_color_gp[4] __asm__("D_L00_00161684")
     __attribute__((sda));
@@ -95,9 +95,9 @@ extern char walloper_arc_first_pass_texture_index_gp[4] __asm__("D_L00_001616B0"
     __attribute__((sda));
 extern char walloper_arc_second_pass_texture_index_gp[4] __asm__("D_L00_001616B4")
     __attribute__((sda));
-extern float walloper_quad_basis_offset_scale_gp __asm__("D_L00_001616BC") __attribute__((sda));
-extern float walloper_quad_corner_scale_gp __asm__("D_L00_001616B8") __attribute__((sda));
-extern int   walloper_quad_texture_index_gp __asm__("D_L00_001616C8") __attribute__((sda));
+float               walloper_quad_basis_offset_scale_gp __asm__("D_L00_001616BC") = -0.5f;
+float               walloper_quad_corner_scale_gp __asm__("D_L00_001616B8") = 0.75f;
+extern int          walloper_quad_texture_index_gp __asm__("D_L00_001616C8") __attribute__((sda));
 extern unsigned int l00_walloper_quad_common_base_vertex_color __asm__("D_L00_001616C0")
     __attribute__((sda));
 extern unsigned int l00_walloper_quad_rare_base_vertex_color __asm__("D_L00_001616C4")

@@ -142,15 +142,3 @@ void draw_help(void) {
 }
 
 extern __typeof__(draw_help) func_001FE980 __attribute__((alias("FUN_001fe980")));
-
-u32 D_00199700[4] = {0};
-
-u32 D_0015EF00[8] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_0015EF00.inc"
-};
-
-const u32 D_001E7A8C __attribute__((section(".rodata"))) = 0;
-
-const u32 D_001E7A90[6] __attribute__((section(".rodata"))) = {
-#include "data_inc/D_001E7A90.inc"
-};

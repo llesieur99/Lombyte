@@ -32,13 +32,10 @@ extern f32 approach_value(f32 *, f32, f32) __asm__("FUN_00213ed8");
 extern float
 advance_accelerated_scalar(float *, float *, float, float, float, float) __asm__("FUN_00213f38");
 
-extern float l18_thruster_pack_lock_red_scale_multiplier __asm__("D_L18_00161A10")
-    __attribute__((sda));
-extern float
-    l18_thruster_pack_lock_red_grounded_trigger_wait_height_offset __asm__("D_L18_00161A14")
-        __attribute__((sda));
-extern float l18_thruster_pack_lock_red_approach_height_offset __asm__("D_L18_00161A18")
-    __attribute__((sda));
+float l18_thruster_pack_lock_red_scale_multiplier __asm__("D_L18_00161A10") = 2.0f;
+float l18_thruster_pack_lock_red_grounded_trigger_wait_height_offset __asm__("D_L18_00161A14") =
+    -2.0f;
+float l18_thruster_pack_lock_red_approach_height_offset __asm__("D_L18_00161A18") = -3.0f;
 extern unsigned int  D_L18_00162390 __asm__("D_L18_00162390") __attribute__((sda));
 extern unsigned int  D_0015EEA4 __asm__("D_0015EEA4") __attribute__((sda));
 extern unsigned char menu_item_enabled_115 __asm__("D_0013D407") NOT_SDA;

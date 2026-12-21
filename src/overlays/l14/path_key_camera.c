@@ -35,6 +35,13 @@ compute_position_from_spherical_offset(void *, void *, void *) __asm__("FUN_L00_
 
 void initialize_path_key_camera(struct UpdateCam *cam) __asm__("FUN_L14_003159d8");
 
+float path_key_camera_heading_offset_spring_gain = 0.005f;
+float path_key_camera_placement_elevation_spring_gain = 0.005f;
+float path_key_camera_placement_distance_spring_gain = 0.01f;
+float path_key_camera_lateral_axis_rotation_spring_gain = 0.01f;
+float path_key_camera_up_axis_rotation_spring_gain = 0.01f;
+float path_key_camera_heading_blend_step_factor = 0.05f;
+
 void initialize_path_key_camera(struct UpdateCam *path_key_camera_object) {
     float camera_placement_parameters[4];
     float pad[4]; /* unused; keeps the frame layout */

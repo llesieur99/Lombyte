@@ -120,5 +120,3 @@ s32 memcard_restore_data(u8 *save_packet, s32 slot, struct RestoreEntry *restore
 }
 
 extern __typeof__(memcard_restore_data) func_0020AF20 __attribute__((alias("FUN_0020af20")));
-
-u32 D_0015FE94 __attribute__((section(".sdata"))) = 0;

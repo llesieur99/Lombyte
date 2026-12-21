@@ -196,13 +196,11 @@ void rail_lift_update(struct Moby *lift_moby) {
 }
 
 /* Bobs and rocks the lift: vertical and rotation oscillation from level constants (degrees per second). */
-extern float moby_vertical_oscillation_amplitude_gp __asm__("D_L03_00161BD8") __attribute__((sda));
-extern float moby_vertical_oscillation_phase_rate_gp __asm__("D_L03_00161BDC") __attribute__((sda));
-extern float moby_rotation_oscillation_amplitude_gp __asm__("D_L03_00161BE0") __attribute__((sda));
-extern float moby_rotation_oscillation_first_phase_rate_gp __asm__("D_L03_00161BE4")
-    __attribute__((sda));
-extern float moby_rotation_oscillation_second_phase_rate_gp __asm__("D_L03_00161BE8")
-    __attribute__((sda));
+float       moby_vertical_oscillation_amplitude_gp __asm__("D_L03_00161BD8") = 0.2f;
+float       moby_vertical_oscillation_phase_rate_gp __asm__("D_L03_00161BDC") = 1.2e+02f;
+float       moby_rotation_oscillation_amplitude_gp __asm__("D_L03_00161BE0") = 0.07853982f;
+float       moby_rotation_oscillation_first_phase_rate_gp __asm__("D_L03_00161BE4") = 7e+01f;
+float       moby_rotation_oscillation_second_phase_rate_gp __asm__("D_L03_00161BE8") = 1e+02f;
 extern void update_moby_vertical_oscillation(float, float, char *, float *, float *) __asm__("FUN_L00_00262b00");
 extern void update_moby_rotation_oscillation(char *, char *, char *, float, float, float) __asm__("FUN_L00_00262b80");
 

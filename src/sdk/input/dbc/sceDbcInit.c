@@ -58,7 +58,3 @@ s32 sceDbcInit(void) {
     sceDbcSetWorkAddr(D_0015B480);
     return 1;
 }
-
-const u8  D_00153551 __attribute__((section(".rodata"))) = 0;
-const u16 D_00153552 __attribute__((section(".rodata"))) = 0;
-const u32 D_00153554 __attribute__((section(".rodata"))) = 0;

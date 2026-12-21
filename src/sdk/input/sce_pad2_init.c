@@ -1,5 +1,4 @@
 #include "types.h"
-#include "sda.h"
 
 struct Pad2StateEntry {
     s32 state;
@@ -28,5 +27,3 @@ s32 scePad2Init(void) {
 }
 
 u32 pad2_initialized[1] __asm__("D_00132DD0") __attribute__((section(".data"))) = {0};
-
-u32 D_00132DD4 NOT_SDA = 0;

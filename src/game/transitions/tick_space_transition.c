@@ -22,6 +22,3 @@ void tick_space_transition(void) {
 }
 
 s32 counter_advance_disabled = 0;
-
-u32 D_0015F5F0 __attribute__((section(".sdata"))) = 0;
-u32 D_0015F5F4[4] __attribute__((section(".sdata"))) = {0};

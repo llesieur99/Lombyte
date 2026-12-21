@@ -21,9 +21,3 @@ void load_debug_font(void) {
 
 /* Defined below its only writer, so retail reaches it with lui. */
 u64 debug_font_pif_header __asm__("D_0015EEC8") MACRO_ADDR = 0;
-
-u32 D_00137B88[2] NOT_SDA = {0};
-
-u32 D_0015EED0[2] __attribute__((section(".sdata"))) = {0};
-
-u32 D_0015EED8[10] __attribute__((section(".sdata"))) = {0};

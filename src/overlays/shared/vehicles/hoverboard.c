@@ -22,10 +22,12 @@ extern unsigned short D_00141938 NOT_SDA;
 extern unsigned short D_00141C60 NOT_SDA;
 extern int                       D_L05_0015F6A8;
 
-extern int l05_hoverboard_effect_initial_color __asm__("D_L05_0016190C") __attribute__((sda));
-extern int l05_hoverboard_effect_color_endpoint __asm__("D_L05_00161910") __attribute__((sda));
+int l05_hoverboard_effect_initial_color __asm__("D_L05_0016190C") = 0x4f0090f0;
+int l05_hoverboard_effect_color_endpoint __asm__("D_L05_00161910") = 0x4f0000f0;
 
 void hoverboard_update(unsigned char *moby) __asm__("FUN_L05_002f87a8");
+
+int hoverboard_effect_displacement_w_gp = 0x1d4c0;
 
 /* Moby class 439 */
 void hoverboard_update(unsigned char *moby) {

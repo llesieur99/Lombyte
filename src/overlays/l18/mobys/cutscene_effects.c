@@ -68,21 +68,16 @@ extern char *func_L00_0026DEA0_c(void *, int, void *, float, float, float, float
 extern struct Moby *l18_moby_list_head __asm__("D_L18_0015FFE4");
 extern struct Moby *l18_deplanetizer_class_059b_glow_moby __asm__("D_L18_00162528");
 
-extern float deplanetizer_camera_quad_scale_ramp_start_value_gp __asm__("D_L18_00162490")
-    __attribute__((sda));
-extern float deplanetizer_camera_quad_scale_ramp_end_value_gp __asm__("D_L18_00162494")
-    __attribute__((sda));
-extern int deplanetizer_camera_quad_scale_ramp_end_frame_gp __asm__("D_L18_0016249C")
-    __attribute__((sda));
+float      deplanetizer_camera_quad_scale_ramp_start_value_gp __asm__("D_L18_00162490") = 0.1f;
+float      deplanetizer_camera_quad_scale_ramp_end_value_gp __asm__("D_L18_00162494") = 2.0f;
+int        deplanetizer_camera_quad_scale_ramp_end_frame_gp __asm__("D_L18_0016249C") = 0x16d;
 extern int deplanetizer_camera_quad_end_frame_gp __asm__("D_L18_001624A0") __attribute__((sda));
 
 #include "rnc/overlay/l18/mobys/cutscene_effects_data/update_deplanetizer_gun_sequence_effects_3.h"
 
-extern int deplanetizer_glow_alpha_ramp_end_frame_gp __asm__("D_L18_001624C0") __attribute__((sda));
-extern int deplanetizer_three_quad_scale_ramp_start_frame_gp __asm__("D_L18_001624C4")
-    __attribute__((sda));
-extern int deplanetizer_three_quad_scale_ramp_end_frame_gp __asm__("D_L18_001624C8")
-    __attribute__((sda));
+int deplanetizer_glow_alpha_ramp_end_frame_gp __asm__("D_L18_001624C0") = 0xc8;
+int deplanetizer_three_quad_scale_ramp_start_frame_gp __asm__("D_L18_001624C4") = 0xbe;
+int deplanetizer_three_quad_scale_ramp_end_frame_gp __asm__("D_L18_001624C8") = 0x16d;
 
 #include "rnc/overlay/l18/mobys/cutscene_effects_data/update_deplanetizer_gun_sequence_effects_2.h"
 /* First component of the vector passed at gp - 0x4720. */
@@ -102,12 +97,20 @@ extern EffectRadii l18_deplanetizer_object_trail_base_radii __asm__("D_L18_001F2
 extern char        D_L18_0015F580[] MACRO_ADDR;
 extern void        update_beam_ring_rail_and_pulse_effects(void *) __asm__("FUN_L00_002bd0a0");
 
-extern int deplanetizer_camera_quad_start_frame_gp __asm__("D_L18_00162498") __attribute__((sda));
-extern int deplanetizer_glow_alpha_ramp_start_frame_gp __asm__("D_L18_001624BC")
-    __attribute__((sda));
+int         deplanetizer_camera_quad_start_frame_gp __asm__("D_L18_00162498") = 0x163;
+int         deplanetizer_glow_alpha_ramp_start_frame_gp __asm__("D_L18_001624BC") = 0x3c;
 extern char deplanetizer_camera_rotation_basis[] __asm__("D_L18_001679D0");
 /* Preserve the state-4 frame conversion and the state-7 raw-frame arithmetic. */
 void deplanetizer_effects_update(struct Moby *moby) __asm__("FUN_L18_002f88e8");
+
+int   deplanetizer_state_7_glow_alpha_ramp_start_frame_gp = 0xa;
+int   deplanetizer_state_7_glow_alpha_ramp_end_frame_gp = 0x64;
+int   deplanetizer_state_7_three_quad_scale_ramp_start_frame_gp = 0x46;
+int   deplanetizer_state_7_three_quad_scale_ramp_end_frame_gp = 0x64;
+int   deplanetizer_state_7_camera_quad_start_frame_gp = 0x50;
+int   deplanetizer_state_7_camera_quad_scale_ramp_end_frame_gp = 0x5a;
+float deplanetizer_burst_velocity_scale_gp = 0.0025f;
+float deplanetizer_burst_particle_size_gp = 2e+04f;
 
 /* Moby class 1563 */
 void deplanetizer_effects_update(struct Moby *moby) {
@@ -573,8 +576,8 @@ extern volatile float D_L18_00162558;
 
 #include "rnc/overlay/l18/mobys/cutscene_effects_data/draw_three_scaled_camera_facing_quads.h"
 
-extern int deplanetizer_camera_quad_first_color_gp __asm__("D_L18_001624F8") __attribute__((sda));
-extern int deplanetizer_camera_quad_smaller_color_gp __asm__("D_L18_001624FC") __attribute__((sda));
+int deplanetizer_camera_quad_first_color_gp __asm__("D_L18_001624F8") = 0x7f7f7f7f;
+int deplanetizer_camera_quad_smaller_color_gp __asm__("D_L18_001624FC") = -1;
 
 float D_L18_001DFB90[4][4] = {
     {0.0f, -1.0f,  1.0f, 1.0f},
@@ -717,11 +720,10 @@ typedef struct {
 extern ML_9c20 D_L18_0016D260_9c20 __asm__("D_L18_0016D260");
 extern char    D_L18_001677C0_9c20[] __asm__("D_L18_001677C0");
 
-extern int deplanetizer_glow_first_quad_base_tint_gp __asm__("D_L18_00162504") __attribute__((sda));
-extern float deplanetizer_glow_first_quad_scale_gp __asm__("D_L18_00162508") __attribute__((sda));
-extern float deplanetizer_glow_second_quad_scale_gp __asm__("D_L18_0016250C") __attribute__((sda));
-extern int   deplanetizer_glow_second_quad_base_tint_gp __asm__("D_L18_00162510")
-    __attribute__((sda));
+int   deplanetizer_glow_first_quad_base_tint_gp __asm__("D_L18_00162504") = 0xffffff;
+float deplanetizer_glow_first_quad_scale_gp __asm__("D_L18_00162508") = 4.0f;
+float deplanetizer_glow_second_quad_scale_gp __asm__("D_L18_0016250C") = 7.0f;
+int   deplanetizer_glow_second_quad_base_tint_gp __asm__("D_L18_00162510") = 0x1050ff;
 
 void draw_moby_two_tint_glow_quads(struct Moby *m) {
     Pk_9c20 pk;
@@ -784,12 +786,9 @@ void draw_moby_two_tint_glow_quads(struct Moby *m) {
     draw_geometry_quad(&pk, 0, 0);
 }
 
-extern float deplanetizer_first_quad_local_z_scale_gp __asm__("D_L18_00162514")
-    __attribute__((sda));
-extern float deplanetizer_second_quad_local_z_scale_gp __asm__("D_L18_00162518")
-    __attribute__((sda));
-extern float deplanetizer_third_quad_local_z_scale_gp __asm__("D_L18_0016251C")
-    __attribute__((sda));
+float        deplanetizer_first_quad_local_z_scale_gp __asm__("D_L18_00162514") = 2.0f;
+float        deplanetizer_second_quad_local_z_scale_gp __asm__("D_L18_00162518") = 2.5f;
+float        deplanetizer_third_quad_local_z_scale_gp __asm__("D_L18_0016251C") = 3.0f;
 extern float deplanetizer_three_quad_local_vertices[4][4] __asm__("D_L18_001DFBD0");
 
 void draw_moby_three_scaled_two_tint_quads(struct Moby *m) {
@@ -969,3 +968,5 @@ float deplanetizer_three_quad_local_vertices[4][4] __asm__("D_L18_001DFBD0") = {
 };
 
 int deplanetizer_camera_quad_end_frame_gp __asm__("D_L18_001624A0") = 0x17c;
+
+float beam_effect_default_length = 8.0f;

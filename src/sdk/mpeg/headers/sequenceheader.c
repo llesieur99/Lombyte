@@ -4,7 +4,6 @@
 #include "rnc/sdk/mpeg/bitstream.h"
 #include "rnc/sdk/mpeg/errors.h"
 #include "rnc/sdk/mpeg/headers.h"
-#include "sda.h"
 
 extern u8  default_intra_quantiser_matrix[] __asm__("D_00132FC0");
 extern u8  default_non_intra_quantiser_matrix[] __asm__("D_00133000");
@@ -44,14 +43,3 @@ void _sequenceHeader(struct MpegDecoder *decoder) {
     _extensionAndUserData(decoder);
     func_0012C4C8(decoder->mpeg);
 }
-
-u32 D_00132FC0_lui[16] __asm__("D_00132FC0") NOT_SDA = {
-#include "data_inc/D_00132FC0.inc"
-};
-
-u32 D_00133000_lui[20] __asm__("D_00133000") NOT_SDA = {
-#include "data_inc/D_00133000.inc"
-};
-
-const u8  D_00153AFD __attribute__((section(".rodata"))) = 0;
-const u16 D_00153AFE __attribute__((section(".rodata"))) = 0;

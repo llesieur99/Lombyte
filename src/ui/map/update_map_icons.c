@@ -10,7 +10,6 @@
 #include "rnc/ui/menus/menu_globals.h"
 #include "rnc/game/missions/mission_item.h"
 #include "rnc/world/level_id.h"
-#include "sda.h"
 
 /* Map screen icon refresh: places the fixed icons (-1..-9), projects the
    others through world_to_map_coords, then sizes each label box. */
@@ -994,12 +993,3 @@ struct MapIcon *map_icon_lists_by_level[19] __asm__("D_001A2BC0") = {
     hoven_map_icons,   oltanis_orbit_map_icons, oltanis_map_icons,    quartu_map_icons,
     kalebo3_map_icons, veldin_orbit_map_icons,  veldin2_map_icons,
 };
-
-u32 D_001A2C0C NOT_SDA = 0;
-u32            D_001A2C10_lui[4] __asm__("D_001A2C10") NOT_SDA = {0};
-
-u32 D_001A2C20[8072] = {
-#include "data_inc/D_001A2C20.inc"
-};
-
-u32 D_001AAA40[96] = {0};

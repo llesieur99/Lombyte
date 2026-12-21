@@ -33,11 +33,9 @@ typedef struct {
     float z;
 } Mpos_30A560;
 
-extern float floating_ship_piece_hero_offset_tilt_gain_gp __asm__("D_L09_00161DC4")
-    __attribute__((sda));
-extern float floating_ship_piece_sink_speed_gp __asm__("D_L09_00161DC8") __attribute__((sda));
-extern float floating_ship_piece_height_return_rate_gp __asm__("D_L09_00161DCC")
-    __attribute__((sda));
+float floating_ship_piece_hero_offset_tilt_gain_gp __asm__("D_L09_00161DC4") = 0.1f;
+float floating_ship_piece_sink_speed_gp __asm__("D_L09_00161DC8") = 0.35f;
+float floating_ship_piece_height_return_rate_gp __asm__("D_L09_00161DCC") = 1.0f;
 
 #include "rnc/overlay/l09/mobys/floating_ship_piece_data/floating_ship_piece_update.h"
 
@@ -48,6 +46,13 @@ extern int   func_001F9850_30A560(int) __asm__("FUN_001f96f8");
 extern float func_L00_0025CCF0_30A560(void *, float, void *, int, float, float, float) __asm__("FUN_L00_0025bc98");
 extern char D_L09_00209518_30A560[] __asm__("D_L09_00209228");
 void        floating_ship_piece_update(char *moby) __asm__("FUN_L09_003091b0");
+
+float floating_ship_piece_loaded_tilt_time_squared_gain_gp = 4e+01f;
+float floating_ship_piece_loaded_tilt_frame_scale_squared_gain_gp = 0.01f;
+float floating_ship_piece_loaded_tilt_snap_tolerance_scale_gp = 1e+01f;
+float floating_ship_piece_return_tilt_time_squared_gain_gp = 1e+01f;
+float floating_ship_piece_return_tilt_frame_scale_squared_gain_gp = 0.01f;
+float floating_ship_piece_return_tilt_snap_tolerance_scale_gp = 5.0f;
 
 /* Moby classes 1293, 1320 */
 void floating_ship_piece_update(char *moby) {

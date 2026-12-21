@@ -22,5 +22,3 @@ void _lastFrame(struct MpegDecoder *decoder) {
     }
     decoder->second_field = 0;
 }
-
-const u32 D_00153AD4 __attribute__((section(".rodata"))) = 0;

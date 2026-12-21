@@ -121,6 +121,16 @@ extern f32 frame_time_macro __asm__("D_0015ED6C") MACRO_ADDR;
 
 void flying_car_update(struct Moby *m) __asm__("FUN_L14_00306ee0");
 
+float flying_car_tracking_spring_gain_gp = 0.01f;
+float flying_car_motion_spring_damping_gp = 0.2f;
+float flying_car_full_bank_yaw_error_gp = 0.025307275f;
+float flying_car_max_sink_offset_rate_gp = 2e+01f;
+float flying_car_sink_offset_recovery_rate_gp = 5.0f;
+float flying_car_burst_height_threshold_gp = 25.0f;
+float flying_car_rotation_oscillation_amplitude_gp = 0.15f;
+float flying_car_rotation_oscillation_common_phase_update_gp = 0.05f;
+float flying_car_rotation_oscillation_axis_phase_update_gp = 0.025f;
+
 /* Moby class 1417 */
 void flying_car_update(struct Moby *flying_car_moby) {
     Data_6ee0 *flying_car_data = (Data_6ee0 *)flying_car_moby->pvars;

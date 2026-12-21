@@ -3625,3 +3625,15 @@ u32 *scrolled_mesh_batch_colour_tables[13] = {scrolled_mesh_batch_0_colours,
                                               scrolled_mesh_batch_10_colours,
                                               scrolled_mesh_batch_11_colours,
                                               scrolled_mesh_batch_12_colours};
+
+float layered_mesh_effect_center_y = 237.581f;
+
+float layered_mesh_effect_center_z = 26.817f;
+
+float layered_mesh_effect_culling_radius = 27.0f;
+
+int scrolled_mesh_subtractive_base_fixed_alpha = 0x20;
+
+int scrolled_mesh_additive_base_fixed_alpha = 0x40;
+
+int offset_mesh_second_pass_fixed_alpha = 0x22;

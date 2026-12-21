@@ -304,15 +304,3 @@ char empty_label_text[] __asm__("D_00160270") __attribute__((section(".sdata")))
 char unavailable_label_text[] __asm__("D_00160278") __attribute__((section(".sdata"))) = "";
 char label_format[] __asm__("D_00160280") __attribute__((section(".sdata"))) = "%s %s";
 char fallback_label_text[] __asm__("D_00160288") __attribute__((section(".sdata"))) = "(null)";
-
-u32 D_0013CAE0[4] = {0};
-
-u8 D_0016028F __attribute__((section(".sdata"))) = 0;
-
-f32 D_00160290[4] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_00160290.inc"
-};
-
-u32 D_001602A0[2] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_001602A0.inc"
-};

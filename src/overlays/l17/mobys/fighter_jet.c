@@ -1118,13 +1118,24 @@ extern float vector_length_xy(void *);
 
 #include "rnc/overlay/l17/mobys/fighter_jet_data/update_fighter_jet_flight_8.h"
 
+float fighter_jet_startup_speed_step_gp = 0.003f;
+float fighter_jet_cruise_speed_step_gp = 0.025f;
+
 int l17_fighter_jet_startup_speed_ramp_count_limit __asm__("D_L17_00162000") = 120;
 
 #include "rnc/overlay/l17/mobys/fighter_jet_data/update_fighter_jet_flight_7.h"
 
+float fighter_jet_cruise_speed_gp = 0.4f;
+float fighter_jet_boost_speed_limit_gp = 0.5f;
+float fighter_jet_boost_speed_step_gp = 0.035f;
+float fighter_jet_cruise_speed_return_factor_gp = 0.1f;
+
 int l17_fighter_jet_steering_startup_count_threshold __asm__("D_L17_00162014") = 5;
 
 #include "rnc/overlay/l17/mobys/fighter_jet_data/update_fighter_jet_flight_6.h"
+
+float fighter_jet_impact_yaw_response_scale_gp = 0.1f;
+float fighter_jet_impact_pitch_response_scale_gp = 0.1f;
 
 extern float D_L17_00162024 __attribute__((sda));
 extern float D_L17_00162028 __attribute__((sda));
@@ -1133,14 +1144,23 @@ extern float D_L17_00162030 __attribute__((sda));
 
 #include "rnc/overlay/l17/mobys/fighter_jet_data/update_fighter_jet_flight_5.h"
 
+float fighter_jet_camera_base_offset_x_gp = -15.0f;
+float fighter_jet_camera_base_offset_z_gp = 4.0f;
+float fighter_jet_camera_secondary_offset_x_gp = -5.1f;
+float fighter_jet_camera_secondary_offset_z_gp = 2.6f;
+
 extern float D_L17_00162044 __attribute__((sda));
 extern float D_L17_00162048 __attribute__((sda));
 
 #include "rnc/overlay/l17/mobys/fighter_jet_data/update_fighter_jet_flight_4.h"
 
+float fighter_jet_camera_pitch_bias_gp = 0.09817477f;
+
 extern float D_L17_0016205C __attribute__((sda));
 
 #include "rnc/overlay/l17/mobys/fighter_jet_data/update_fighter_jet_flight_3.h"
+
+float fighter_jet_collision_damage_gp = 5.0f;
 
 extern float D_L17_0016208C __attribute__((sda));
 extern float D_L17_00162090 __attribute__((sda));
@@ -1149,11 +1169,47 @@ extern float D_L17_001620A0_gp __asm__("D_L17_001620A0") __attribute__((sda));
 
 #include "rnc/overlay/l17/mobys/fighter_jet_data/update_fighter_jet_flight_2.h"
 
+float fighter_jet_horizontal_steering_error_gain_gp = 0.03f;
+float fighter_jet_horizontal_steering_velocity_damping_gp = 1.0f;
+float fighter_jet_horizontal_steering_settle_threshold_scale_gp = 0.1f;
+float fighter_jet_rescaled_horizontal_steering_settle_threshold_scale_gp = 0.08f;
+float fighter_jet_vertical_steering_error_gain_gp = 0.03f;
+float fighter_jet_vertical_steering_velocity_damping_gp = 1.0f;
+float fighter_jet_vertical_steering_settle_threshold_scale_gp = 0.25f;
+float fighter_jet_rescaled_vertical_steering_settle_threshold_scale_gp = 0.08f;
+float fighter_jet_roll_error_gain_gp = 0.05f;
+float fighter_jet_roll_velocity_damping_gp = 1.0f;
+float fighter_jet_roll_settle_threshold_scale_gp = 1.0f;
+float fighter_jet_camera_roll_error_gain_gp = 0.15f;
+float fighter_jet_camera_roll_velocity_damping_gp = 0.8f;
+float fighter_jet_camera_roll_settle_threshold_scale_gp = 1.0f;
+float fighter_jet_camera_pitch_error_gain_gp = 0.15f;
+float fighter_jet_camera_pitch_velocity_damping_gp = 0.8f;
+float fighter_jet_camera_pitch_settle_threshold_scale_gp = 1.0f;
+float fighter_jet_camera_yaw_error_gain_gp = 0.15f;
+float fighter_jet_camera_yaw_velocity_damping_gp = 0.8f;
+float fighter_jet_camera_yaw_settle_threshold_scale_gp = 1.0f;
+float fighter_jet_camera_offset_x_error_gain_gp = 0.15f;
+float fighter_jet_camera_offset_x_velocity_damping_gp = 0.8f;
+float fighter_jet_camera_offset_x_settle_threshold_scale_gp = 1.0f;
+float fighter_jet_camera_offset_y_error_gain_gp = 0.15f;
+float fighter_jet_camera_offset_y_velocity_damping_gp = 0.8f;
+float fighter_jet_camera_offset_y_settle_threshold_scale_gp = 1.0f;
+float fighter_jet_camera_offset_z_error_gain_gp = 0.15f;
+float fighter_jet_camera_offset_z_velocity_damping_gp = 0.8f;
+float fighter_jet_camera_offset_z_settle_threshold_scale_gp = 1.0f;
+
 extern float D_L17_00162138 __attribute__((sda));
 extern float D_L17_0016213C __attribute__((sda));
 extern float D_L17_00162140 __attribute__((sda));
 
 #include "rnc/overlay/l17/mobys/fighter_jet_data/update_fighter_jet_flight.h"
+
+float fighter_jet_cruise_fov_gp = 1.134464f;
+float fighter_jet_boost_fov_gp = 1.4835298f;
+float fighter_jet_fov_error_gain_gp = 0.05f;
+float fighter_jet_fov_velocity_damping_gp = 1.0f;
+float fighter_jet_fov_settle_threshold_scale_gp = 1.0f;
 
 extern float D_L17_00162160 __attribute__((sda));
 extern float D_L17_00162164 __attribute__((sda));
@@ -1705,16 +1761,16 @@ char fighter_jet_missing_victory_hero_placement_message[] __asm__("D_L17_001E6E3
 
 #include "rnc/overlay/l17/mobys/fighter_jet_globals.h"
 
-extern float fighter_jet_boarding_distance_limit_gp __asm__("D_L17_00161FE0") __attribute__((sda));
-extern float fighter_jet_initial_flight_speed_gp __asm__("D_L17_00161FE4") __attribute__((sda));
+float        fighter_jet_boarding_distance_limit_gp __asm__("D_L17_00161FE0") = 2.0f;
+float        fighter_jet_initial_flight_speed_gp __asm__("D_L17_00161FE4") = 0.1f;
 extern float D_L17_00162054 __attribute__((sda));
-extern float fighter_jet_starting_hp_gp __asm__("D_L17_00162058") __attribute__((sda));
+float        fighter_jet_starting_hp_gp __asm__("D_L17_00162058") = 255.0f;
 /* tan(fov / 2) of the view (set by FUN_L17_002ec360); read as an array element, which keeps
    the load after the stores to the ship vars like retail. */
 extern float  D_L17_0016D3F0_a[] __asm__("D_L17_0016D3F0");
 unsigned char l17_fighter_jet_starting_ammo_gp __asm__("D_L17_00162064") = 0xa;
 unsigned char l17_fighter_jet_ammo_capacity_gp __asm__("D_L17_00162068") = 0x14;
-extern float  fighter_jet_max_hp_gp __asm__("D_L17_00162084") __attribute__((sda));
+float         fighter_jet_max_hp_gp __asm__("D_L17_00162084") = 256.0f;
 extern float  D_L17_00162088 __attribute__((sda));
 int           l17_fighter_jet_victory_fade_delay_reload __asm__("D_L17_00162178") = 180;
 char         *hp_bar_clut __asm__("D_L17_00162180") = 0;

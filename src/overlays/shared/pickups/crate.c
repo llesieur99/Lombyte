@@ -256,6 +256,10 @@ get_next_moby_in_group(struct Moby **, struct Moby *, int, int) __asm__("FUN_L00
 
 void crate_update(struct Moby *moby) __asm__("FUN_L00_002cf218");
 
+f32 crate_drop_horizontal_launch_speed_max_gp = 2.5f;
+f32 crate_drop_vertical_launch_speed_min_gp = 4.0f;
+f32 crate_drop_vertical_launch_speed_max_gp = 6.0f;
+
 /* Moby classes 500-502, 505, 511 */
 void crate_update(struct Moby *moby) {
     Burst        burst;

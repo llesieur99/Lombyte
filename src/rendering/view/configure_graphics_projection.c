@@ -51,21 +51,3 @@ void configure_graphics_projection(s32 viewport_width,
 
 extern __typeof__(configure_graphics_projection) func_001F33B8
     __attribute__((alias("FUN_001f33b8")));
-
-u32 D_0018CDA0[4] = {0};
-
-u32 D_0018CDB0[4] = {0};
-
-u32 D_0018CDC0[16] = {0};
-
-u32 D_0018CE00[16] = {0};
-
-u32 D_0018CE40[4] = {0};
-
-u32 D_0018CE50[4] = {0};
-
-u32 D_0018CE60[4] = {0};
-
-u32 D_0018CE70[4] = {0};
-
-u32 D_0018CE80[4] = {0};

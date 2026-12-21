@@ -166,6 +166,9 @@ short D_L10_001620C8 = 0x6050;
 
 void prepare_background_ship_2_joint_draw_data(char *moby) __asm__("FUN_L02_002ecd50");
 
+float background_ship_2_removal_effect_vector_scale_gp = 0.15f;
+float background_ship_2_removal_effect_vector_z_bias_gp = 0.08f;
+
 void prepare_background_ship_2_joint_draw_data(char *moby) {
     int                  i;
     BackgroundShip2Vars *background_ship_2_data;

@@ -93,7 +93,3 @@ void sky_draw_shell_gouraud(struct Shell *shell) {
 }
 
 extern __typeof__(sky_draw_shell_gouraud) func_0022B928 __attribute__((alias("FUN_0022b928")));
-
-u32 D_0013D0F0_lui[4] __asm__("D_0013D0F0") NOT_SDA = {
-#include "data_inc/D_0013D0F0.inc"
-};

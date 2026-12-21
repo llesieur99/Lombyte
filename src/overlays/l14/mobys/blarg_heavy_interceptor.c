@@ -176,8 +176,7 @@ extern LockOn_c618 D_L14_00174540;
 
 extern char D_L14_001674C0[];
 
-extern f32 blarg_heavy_interceptor_culling_sphere_radius_gp __asm__("D_L14_0016139C")
-    __attribute__((sda));
+f32 blarg_heavy_interceptor_culling_sphere_radius_gp __asm__("D_L14_0016139C") = 4.0f;
 
 extern char *D_001413D0_lui __asm__("D_001413D0") NOT_SDA;
 
@@ -185,11 +184,9 @@ extern char D_L14_0015F580[] MACRO_ADDR;
 
 #include "rnc/overlay/l14/mobys/blarg_heavy_interceptor_data/blarg_heavy_interceptor_update.h"
 
-extern f32 l14_blarg_heavy_interceptor_path_easing_error_gain __asm__("D_L14_001613A0")
-    __attribute__((sda));
+f32 l14_blarg_heavy_interceptor_path_easing_error_gain __asm__("D_L14_001613A0") = 0.02f;
 
-extern f32 l14_blarg_heavy_interceptor_path_easing_damping_coefficient __asm__("D_L14_001613A4")
-    __attribute__((sda));
+f32 l14_blarg_heavy_interceptor_path_easing_damping_coefficient __asm__("D_L14_001613A4") = 0.2f;
 
 extern Vec4 D_L14_00174560;
 
@@ -264,6 +261,23 @@ typedef struct BlargHeavyInterceptorVars {
     f32                  glow_camera_pull_distance_limit;
     f32                  unk21C;
 } BlargHeavyInterceptorVars;
+
+s32 blarg_heavy_interceptor_target_tracking_duration_frames_gp = 0x78;
+s32 blarg_heavy_interceptor_death_fall_duration_frames_gp = 0xb4;
+f32 blarg_heavy_interceptor_death_launch_vector_magnitude_range_start_gp = 0.075f;
+f32 blarg_heavy_interceptor_death_launch_vector_magnitude_range_end_gp = 0.2f;
+f32 blarg_heavy_interceptor_death_launch_vertical_velocity_range_start_gp = 0.1f;
+f32 blarg_heavy_interceptor_death_launch_vertical_velocity_range_end_gp = 0.2f;
+f32 blarg_heavy_interceptor_death_fall_gravity_gp = 0.003f;
+f32 blarg_heavy_interceptor_death_fall_velocity_retention_factor_gp = 0.97f;
+f32 blarg_heavy_interceptor_death_fall_horizontal_drag_speed_threshold_gp = 0.05f;
+f32 blarg_heavy_interceptor_group_wait_return_path_traversal_speed_gp = 4.0f;
+f32 blarg_heavy_interceptor_group_wait_return_path_position_easing_factor_gp = 0.005f;
+s32 blarg_heavy_interceptor_patrol_glow_red_gp = 0xaa;
+s32 blarg_heavy_interceptor_patrol_glow_green_gp = 0xaa;
+s32 blarg_heavy_interceptor_patrol_glow_blue_gp = 0xaa;
+s32 blarg_heavy_interceptor_tracking_and_group_wait_glow_red_gp = 0xff;
+s32 blarg_heavy_interceptor_tracking_and_group_wait_glow_green_gp = 0xff;
 
 /* Moby class 8 */
 void blarg_heavy_interceptor_update(struct Moby *moby) {
@@ -895,8 +909,7 @@ void process_blarg_heavy_interceptor_hit_reactions(struct Moby *moby) {
     update_hit_color_flash(moby, &blarg_heavy_interceptor_vars->hit_flash);
 }
 
-extern s32 blarg_heavy_interceptor_light_ring_vertex_count_gp __asm__("D_L14_00161418")
-    __attribute__((sda));
+s32 blarg_heavy_interceptor_light_ring_vertex_count_gp __asm__("D_L14_00161418") = 0x52;
 
 /* The light ring mesh: 82 vertices (the count above is 82, the draw transforms them into an 82-entry stack array). */
 #define BLARG_LIGHT_RING_VERTEX_CAPACITY 82
@@ -1194,26 +1207,20 @@ typedef struct {
     unsigned long a, b, c, d;
 } Pk;
 
-extern float blarg_heavy_interceptor_spinning_beam_initial_offset_scale_gp __asm__("D_L14_00161434")
-    __attribute__((sda));
+float blarg_heavy_interceptor_spinning_beam_initial_offset_scale_gp __asm__("D_L14_00161434") =
+    0.025f;
 
-extern float blarg_heavy_interceptor_spinning_beam_offset_scale_increment_per_pair_gp __asm__("D_L14_00161438") __attribute__((sda));
+float blarg_heavy_interceptor_spinning_beam_offset_scale_increment_per_pair_gp __asm__("D_L14_00161438") = 0.25f;
 
-extern float blarg_heavy_interceptor_spinning_beam_initial_quad_scale_gp __asm__("D_L14_0016143C")
-    __attribute__((sda));
+float blarg_heavy_interceptor_spinning_beam_initial_quad_scale_gp __asm__("D_L14_0016143C") = 0.1f;
 
-extern float
-    blarg_heavy_interceptor_spinning_beam_quad_scale_increment_per_pair_gp __asm__("D_L14_00161440")
-        __attribute__((sda));
+float blarg_heavy_interceptor_spinning_beam_quad_scale_increment_per_pair_gp __asm__("D_L14_00161440") = 0.2f;
 
-extern int blarg_heavy_interceptor_spinning_beam_initial_red_gp __asm__("D_L14_00161444")
-    __attribute__((sda));
+int blarg_heavy_interceptor_spinning_beam_initial_red_gp __asm__("D_L14_00161444") = 0x7f;
 
-extern int blarg_heavy_interceptor_spinning_beam_initial_green_gp __asm__("D_L14_00161448")
-    __attribute__((sda));
+int blarg_heavy_interceptor_spinning_beam_initial_green_gp __asm__("D_L14_00161448") = 0x64;
 
-extern int blarg_heavy_interceptor_spinning_beam_initial_blue_gp __asm__("D_L14_0016144C")
-    __attribute__((sda));
+int blarg_heavy_interceptor_spinning_beam_initial_blue_gp __asm__("D_L14_0016144C") = 0x46;
 
 extern int blarg_heavy_interceptor_spinning_beam_initial_alpha_gp __asm__("D_L14_00161450")
     __attribute__((sda));
@@ -1221,17 +1228,13 @@ extern int blarg_heavy_interceptor_spinning_beam_initial_alpha_gp __asm__("D_L14
 extern int blarg_heavy_interceptor_spinning_beam_red_decrement_per_pair_gp __asm__("D_L14_00161454")
     __attribute__((sda));
 
-extern int
-    blarg_heavy_interceptor_spinning_beam_green_decrement_per_pair_gp __asm__("D_L14_00161458")
-        __attribute__((sda));
+int blarg_heavy_interceptor_spinning_beam_green_decrement_per_pair_gp __asm__("D_L14_00161458") =
+    0x10;
 
-extern int
-    blarg_heavy_interceptor_spinning_beam_blue_decrement_per_pair_gp __asm__("D_L14_0016145C")
-        __attribute__((sda));
+int blarg_heavy_interceptor_spinning_beam_blue_decrement_per_pair_gp __asm__("D_L14_0016145C") =
+    0x10;
 
-extern int
-    blarg_heavy_interceptor_spinning_beam_alpha_decrement_per_pair_gp __asm__("D_L14_00161460")
-        __attribute__((sda));
+int blarg_heavy_interceptor_spinning_beam_alpha_decrement_per_pair_gp __asm__("D_L14_00161460") = 8;
 
 extern char D_L14_001674C0_b[] __asm__("D_L14_001674C0");
 
@@ -1358,11 +1361,9 @@ extern void sreg_e(s32, s64) __asm__("FUN_00233980");
 
 extern void draw_e(void *, int, int) __asm__("FUN_001f7d30");
 
-extern float blarg_heavy_interceptor_glow_quad_scale_gp __asm__("D_L14_00161474")
-    __attribute__((sda));
+float blarg_heavy_interceptor_glow_quad_scale_gp __asm__("D_L14_00161474") = 0.75f;
 
-extern float blarg_heavy_interceptor_glow_position_offset_scale_gp __asm__("D_L14_00161478")
-    __attribute__((sda));
+float blarg_heavy_interceptor_glow_position_offset_scale_gp __asm__("D_L14_00161478") = 0.5f;
 
 void draw_blarg_heavy_interceptor_camera_facing_glow(struct Moby *m) {
     BlargHeavyInterceptorVars *d = (BlargHeavyInterceptorVars *)m->pvars;
@@ -1715,38 +1716,30 @@ void update_blarg_heavy_interceptor_return_path_position(struct Moby *moby,
         0.0f);
 }
 
-extern f32 blarg_heavy_interceptor_vertical_oscillation_amplitude_gp __asm__("D_L14_001613A8")
-    __attribute__((sda));
+f32 blarg_heavy_interceptor_vertical_oscillation_amplitude_gp __asm__("D_L14_001613A8") = 0.25f;
 
-extern f32 blarg_heavy_interceptor_vertical_oscillation_phase_increment_gp __asm__("D_L14_001613AC")
-    __attribute__((sda));
+f32 blarg_heavy_interceptor_vertical_oscillation_phase_increment_gp __asm__("D_L14_001613AC") =
+    0.06f;
 
-extern f32 blarg_heavy_interceptor_rotation_oscillation_amplitude_gp __asm__("D_L14_001613B0")
-    __attribute__((sda));
+f32 blarg_heavy_interceptor_rotation_oscillation_amplitude_gp __asm__("D_L14_001613B0") = 0.15f;
 
-extern f32
-    blarg_heavy_interceptor_rotation_oscillation_first_phase_increment_gp __asm__("D_L14_001613B4")
-        __attribute__((sda));
+f32 blarg_heavy_interceptor_rotation_oscillation_first_phase_increment_gp __asm__("D_L14_001613B4") = 0.05f;
 
-extern f32
-    blarg_heavy_interceptor_rotation_oscillation_second_phase_increment_gp __asm__("D_L14_001613B8")
-        __attribute__((sda));
+f32 blarg_heavy_interceptor_rotation_oscillation_second_phase_increment_gp __asm__("D_L14_001613B8") = 0.025f;
 
 extern s32
     blarg_heavy_interceptor_patrol_heading_change_interval_frames_gp __asm__("D_L14_001613BC")
         __attribute__((sda));
 
-extern f32 blarg_heavy_interceptor_patrol_heading_offset_magnitude_gp __asm__("D_L14_001613C0")
-    __attribute__((sda));
+f32 blarg_heavy_interceptor_patrol_heading_offset_magnitude_gp __asm__("D_L14_001613C0") =
+    2.0943952f;
 
-extern f32 blarg_heavy_interceptor_patrol_heading_error_gain_gp __asm__("D_L14_001613C4")
-    __attribute__((sda));
+f32 blarg_heavy_interceptor_patrol_heading_error_gain_gp __asm__("D_L14_001613C4") = 0.003f;
 
-extern f32 blarg_heavy_interceptor_patrol_heading_damping_coefficient_gp __asm__("D_L14_001613C8")
-    __attribute__((sda));
+f32 blarg_heavy_interceptor_patrol_heading_damping_coefficient_gp __asm__("D_L14_001613C8") = 0.2f;
 
-extern f32 blarg_heavy_interceptor_patrol_heading_snap_threshold_scale_gp __asm__("D_L14_001613CC")
-    __attribute__((sda));
+f32 blarg_heavy_interceptor_patrol_heading_snap_threshold_scale_gp __asm__("D_L14_001613CC") =
+    0.02f;
 
 extern void
 update_moby_vertical_oscillation(f32, f32, u8 *, f32 *, f32 *) __asm__("FUN_L00_00262b00");

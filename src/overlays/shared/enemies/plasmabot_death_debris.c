@@ -149,14 +149,10 @@ void plasmabot_death_debris_update(struct Moby *moby) {
 
 /* Ported from rac1-decomp (src/overlays/shared/vendor_002B2A28.c: func_L14_002DFE98), where it is exact; names translated to the US level program. */
 
-extern float plasmabot_debris_launch_magnitude_range_start_gp __asm__("D_L14_00161B08")
-    __attribute__((sda));
-extern float plasmabot_debris_launch_magnitude_range_end_gp __asm__("D_L14_00161B0C")
-    __attribute__((sda));
-extern float plasmabot_debris_z_velocity_range_start_gp __asm__("D_L14_00161B10")
-    __attribute__((sda));
-extern float plasmabot_debris_z_velocity_range_end_gp __asm__("D_L14_00161B14")
-    __attribute__((sda));
+float plasmabot_debris_launch_magnitude_range_start_gp __asm__("D_L14_00161B08") = 0.075f;
+float plasmabot_debris_launch_magnitude_range_end_gp __asm__("D_L14_00161B0C") = 0.2f;
+float plasmabot_debris_z_velocity_range_start_gp __asm__("D_L14_00161B10") = 0.2f;
+float plasmabot_debris_z_velocity_range_end_gp __asm__("D_L14_00161B14") = 0.3f;
 
 unsigned char *spawn_plasmabot_death_debris(char *owner, char *pos) __asm__("FUN_L14_002dea98");
 
@@ -226,8 +222,8 @@ extern GlowVec_bfa8 l01_moby_offset_quad_source_corners[4] __asm__("D_L01_0020B9
 extern char         camera_pos[] __asm__("D_L01_00167240");
 extern GlowVec_bfa8 D_0013F5E0[];
 
-extern f32  moby_quad_c0_offset_scale_gp __asm__("D_L01_00162064") __attribute__((sda));
-extern f32  moby_quad_e0_offset_scale_gp __asm__("D_L01_0016206C") __attribute__((sda));
+f32         moby_quad_c0_offset_scale_gp __asm__("D_L01_00162064") = -0.258f;
+f32         moby_quad_e0_offset_scale_gp __asm__("D_L01_0016206C") = 0.448f;
 extern s64  get_effect_texture(s32) __asm__("FUN_001f44b8");
 extern void draw_geometry_quad(void *, void *, s32) __asm__("FUN_001f7d30");
 

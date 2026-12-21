@@ -1,7 +1,6 @@
 #include "rnc/mobys/moby_class_tables.h"
 #include "types.h"
 #include "rnc/data_labels.h"
-#include "sda.h"
 
 struct Obj {
     u8     pad0[0x2C];
@@ -29,7 +28,3 @@ void assign_moby_class_data(s32 class_id) {
 }
 
 extern __typeof__(assign_moby_class_data) func_00212D68 __attribute__((alias("FUN_00212d68")));
-
-u32 D_001E8B80_lui[32] __asm__("D_001E8B80") NOT_SDA = {
-#include "data_inc/D_001E8B80.inc"
-};

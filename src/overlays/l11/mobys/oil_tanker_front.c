@@ -50,9 +50,9 @@ struct L11ChainVars {
 
 #include "rnc/overlay/l11/mobys/oil_tanker_front_globals.h"
 
-extern float oil_tanker_path_progress_step_gp __asm__("D_L11_00162320") __attribute__((sda));
-extern f32   approach_value(f32 *, f32, f32) __asm__("FUN_00213ed8");
-void         update_oil_tanker_front_path_pose(struct Moby *moby) __asm__("FUN_L11_00317678");
+float      oil_tanker_path_progress_step_gp __asm__("D_L11_00162320") = 0.2f;
+extern f32 approach_value(f32 *, f32, f32) __asm__("FUN_00213ed8");
+void       update_oil_tanker_front_path_pose(struct Moby *moby) __asm__("FUN_L11_00317678");
 
 void update_oil_tanker_front_path_pose(struct Moby *) __asm__("FUN_L11_00317678");
 void update_oil_tanker_link_path_poses(struct Moby *) __asm__("FUN_L11_00317820");
@@ -191,6 +191,10 @@ void update_oil_tanker_front_path_pose(struct Moby *moby) {
 
 #include "rnc/overlay/l11/mobys/oil_tanker_front_data/update_oil_tanker_link_path_poses.h"
 
+float oil_tanker_link_spacing_threshold_gp = 7.0f;
+float oil_tanker_spacing_reference_offset_gp = 3.5f;
+s32   oil_tanker_link_marker_cooldown_frames_gp = 0x3c;
+
 extern s32 D_L11_0015F5C4;
 
 /* A chain path in l11_paths: a point count, then the points (w = 42 marks a sound point). */
@@ -305,19 +309,18 @@ void update_oil_tanker_link_path_poses(struct Moby *moby) {
 
 extern char  D_00141C18[];
 extern float D_L11_0015F580[] MACRO_ADDR;
-extern float oil_tanker_head_fragment_velocity_scale_gp __asm__("D_L11_00162330")
-    __attribute__((sda));
-void *FUN_L00_00263fd8(char  *src,
-                       int    cls,
-                       float *pos,
-                       void  *mat,
-                       int    a8,
-                       int    a9,
-                       float *v10,
-                       float *v11,
-                       float  scale,
-                       float *v12);
-void  start_oil_tanker_link_destruction(struct Moby *link_moby) __asm__("FUN_L11_00318488");
+float        oil_tanker_head_fragment_velocity_scale_gp __asm__("D_L11_00162330") = 0.095f;
+void        *FUN_L00_00263fd8(char  *src,
+                              int    cls,
+                              float *pos,
+                              void  *mat,
+                              int    a8,
+                              int    a9,
+                              float *v10,
+                              float *v11,
+                              float  scale,
+                              float *v12);
+void         start_oil_tanker_link_destruction(struct Moby *link_moby) __asm__("FUN_L11_00318488");
 
 void         start_oil_tanker_link_destruction(struct Moby *) __asm__("FUN_L11_00318488");
 extern float D_L11_0015F580[];

@@ -110,8 +110,3 @@ struct SndCommandCallback snd_stream_buffer2[SND_BATCH_MAX_COMMANDS] = {{0}};
 s32 snd_return_buffer1[SND_BATCH_MAX_COMMANDS + 2] __attribute__((aligned(64))) = {0};
 
 s32 snd_return_buffer2[SND_BATCH_MAX_COMMANDS + 2] __attribute__((aligned(64))) = {0};
-
-u32 D_00137AC8[14] = {0};
-
-const u16 D_00153C96 __attribute__((section(".rodata"))) = 0;
-u32       D_0015ECC0[2] __attribute__((section(".sdata"))) = {0};

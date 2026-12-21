@@ -79,17 +79,34 @@ spawn_spark(void *, void *, void *, int, int, int, int, int, int) __asm__("FUN_0
 
 #include "rnc/overlay/l13/mobys/poison_vessel_fragment_data/update_poison_vessel_fragment_4.h"
 
+float moby_spark_first_batch_second_frame_count_base_gp = 15.0f;
+float moby_spark_first_batch_third_frame_count_base_gp = 4e+01f;
+float moby_spark_first_batch_horizontal_acceleration_gp = 2.0f;
+float moby_spark_first_batch_vertical_acceleration_base_gp = 2.0f;
+
 #include "rnc/overlay/l13/mobys/poison_vessel_fragment_data/update_poison_vessel_fragment_3.h"
+
+float moby_spark_first_batch_vertical_velocity_base_gp = 2.0f;
+float moby_spark_second_batch_second_frame_count_base_gp = 15.0f;
+float moby_spark_second_batch_third_frame_count_base_gp = 4e+01f;
 
 #include "rnc/overlay/l13/mobys/poison_vessel_fragment_data/update_poison_vessel_fragment_2.h"
 
-extern float moby_spark_first_batch_spread_degrees_gp __asm__("D_L13_00161F50")
-    __attribute__((sda));
+float moby_spark_second_batch_vertical_velocity_base_gp = -1.0f;
+float moby_spark_second_batch_horizontal_acceleration_gp = 3.0f;
+float moby_spark_second_batch_vertical_acceleration_base_gp = 2.0f;
 
-extern float moby_spark_second_batch_spread_degrees_gp __asm__("D_L13_00161F54")
-    __attribute__((sda));
+float moby_spark_first_batch_spread_degrees_gp __asm__("D_L13_00161F50") = 9e+01f;
+
+float moby_spark_second_batch_spread_degrees_gp __asm__("D_L13_00161F54") = 9e+01f;
 
 #include "rnc/overlay/l13/mobys/poison_vessel_fragment_data/poison_vessel_fragment_update.h"
+
+float moby_spark_second_batch_discarded_random_bound_gp = 3e+01f;
+float moby_spark_first_batch_discarded_velocity_w_initializer_gp = 0.75f;
+float moby_spark_first_batch_acceleration_w_initializer_gp = 1.5f;
+float moby_spark_second_batch_discarded_velocity_w_initializer_gp = 0.1f;
+float moby_spark_second_batch_acceleration_w_initializer_gp = 0.1f;
 
 int moby_spark_first_batch_initial_word_gp __asm__("D_L13_00161F08") = 0x30108010;
 

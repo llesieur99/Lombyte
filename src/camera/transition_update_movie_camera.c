@@ -47,17 +47,3 @@ unsigned char transition_update_movie_camera(void) {
 
 extern __typeof__(transition_update_movie_camera) func_001EAF88
     __attribute__((alias("FUN_001eaf88")));
-
-u32 D_00187290_lui[2] __asm__("D_00187290") NOT_SDA = {0};
-
-u32 D_00187298[2] NOT_SDA = {0};
-
-u32 D_001872A0[2] NOT_SDA = {0};
-
-u32 D_001872A8[2] NOT_SDA = {0};
-
-u32 D_001872B0[2] NOT_SDA = {0};
-
-u32 D_001872B8[8] = {0};
-
-u32 D_001872D8[10] = {0};

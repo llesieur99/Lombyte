@@ -74,7 +74,7 @@ extern int          current_level_index_gp __asm__("D_0015ED84") __attribute__((
 
 #include "rnc/overlay/shared/props/electric_water_globals.h"
 
-extern float electric_water_on_duration_seconds_gp __asm__("D_L15_00161BC8") __attribute__((sda));
+float        electric_water_on_duration_seconds_gp __asm__("D_L15_00161BC8") = 2.0f;
 extern float electric_water_off_duration_seconds_gp __asm__("D_L15_00161BCC") __attribute__((sda));
 extern unsigned char D_L15_001BB024[];
 extern unsigned char D_L15_001BBC84[];
@@ -662,11 +662,9 @@ extern void  fast_vec_sub(void *, void *, void *) __asm__("FUN_001f9a28");
 extern void  fast_vec_normalize(void *, void *, float) __asm__("FUN_001f9bf8");
 extern void  fast_vec_add(void *, void *, void *) __asm__("FUN_001f9a10");
 
-extern int   electric_water_bolt_init_requested_gp __asm__("D_L15_00161BF8") __attribute__((sda));
-extern float electric_water_bolt_initial_length_scale_gp __asm__("D_L15_00161BFC")
-    __attribute__((sda));
-extern int electric_water_bolt_initial_frame_count_gp __asm__("D_L15_00161C8C")
-    __attribute__((sda));
+int          electric_water_bolt_init_requested_gp __asm__("D_L15_00161BF8") = 1;
+float        electric_water_bolt_initial_length_scale_gp __asm__("D_L15_00161BFC") = 15.0f;
+int          electric_water_bolt_initial_frame_count_gp __asm__("D_L15_00161C8C") = 0x5a;
 extern short second_side_arc_reset_frame_count __asm__("D_L15_00161CD2");
 extern short third_side_arc_reset_frame_count __asm__("D_L15_00161CD4");
 extern short fourth_side_arc_reset_frame_count __asm__("D_L15_00161CD6");
@@ -1119,11 +1117,9 @@ typedef struct {
 
 extern unsigned int l15_electric_water_bolt_start_first_quad_color __asm__("D_L15_00161CAC")
     __attribute__((sda));
-extern int   D_L15_00161C60 __asm__("D_L15_00161C60") __attribute__((sda));
-extern float l15_electric_water_bolt_start_first_quad_base_scale __asm__("D_L15_00161CB4")
-    __attribute__((sda));
-extern float l15_electric_water_bolt_start_second_quad_base_scale __asm__("D_L15_00161CB8")
-    __attribute__((sda));
+extern int D_L15_00161C60 __asm__("D_L15_00161C60") __attribute__((sda));
+float      l15_electric_water_bolt_start_first_quad_base_scale __asm__("D_L15_00161CB4") = 0.1f;
+float      l15_electric_water_bolt_start_second_quad_base_scale __asm__("D_L15_00161CB8") = 0.35f;
 extern V2d8e48  D_L15_001673C0 __asm__("D_L15_001673C0") NOT_SDA;
 extern V2d8e48  D_L15_001D36F0[] __asm__("D_L15_001D36F0") NOT_SDA;
 extern UV2d8e48 D_L15_001D3730[] __asm__("D_L15_001D3730") NOT_SDA;

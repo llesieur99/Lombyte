@@ -24,5 +24,3 @@ s32 sceCdSync(s32 mode) {
     }
     return 0;
 }
-
-const u32 D_00152EFC __attribute__((section(".rodata"))) = 0;

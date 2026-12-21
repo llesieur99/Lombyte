@@ -128,22 +128,23 @@ void path_lightning_controller_update(struct Moby *moby) {
     }
 }
 
-extern f32 lightning_arc_alpha_pulse_angle_step_gp __asm__("D_L14_00161C68") __attribute__((sda));
+f32 lightning_arc_alpha_pulse_angle_step_gp __asm__("D_L14_00161C68") = 0.31415927f;
 
 extern f32 lightning_arc_alpha_pulse_sweep_gp __asm__("D_L14_00161C6C") __attribute__((sda));
 
 extern s32 D_L14_00161C70_gp __asm__("D_L14_00161C70") __attribute__((sda));
 
-extern f32 lightning_main_arc_point_spacing_gp __asm__("D_L14_00161C74") __attribute__((sda));
+f32 lightning_main_arc_point_spacing_gp __asm__("D_L14_00161C74") = 0.625f;
 
 #include "rnc/overlay/l14/mobys/path_lightning_controller_data/update_branched_lightning_arc.h"
 
-extern f32 lightning_main_arc_z_displacement_limit_gp __asm__("D_L14_00161C94")
-    __attribute__((sda));
+f32 lightning_main_arc_z_step_range_end_gp = 3.0f;
+
+f32 lightning_main_arc_z_displacement_limit_gp __asm__("D_L14_00161C94") = 8.0f;
 
 extern s32 lightning_arc_lifetime_range_start_gp __asm__("D_L14_00161C98") __attribute__((sda));
 
-extern s32 lightning_arc_lifetime_range_end_gp __asm__("D_L14_00161C9C") __attribute__((sda));
+s32 lightning_arc_lifetime_range_end_gp __asm__("D_L14_00161C9C") = 0x5a;
 
 extern u8 lightning_arc_alpha_fade __asm__("D_L14_00161CE0");
 
@@ -351,6 +352,11 @@ extern float D_L14_00161CD0_c[] __asm__("D_L14_00161CD0") MACRO_ADDR;
 extern int D_L14_00161C70_gp __asm__("D_L14_00161C70") __attribute__((sda));
 
 #include "rnc/overlay/l14/mobys/path_lightning_controller_data/draw_branched_lightning_arc.h"
+
+int   lightning_arc_outer_base_color_gp = 0x7f7f7f;
+int   lightning_arc_inner_base_color_gp = 0x7f4040;
+float lightning_arc_outer_half_width_end_gp = 0.5f;
+float lightning_arc_outer_half_width_start_gp = 5.0f;
 
 extern float D_L14_00161C88 __attribute__((sda));
 

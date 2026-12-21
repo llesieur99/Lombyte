@@ -9,9 +9,3 @@ void reset_gs_texture_allocation(void) {
 }
 
 u32 texture_alloc_counter = 0;
-
-u32 D_0015EF24 __attribute__((section(".sdata"))) = 0;
-
-u32 D_0015EF28[6] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_0015EF28.inc"
-};

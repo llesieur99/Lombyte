@@ -17,7 +17,6 @@ struct ParticleTex {
 };
 
 #include "rnc/rendering/texture/parse_particle_textures_globals.h"
-#include "sda.h"
 
 extern u8                 resident_lookup_payload[] __asm__("D_001CE180");
 extern struct ParticleTex resident_particle_texture_ranges[] __asm__("D_001CD980");
@@ -71,11 +70,3 @@ void parse_particle_textures(struct ParticleHdr *hdr,
 }
 
 extern __typeof__(parse_particle_textures) func_002026C8 __attribute__((alias("FUN_002026c8")));
-
-u32 D_001CD980_lui[256] __asm__("D_001CD980") NOT_SDA = {0};
-
-u32 D_001CDD80[128] = {0};
-
-u32 D_001CDF80_lui[128] __asm__("D_001CDF80") NOT_SDA = {0};
-
-u32 D_001CE180_lui[80] __asm__("D_001CE180") NOT_SDA = {0};

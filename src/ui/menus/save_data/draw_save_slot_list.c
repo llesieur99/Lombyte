@@ -136,9 +136,3 @@ char save_slot_grouped_bolts_format[] __asm__("D_00160310")
     __attribute__((section(".sdata"))) = "%d,%03d,%03d";
 char save_slot_hex_triplet_format[] __asm__("D_00160320")
     __attribute__((section(".sdata"))) = "%02x/%02x/%02x";
-
-u8 D_0016032F __attribute__((section(".sdata"))) = 0;
-
-u32 D_00160330[8] __attribute__((section(".sdata"))) = {
-#include "data_inc/D_00160330.inc"
-};

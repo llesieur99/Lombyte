@@ -96,7 +96,3 @@ s64 _strtol_r(_reent *rptr, const s8 *nptr, s8 **endptr, s32 radix) {
     }
     return (s64)acc;
 }
-
-const u32 D_00152200[68] __attribute__((section(".rodata"))) = {
-#include "data_inc/D_00152200.inc"
-};

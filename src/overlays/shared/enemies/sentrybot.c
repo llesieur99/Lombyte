@@ -270,6 +270,15 @@ extern int D_L15_001ABE40_lui[] __asm__("D_L15_001ABE40") NOT_SDA;
 
 void sentrybot_update(unsigned char *moby) __asm__("FUN_L15_002979d8");
 
+float sentrybot_knockback_gravity_gp = 2e+01f;
+float sentrybot_death_knockback_gravity_gp = 3e+01f;
+float sentrybot_recoverable_knockback_vertical_speed_gp = 4.0f;
+float sentrybot_recoverable_knockback_horizontal_speed_gp = 6.0f;
+float sentrybot_death_knockback_vertical_speed_gp = 8.0f;
+float sentrybot_death_knockback_horizontal_speed_gp = 8.0f;
+float sentrybot_death_knockback_horizontal_speed_approach_rate_gp = 0.03f;
+float sentrybot_emission_vector_speed_gp = 8.0f;
+
 /* Moby class 44 */
 void sentrybot_update(unsigned char *moby) {
     enum {

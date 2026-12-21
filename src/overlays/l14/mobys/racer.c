@@ -71,8 +71,7 @@ extern LevelSpline *l14_splines_gp __asm__("D_L14_0015F70C") __attribute__((sda)
 
 extern struct L14RaceState *race_state __asm__("D_L14_00167500") NOT_SDA;
 
-extern s32 level14_racer_start_interpolation_duration_frames_gp __asm__("D_L14_00161A2C")
-    __attribute__((sda));
+s32 level14_racer_start_interpolation_duration_frames_gp __asm__("D_L14_00161A2C") = 0x3c;
 
 #include "rnc/overlay/l14/mobys/racer_data/level14_racer_update.h"
 
@@ -104,6 +103,9 @@ extern void spawn_explosion(void *,
 void level14_racer_update(struct Moby *racer_moby) __asm__("FUN_L14_002d5f40");
 
 void level14_racer_update(struct Moby *m) __asm__("FUN_L14_002d5f40");
+
+s32 level14_racer_path_follow_initial_timer_frames_gp = 0x78;
+s32 level14_racer_exit_debris_path_initialization_scale_gp = 0x41500000;
 
 /* Moby class 211 */
 void level14_racer_update(struct Moby *racer_moby) {

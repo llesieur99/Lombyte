@@ -776,10 +776,11 @@ void update_hero_condition_animation(void) {
     }
 }
 
-extern s32   l00_hero_item_animation_slot_ids[2] __asm__("D_L00_0015F6A0") __attribute__((sda));
-extern u8    D_L00_00197BC0_lui[] __asm__("D_L00_00197BC0") NOT_SDA;
-extern char *D_L00_00197300[];
-extern u8    D_L00_0017CA80[] NOT_SDA;
+s32 l00_hero_item_animation_slot_ids[2] __asm__("D_L00_0015F6A0") = {0xc, 0xd};
+
+extern u8              D_L00_00197BC0_lui[] __asm__("D_L00_00197BC0") NOT_SDA;
+extern char           *D_L00_00197300[];
+extern u8              D_L00_0017CA80[] NOT_SDA;
 extern struct HeroEase hero_eases[] __asm__("D_L00_0017A680");
 extern void  advance_moby_animation_blend(void *, unsigned char *) __asm__("FUN_L00_0024f190");
 extern float approach_value(float *, float, float) __asm__("FUN_00213ed8");
@@ -1457,8 +1458,7 @@ extern float sum_basis_absolute_differences(float *a, float *b) __asm__("FUN_L00
 
 #include "rnc/overlay/shared/hero/hero_switch_item_globals.h"
 
-extern int hero_item_rotation_history_target_window_size_gp __asm__("D_L00_0015F694")
-    __attribute__((sda));
+int                hero_item_rotation_history_target_window_size_gp __asm__("D_L00_0015F694") = 0xb;
 void               normalize_vector_triplet(f32 *vectors) __asm__("FUN_00214128");
 extern struct Hero hero_lui __asm__("D_0013F350") NOT_SDA;
 
@@ -1598,7 +1598,7 @@ extern u8              l00_hero_item_28_29_secondary_packed_pose[] __asm__("D_L0
 extern u8              l00_hero_item_pair_scale_state[] __asm__("D_L00_0017A960");
 extern u8              D_L00_0015F6A8[] __asm__("D_L00_0015F6A8");
 extern u8              opt_mirror_anim __asm__("D_0015EDB5");
-extern s32             large_font_height __asm__("D_L00_0015F690") __attribute__((sda));
+s32                    large_font_height __asm__("D_L00_0015F690") = 1;
 extern void            advance_moby_animation(void *) __asm__("FUN_0020d580");
 extern void            pack_pose(void *, void *, s32, s32, s32) __asm__("FUN_L00_002092c8");
 extern void            enqueue_hero_glow_draw_callback_once(void) __asm__("FUN_L00_00207d00");

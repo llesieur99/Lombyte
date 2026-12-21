@@ -7,7 +7,6 @@
 #include "rnc/camera/camera_globals.h"
 #include "rnc/math/fast_math.h"
 #include "rnc/math/asm_helpers.h"
-#include "sda.h"
 
 extern void vu1_add_data_ref(u8 *, s32) __asm__("func_00233830");
 extern void vu1_gs_regs_font(void) __asm__("func_00233C90");
@@ -70,11 +69,3 @@ void font_queue_vu_state(void) {
 extern __typeof__(font_queue_vu_state) func_001F76A0 __attribute__((alias("FUN_001f76a0")));
 /* Recovered original symbol name. */
 extern __typeof__(font_queue_vu_state) FontQueueVUState __attribute__((alias("FUN_001f76a0")));
-
-u32 D_0018CE90[4] = {0};
-
-u32 D_0018CEA0[2] NOT_SDA = {0};
-
-u32 D_0018CEA8[6] = {0};
-
-u32 D_0018CEC0[16] = {0};

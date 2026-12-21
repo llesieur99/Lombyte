@@ -47,15 +47,3 @@ void snd_prepare_return_buffer(s32 *obj, s32 idx) {
     obj[idx + 1] = 0;
     obj[0] = 0;
 }
-
-const u16 D_00153CEA __attribute__((section(".rodata"))) = 0;
-const u32 D_00153CEC __attribute__((section(".rodata"))) = 0;
-
-const struct {
-    char m0[44];
-    u32  m2C[1];
-} D_00153CF0 __attribute__((section(".rodata"))) = {
-#include "data_inc/D_00153CF0.inc"
-};
-
-u32 D_0015EC88[2] __attribute__((section(".sdata"))) = {0};

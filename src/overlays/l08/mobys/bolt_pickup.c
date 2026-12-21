@@ -14,11 +14,10 @@
 #include "rnc/overlay/l08/mobys.h"
 
 /* Ported from rac1-decomp (src/overlays/l08_batalia/vendor_002B9438.c: func_L08_002B9438), where it is exact; names translated to the US level program. */
-extern void  copy_hero_moby_field_38(void *) __asm__("FUN_L00_0025d1b8");
-extern float bolt_pickup_spin_increment_range_start_gp __asm__("D_L08_00161468")
-    __attribute__((sda));
-extern float bolt_pickup_spin_increment_range_end_gp __asm__("D_L08_0016146C") __attribute__((sda));
-void         initialize_bolt_pickup(struct Moby *moby) __asm__("FUN_L08_002b8228");
+extern void copy_hero_moby_field_38(void *) __asm__("FUN_L00_0025d1b8");
+float       bolt_pickup_spin_increment_range_start_gp __asm__("D_L08_00161468") = 0.02f;
+float       bolt_pickup_spin_increment_range_end_gp __asm__("D_L08_0016146C") = 0.05f;
+void        initialize_bolt_pickup(struct Moby *moby) __asm__("FUN_L08_002b8228");
 
 /* Ported from rac1-decomp src/overlays/l08_batalia/vendor_002B9438.c (func_L08_002B94B0) */
 #include "qcopy.h"
@@ -71,10 +70,9 @@ extern char *D_L08_0015FFD8;
 
 extern float bolt_pickup_collision_stop_speed_threshold_gp __asm__("D_L08_00161458")
     __attribute__((sda));
-extern float bolt_pickup_collision_speed_reduction_gp __asm__("D_L08_0016145C")
-    __attribute__((sda));
-extern int   bolt_pickup_bob_period_ticks_gp __asm__("D_L08_00161460") __attribute__((sda));
-extern float bolt_pickup_bob_amplitude_gp __asm__("D_L08_00161464") __attribute__((sda));
+float        bolt_pickup_collision_speed_reduction_gp __asm__("D_L08_0016145C") = 0.05f;
+int          bolt_pickup_bob_period_ticks_gp __asm__("D_L08_00161460") = 0xb4;
+float        bolt_pickup_bob_amplitude_gp __asm__("D_L08_00161464") = 0.1f;
 extern int   D_L08_0015F5CC;
 extern void  mark_moby_for_removal(void *) __asm__("func_0020C828");
 extern int   func_L00_001F39B0_2B94B0(void *, void *, int, int, int) __asm__("FUN_L08_002025d0");
@@ -89,6 +87,8 @@ extern char  D_L08_00174700_2B94B0[] __asm__("D_L08_00174680");
 void         bolt_pickup_update(Moby_2B94B0 *moby) __asm__("FUN_L08_002b82a0");
 
 extern int D_L08_0015F5CC;
+
+float bolt_pickup_collision_clearance_distance_gp = 0.35f;
 
 void initialize_bolt_pickup(struct Moby *moby) {
     float random_range_start = bolt_pickup_spin_increment_range_start_gp;

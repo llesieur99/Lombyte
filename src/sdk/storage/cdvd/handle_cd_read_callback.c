@@ -1,6 +1,5 @@
 #include "types.h"
 #include "rnc/sdk/libcdvd.h"
-#include "sda.h"
 
 extern volatile s32 D_001312D4[];
 extern volatile s32 D_00131314[];
@@ -28,7 +27,3 @@ void handle_cd_read_callback(s32 *completed_command_state) {
 }
 
 extern void func_001206D8(s32 *status) __attribute__((alias("FUN_001206d8")));
-
-u32 D_00131318_lui[10] __asm__("D_00131318") NOT_SDA = {0};
-
-u32 D_00131340[32] = {0};

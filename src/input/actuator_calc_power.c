@@ -136,15 +136,3 @@ s32 actuator_calc_power(s32 *output_power) {
 extern __typeof__(actuator_calc_power) func_001E8D08 __attribute__((alias("FUN_001e8d08")));
 
 ActuatorWave actuator_wave[8] = {0};
-
-const struct {
-    u32  m0[2];
-    char m8[28];
-    u32  m24[1];
-    char m28[28];
-    u32  m44[1];
-    char m48[28];
-    u32  m64[1];
-} D_001E7658 __attribute__((section(".rodata"))) = {
-#include "data_inc/D_001E7658.inc"
-};

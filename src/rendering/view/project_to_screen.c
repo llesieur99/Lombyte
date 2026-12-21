@@ -25,7 +25,6 @@ struct Locals {
 };
 
 #include "rnc/ui/menus/menu_globals.h"
-#include "sda.h"
 
 extern f32 D_0018CF10[];
 void       project_to_screen(struct ScreenPoint *screen_out, s32 world_pos) __asm__("FUN_001f2070");
@@ -55,5 +54,3 @@ void project_to_screen(struct ScreenPoint *screen_out, s32 world_pos) {
 }
 
 extern __typeof__(project_to_screen) func_001F2070 __attribute__((alias("FUN_001f2070")));
-
-u32 D_00187088[2] NOT_SDA = {0};

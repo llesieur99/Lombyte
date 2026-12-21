@@ -8,7 +8,6 @@
 #include "rnc/world/loaders/parse_space_scene_chunk.h"
 #include "rnc/rendering/frame/callbacks.h"
 #include "rnc/ui/menus/system.h"
-#include "sda.h"
 
 typedef struct {
     f32 x, y, z, w;
@@ -157,7 +156,3 @@ void update_gameplay_frame(void) {
 }
 
 extern __typeof__(update_gameplay_frame) func_001EB0A8 __attribute__((alias("FUN_001eb0a8")));
-
-u32 D_0018CB20_lui[14] __asm__("D_0018CB20") NOT_SDA = {0};
-
-u32 D_0018CB58[2] NOT_SDA = {0};

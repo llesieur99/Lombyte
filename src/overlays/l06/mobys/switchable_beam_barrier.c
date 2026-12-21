@@ -56,6 +56,19 @@ extern void
      func_L00_00273F80_r(void *, void *, int, float, int, int, int) __asm__("FUN_L00_002730e0");
 void switchable_beam_barrier_update(char *moby) __asm__("FUN_L06_003049f8");
 
+float vector_stream_phase_rate_gp = 2.0f;
+float vector_stream_increment_random_scale_bound_gp = 0.4f;
+float vector_stream_x_extent_gp = 9.5f;
+float vector_stream_moby_scale_multiplier_gp = 2.5f;
+int   vector_stream_burst_color_blend_a_gp = 0x80802020;
+int   vector_stream_burst_color_blend_b_gp = 0x80802080;
+float vector_stream_burst_min_particle_scale_gp = 0.125f;
+float vector_stream_burst_max_particle_scale_gp = 0.333f;
+int   vector_stream_burst_min_lifetime_frames_gp = 0x1e;
+int   vector_stream_burst_max_lifetime_frames_gp = 0x3c;
+float vector_stream_burst_velocity_random_scale_bound_a_gp = 1.2f;
+float vector_stream_burst_velocity_random_scale_bound_b_gp = 2.1f;
+
 /* Moby class 1123 */
 void switchable_beam_barrier_update(char *moby) {
     enum {
@@ -219,14 +232,11 @@ void switchable_beam_barrier_update(char *moby) {
 }
 
 /* Ported from rac1-decomp (src/overlays/l06_blarg/vendor_002FE5D0.c: func_L06_00306440), where it is exact; names translated to the US level program. */
-extern int   collision_line(void *, void *, int, int, int) __asm__("FUN_001efa68");
-extern void  initialize_hit_descriptor(char *a, int b, int c, float d) __asm__("FUN_L00_00259858");
-extern float vector_stream_collision_local_x_offset_gp __asm__("D_L06_001621E8")
-    __attribute__((sda));
-extern float vector_stream_collision_local_y_offset_gp __asm__("D_L06_001621EC")
-    __attribute__((sda));
-extern float vector_stream_collision_local_z_offset_gp __asm__("D_L06_001621F0")
-    __attribute__((sda));
+extern int  collision_line(void *, void *, int, int, int) __asm__("FUN_001efa68");
+extern void initialize_hit_descriptor(char *a, int b, int c, float d) __asm__("FUN_L00_00259858");
+float       vector_stream_collision_local_x_offset_gp __asm__("D_L06_001621E8") = 6.5f;
+float       vector_stream_collision_local_y_offset_gp __asm__("D_L06_001621EC") = 1.75f;
+float       vector_stream_collision_local_z_offset_gp __asm__("D_L06_001621F0") = 0.5f;
 
 void test_moby_vector_stream_collision_lines(char *moby) {
     float P[4];
@@ -259,18 +269,18 @@ void test_moby_vector_stream_collision_lines(char *moby) {
 
 /* draws four copies of a model transformed by a table, then spawns a part for each */
 /* Ported from rac1-decomp (src/overlays/l06_blarg/vendor_002FE5D0.c: func_L06_003065B0), where it is exact; names translated to the US level program. */
-extern int   get_effect_texture(int) __asm__("FUN_001f44b8");
-extern int   vector_stream_blend_color_b_selector_gp __asm__("D_L06_001621C4") __attribute__((sda));
-extern int   vector_stream_blend_alpha_c_selector_gp __asm__("D_L06_001621C8") __attribute__((sda));
-extern int   vector_stream_blend_color_a_selector_gp __asm__("D_L06_001621C0") __attribute__((sda));
-extern int   vector_stream_blend_color_d_selector_gp __asm__("D_L06_001621CC") __attribute__((sda));
-extern int   vector_stream_timer_threshold_color_gp __asm__("D_L06_001621E0") __attribute__((sda));
-extern int   vector_stream_cycle_boundary_color_gp __asm__("D_L06_001621E4") __attribute__((sda));
-extern float vector_stream_texture_u_step_gp __asm__("D_L06_001621F4") __attribute__((sda));
-extern f32   D_L06_001621F8_gp __asm__("D_L06_001621F8") __attribute__((sda));
-extern f32   D_L06_00162208_gp __asm__("D_L06_00162208") __attribute__((sda));
-extern void  FUN_L06_00216b88(int *, float *);
-extern void  vu1_add_g_sregister(int, long) __asm__("FUN_00233980");
+extern int  get_effect_texture(int) __asm__("FUN_001f44b8");
+int         vector_stream_blend_color_b_selector_gp __asm__("D_L06_001621C4") = 2;
+extern int  vector_stream_blend_alpha_c_selector_gp __asm__("D_L06_001621C8") __attribute__((sda));
+extern int  vector_stream_blend_color_a_selector_gp __asm__("D_L06_001621C0") __attribute__((sda));
+int         vector_stream_blend_color_d_selector_gp __asm__("D_L06_001621CC") = 1;
+int         vector_stream_timer_threshold_color_gp __asm__("D_L06_001621E0") = 0x80c04070;
+int         vector_stream_cycle_boundary_color_gp __asm__("D_L06_001621E4") = 0xff0000;
+float       vector_stream_texture_u_step_gp __asm__("D_L06_001621F4") = 0.25f;
+extern f32  D_L06_001621F8_gp __asm__("D_L06_001621F8") __attribute__((sda));
+extern f32  D_L06_00162208_gp __asm__("D_L06_00162208") __attribute__((sda));
+extern void FUN_L06_00216b88(int *, float *);
+extern void vu1_add_g_sregister(int, long) __asm__("FUN_00233980");
 
 void draw_moby_vector_streams(char *moby) {
     float  rotation_scale_matrix[16];

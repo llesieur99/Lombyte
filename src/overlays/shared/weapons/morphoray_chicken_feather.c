@@ -8,10 +8,9 @@
 
 extern float D_0015ED70_lui __asm__("D_0015ED70");
 
-void         FUN_001f9a10_2cc210(void *, void *, void *) __asm__("FUN_001f9a10");
-int          FUN_001f96f8_2cc210(int) __asm__("FUN_001f96f8");
-extern float falling_moby_horizontal_velocity_scale_gp __asm__("D_L00_001618A8")
-    __attribute__((sda));
+void  FUN_001f9a10_2cc210(void *, void *, void *) __asm__("FUN_001f9a10");
+int   FUN_001f96f8_2cc210(int) __asm__("FUN_001f96f8");
+float falling_moby_horizontal_velocity_scale_gp __asm__("D_L00_001618A8") = 0.97f;
 
 void damped_falling_moby_update(unsigned char *updated_moby) __asm__("FUN_L00_002cc210");
 

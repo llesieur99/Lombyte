@@ -52,6 +52,8 @@ typedef struct TiltingPlatformVars {
     s32 timer_70;
 } TiltingPlatformVars;
 
+float unused_platform_tilt_argument = 0.1f;
+
 /* Moby class 309 */
 void tilting_platform_update(struct Moby *moby) {
     enum {
@@ -86,6 +88,9 @@ void tilting_platform_update(struct Moby *moby) {
 typedef int u128_s07 __attribute__((mode(TI)));
 
 #include "rnc/overlay/l14/mobys/platform_data/update_platform_tilt_basis.h"
+
+float platform_max_tilt_degrees = 1e+01f;
+float platform_tilt_direction_z_offset = 2.0f;
 
 extern char D_0013F3D0[];
 

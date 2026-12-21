@@ -641,8 +641,11 @@ extern int D_L12_0015F404 MACRO_ADDR;
 
 #include "rnc/overlay/l12/mobys/planetbuster_maximus_part_data/planetbuster_maximus_part_update.h"
 
-extern float planetbuster_maximus_rotation_oscillation_amplitude_gp __asm__("D_L12_00161F30")
-    __attribute__((sda));
+float planetbuster_maximus_rotation_oscillation_common_factor_phase_rate_degrees = 35.0f;
+float planetbuster_maximus_rotation_oscillation_component_mix_phase_rate_degrees = 3e+01f;
+
+float
+    planetbuster_maximus_rotation_oscillation_amplitude_gp __asm__("D_L12_00161F30") = 0.034906585f;
 
 #include "rnc/game/game_globals.h"
 

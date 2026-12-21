@@ -174,5 +174,3 @@ void switch_active_camera_record(struct UpdateCam *next_camera) {
 }
 
 extern __typeof__(switch_active_camera_record) func_001EBF10 __attribute__((alias("FUN_001ebf10")));
-
-u32 D_0018C318[290] = {0};

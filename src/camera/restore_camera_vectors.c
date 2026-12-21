@@ -17,7 +17,3 @@ void restore_camera_vectors(void) {
 }
 
 extern __typeof__(restore_camera_vectors) func_001EC868 __attribute__((alias("FUN_001ec868")));
-
-u32 D_00187200[4] = {0};
-
-u32 D_00187210[4] = {0};

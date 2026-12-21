@@ -200,9 +200,3 @@ struct CaptureBoundsAdjustment capture_bounds_adjustments[6] = {
     {0.07f, 0.05f,  0.03f,  0.03f},
     {0.03f, 0.06f,  0.02f,  0.03f}
 };
-
-u32 D_001E6278[82] = {
-#include "data_inc/D_001E6278.inc"
-};
-
-const u32 D_001E8AE8[2] __attribute__((section(".rodata"))) = {0};

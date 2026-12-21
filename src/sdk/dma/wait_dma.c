@@ -15,5 +15,3 @@ void WaitDma(volatile u32 *chcr) {
         }
     }
 }
-
-const u16 D_001533F6 __attribute__((section(".rodata"))) = 0;

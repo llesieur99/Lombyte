@@ -43,8 +43,3 @@ void do_sky_gif_paging(void) {
 extern __typeof__(do_sky_gif_paging) func_0022B558 __attribute__((alias("FUN_0022b558")));
 
 struct TagPtr sky_gif_paging_bypass_tag = {0};
-
-const u32 D_0016045C[6] __attribute__((section(".rodata"))) = {0};
-
-u32 D_00160478 __attribute__((section(".sdata"))) = 0;
-u32 D_0016047C[3] __attribute__((section(".sdata"))) = {0};

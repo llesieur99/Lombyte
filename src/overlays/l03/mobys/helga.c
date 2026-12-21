@@ -36,9 +36,8 @@ extern int D_L03_0015F5C4;
 
 extern G_2da710 D_L03_0016C960;
 extern char     D_L03_0017C540[];
-extern float    helga_big_head_attachment_uniform_value_gp __asm__("D_L03_00161BB4")
-    __attribute__((sda));
-extern void attach_manipulator(void *, int, void *) __asm__("FUN_0020cb10");
+float           helga_big_head_attachment_uniform_value_gp __asm__("D_L03_00161BB4") = 2.3f;
+extern void     attach_manipulator(void *, int, void *) __asm__("FUN_0020cb10");
 
 /* During the cutscene, nudges a camera value at two time windows and attaches
  * the shared manipulator to every listed moby of the same class as m. */

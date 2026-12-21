@@ -170,52 +170,38 @@ extern void   update_entity(void *) __asm__("FUN_L00_00250df8");
 
 char *activate_smaller_amoeboid(void *source_moby) __asm__("FUN_L01_002ef350");
 
-extern int amoeboid_first_movement_particle_spawn_gate_modulus_plus_one_gp __asm__("D_L01_001619E0")
-    __attribute__((sda));
-extern int
-    amoeboid_second_movement_particle_spawn_gate_modulus_plus_one_gp __asm__("D_L01_001619E4")
-        __attribute__((sda));
-extern float amoeboid_movement_particle_max_spawn_radius_gp __asm__("D_L01_001619E8")
-    __attribute__((sda));
-extern float amoeboid_first_movement_particle_base_scale_max_gp __asm__("D_L01_001619B8")
-    __attribute__((sda));
+int amoeboid_first_movement_particle_spawn_gate_modulus_plus_one_gp __asm__("D_L01_001619E0") =
+    0x14;
+int amoeboid_second_movement_particle_spawn_gate_modulus_plus_one_gp __asm__("D_L01_001619E4") = 5;
+float amoeboid_movement_particle_max_spawn_radius_gp __asm__("D_L01_001619E8") = 0.1f;
+float amoeboid_first_movement_particle_base_scale_max_gp __asm__("D_L01_001619B8") = 1.0f;
 
-extern int amoeboid_first_movement_particle_lifetime_min_gp __asm__("D_L01_001619C0")
-    __attribute__((sda));
-extern int amoeboid_first_movement_particle_lifetime_max_gp __asm__("D_L01_001619C4")
-    __attribute__((sda));
+int amoeboid_first_movement_particle_lifetime_min_gp __asm__("D_L01_001619C0") = 0x78;
+int amoeboid_first_movement_particle_lifetime_max_gp __asm__("D_L01_001619C4") = 0xb4;
 
-extern float amoeboid_second_movement_particle_base_scale_max_gp __asm__("D_L01_001619D0")
-    __attribute__((sda));
+float amoeboid_second_movement_particle_base_scale_max_gp __asm__("D_L01_001619D0") = 3.5f;
 
-extern int amoeboid_second_movement_particle_lifetime_min_gp __asm__("D_L01_001619D8")
-    __attribute__((sda));
-extern int amoeboid_second_movement_particle_lifetime_max_gp __asm__("D_L01_001619DC")
-    __attribute__((sda));
+int amoeboid_second_movement_particle_lifetime_min_gp __asm__("D_L01_001619D8") = 0x78;
+int amoeboid_second_movement_particle_lifetime_max_gp __asm__("D_L01_001619DC") = 0xb4;
 extern void
 spawn_type_52_particle(float *, float, float, int, int, int) __asm__("FUN_L01_00287158");
 
-extern s32 amoeboid_burst_group_count_gp __asm__("D_L01_001619EC") __attribute__((sda));
-extern s32 amoeboid_burst_sparks_per_group_gp __asm__("D_L01_001619F0") __attribute__((sda));
-extern f32 amoeboid_burst_group_position_jitter_bound_gp __asm__("D_L01_001619F4")
-    __attribute__((sda));
-extern f32 amoeboid_burst_spark_position_jitter_bound_gp __asm__("D_L01_001619F8")
-    __attribute__((sda));
-extern f32 amoeboid_burst_spark_velocity_jitter_bound_gp __asm__("D_L01_001619FC")
-    __attribute__((sda));
-extern f32 amoeboid_burst_radial_speed_min_gp __asm__("D_L01_00161A00") __attribute__((sda));
-extern f32 amoeboid_burst_radial_speed_max_gp __asm__("D_L01_00161A04") __attribute__((sda));
-extern f32 amoeboid_burst_vertical_speed_min_gp __asm__("D_L01_00161A08") __attribute__((sda));
-extern f32 amoeboid_burst_vertical_speed_max_gp __asm__("D_L01_00161A0C") __attribute__((sda));
-extern f32 amoeboid_burst_downward_velocity_adjustment_factor_gp __asm__("D_L01_00161A10")
-    __attribute__((sda));
+s32        amoeboid_burst_group_count_gp __asm__("D_L01_001619EC") = 0x14;
+s32        amoeboid_burst_sparks_per_group_gp __asm__("D_L01_001619F0") = 0xa;
+f32        amoeboid_burst_group_position_jitter_bound_gp __asm__("D_L01_001619F4") = 0.5f;
+f32        amoeboid_burst_spark_position_jitter_bound_gp __asm__("D_L01_001619F8") = 0.2f;
+f32        amoeboid_burst_spark_velocity_jitter_bound_gp __asm__("D_L01_001619FC") = 0.5f;
+f32        amoeboid_burst_radial_speed_min_gp __asm__("D_L01_00161A00") = 1.0f;
+f32        amoeboid_burst_radial_speed_max_gp __asm__("D_L01_00161A04") = 8.0f;
+f32        amoeboid_burst_vertical_speed_min_gp __asm__("D_L01_00161A08") = 2.0f;
+f32        amoeboid_burst_vertical_speed_max_gp __asm__("D_L01_00161A0C") = 6.0f;
+f32        amoeboid_burst_downward_velocity_adjustment_factor_gp __asm__("D_L01_00161A10") = 2e+01f;
 extern f32 D_L01_00161A14 __attribute__((sda));
 extern f32 D_L01_00161A18 __attribute__((sda));
 
-extern s32 amoeboid_burst_spark_header_frame_count_gp __asm__("D_L01_00161A2C")
-    __attribute__((sda));
+s32 amoeboid_burst_spark_header_frame_count_gp __asm__("D_L01_00161A2C") = 0xa;
 
-extern s32 amoeboid_burst_spark_duration_base_gp __asm__("D_L01_00161A34") __attribute__((sda));
+s32        amoeboid_burst_spark_duration_base_gp __asm__("D_L01_00161A34") = 0xa;
 extern f32 amoeboid_burst_input_motion_scale_max_gp __asm__("D_L01_00161A38") __attribute__((sda));
 
 extern f32  D_0015ED70;
@@ -225,6 +211,19 @@ extern f32  FUN_00220e20(f32) __asm__("FUN_001f96b0");
 extern int process_moby_suck_cannon_suction(void *) __asm__("FUN_L00_002db8f8");
 
 void large_amoeboid_update(unsigned char *moby) __asm__("FUN_L01_002edca0");
+
+float large_amoeboid_path_lunge_distance_threshold_gp = 2.5f;
+int   amoeboid_first_movement_particle_header_and_data_value_gp = 0x30002028;
+int   amoeboid_first_movement_particle_data_value_gp = 0x2020;
+float amoeboid_first_movement_particle_secondary_sample_max_gp = 2.0f;
+int   amoeboid_second_movement_particle_header_and_data_value_gp = 0x20002020;
+int   amoeboid_second_movement_particle_data_value_gp = 0x2030;
+float amoeboid_second_movement_particle_secondary_sample_max_gp = 4.5f;
+s32   amoeboid_burst_spark_spawn_color_randomization_start_gp = 0x8000eeee;
+s32   amoeboid_burst_spark_secondary_color_randomization_start_gp = 0xffee;
+s32   amoeboid_burst_spark_spawn_color_randomization_end_gp = 0x8000ff90;
+s32   amoeboid_burst_spark_secondary_color_randomization_end_gp = 0xffee;
+s32   amoeboid_burst_downward_velocity_adjustment_frames_gp = 0x1e;
 
 /* Moby classes 572, 865, 866 */
 void large_amoeboid_update(unsigned char *moby) {

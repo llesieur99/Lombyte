@@ -13,7 +13,6 @@ struct Glyph {
 };
 
 #include "rnc/ui/text/font_palette.h"
-#include "sda.h"
 
 void process_bgm_display_text_event(u64           color,
                                     u8           *s,
@@ -116,7 +115,3 @@ void process_bgm_display_text_event(u64           color,
 
 extern __typeof__(process_bgm_display_text_event) func_001F6638
     __attribute__((alias("FUN_001f6638")));
-
-u32 D_0018CAF8_lui[10] __asm__("D_0018CAF8") NOT_SDA = {
-#include "data_inc/D_0018CAF8.inc"
-};

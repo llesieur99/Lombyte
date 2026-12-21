@@ -36,7 +36,3 @@ void sound_stop_all_sounds(void) {
 }
 
 extern __typeof__(sound_stop_all_sounds) func_0022DCD0 __attribute__((alias("FUN_0022dcd0")));
-
-u32 D_0013F270[24] = {0};
-
-u32 D_0013F2D0[4] = {0};

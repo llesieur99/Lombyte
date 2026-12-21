@@ -53,5 +53,3 @@ extern __typeof__(build_pause_item_list) func_002215F8 __attribute__((alias("FUN
 Item0A pause_item_list_entries[15] = {0};
 
 int pause_item_variant_values[15] = {0};
-
-u32 D_001D61B4 NOT_SDA = 0;

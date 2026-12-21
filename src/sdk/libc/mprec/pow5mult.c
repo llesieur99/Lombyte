@@ -130,21 +130,3 @@ _Bigint *_pow5mult(struct _reent *bigint_context, _Bigint *accumulator, s32 k) {
     }
     return accumulator;
 }
-
-const u32 D_001523C4 __attribute__((section(".rodata"))) = 0;
-
-const u32 D_001523C8[50] __attribute__((section(".rodata"))) = {
-#include "data_inc/D_001523C8.inc"
-};
-
-const u32 D_00152490[2] __attribute__((section(".rodata"))) = {
-#include "data_inc/D_00152490.inc"
-};
-
-const u32 D_00152498[6] __attribute__((section(".rodata"))) = {
-#include "data_inc/D_00152498.inc"
-};
-
-const u32 D_001524B0[12] __attribute__((section(".rodata"))) = {
-#include "data_inc/D_001524B0.inc"
-};

@@ -48,20 +48,3 @@ void snd_bank_load_from_ee_cb(s32 cmd, s32 callback_address, s64 callback_user_d
 }
 
 extern __typeof__(snd_bank_load_from_ee_cb) func_0012E088 __attribute__((alias("FUN_0012e088")));
-
-const u8  D_00153F19 __attribute__((section(".rodata"))) = 0;
-const u16 D_00153F1A __attribute__((section(".rodata"))) = 0;
-const u32 D_00153F1C __attribute__((section(".rodata"))) = 0;
-
-const struct {
-    char m0[48];
-    char m30[32];
-    char m50[60];
-    u32  m8C[1];
-    char m90[52];
-    u32  mC4[1];
-    char mC8[36];
-    u32  mEC[1];
-} D_00153F20 __attribute__((section(".rodata"))) = {
-#include "data_inc/D_00153F20.inc"
-};

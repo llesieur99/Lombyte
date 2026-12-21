@@ -111,28 +111,24 @@ extern char        *active_mobies[] __asm__("D_L00_001ABA00");
 extern u8           D_L00_001DB5C0[];
 extern CollisionHit coll_hit __asm__("D_L00_00173E40");
 extern float        D_L00_00161594 __attribute__((sda));
-extern float beam_target_hero_heading_error_limit __asm__("D_L00_00161598") __attribute__((sda));
-extern float beam_target_camera_heading_error_limit __asm__("D_L00_0016159C") __attribute__((sda));
-extern float D_L00_001615A0 __attribute__((sda));
-extern float primary_beam_wave_start_amplitude __asm__("D_L00_001615A4") __attribute__((sda));
-extern float primary_beam_wave_end_amplitude __asm__("D_L00_001615A8") __attribute__((sda));
-extern float primary_beam_wave_phase_advance __asm__("D_L00_001615B0") __attribute__((sda));
-extern float secondary_beam_wave_phase_retreat __asm__("D_L00_001615B8") __attribute__((sda));
-extern float D_L00_001615BC __attribute__((sda));
-extern float secondary_beam_vertical_wave_envelope_amplitude __asm__("D_L00_001615C0")
-    __attribute__((sda));
-extern float secondary_beam_horizontal_wave_amplitude __asm__("D_L00_001615C4")
-    __attribute__((sda));
-extern float secondary_beam_vertical_envelope_phase_advance __asm__("D_L00_001615CC")
-    __attribute__((sda));
+float               beam_target_hero_heading_error_limit __asm__("D_L00_00161598") = 0.7853982f;
+float               beam_target_camera_heading_error_limit __asm__("D_L00_0016159C") = 0.55850536f;
+extern float        D_L00_001615A0 __attribute__((sda));
+float               primary_beam_wave_start_amplitude __asm__("D_L00_001615A4") = 0.03f;
+float               primary_beam_wave_end_amplitude __asm__("D_L00_001615A8") = 0.03f;
+float               primary_beam_wave_phase_advance __asm__("D_L00_001615B0") = 0.34906584f;
+float               secondary_beam_wave_phase_retreat __asm__("D_L00_001615B8") = 0.80285144f;
+extern float        D_L00_001615BC __attribute__((sda));
+float        secondary_beam_vertical_wave_envelope_amplitude __asm__("D_L00_001615C0") = 0.8f;
+float        secondary_beam_horizontal_wave_amplitude __asm__("D_L00_001615C4") = 0.5f;
+float        secondary_beam_vertical_envelope_phase_advance __asm__("D_L00_001615CC") = 0.05236f;
 extern float D_L00_001615D0 __attribute__((sda));
 extern float primary_beam_vertical_jitter_range_start __asm__("D_L00_001615E4")
     __attribute__((sda));
-extern float primary_beam_vertical_jitter_range_end __asm__("D_L00_001615E8") __attribute__((sda));
+float        primary_beam_vertical_jitter_range_end __asm__("D_L00_001615E8") = 0.1f;
 extern int   D_L00_001615F8 __attribute__((sda));
-extern float beam_origin_particle_direction_scale __asm__("D_L00_00161628") __attribute__((sda));
-extern float beam_target_camera_alignment_score_weight __asm__("D_L00_0016162C")
-    __attribute__((sda));
+float        beam_origin_particle_direction_scale __asm__("D_L00_00161628") = 0.09f;
+float        beam_target_camera_alignment_score_weight __asm__("D_L00_0016162C") = 1.5f;
 extern short D_L00_00161658[] MACRO_ADDR;
 extern short D_L00_00161668[] MACRO_ADDR;
 extern short D_L00_00161670[] MACRO_ADDR;
@@ -140,28 +136,23 @@ extern s16   D_L00_00161660;
 extern Vec4  arc_points[4][5] __asm__("D_L00_001DBA20");
 extern Vec4  zero_vector_macro __asm__("D_L00_0015F580") MACRO_ADDR;
 extern f32   beam_first_pass_texture_u_offset_gp __asm__("D_L00_001615EC") __attribute__((sda));
-extern f32 beam_first_pass_texture_u_scroll_speed_gp __asm__("D_L00_001615F0") __attribute__((sda));
-extern s32 primary_beam_first_pass_alpha_gp __asm__("D_L00_001615D4") __attribute__((sda));
-extern s32 primary_beam_second_pass_alpha_gp __asm__("D_L00_001615DC") __attribute__((sda));
-extern f32 beam_and_arc_first_pass_half_width_gp __asm__("D_L00_001615FC") __attribute__((sda));
-extern f32 primary_beam_second_pass_half_width_gp __asm__("D_L00_00161600") __attribute__((sda));
-extern f32 primary_beam_second_pass_segment_extension_factor_gp __asm__("D_L00_00161630")
-    __attribute__((sda));
-extern s32 secondary_beam_first_pass_alpha_gp __asm__("D_L00_00161604") __attribute__((sda));
-extern s32 secondary_beam_second_pass_alpha_gp __asm__("D_L00_00161608") __attribute__((sda));
-extern f32 D_L00_0016160C __attribute__((sda));
-extern f32 secondary_beam_and_arc_second_pass_half_width_gp __asm__("D_L00_00161610")
-    __attribute__((sda));
-extern f32 secondary_beam_second_pass_segment_extension_factor_gp __asm__("D_L00_00161634")
-    __attribute__((sda));
+f32          beam_first_pass_texture_u_scroll_speed_gp __asm__("D_L00_001615F0") = 0.3f;
+s32          primary_beam_first_pass_alpha_gp __asm__("D_L00_001615D4") = 0x80;
+s32          primary_beam_second_pass_alpha_gp __asm__("D_L00_001615DC") = 0x40;
+f32          beam_and_arc_first_pass_half_width_gp __asm__("D_L00_001615FC") = 0.05f;
+f32          primary_beam_second_pass_half_width_gp __asm__("D_L00_00161600") = 0.4f;
+f32          primary_beam_second_pass_segment_extension_factor_gp __asm__("D_L00_00161630") = 0.9f;
+s32          secondary_beam_first_pass_alpha_gp __asm__("D_L00_00161604") = 0x10;
+s32          secondary_beam_second_pass_alpha_gp __asm__("D_L00_00161608") = 0x20;
+extern f32   D_L00_0016160C __attribute__((sda));
+f32          secondary_beam_and_arc_second_pass_half_width_gp __asm__("D_L00_00161610") = 0.3f;
+f32 secondary_beam_second_pass_segment_extension_factor_gp __asm__("D_L00_00161634") = 0.1f;
 extern unsigned int D_L00_001615F8_gp __asm__("D_L00_001615F8") __attribute__((sda));
 extern char         D_0013F5E0[];
 extern unsigned int l00_beam_anchor_first_pass_vertex_color __asm__("D_L00_00161640")
     __attribute__((sda));
-extern float beam_anchor_first_pass_base_corner_scale_gp __asm__("D_L00_00161648")
-    __attribute__((sda));
-extern float beam_anchor_second_pass_base_corner_scale_gp __asm__("D_L00_0016164C")
-    __attribute__((sda));
+float           beam_anchor_first_pass_base_corner_scale_gp __asm__("D_L00_00161648") = 0.1f;
+float           beam_anchor_second_pass_base_corner_scale_gp __asm__("D_L00_0016164C") = 0.35f;
 extern V_2bb0b0 D_L00_001DB560[] NOT_SDA;
 extern UV       D_L00_001DB5A0[] NOT_SDA;
 extern float    frame_scale_macro __asm__("D_0015ED60") MACRO_ADDR;
@@ -900,6 +891,10 @@ V_2bb0b0 D_L18_001D03E0 = {
 UV D_L18_001D0420 NOT_SDA = {0};
 
 void build_beam_and_arc_points(struct Moby *o) __asm__("FUN_L00_002b94d0");
+
+int beam_and_arc_first_pass_base_vertex_color_gp = 0x7f7f7f;
+int beam_and_arc_first_pass_texture_index_gp = 0xe;
+int beam_and_arc_second_pass_texture_index_gp = 0x10;
 
 void build_beam_and_arc_points(struct Moby *beam_owner_moby) {
     Vec4 target0, target1;

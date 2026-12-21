@@ -98,30 +98,22 @@ extern KillFlags_4BE8 l08_bolt_pickup_collection_marks_by_save_id __asm__("D_L08
 extern KillFlags_4BE8
     l08_bolt_pickup_mission_gated_collection_marks_by_save_id __asm__("D_L08_001BBA30");
 extern struct Moby *D_L08_0015FFDC;
-extern float l08_bolt_pickup_collection_target_speed __asm__("D_L08_00161C88") __attribute__((sda));
-extern float l08_bolt_pickup_collection_acceleration __asm__("D_L08_00161C8C") __attribute__((sda));
-extern float l08_bolt_pickup_collection_launch_spin_speed_degrees __asm__("D_L08_00161C94")
-    __attribute__((sda));
-extern float l08_bolt_pickup_detached_fall_spin_speed_degrees __asm__("D_L08_00161C98")
-    __attribute__((sda));
-extern float l08_bolt_pickup_default_surface_roll_speed_degrees __asm__("D_L08_00161CA0")
-    __attribute__((sda));
-extern float l08_five_bolt_pickup_surface_orbit_speed_degrees __asm__("D_L08_00161CA4")
-    __attribute__((sda));
-extern float l08_ten_bolt_pickup_surface_orbit_speed_degrees __asm__("D_L08_00161CAC")
-    __attribute__((sda));
+float               l08_bolt_pickup_collection_target_speed __asm__("D_L08_00161C88") = 64.0f;
+float               l08_bolt_pickup_collection_acceleration __asm__("D_L08_00161C8C") = 24.0f;
+float l08_bolt_pickup_collection_launch_spin_speed_degrees __asm__("D_L08_00161C94") = 7.2e+02f;
+float l08_bolt_pickup_detached_fall_spin_speed_degrees __asm__("D_L08_00161C98") = 1.8e+02f;
+float l08_bolt_pickup_default_surface_roll_speed_degrees __asm__("D_L08_00161CA0") = -9e+01f;
+float l08_five_bolt_pickup_surface_orbit_speed_degrees __asm__("D_L08_00161CA4") = 1e+02f;
+float l08_ten_bolt_pickup_surface_orbit_speed_degrees __asm__("D_L08_00161CAC") = 5e+01f;
 extern float D_L08_00161CB4_gp __asm__("D_L08_00161CB4") __attribute__((sda));
 extern float D_L08_00161CB8;
 extern float D_L08_00161CBC_gp __asm__("D_L08_00161CBC") __attribute__((sda));
-extern float l08_bolt_pickup_surface_return_base_duration __asm__("D_L08_00161CD0")
-    __attribute__((sda));
+float        l08_bolt_pickup_surface_return_base_duration __asm__("D_L08_00161CD0") = 42.0f;
 extern float FUN_L04_001f1978(float);
 extern float step_angle_toward_target(float *, float, float, int) __asm__("FUN_L00_0025bc00");
-extern int   l08_bolt_pickup_collection_scale_fade_enabled __asm__("D_L08_00161CC4")
-    __attribute__((sda));
-extern int l08_bolt_pickup_initial_rotating_quad_color __asm__("D_L08_00161CCC")
-    __attribute__((sda));
-extern int l08_bolt_pickup_last_collection_sound_frame __asm__("D_L08_00161CD4")
+int          l08_bolt_pickup_collection_scale_fade_enabled __asm__("D_L08_00161CC4") = 1;
+int          l08_bolt_pickup_initial_rotating_quad_color __asm__("D_L08_00161CCC") = 0x808080;
+extern int   l08_bolt_pickup_last_collection_sound_frame __asm__("D_L08_00161CD4")
     __attribute__((sda));
 extern int collision_line(void *, void *, int, int, int) __asm__("FUN_001efa68");
 extern int coll_sphere(float, void *, int, void *) __asm__("FUN_L00_001f0d60");
@@ -149,29 +141,20 @@ void        update_batalia_bolt_pickup(struct Moby *moby) __asm__("FUN_L08_002e3
 /* aims a turret: builds its barrel frame from the base rotation, yaw and pitch, writes the barrel rotation
  * and the muzzle point (offset per turret class) */
 /* Ported from rac1-decomp (src/overlays/l08_batalia/vendor_002E0258.c: func_L08_002E6208), where it is exact; names translated to the US level program. */
-extern float bolt_pickup_default_surface_base_tilt_degrees_gp __asm__("D_L08_00161C64")
-    __attribute__((sda));
-extern float bolt_pickup_default_surface_planar_offset_per_scale_gp __asm__("D_L08_00161C7C")
-    __attribute__((sda));
-extern float five_bolt_pickup_surface_planar_offset_per_scale_gp __asm__("D_L08_00161C80")
-    __attribute__((sda));
-extern float ten_bolt_pickup_surface_normal_offset_per_scale_gp __asm__("D_L08_00161C78")
-    __attribute__((sda));
+float bolt_pickup_default_surface_base_tilt_degrees_gp __asm__("D_L08_00161C64") = 12.0f;
+float bolt_pickup_default_surface_planar_offset_per_scale_gp __asm__("D_L08_00161C7C") = 0.2f;
+float five_bolt_pickup_surface_planar_offset_per_scale_gp __asm__("D_L08_00161C80") = 0.02f;
+float ten_bolt_pickup_surface_normal_offset_per_scale_gp __asm__("D_L08_00161C78") = 0.45f;
 extern float D_L08_00161CB8 __attribute__((sda));
 extern float D_L08_00161CBC __attribute__((sda));
-extern float ten_bolt_pickup_surface_planar_offset_per_scale_gp __asm__("D_L08_00161C84")
-    __attribute__((sda));
-extern float five_bolt_pickup_surface_base_tilt_degrees_gp __asm__("D_L08_00161C68")
-    __attribute__((sda));
-extern float ten_bolt_pickup_surface_base_tilt_degrees_gp __asm__("D_L08_00161C6C")
-    __attribute__((sda));
+float        ten_bolt_pickup_surface_planar_offset_per_scale_gp __asm__("D_L08_00161C84") = 0.3f;
+float        five_bolt_pickup_surface_base_tilt_degrees_gp __asm__("D_L08_00161C68") = 45.0f;
+float        ten_bolt_pickup_surface_base_tilt_degrees_gp __asm__("D_L08_00161C6C") = 2e+01f;
 extern float D_L08_00161CB4 __attribute__((sda));
-extern float bolt_pickup_default_surface_normal_offset_per_scale_gp __asm__("D_L08_00161C70")
-    __attribute__((sda));
-extern float five_bolt_pickup_surface_normal_offset_per_scale_gp __asm__("D_L08_00161C74")
-    __attribute__((sda));
-void compute_batalia_bolt_pickup_surface_pose(
-    struct Moby *moby, float *out, float *output_euler_angles) __asm__("FUN_L08_002e4e90");
+float bolt_pickup_default_surface_normal_offset_per_scale_gp __asm__("D_L08_00161C70") = 0.18f;
+float five_bolt_pickup_surface_normal_offset_per_scale_gp __asm__("D_L08_00161C74") = 0.3f;
+void  compute_batalia_bolt_pickup_surface_pose(
+     struct Moby *moby, float *out, float *output_euler_angles) __asm__("FUN_L08_002e4e90");
 
 typedef struct {
     s64 vertices[4];
@@ -185,6 +168,9 @@ extern void draw_geometry_quad_5188(void *, void *, void *, u64, int) __asm__("F
 
 extern char D_L08_0016D240[] NOT_SDA;
 void        draw_batalia_bolt_pickup_rotating_quad(struct Moby *moby) __asm__("FUN_L08_002e5188");
+
+float bolt_pickup_quad_center_offset_along_moby_e0 = 0.15f;
+float bolt_pickup_quad_center_offset_along_moby_c0 = 0.17f;
 
 void update_batalia_bolt_pickup(struct Moby *moby) {
     enum {
@@ -876,3 +862,11 @@ void draw_batalia_bolt_pickup_rotating_quad(struct Moby *moby) {
         quad.vertices, quad.texture_coordinates, quad.colors, get_effect_texture(0x13), 1);
     vu1_add_g_sregister(0x42, 0x8000000044LL);
 }
+
+float bolt_pickup_default_surface_orbit_speed_degrees = 5e+01f;
+
+float five_bolt_pickup_surface_roll_speed_degrees = -1e+02f;
+
+float ten_bolt_pickup_surface_roll_speed_degrees = -5e+01f;
+
+int bolt_pickup_rotating_quad_enabled = 1;

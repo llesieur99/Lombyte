@@ -76,9 +76,9 @@ extern Pair_2c26c8 D_L09_001613D0 NOT_SDA;
 
 #include "rnc/overlay/l09/mobys/airship_part_globals.h"
 
-extern int airship_part_low_altitude_effect_count_gp __asm__("D_L09_00161368") __attribute__((sda));
-extern int D_L09_0016136C __attribute__((sda));
-extern int D_L09_00161370 __attribute__((sda));
+int          airship_part_low_altitude_effect_count_gp __asm__("D_L09_00161368") = 0x32;
+extern int   D_L09_0016136C __attribute__((sda));
+extern int   D_L09_00161370 __attribute__((sda));
 extern float D_L09_00161374 __attribute__((sda));
 extern float D_L09_00161378 __attribute__((sda));
 extern float D_L09_0016137C __attribute__((sda));
@@ -91,15 +91,12 @@ extern float D_L09_00161394 __attribute__((sda));
 
 #include "rnc/overlay/l09/mobys/airship_part_data/update_airship_part_3.h"
 
-extern float airship_part_initial_tumble_x_speed_limit_degrees_gp __asm__("D_L09_001613B0")
-    __attribute__((sda));
-extern float airship_part_initial_tumble_y_speed_limit_degrees_gp __asm__("D_L09_001613B4")
-    __attribute__((sda));
+float airship_part_initial_tumble_x_speed_limit_degrees_gp __asm__("D_L09_001613B0") = 18.0f;
+float airship_part_initial_tumble_y_speed_limit_degrees_gp __asm__("D_L09_001613B4") = 18.0f;
 
 #include "rnc/overlay/l09/mobys/airship_part_data/update_airship_part_2.h"
 
-extern float airship_hull_breakup_wait_x_rotation_speed_degrees_gp __asm__("D_L09_001613BC")
-    __attribute__((sda));
+float airship_hull_breakup_wait_x_rotation_speed_degrees_gp __asm__("D_L09_001613BC") = 1.0f;
 
 #include "rnc/overlay/l09/mobys/airship_part_data/airship_part_update.h"
 #include "rnc/globals.h"
@@ -117,6 +114,16 @@ char *spawn_airship_part(struct Moby *rotation_source_moby,
 char *find_nearest_moby_by_class(void  *search_position,
                                  int    type,
                                  float *nearest_distance_out) __asm__("FUN_L09_002c2610");
+
+float airship_part_initial_downward_acceleration_range_start_gp = 4.2f;
+float airship_part_initial_downward_acceleration_range_end_gp = 6.2f;
+float airship_part_downward_acceleration_override_range_start_gp = 1.0f;
+float airship_part_downward_acceleration_override_range_end_gp = 2.5f;
+float airship_part_breakup_offset_velocity_scale_gp = 3.0f;
+float airship_part_breakup_away_from_hero_speed_gp = 3.0f;
+float airship_part_breakup_away_from_hero_speed_override_gp = 3.3f;
+int   airship_part_breakup_delay_range_start_gp = 0xa;
+int   airship_part_breakup_delay_range_end_gp = 0x32;
 
 char *spawn_airship_part(struct Moby *rotation_source_moby,
                          char        *spawn_reference_position,

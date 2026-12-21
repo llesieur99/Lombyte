@@ -58,19 +58,18 @@ extern float approach_value(float *, float, float) __asm__("FUN_00213ed8");
 
 #include "rnc/overlay/l16/mobys/path_walker_globals.h"
 
-extern float path_walker_gap_range_start_gp __asm__("D_L16_00161E68") __attribute__((sda));
-extern float path_walker_gap_range_end_gp __asm__("D_L16_00161E6C") __attribute__((sda));
-extern float path_walker_speed_range_start_gp __asm__("D_L16_00161E70") __attribute__((sda));
-extern float path_walker_speed_range_end_gp __asm__("D_L16_00161E74") __attribute__((sda));
-extern float path_walker_speed_approach_acceleration_gp __asm__("D_L16_00161E78")
-    __attribute__((sda));
-extern float path_walker_height_range_start_gp __asm__("D_L16_00161E7C") __attribute__((sda));
-extern float path_walker_height_range_end_gp __asm__("D_L16_00161E80") __attribute__((sda));
-extern float path_walker_reposition_advance_rate_gp __asm__("D_L16_00161E8C") __attribute__((sda));
-extern int   path_walker_draw_distance_gp __asm__("D_L16_00161E90") __attribute__((sda));
-extern int   allocate_voice_for_target_entry(int, int, int) __asm__("FUN_0022da68");
-void         emit_path_walker_particle(unsigned char *source_moby,
-                                       void          *previous_position) __asm__("FUN_L16_002e7a30");
+float      path_walker_gap_range_start_gp __asm__("D_L16_00161E68") = 3.0f;
+float      path_walker_gap_range_end_gp __asm__("D_L16_00161E6C") = 6.0f;
+float      path_walker_speed_range_start_gp __asm__("D_L16_00161E70") = 5.0f;
+float      path_walker_speed_range_end_gp __asm__("D_L16_00161E74") = 15.0f;
+float      path_walker_speed_approach_acceleration_gp __asm__("D_L16_00161E78") = 1e+01f;
+float      path_walker_height_range_start_gp __asm__("D_L16_00161E7C") = 4.25f;
+float      path_walker_height_range_end_gp __asm__("D_L16_00161E80") = -4.25f;
+float      path_walker_reposition_advance_rate_gp __asm__("D_L16_00161E8C") = 1e+02f;
+int        path_walker_draw_distance_gp __asm__("D_L16_00161E90") = 0xfa;
+extern int allocate_voice_for_target_entry(int, int, int) __asm__("FUN_0022da68");
+void       emit_path_walker_particle(unsigned char *source_moby,
+                                     void          *previous_position) __asm__("FUN_L16_002e7a30");
 
 extern void emit_path_walker_particle(unsigned char *, void *) __asm__("FUN_L16_002e7a30");
 void        initialize_path_walker_group(struct Moby *moby) __asm__("FUN_L16_002e7ba0");
@@ -201,14 +200,11 @@ extern char D_L16_001671C0[];
 extern void
 func_L00_0026DD70_emit(void *, void *, int, int, float, int) __asm__("FUN_L00_0026ced0");
 
-int          l16_path_walker_particle_initial_color __asm__("D_L16_00161E98") = 0x60d0d080;
-int          D_L16_00161E9C = 0x801000;
-extern float path_walker_particle_movement_velocity_scale_gp __asm__("D_L16_00161EA0")
-    __attribute__((sda));
-extern float path_walker_particle_random_velocity_scale_gp __asm__("D_L16_00161EA4")
-    __attribute__((sda));
-extern float path_walker_particle_target_scalar_scale_gp __asm__("D_L16_00161EA8")
-    __attribute__((sda));
+int   l16_path_walker_particle_initial_color __asm__("D_L16_00161E98") = 0x60d0d080;
+int   D_L16_00161E9C = 0x801000;
+float path_walker_particle_movement_velocity_scale_gp __asm__("D_L16_00161EA0") = 0.4f;
+float path_walker_particle_random_velocity_scale_gp __asm__("D_L16_00161EA4") = 1.0f;
+float path_walker_particle_target_scalar_scale_gp __asm__("D_L16_00161EA8") = 1.5f;
 
 void emit_path_walker_particle(unsigned char *source_moby, void *previous_position) {
     float input[4];
@@ -262,9 +258,8 @@ typedef struct {
     short          sound;
 } L16WalkerData;
 
-extern char *D_L16_0015FFD8;
-extern float path_walker_initial_scale_multiplier __asm__("D_L16_00161E94")
-    __attribute__((sda)); /* no foreign declaration */
+extern char  *D_L16_0015FFD8;
+float         path_walker_initial_scale_multiplier __asm__("D_L16_00161E94") = 1.5f;
 extern short *D_L16_001ABCC0[];
 
 void initialize_path_walker_group(struct Moby *moby) {

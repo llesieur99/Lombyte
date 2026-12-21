@@ -1,6 +1,5 @@
 #include "types.h"
 #include "rnc/rendering/tex_remap.h"
-#include "sda.h"
 
 struct Tfrag {
     u32 tex0;
@@ -45,7 +44,3 @@ void patch_tfrag_gifs(void) {
 }
 
 extern __typeof__(patch_tfrag_gifs) func_00233308 __attribute__((alias("FUN_00233308")));
-
-u32 D_001E0F00_lui[256] __asm__("D_001E0F00") NOT_SDA = {0};
-
-u32 D_001E1300[256] = {0};

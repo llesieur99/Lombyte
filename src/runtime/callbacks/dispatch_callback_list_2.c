@@ -1,7 +1,6 @@
 #include "types.h"
 #include "rnc/data_labels.h"
 #include "rnc/rendering/render_globals.h"
-#include "sda.h"
 
 extern void (*draw_callback3_funcs[])(s32) __asm__("D_0018DF40");
 extern s32 draw_callback3_args[] __asm__("D_0018E040");
@@ -16,7 +15,3 @@ void dispatch_callback_list_2(void) {
 }
 
 extern __typeof__(dispatch_callback_list_2) func_001F46C8 __attribute__((alias("FUN_001f46c8")));
-
-u32 D_0018DF40_lui[64] __asm__("D_0018DF40") NOT_SDA = {0};
-
-u32 D_0018E040_lui[64] __asm__("D_0018E040") NOT_SDA = {0};

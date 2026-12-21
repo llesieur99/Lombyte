@@ -100,5 +100,3 @@ s32 vi_buf_add_dma(ViBuf *input_fifo) {
 }
 
 extern s32 func_0023BF70(ViBuf *f) __attribute__((alias("FUN_0023bf70")));
-
-const u32 D_001E8B34 __attribute__((section(".rodata"))) = 0;

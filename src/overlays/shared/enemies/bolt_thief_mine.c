@@ -72,6 +72,8 @@ extern void explode_ff640(struct Moby *,
 /* Floating mine: spins and pulses (and bobs in level 16); blows up on a hit and respawns once out of view. */
 void bolt_thief_mine_update(struct Moby *moby) __asm__("FUN_L14_002ff640");
 
+float floating_mine_glow_phase_step_gp = 0.05235988f;
+
 /* Moby class 933 */
 void bolt_thief_mine_update(struct Moby *moby) {
     enum {

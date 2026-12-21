@@ -940,132 +940,129 @@ OVERLAY_SN_UNITS = {
 # link fails when the section is not SIZE bytes.  Both the assembly-backed and
 # the promoted (normalized) unit names resolve to the same retail bytes.
 RODATA_OVERLAYS = {
-    "game/startlevel": (0x1E76C0, 0xE8640, 24),
-    "rendering/frame/initialize_level_render_state": (0x1E76D8, 0xE8658, 88),
-    "rendering/lights/detach_point_light": (0x1E7B50, 0xE8AD0, 400),
-    "mobys/create_moby": (0x1E83C0, 0xE9340, 64),
-    "rendering/mobys/draw_mobys": (0x1E8400, 0xE9380, 224),
-    "rendering/texture/dma_shrub_textures": (0x1E88D0, 0xE9850, 32),
+    "game/startlevel": (0x1E76C0, 0xE8640, 23),
+    "rendering/frame/initialize_level_render_state": (0x1E76D8, 0xE8658, 80),
+    "rendering/lights/detach_point_light": (0x1E7B50, 0xE8AD0, 105),
+    "mobys/create_moby": (0x1E83C0, 0xE9340, 57),
+    "rendering/mobys/draw_mobys": (0x1E8400, 0xE9380, 35),
+    "rendering/texture/dma_shrub_textures": (0x1E88D0, 0xE9850, 24),
     "rendering/texture/dma_tfrag_textures": (0x1E89B0, 0xE9930, 24),
-    "rendering/texture/dma_tie_textures": (0x1E8A50, 0xE99D0, 32),
-    "ui/text/copy_text_to_shared_buffer": (0x1E7AA8, 0xE8A28, 56),  # "(Message too long)"
-    "_dtoa_r": (0x152310, 0x53290, 96),  # Infinity/NaN/0 strings, f64 literals, switch table
+    "rendering/texture/dma_tie_textures": (0x1E8A50, 0xE99D0, 22),
+    "ui/text/copy_text_to_shared_buffer": (0x1E7AA8, 0xE8A28, 19),  # "(Message too long)"
+    "_dtoa_r": (0x152310, 0x53290, 88),  # Infinity/NaN/0 strings, f64 literals, switch table
     # _getpic's switch emits a 5-entry jump table (0x14 bytes) that retail
     # stored at 0x153AA0 inside core_rdata; the expected object references it
     # as the splat symbol jtbl_00153AA0, so the compiled .rodata must land at
     # the same VMA/file offset for the relocations to resolve content-equal.
-    "_getpic": (0x153AA0, 0x54A20, 24),
-    "sdk/libc/locale/_localeconv_r": (0x152370, 0x532F0, 72),  # the C locale lconv and its strings
-    "sdk/libc/mprec/pow5mult": (0x1523B8, 0x53338, 296),  # small_powers_of_five
+    "_getpic": (0x153AA0, 0x54A20, 20),
+    "sdk/libc/locale/_localeconv_r": (0x152370, 0x532F0, 58),  # the C locale lconv and its strings
+    "sdk/libc/mprec/pow5mult": (0x1523B8, 0x53338, 12),  # small_powers_of_five
     "sdk/deci2/printfloat": (0x152780, 0x53700, 48),  # its three formats and three f64 literals (0.1, 0.1, 1e6)
-    "sdk/deci2/printf_impl": (0x1527B0, 0x53730, 304),  # _printf's format switch table (jtbl_001527B0)
-    "audio/rpc/snd_send_iop_command_and_wait": (0x153D20, 0x54CA0, 136),  # its RPC-collision message
-    "audio/banks/snd_bank_load_by_loc": (0x153DA8, 0x54D28, 280),  # its three error messages
-    "audio/rpc/snd_send_iop_command_no_wait": (0x154010, 0x54F90, 240),  # its buffer-full and continuing messages
-    "audio/snd_start_sound_system": (0x153C50, 0x54BD0, 72),  # its bind error and source file name
-    "audio/rpc/snd_returns": (0x153C98, 0x54C18, 136),  # its no-returns message
-    "audio/banks/snd_bank_load_from_ee_cb": (0x153EC0, 0x54E40, 336),  # its two error messages
-    "runtime/debug/print_register_values_and_halt": (0x1E8A08, 0xE9988, 72),  # its three messages
-    "movies/decoder/dec_bs0": (0x1E8B38, 0xE9AB8, 72),  # its two messages
+    "sdk/deci2/printf_impl": (0x1527B0, 0x53730, 292),  # _printf's format switch table (jtbl_001527B0)
+    "audio/rpc/snd_send_iop_command_and_wait": (0x153D20, 0x54CA0, 26),  # its RPC-collision message
+    "audio/banks/snd_bank_load_by_loc": (0x153DA8, 0x54D28, 136),  # its three error messages
+    "audio/rpc/snd_send_iop_command_no_wait": (0x154010, 0x54F90, 141),  # its buffer-full and continuing messages
+    "audio/snd_start_sound_system": (0x153C50, 0x54BD0, 70),  # its bind error and source file name
+    "audio/rpc/snd_returns": (0x153C98, 0x54C18, 82),  # its no-returns message
+    "audio/banks/snd_bank_load_from_ee_cb": (0x153EC0, 0x54E40, 89),  # its two error messages
+    "runtime/debug/print_register_values_and_halt": (0x1E8A08, 0xE9988, 71),  # its three messages
+    "movies/decoder/dec_bs0": (0x1E8B38, 0xE9AB8, 57),  # its two messages
     "sdk/mpeg/errors/print_mpeg_error": (0x153AD8, 0x54A58, 16),  # its error message
-    "sdk/graph/sce_gs_set_def_load_image": (0x1530B0, 0x54030, 288),  # its error message and switch table
-    "update_menu_resource_stream": (0x1E87F0, 0xE9770, 32),  # stream-state switch table
+    "sdk/graph/sce_gs_set_def_load_image": (0x1530B0, 0x54030, 284),  # its error message and switch table
+    "update_menu_resource_stream": (0x1E87F0, 0xE9770, 28),  # stream-state switch table
     # vfprintf_r: blanks/zeroes, the xdigs strings, the short literals (kept in
     # .rodata via section attributes, in source order) and its switch table.
-    "sdk/libc/stdio/_vfprintf_r": (0x1524E0, 0x53460, 520),
-    "dispatch_game_state_update": (0x1E8960, 0xE98E0, 40),  # retail switch table
-    "game/missions/check_mission_condition": (0x1E8390, 0xE9310, 48),  # unlock-condition switch table
+    "sdk/libc/stdio/_vfprintf_r": (0x1524E0, 0x53460, 516),
+    "dispatch_game_state_update": (0x1E8960, 0xE98E0, 36),  # retail switch table
+    "game/missions/check_mission_condition": (0x1E8390, 0xE9310, 40),  # unlock-condition switch table
     "draw_menu_preview_objects": (0x1E87A0, 0xE9720, 48),  # item-handle release switch table
-    "update_resident_gameplay_state": (0x1E8930, 0xE98B0, 48),  # gameplay-state switch table
+    "update_resident_gameplay_state": (0x1E8930, 0xE98B0, 36),  # gameplay-state switch table
     "draw_menu_text_box": (0x1E8860, 0xE97E0, 80),  # switch table
-    "camera_activation_check_priority": (0x1E7730, 0xE86B0, 416),  # camera-mode switch table
-    "ui/help/draw_help": (0x1E7A70, 0xE89F0, 56),  # switch table (migrated)
+    "camera_activation_check_priority": (0x1E7730, 0xE86B0, 32),  # camera-mode switch table
+    "ui/help/draw_help": (0x1E7A70, 0xE89F0, 28),  # switch table (migrated)
     "ui/help/dismiss_help": (0x1E7A20, 0xE89A0, 32),  # switch table (migrated)
-    "_sceFs_Rcv_Intr": (0x1528E0, 0x53860, 128),  # retail switch table (jtbl_001528E0)
-    "ui/menus/system/process_menu_entry": (0x1E8680, 0xE9600, 168),  # thousands separators, switch table (jtbl_001E86A0)
-    "draw_sky_shells": (0x1E8910, 0xE9890, 32),  # switch table
+    "_sceFs_Rcv_Intr": (0x1528E0, 0x53860, 100),  # retail switch table (jtbl_001528E0)
+    "ui/menus/system/process_menu_entry": (0x1E8680, 0xE9600, 56),  # thousands separators, switch table (jtbl_001E86A0)
+    "draw_sky_shells": (0x1E8910, 0xE9890, 24),  # switch table
     "ui/menus/system/update_timed_menu_sequence": (0x1E8810, 0xE9790, 80),  # switch table
-    "mobys/animation/update_resident_dialogue_animation_state": (0x1E8A90, 0xE9A10, 64),  # switch table
-    "update_help_state": (0x1E7A40, 0xE89C0, 48),  # switch table
-    "memcard_update_state": (0x1E8200, 0xE9180, 352),  # switch table
-    "init_once": (0x1E7AE0, 0xE8A60, 112),  # its three strings and switch table
-    "actuator_calc_power": (0x1E7640, 0xE85C0, 128),  # switch table
-    "resolve_moby_hit_response": (0x1E84E0, 0xE9460, 368),  # switch table
-    "service_level_archive_load": (0x1E7CE0, 0xE8C60, 904),  # switch table
-    "mode_freeze_init": (0x1E78D0, 0xE8850, 32),  # switch table
+    "mobys/animation/update_resident_dialogue_animation_state": (0x1E8A90, 0xE9A10, 52),  # switch table
+    "update_help_state": (0x1E7A40, 0xE89C0, 36),  # switch table
+    "memcard_update_state": (0x1E8200, 0xE9180, 348),  # switch table
+    "init_once": (0x1E7AE0, 0xE8A60, 100),  # its three strings and switch table
+    "actuator_calc_power": (0x1E7640, 0xE85C0, 24),  # switch table
+    "resolve_moby_hit_response": (0x1E84E0, 0xE9460, 128),  # switch table
+    "service_level_archive_load": (0x1E7CE0, 0xE8C60, 32),  # switch table
+    "mode_freeze_init": (0x1E78D0, 0xE8850, 28),  # switch table
     "update_menu_entry_actions": (0x1E8770, 0xE96F0, 48),  # menu action switch table
-    "draw_dialog_text": (0x1E7920, 0xE88A0, 128),  # switch table
-    "sdk/rpc/iop/sce_sif_reboot_iop": (0x152960, 0x538E0, 1360),
+    "draw_dialog_text": (0x1E7920, 0xE88A0, 124),  # switch table
+    "sdk/rpc/iop/sce_sif_reboot_iop": (0x152960, 0x538E0, 41),
     "sdk/storage/cdvd/cd_check_ncmd": (0x152EB0, 0x53E30, 64),
     "sdk/storage/cdvd/cd_check_scmd": (0x152F10, 0x53E90, 64),
-    "sdk/storage/cdvd/checkModelVersion": (0x153030, 0x53FB0, 16),
-    "sdk/dma/wait_dma": (0x1533E0, 0x54360, 24),
+    "sdk/storage/cdvd/checkModelVersion": (0x153030, 0x53FB0, 12),
+    "sdk/dma/wait_dma": (0x1533E0, 0x54360, 22),
     "sdk/dma/sce_dma_reset": (0x1533F8, 0x54378, 40),  # DmaChannelsUsed
-    "sdk/dma/sce_dma_put_env": (0x153420, 0x543A0, 48),  # its STS/STD/MFD channel codes
-    "sdk/input/dbc/sceDbcInit": (0x1534D8, 0x54458, 128),
-    "sdk/mpeg/macroblock/mb_address_increment": (0x1537A8, 0x54728, 56),
-    "sdk/mpeg/macroblock/slicea0": (0x153800, 0x54780, 72),
-    "sdk/mpeg/headers/_quantMatrixExtension": (0x1538E8, 0x54868, 88),
-    "sdk/mpeg/ref_images/is_out_size_ok": (0x153980, 0x54900, 72),
+    "sdk/dma/sce_dma_put_env": (0x153420, 0x543A0, 42),  # its STS/STD/MFD channel codes
+    "sdk/input/dbc/sceDbcInit": (0x1534D8, 0x54458, 121),
+    "sdk/mpeg/macroblock/mb_address_increment": (0x1537A8, 0x54728, 50),
+    "sdk/mpeg/macroblock/slicea0": (0x153800, 0x54780, 66),
+    "sdk/mpeg/headers/_quantMatrixExtension": (0x1538E8, 0x54868, 84),
+    "sdk/mpeg/ref_images/is_out_size_ok": (0x153980, 0x54900, 41),
     "sdk/mpeg/errors/report_mpeg_sequence_scalable_unsupported": (0x153B48, 0x54AC8, 48),
-    "sdk/mpeg/errors/report_unknown_mpeg_extension": (0x153B78, 0x54AF8, 24),
-    "sdk/mpeg/errors/report_mpeg_picture_spatial_scalable_unsupported": (0x153B90, 0x54B10, 56),
-    "sdk/mpeg/errors/report_mpeg_picture_temporal_scalable_unsupported": (0x153BC8, 0x54B48, 56),
-    "sdk/scf/GetRomName": (0x153C00, 0x54B80, 80),
-    "draw_scrolling_sky_shells": (0x1E88F0, 0xE9870, 32),  # switch table
-    "update_streamed_moby_animation": (0x1E88B0, 0xE9830, 32),  # switch table
-    "update_mode_freeze": (0x1E79A0, 0xE8920, 128),  # switch table
-    "render_vendor_capture_pass_sequence": (0x1E8AD0, 0xE9A50, 32),  # switch table
-    "sdk/kernel/topThread": (0x1526E8, 0x53668, 40),  # its message
+    "sdk/mpeg/errors/report_unknown_mpeg_extension": (0x153B78, 0x54AF8, 18),
+    "sdk/mpeg/errors/report_mpeg_picture_spatial_scalable_unsupported": (0x153B90, 0x54B10, 50),
+    "sdk/mpeg/errors/report_mpeg_picture_temporal_scalable_unsupported": (0x153BC8, 0x54B48, 51),
+    "sdk/scf/GetRomName": (0x153C00, 0x54B80, 62),
+    "draw_scrolling_sky_shells": (0x1E88F0, 0xE9870, 20),  # switch table
+    "update_streamed_moby_animation": (0x1E88B0, 0xE9830, 28),  # switch table
+    "update_mode_freeze": (0x1E79A0, 0xE8920, 124),  # switch table
+    "render_vendor_capture_pass_sequence": (0x1E8AD0, 0xE9A50, 24),  # switch table
+    "sdk/kernel/topThread": (0x1526E8, 0x53668, 34),  # its message
     "sdk/deci2/sce_tty_handler": (0x152710, 0x53690, 112),  # its four messages
-    "sdk/storage/cdvd/scecdsync": (0x152EF0, 0x53E70, 16),  # its message
-    "sdk/storage/cdvd/sceCdSyncS": (0x152F00, 0x53E80, 16),  # its message
-    "sdk/storage/cdvd/sceCdInit": (0x152F50, 0x53ED0, 48),  # its two messages
-    "sdk/storage/cdvd/sceCdDiskReady": (0x152F80, 0x53F00, 72),  # its three messages
-    "sdk/storage/cdvd/sceCdRead": (0x152FC8, 0x53F48, 40),  # its two messages
-    "sdk/storage/cdvd/scecdreadclock": (0x152FF0, 0x53F70, 64),  # its two messages
-    "sdk/graph/sce_gs_set_def_disp_env": (0x153040, 0x53FC0, 56),  # its message
-    "sdk/graph/sce_gs_put_draw_env": (0x153078, 0x53FF8, 56),  # its DMA timeout message
-    "sdk/graph/sce_gs_exec_load_image": (0x1531D0, 0x54150, 528),  # its DMA timeout message
-    "sdk/storage/memory_card/sce_mc_init": (0x153450, 0x543D0, 136),  # its three messages
-    "sdk/input/dbc/sceDbcSetWorkAddr": (0x153558, 0x544D8, 32),  # its message
-    "sdk/input/dbc/sceDbcCreateSocket": (0x153578, 0x544F8, 64),  # its message
-    "sdk/input/dbc/sceDbcGetDepNumber": (0x1535B8, 0x54538, 232),  # its message
-    "sdk/input/dbc/scedbcreceivedata": (0x1536A0, 0x54620, 112),  # its message
-    "sdk/mpeg/ref_images/_getAllRefs": (0x153710, 0x54690, 96),  # its three messages
-    "sdk/mpeg/macroblock/domc": (0x153770, 0x546F0, 24),  # its message
-    "sdk/ipu/wait_bdec_out": (0x153788, 0x54708, 32),  # its message
-    "sdk/mpeg/picture/_pictureData0": (0x1537E0, 0x54760, 32),  # its message
+    "sdk/storage/cdvd/scecdsync": (0x152EF0, 0x53E70, 12),  # its message
+    "sdk/storage/cdvd/sceCdSyncS": (0x152F00, 0x53E80, 12),  # its message
+    "sdk/storage/cdvd/sceCdInit": (0x152F50, 0x53ED0, 46),  # its two messages
+    "sdk/storage/cdvd/sceCdDiskReady": (0x152F80, 0x53F00, 65),  # its three messages
+    "sdk/storage/cdvd/sceCdRead": (0x152FC8, 0x53F48, 36),  # its two messages
+    "sdk/storage/cdvd/scecdreadclock": (0x152FF0, 0x53F70, 59),  # its two messages
+    "sdk/graph/sce_gs_set_def_disp_env": (0x153040, 0x53FC0, 52),  # its message
+    "sdk/graph/sce_gs_put_draw_env": (0x153078, 0x53FF8, 47),  # its DMA timeout message
+    "sdk/graph/sce_gs_exec_load_image": (0x1531D0, 0x54150, 50),  # its DMA timeout message
+    "sdk/storage/memory_card/sce_mc_init": (0x153450, 0x543D0, 101),  # its three messages
+    "sdk/input/dbc/sceDbcSetWorkAddr": (0x153558, 0x544D8, 30),  # its message
+    "sdk/input/dbc/sceDbcCreateSocket": (0x153578, 0x544F8, 31),  # its message
+    "sdk/input/dbc/sceDbcGetDepNumber": (0x1535B8, 0x54538, 31),  # its message
+    "sdk/input/dbc/scedbcreceivedata": (0x1536A0, 0x54620, 30),  # its message
+    "sdk/mpeg/ref_images/_getAllRefs": (0x153710, 0x54690, 94),  # its three messages
+    "sdk/mpeg/macroblock/domc": (0x153770, 0x546F0, 17),  # its message
+    "sdk/ipu/wait_bdec_out": (0x153788, 0x54708, 26),  # its message
+    "sdk/mpeg/picture/_pictureData0": (0x1537E0, 0x54760, 29),  # its message
     "sdk/mpeg/macroblock/_slice0": (0x153848, 0x547C8, 32),  # its message
-    "sdk/mpeg/macroblock/skip_mb0": (0x153868, 0x547E8, 48),  # its message
+    "sdk/mpeg/macroblock/skip_mb0": (0x153868, 0x547E8, 45),  # its message
     "sdk/mpeg/macroblock/_decMB0": (0x153898, 0x54818, 32),  # its message
-    "sdk/mpeg/headers/_extensionAndUserData": (0x1538B8, 0x54838, 48),  # its extension parser table
-    "sdk/mpeg/picture/decpicture": (0x153940, 0x548C0, 64),  # its two messages
-    "sdk/mpeg/demux/_PES_packet": (0x1539C8, 0x54948, 72),  # its header skip table and message
-    "sdk/mpeg/api/sce_mpeg_create": (0x153A10, 0x54990, 40),  # its message
-    "sdk/mpeg/api/alloc_work_area": (0x153A38, 0x549B8, 104),  # its message
-    "sdk/mpeg/picture/_lastFrame": (0x153AB8, 0x54A38, 32),  # its message
-    "sdk/mpeg/headers/sequenceheader": (0x153AE8, 0x54A68, 24),  # its message
-    "sdk/mpeg/headers/sequence_extension": (0x153B00, 0x54A80, 72),  # its two messages
-    "save/memcard_restore_game": (0x1E81D0, 0xE9150, 48),  # its message
-    "save/memcard_initialize": (0x1E8360, 0xE92E0, 48),  # its message
-    "audio/streaming/start_audio_stream_read": (0x1E8650, 0xE95D0, 48),  # its message
-    "movies/decoder/callbacks/video_callback": (0x1E8B08, 0xE9A88, 24),  # its message
-    "movies/decoder/video_input/vi_buf_add_dma": (0x1E8B20, 0xE9AA0, 24),  # its message
-    "rendering/debug/draw_debug_profiler": (0x15F380, 0x60300, 180),  # profiler section names
-    "rendering/frame/configure_graphics_setup_dma_chain": (0x15FEC0, 0x60E40, 16),  # its profiler label
-    "rendering/mobys/draw_mobys_setup": (0x15FED0, 0x60E50, 16),  # its profiler label
-    "rendering/mobys/draw_mobys_clean_up": (0x15FEE0, 0x60E60, 28),  # its profiler labels
-    "rendering/shrubs/draw_shrubs": (0x1603B0, 0x61330, 32),  # its profiler labels
-    "rendering/sky/setup_sky_gif_paging": (0x160450, 0x613D0, 12),  # its profiler label
-    "rendering/tfrags/draw_tfrag": (0x160E70, 0x61DF0, 84),  # its profiler labels
-    "rendering/vu1/vu1_chain": (0x1E89C8, 0xE9948, 64),  # its two debug messages
-    "game/transitions/do_space_transition": (0x1E8988, 0xE9908, 40),  # unloaded sound bank message
-    "ui/text/set_scrolling_status_message": (0x1E8A70, 0xE99F0, 32),  # status message format
-    "ui/map/coverage/downsample_map_coverage": (0x1E8080, 0xE9000, 336),  # nibble bit-count table
-    "sdk/libc/stdlib/_strtol_r": (0x152200, 0x53180, 272),
-    "rendering/debug/print_debug_text": (0x15F434, 0x603B4, 180),
-    "rendering/sky/do_sky_gif_paging": (0x16045C, 0x613DC, 24),
+    "sdk/mpeg/headers/_extensionAndUserData": (0x1538B8, 0x54838, 44),  # its extension parser table
+    "sdk/mpeg/picture/decpicture": (0x153940, 0x548C0, 59),  # its two messages
+    "sdk/mpeg/demux/_PES_packet": (0x1539C8, 0x54948, 62),  # its header skip table and message
+    "sdk/mpeg/api/sce_mpeg_create": (0x153A10, 0x54990, 35),  # its message
+    "sdk/mpeg/api/alloc_work_area": (0x153A38, 0x549B8, 28),  # its message
+    "sdk/mpeg/picture/_lastFrame": (0x153AB8, 0x54A38, 28),  # its message
+    "sdk/mpeg/headers/sequenceheader": (0x153AE8, 0x54A68, 21),  # its message
+    "sdk/mpeg/headers/sequence_extension": (0x153B00, 0x54A80, 66),  # its two messages
+    "save/memcard_restore_game": (0x1E81D0, 0xE9150, 19),  # its message
+    "save/memcard_initialize": (0x1E8360, 0xE92E0, 35),  # its message
+    "audio/streaming/start_audio_stream_read": (0x1E8650, 0xE95D0, 36),  # its message
+    "movies/decoder/callbacks/video_callback": (0x1E8B08, 0xE9A88, 21),  # its message
+    "movies/decoder/video_input/vi_buf_add_dma": (0x1E8B20, 0xE9AA0, 20),  # its message
+    "rendering/debug/draw_debug_profiler": (0x15F380, 0x60300, 179),  # profiler section names
+    "rendering/frame/configure_graphics_setup_dma_chain": (0x15FEC0, 0x60E40, 12),  # its profiler label
+    "rendering/mobys/draw_mobys_setup": (0x15FED0, 0x60E50, 10),  # its profiler label
+    "rendering/mobys/draw_mobys_clean_up": (0x15FEE0, 0x60E60, 26),  # its profiler labels
+    "rendering/shrubs/draw_shrubs": (0x1603B0, 0x61330, 27),  # its profiler labels
+    "rendering/sky/setup_sky_gif_paging": (0x160450, 0x613D0, 9),  # its profiler label
+    "rendering/tfrags/draw_tfrag": (0x160E70, 0x61DF0, 27),  # its profiler labels
+    "rendering/vu1/vu1_chain": (0x1E89C8, 0xE9948, 61),  # its two debug messages
+    "game/transitions/do_space_transition": (0x1E8988, 0xE9908, 28),  # unloaded sound bank message
+    "ui/text/set_scrolling_status_message": (0x1E8A70, 0xE99F0, 21),  # status message format
+    "ui/map/coverage/downsample_map_coverage": (0x1E8080, 0xE9000, 64),  # nibble bit-count table
 }
 
 # Recovered C units that define the small-data variables their original
@@ -1076,186 +1073,169 @@ RODATA_OVERLAYS = {
 # file offset, size) of the unit's `.sdata`, which retail kept inside the
 # preserved small-data blobs (core.lit / .lit).  Placed like RODATA_OVERLAYS.
 SDATA_OVERLAYS = {
-    "ui/menus/options/sound_options_menu": (0x15EDE8, 0x5FD68, 56),
-    "ui/help/push_help_history": (0x15EE30, 0x5FDB0, 8),
-    "game/transitions/transition_do_transition": (0x15F5B0, 0x60530, 60),
-    "mobys/animation/process_moby_anim_data": (0x15F63C, 0x605BC, 56),
-    "world/find_zone_at_point": (0x161190, 0x62110, 16),
-    "audio/rpc/snd_returns": (0x15EC80, 0x5FC00, 16),
-    "audio/snd_start_sound_system": (0x15ECA0, 0x5FC20, 40),  # the batch buffer pointers it sets up
-    "rendering/debug/print_debug_text": (0x15F000, 0x5FF80, 896),
-    "runtime/decrement_resource_counter": (0x15F8F8, 0x60878, 400),
-    "runtime/callbacks/count_vsync": (0x15ED40, 0x5FCC0, 32),
+    "ui/menus/options/sound_options_menu": (0x15EDE8, 0x5FD68, 12),
+    "ui/help/push_help_history": (0x15EE30, 0x5FDB0, 4),
+    "game/transitions/transition_do_transition": (0x15F5B0, 0x60530, 4),
+    "mobys/animation/process_moby_anim_data": (0x15F63C, 0x605BC, 4),
+    "world/find_zone_at_point": (0x161190, 0x62110, 12),
+    "audio/rpc/snd_returns": (0x15EC80, 0x5FC00, 8),
+    "audio/snd_start_sound_system": (0x15ECA0, 0x5FC20, 32),  # the batch buffer pointers it sets up
+    "rendering/debug/print_debug_text": (0x15F000, 0x5FF80, 11),
+    "runtime/decrement_resource_counter": (0x15F8F8, 0x60878, 4),
+    "runtime/callbacks/count_vsync": (0x15ED40, 0x5FCC0, 24),
     "runtime/set_video_timing": (0x15ED60, 0x5FCE0, 32),
-    "ui/text/font/load_debug_font": (0x15EEC8, 0x5FE48, 56),
-    "game/service_level_archive_load": (0x15EE50, 0x5FDD0, 112),
-    "rendering/debug/draw_debug_profiler": (0x15EE40, 0x5FDC0, 16),
-    "camera/camera_activation_check_priority": (0x15EF40, 0x5FEC0, 8),
-    "camera/execute_camera_post_update_callbacks": (0x15EF8C, 0x5FF0C, 12),
-    "camera/refresh_camera_control_flags": (0x15EF98, 0x5FF18, 104),
-    "audio/voices/pause_all_sounds": (0x15F674, 0x605F4, 12),
-    "mobys/create_moby": (0x15FEFC, 0x60E7C, 24),
-    "rendering/vu1/vu1_chain": (0x160EE0, 0x61E60, 24),
-    "rendering/texture/reset_gs_texture_allocation": (0x15EF20, 0x5FEA0, 32),
-    "game/load_level_zero_preserving_progress": (0x15EDA0, 0x5FD20, 16),
-    "game/transitions/tick_space_transition": (0x15F5EC, 0x6056C, 24),
+    "ui/text/font/load_debug_font": (0x15EEC8, 0x5FE48, 8),
+    "game/service_level_archive_load": (0x15EE50, 0x5FDD0, 8),
+    "rendering/debug/draw_debug_profiler": (0x15EE40, 0x5FDC0, 1),
+    "camera/camera_activation_check_priority": (0x15EF40, 0x5FEC0, 4),
+    "camera/execute_camera_post_update_callbacks": (0x15EF8C, 0x5FF0C, 4),
+    "camera/refresh_camera_control_flags": (0x15EF98, 0x5FF18, 12),
+    "audio/voices/pause_all_sounds": (0x15F674, 0x605F4, 4),
+    "mobys/create_moby": (0x15FEFC, 0x60E7C, 4),
+    "rendering/vu1/vu1_chain": (0x160EE0, 0x61E60, 4),
+    "rendering/texture/reset_gs_texture_allocation": (0x15EF20, 0x5FEA0, 4),
+    "game/load_level_zero_preserving_progress": (0x15EDA0, 0x5FD20, 4),
+    "game/transitions/tick_space_transition": (0x15F5EC, 0x6056C, 4),
     "rendering/frame/initialize_level_render_state": (0x1603D0, 0x61350, 8),
-    "camera/resolve_camera_surface_height": (0x1611A0, 0x62120, 88),
-    "rendering/view/update_fog": (0x1610C4, 0x62044, 4),
-    "rendering/texture/dma_shrub_textures": (0x1603F8, 0x61378, 88),
-    "rendering/texture/dma_tfrag_textures": (0x160EC4, 0x61E44, 28),
-    "rendering/frame/swap_render_buffer_chain": (0x160F04, 0x61E84, 8),
-    "rendering/texture/dma_tie_textures": (0x160F74, 0x61EF4, 188),
-    "ui/hud/update_hud": (0x15F680, 0x60600, 16),
-    "movies/decoder/video_dec_flush": (0x161218, 0x62198, 8),  # the sequence end code it appends
-    "movies/decoder/callbacks/mpeg_error": (0x161220, 0x621A0, 96),  # its "%s\n" format
-    "runtime/startup/init_once": (0x15FA88, 0x60A08, 296),  # its reboot message
-    "save/memcard_restore_data": (0x15FE90, 0x60E10, 8),  # its differing-block counter
-    "save/memcard_update_state": (0x15FE98, 0x60E18, 40),  # its delete path format and message
-    "audio/voices/set_sound_handle_id": (0x160068, 0x60FE8, 8),  # its handle-conflict diagnostic
-    "movies/player/err_message": (0x1611F8, 0x62178, 32),  # its error format
-    "rendering/mobys/render_environment_mapped_object": (0x160520, 0x614A0, 512),  # per-class mesh tables
-    "rendering/effects/build_variant_effect_quads": (0x1604C0, 0x61440, 16),  # quads per content variant
-    "rendering/effects/build_resident_indexed_texture_warp_meshes": (0x1604D0, 0x61450, 80),  # trail width per content variant
-    "math/rotations/matrix_to_quaternion": (0x15FFD8, 0x60F58, 144),  # next-axis table
-    "rendering/packets/emit_textured_rectangle": (0x160860, 0x617E0, 128),  # its GIF tag
-    "rendering/effects/append_billboard_batch": (0x1608E0, 0x61860, 1424),  # its GIF tag
-    "rendering/sky/do_sky_gif_paging": (0x160474, 0x613F4, 20),  # its paging bypass tag
-    "rendering/view/update_view_context": (0x160720, 0x616A0, 304),  # projection scale and bias
-    "ui/text/draw_dialog_text": (0x15F4E8, 0x60468, 200),  # layout values, colours, format strings
-    "ui/hud/banks/load_hud_banks": (0x15FBB0, 0x60B30, 436),  # allocation tag and stash labels
-    "ui/menus/system/process_menu_entry": (0x160070, 0x60FF0, 512),  # help hud item, separators and formats
-    "ui/menus/save_data/draw_save_slot_list": (0x160300, 0x61280, 80),  # save slot formats
-    "ui/menus/system/setup_menu_display_text": (0x1602A8, 0x61228, 16),  # display text format
-    "ui/menus/weapons/draw_selected_item_ammo": (0x1602B8, 0x61238, 24),  # ammo count formats
-    "ui/menus/pause/draw_pause_ring": (0x1602D8, 0x61258, 16),  # ring glyph labels
+    "camera/resolve_camera_surface_height": (0x1611A0, 0x62120, 4),
+    "rendering/view/update_fog": (0x1610C4, 0x62044, 3),
+    "rendering/texture/dma_shrub_textures": (0x1603F8, 0x61378, 4),
+    "rendering/texture/dma_tfrag_textures": (0x160EC4, 0x61E44, 4),
+    "rendering/frame/swap_render_buffer_chain": (0x160F04, 0x61E84, 4),
+    "rendering/texture/dma_tie_textures": (0x160F74, 0x61EF4, 4),
+    "ui/hud/update_hud": (0x15F680, 0x60600, 12),
+    "movies/decoder/video_dec_flush": (0x161218, 0x62198, 4),  # the sequence end code it appends
+    "movies/decoder/callbacks/mpeg_error": (0x161220, 0x621A0, 4),  # its "%s\n" format
+    "runtime/startup/init_once": (0x15FA88, 0x60A08, 14),  # its reboot message
+    "save/memcard_restore_data": (0x15FE90, 0x60E10, 4),  # its differing-block counter
+    "save/memcard_update_state": (0x15FE98, 0x60E18, 21),  # its delete path format and message
+    "audio/voices/set_sound_handle_id": (0x160068, 0x60FE8, 5),  # its handle-conflict diagnostic
+    "movies/player/err_message": (0x1611F8, 0x62178, 14),  # its error format
+    "rendering/mobys/render_environment_mapped_object": (0x160520, 0x614A0, 96),  # per-class mesh tables
+    "rendering/effects/build_variant_effect_quads": (0x1604C0, 0x61440, 12),  # quads per content variant
+    "rendering/effects/build_resident_indexed_texture_warp_meshes": (0x1604D0, 0x61450, 12),  # trail width per content variant
+    "math/rotations/matrix_to_quaternion": (0x15FFD8, 0x60F58, 12),  # next-axis table
+    "rendering/packets/emit_textured_rectangle": (0x160860, 0x617E0, 16),  # its GIF tag
+    "rendering/effects/append_billboard_batch": (0x1608E0, 0x61860, 16),  # its GIF tag
+    "rendering/sky/do_sky_gif_paging": (0x160474, 0x613F4, 4),  # its paging bypass tag
+    "rendering/view/update_view_context": (0x160720, 0x616A0, 16),  # projection scale and bias
+    "ui/text/draw_dialog_text": (0x15F4E8, 0x60468, 187),  # layout values, colours, format strings
+    "ui/hud/banks/load_hud_banks": (0x15FBB0, 0x60B30, 75),  # allocation tag and stash labels
+    "ui/menus/system/process_menu_entry": (0x160070, 0x60FF0, 41),  # help hud item, separators and formats
+    "ui/menus/save_data/draw_save_slot_list": (0x160300, 0x61280, 47),  # save slot formats
+    "ui/menus/system/setup_menu_display_text": (0x1602A8, 0x61228, 12),  # display text format
+    "ui/menus/weapons/draw_selected_item_ammo": (0x1602B8, 0x61238, 17),  # ammo count formats
+    "ui/menus/pause/draw_pause_ring": (0x1602D8, 0x61258, 10),  # ring glyph labels
     "ui/menus/widgets/draw_prompt_box": (0x1602E8, 0x61268, 8),  # fallback prompt
-    "ui/menus/widgets/draw_menu_side_indicator": (0x1602F0, 0x61270, 16),  # indicator glyphs
-    "ui/menus/system/emit_selected_graphics_dma_packets": (0x160360, 0x612E0, 80),  # payload words
-    "ui/menus/widgets/render_configured_text_label": (0x160270, 0x611F0, 56),  # label strings
-    "mobys/resolve_moby_hit_response": (0x15FFC8, 0x60F48, 16),  # damage override table
-    "mobys/animation/update_resident_dialogue_animation_state": (0x161030, 0x61FB0, 72),  # wait thresholds
-    "camera/sample_surface_height_map": (0x1610E0, 0x62060, 176),  # surface height layer
-    "ui/map/level_selection/draw_level_selection_map": (0x15F690, 0x60610, 72),  # large font height
-    "ui/map/draw_map_markers": (0x15FDB0, 0x60D30, 224),  # marker half size
-    "ui/map/map_filters": (0x15FD64, 0x60CE4, 60),  # menu selection count
-    "ui/menus/widgets/format_menu_item_text": (0x15FDA0, 0x60D20, 16),  # item text formats
+    "ui/menus/widgets/draw_menu_side_indicator": (0x1602F0, 0x61270, 10),  # indicator glyphs
+    "ui/menus/system/emit_selected_graphics_dma_packets": (0x160360, 0x612E0, 8),  # payload words
+    "ui/menus/widgets/render_configured_text_label": (0x160270, 0x611F0, 31),  # label strings
+    "mobys/resolve_moby_hit_response": (0x15FFC8, 0x60F48, 8),  # damage override table
+    "mobys/animation/update_resident_dialogue_animation_state": (0x161030, 0x61FB0, 24),  # wait thresholds
+    "camera/sample_surface_height_map": (0x1610E0, 0x62060, 4),  # surface height layer
+    "ui/map/level_selection/draw_level_selection_map": (0x15F690, 0x60610, 4),  # large font height
+    "ui/map/draw_map_markers": (0x15FDB0, 0x60D30, 4),  # marker half size
+    "ui/map/map_filters": (0x15FD64, 0x60CE4, 4),  # menu selection count
+    "ui/menus/widgets/format_menu_item_text": (0x15FDA0, 0x60D20, 14),  # item text formats
     "ui/loading/append_scrolling_textured_quad": (0x160850, 0x617D0, 16),  # quad GIF tag
     "game/update_mode_freeze": (0x15EE38, 0x5FDB8, 8),  # two counters
-    "game/startlevel": (0x15EF5C, 0x5FEDC, 48),  # boot image buffer
-    "mobys/update_visible_mobys": (0x15FF24, 0x60EA4, 32),  # visible moby list
+    "game/startlevel": (0x15EF5C, 0x5FEDC, 4),  # boot image buffer
+    "mobys/update_visible_mobys": (0x15FF24, 0x60EA4, 4),  # visible moby list
     "world/select_world_object_resource_tables": (0x15FF44, 0x60EC4, 8),  # resource tag and count
-    "world/update_world_object_animation": (0x160488, 0x61408, 56),  # cutscene moby class per content variant
-    "ui/hud/init_hud": (0x15F6D8, 0x60658, 544),  # allocation tag
-    "ui/menus/widgets/format_scaled_display_value": (0x161078, 0x61FF8, 76),  # display value formats
-    "audio/rpc/snd_hold_command_batches": (0x15EC90, 0x5FC10, 16),
-    "audio/banks/load_audio_bank_by_location": (0x15ECC8, 0x5FC48, 120),
-    "runtime/callbacks/add_draw_callback": (0x15ED80, 0x5FD00, 32),
-    "game/clear_scene_state_buffers": (0x15EDB0, 0x5FD30, 56),
-    "ui/menus/options/draw_cheats_menu": (0x15EE20, 0x5FDA0, 16),
-    "game/initialize_level_runtime": (0x15EEC0, 0x5FE40, 8),
-    "ui/help/draw_help": (0x15EF00, 0x5FE80, 32),
-    "camera/advance_alternate_camera_transition": (0x15EF48, 0x5FEC8, 20),
-    "game/missions/check_mission_condition": (0x15F604, 0x60584, 56),
-    "mobys/animation/apply_pending_animation": (0x15FF14, 0x60E94, 16),
-    "world/build_object_rotation_matrix": (0x15FF4C, 0x60ECC, 124),
-    "ui/menus/weapons/count_gold_weapons": (0x1602D0, 0x61250, 8),
-    "ui/menus/save_data/draw_checking_memory_card_data_menu": (0x160350, 0x612D0, 16),
-    "rendering/frame/begin_draw_frame": (0x1603D8, 0x61358, 32),
-    "rendering/vu1/vif1_dma_interrupt_handler": (0x160EF8, 0x61E78, 12),
-    "rendering/frame/callbacks/noop_callback_a": (0x160F0C, 0x61E8C, 104),
-    "rendering/view/build_look_at_matrix": (0x1610C8, 0x62048, 24),
+    "world/update_world_object_animation": (0x160488, 0x61408, 12),  # cutscene moby class per content variant
+    "ui/hud/init_hud": (0x15F6D8, 0x60658, 8),  # allocation tag
+    "ui/menus/widgets/format_scaled_display_value": (0x161078, 0x61FF8, 11),  # display value formats
 }
 
 # The same for a unit's `.data`: data only that unit reads, defined in it.
 # `scripts/data-refs.py --emit` writes the definition and prints the entry.
 DATA_OVERLAYS = {
-    "ui/menus/system/setup_menu_display_text": (0x1E0888, 0xE1808, 1656),  # gold bolts per level
+    "ui/menus/system/setup_menu_display_text": (0x1E0888, 0xE1808, 76),  # gold bolts per level
     "sdk/kernel/supplement_crt0": (0x130320, 0x312A0, 8),
-    "sdk/graph/sce_gs_get_gparam": (0x132D40, 0x33CC0, 48),
-    "sdk/input/sce_pad2_init": (0x132DD0, 0x33D50, 8),  # pad2_initialized
-    "sdk/input/sce_pad2_check_dma": (0x132DD8, 0x33D58, 88),  # last DMA sequence words
-    "sdk/ipu/send_ipu_command": (0x132E70, 0x33DF0, 104),
-    "sdk/storage/cdvd/sceCdRead": (0x1313C0, 0x32340, 4352),  # native_cd_read_request
-    "sdk/scf/sce_scf_get_time_zone": (0x1330D0, 0x34050, 4),  # t10k_time_zone
-    "sdk/scf/sce_scf_get_language": (0x1330D4, 0x34054, 4),
-    "movies/display/set_pal_mode": (0x13D100, 0x3E080, 96),
-    "save/memcard_get_name": (0x13D1D0, 0x3E150, 3680),  # save paths, card state, saved globals
+    "sdk/graph/sce_gs_get_gparam": (0x132D40, 0x33CC0, 16),
+    "sdk/input/sce_pad2_init": (0x132DD0, 0x33D50, 4),  # pad2_initialized
+    "sdk/input/sce_pad2_check_dma": (0x132DD8, 0x33D58, 8),  # last DMA sequence words
+    "sdk/ipu/send_ipu_command": (0x132E70, 0x33DF0, 64),
+    "sdk/storage/cdvd/sceCdRead": (0x1313C0, 0x32340, 24),  # native_cd_read_request
+    "sdk/scf/sce_scf_get_time_zone": (0x1330D0, 0x34050, 2),  # t10k_time_zone
+    "sdk/scf/sce_scf_get_language": (0x1330D4, 0x34054, 1),
+    "movies/display/set_pal_mode": (0x13D100, 0x3E080, 8),
+    "save/memcard_get_name": (0x13D1D0, 0x3E150, 3672),  # save paths, card state, saved globals
     "rendering/texture/append_palette_transfer_packet": (0x151B60, 0x52AE0, 656),
-    "rendering/effects/render_queued_rotated_sprites": (0x189300, 0x8A280, 208),
-    "camera/backup_current_cam": (0x1893D0, 0x8A350, 2544),
-    "rendering/effects/append_billboard_batch": (0x18ED00, 0x8FC80, 17920),
-    "camera/update_camera_environment_from_regions": (0x19ABC0, 0x9BB40, 6144),  # bounds and fog regions
-    "ui/map/map_filters": (0x1A03B0, 0xA1330, 136),
-    "game/initialize_level_runtime": (0x1CAAC0, 0xCBA40, 4384),
-    "world/select_world_object_resource_tables": (0x1CBBE0, 0xCCB60, 1184),
+    "rendering/effects/render_queued_rotated_sprites": (0x189300, 0x8A280, 196),
+    "camera/backup_current_cam": (0x1893D0, 0x8A350, 2112),
+    "rendering/effects/append_billboard_batch": (0x18ED00, 0x8FC80, 512),
+    "camera/update_camera_environment_from_regions": (0x19ABC0, 0x9BB40, 4608),  # bounds and fog regions
+    "ui/map/map_filters": (0x1A03B0, 0xA1330, 20),
+    "game/initialize_level_runtime": (0x1CAAC0, 0xCBA40, 4096),
+    "world/select_world_object_resource_tables": (0x1CBBE0, 0xCCB60, 1152),
     "rendering/effects/render_level_effects_and_screen_sprites": (0x1CE2C0, 0xCF240, 56),
     "weapons/load_hand_gadget": (0x1D52E8, 0xD6268, 1776),
     "ui/menus/item_preview/update_preview_animation_and_attachments": (0x1D6080, 0xD7000, 56),
     "game/clear_scene_state_buffers": (0x1D63D0, 0xD7350, 6592),  # moby bits and both level states
-    "rendering/shrubs/register_shrub_render_class": (0x1D7F30, 0xD8EB0, 2432),
+    "rendering/shrubs/register_shrub_render_class": (0x1D7F30, 0xD8EB0, 1408),
     "rendering/effects/build_variant_effect_quads": (0x1D9890, 0xDA810, 384),
-    "rendering/effects/build_resident_indexed_texture_warp_meshes": (0x1D9A10, 0xDA990, 64),
+    "rendering/effects/build_resident_indexed_texture_warp_meshes": (0x1D9A10, 0xDA990, 56),
     "rendering/effects/draw_light_flare": (0x1D97B0, 0xDA730, 224),
-    "rendering/effects/draw_resident_textured_quad": (0x1D9A50, 0xDA9D0, 144),
-    "game/update_level_gameplay_frame": (0x1D9AE0, 0xDAA60, 128),
+    "rendering/effects/draw_resident_textured_quad": (0x1D9A50, 0xDA9D0, 140),
+    "game/update_level_gameplay_frame": (0x1D9AE0, 0xDAA60, 124),
     "rendering/effects/emit_six_spark_effects": (0x1D9B60, 0xDAAE0, 288),
     "game/update_resident_gameplay_state": (0x1D9C80, 0xDAC00, 96),
     "rendering/mobys/render_environment_mapped_object": (0x1D9CE0, 0xDAC60, 13504),
-    "streaming/stash/init_stash": (0x1DD1A0, 0xDE120, 2976),
+    "streaming/stash/init_stash": (0x1DD1A0, 0xDE120, 1080),
     "ui/text/update_scrolling_status_message": (0x1E5FB8, 0xE6F38, 96),
     "ui/map/level_selection/draw_level_selection_map": (0x1DDD40, 0xDECC0, 552),
-    "rendering/ties/register_object_render_class": (0x1E1700, 0xE2680, 4864),
-    "rendering/texture/initialize_alpha_lookup_table": (0x18E740, 0x8F6C0, 1472),
-    "mobys/resolve_moby_hit_response": (0x1CC080, 0xCD000, 5856),
+    "rendering/ties/register_object_render_class": (0x1E1700, 0xE2680, 768),
+    "rendering/texture/initialize_alpha_lookup_table": (0x18E740, 0x8F6C0, 1024),
+    "mobys/resolve_moby_hit_response": (0x1CC080, 0xCD000, 200),
     "ui/map/copy_level_object_positions": (0x1E03B8, 0xE1338, 80),
     "ui/menus/item_preview/update_item_preview_binding": (0x1E0408, 0xE1388, 1152),
-    "rendering/debug/print_debug_text_centered": (0x189DC0, 0x8AD40, 1264),
-    "rendering/effects/draw_light_quads": (0x18CAA0, 0x8DA20, 88),
+    "rendering/debug/print_debug_text_centered": (0x189DC0, 0x8AD40, 384),
+    "rendering/effects/draw_light_quads": (0x18CAA0, 0x8DA20, 64),
     "runtime/callbacks/add_draw_callback": (0x18DB40, 0x8EAC0, 512),
     "runtime/callbacks/enqueue_callback_list_4": (0x18DD40, 0x8ECC0, 512),
-    "rendering/frame/reset_draw_config": (0x18A2B0, 0x8B230, 2128),
+    "rendering/frame/reset_draw_config": (0x18A2B0, 0x8B230, 80),
     "rendering/view/update_camera_view_matrices": (0x18CF80, 0x8DF00, 64),
     "ui/vendor/render_capture_scrolling_text": (0x1E6018, 0xE6F98, 512),
-    "ui/vendor/render_vendor_capture_pass_sequence": (0x1E6218, 0xE7198, 424),
-    "ui/vendor/render_vendor_capture_texture_overlays_pass": (0x1E6620, 0xE75A0, 192),
-    "ui/text/rebuild_configured_text_label_list": (0x1E8728, 0xE96A8, 72),
-    "ui/menus/system/update_menu_resource_stream": (0x1E87D0, 0xE9750, 32),
-    "movies/player/init_all": (0x1E8AF0, 0xE9A70, 24),
-    "rendering/view/update_view_context": (0x18CFC0, 0x8DF40, 128),
-    "input/init_pads": (0x1CD760, 0xCE6E0, 544),
-    "ui/menus/system/update_timed_menu_sequence": (0x1D5098, 0xD6018, 592),
+    "ui/vendor/render_vendor_capture_pass_sequence": (0x1E6218, 0xE7198, 96),
+    "ui/vendor/render_vendor_capture_texture_overlays_pass": (0x1E6620, 0xE75A0, 64),
+    "ui/text/rebuild_configured_text_label_list": (0x1E8728, 0xE96A8, 60),
+    "ui/menus/system/update_menu_resource_stream": (0x1E87D0, 0xE9750, 24),
+    "movies/player/init_all": (0x1E8AF0, 0xE9A70, 18),
+    "rendering/view/update_view_context": (0x18CFC0, 0x8DF40, 64),
+    "input/init_pads": (0x1CD760, 0xCE6E0, 16),
+    "ui/menus/system/update_timed_menu_sequence": (0x1D5098, 0xD6018, 588),
     "mobys/animation/update_resident_dialogue_animation_state": (0x1E63FC, 0xE737C, 4),
     "ui/text/draw_dialog_text": (0x1E78F0, 0xE8870, 48),
-    "audio/rpc/snd_send_iop_command_no_wait": (0x133100, 0x34080, 64),
-    "rendering/frame/reset_gs_registers_pr": (0x151788, 0x52708, 328),
+    "audio/rpc/snd_send_iop_command_no_wait": (0x133100, 0x34080, 16),
+    "rendering/frame/reset_gs_registers_pr": (0x151788, 0x52708, 24),
     "ui/help/find_help_entry": (0x199710, 0x9A690, 600),
     "ui/menus/selection/update_menu_item_slots": (0x141848, 0x427C8, 288),
     "ui/help/update_help_state": (0x141968, 0x428E8, 1184),
-    "ui/help/push_help_history": (0x141E08, 0x42D88, 152),
+    "ui/help/push_help_history": (0x141E08, 0x42D88, 150),
     "save/memcard_update_state": (0x141EA0, 0x42E20, 63536),
     "rendering/frame/reset_gs_registers": (0x13CFC0, 0x3DF40, 304),
-    "audio/snd_start_sound_system": (0x133280, 0x34200, 18560),
-    "camera/update_all_cameras": (0x187410, 0x88390, 7840),
-    "world/loaders/register_moby_class": (0x1B3200, 0xB4180, 10112),
-    "rendering/tfrags/set_tfrag_dists": (0x1DE7F0, 0xDF770, 1552),
-    "rendering/frame/initialize_level_render_state": (0x1B76E0, 0xB8660, 78752),
-    "rendering/mobys/prepare_resident_class_render_data": (0x1B5980, 0xB6900, 7520),
-    "runtime/startup/init_once": (0x1941C0, 0x95140, 20992),
-    "game/mode_freeze_init": (0x193300, 0x94280, 3264),
-    "mobys/update_resident_packed_direction": (0x1CAA80, 0xCBA00, 64),
+    "audio/snd_start_sound_system": (0x133280, 0x34200, 18504),
+    "camera/update_all_cameras": (0x187410, 0x88390, 7680),
+    "world/loaders/register_moby_class": (0x1B3200, 0xB4180, 4288),
+    "rendering/tfrags/set_tfrag_dists": (0x1DE7F0, 0xDF770, 64),
+    "rendering/frame/initialize_level_render_state": (0x1B76E0, 0xB8660, 65632),
+    "rendering/mobys/prepare_resident_class_render_data": (0x1B5980, 0xB6900, 7424),
+    "runtime/startup/init_once": (0x1941C0, 0x95140, 4096),
+    "game/mode_freeze_init": (0x193300, 0x94280, 44),
+    "mobys/update_resident_packed_direction": (0x1CAA80, 0xCBA00, 16),
     "ui/menus/system/process_menu_entry": (0x1993C0, 0x9A340, 24),
     "rendering/occlusion/build_occlusion_visibility": (0x193FC0, 0x94F40, 256),
     "input/actuator_calc_power": (0x165480, 0x66400, 128),
-    "mobys/animation/process_moby_anim_data": (0x165500, 0x66480, 134144),
-    "game/startlevel": (0x186100, 0x87080, 432),
+    "mobys/animation/process_moby_anim_data": (0x165500, 0x66480, 2048),
+    "game/startlevel": (0x186100, 0x87080, 384),
     "game/transitions/transition_do_transition": (0x1862B0, 0x87230, 96),
     "rendering/effects/draw_lens_flare": (0x187300, 0x88280, 272),
-    "ui/help/get_help_message_text": (0x199968, 0x9A8E8, 504),
-    "ui/map/world_to_map_coords": (0x19E970, 0x9F8F0, 6016),
-    "ui/text/copy_text_to_shared_buffer": (0x19A440, 0x9B3C0, 1920),
-    "ui/menus/save_data/run_state_handler": (0x1A0438, 0xA13B8, 136),
-    "save/memcard_restore_game": (0x1A04C0, 0xA1440, 1024),  # the save block lists mc_gamedata, mc_leveldata
+    "ui/help/get_help_message_text": (0x199968, 0x9A8E8, 37),
+    "ui/map/world_to_map_coords": (0x19E970, 0x9F8F0, 304),
+    "ui/text/copy_text_to_shared_buffer": (0x19A440, 0x9B3C0, 80),
+    "ui/menus/save_data/run_state_handler": (0x1A0438, 0xA13B8, 100),
+    "save/memcard_restore_game": (0x1A04C0, 0xA1440, 960),  # the save block lists mc_gamedata, mc_leveldata
     "mobys/find_or_allocate_moby_render_slot": (0x1B2BC0, 0xB3B40, 64),
     "mobys/stash_moby_class_dists": (0x1B2E80, 0xB3E00, 896),
     "ui/menus/pause/assign_heli_pack_label_text_table": (0x1D06D0, 0xD1650, 112),
@@ -1264,180 +1244,23 @@ DATA_OVERLAYS = {
     "ui/menus/stream_buffers/initialize_menu_stream_buffers": (0x1D60B8, 0xD7038, 40),
     "audio/voices/pause_all_sounds": (0x1CE2F8, 0xCF278, 9176),  # pause menu page graph
     "ui/menus/initialize_menu_preview_scene": (0x1D0740, 0xD16C0, 18656),  # menu page graph
-    "ui/menus/pause/build_pause_item_list": (0x1D60E0, 0xD7060, 216),
-    "ui/menus/selection/build_filtered_menu_item_list": (0x1D61B8, 0xD7138, 536),
+    "ui/menus/pause/build_pause_item_list": (0x1D60E0, 0xD7060, 212),
+    "ui/menus/selection/build_filtered_menu_item_list": (0x1D61B8, 0xD7138, 256),
     "ui/menus/item_preview/advance_preview_animation_queue": (0x1D5EC0, 0xD6E40, 448),
-    "ui/menus/system/close_menu_system": (0x1D5D90, 0xD6D10, 256),
-    "rendering/vu1/select_level_vu_chain": (0x1DDFB8, 0xDEF38, 1032),  # render buffer size per level
+    "ui/menus/system/close_menu_system": (0x1D5D90, 0xD6D10, 56),
+    "rendering/vu1/select_level_vu_chain": (0x1DDFB8, 0xDEF38, 76),  # render buffer size per level
     "rendering/packets/submit_graphics_setup_command_stream": (0x1D7E50, 0xD8DD0, 224),  # NTSC and PAL GS setup packets
     "rendering/vu1/vu1_gs_regs_normal": (0x1DE3C0, 0xDF340, 48),  # its GS register packet
-    "rendering/vu1/vu1_gs_regs_alt": (0x1DE3F0, 0xDF370, 1024),  # its GS register packet
-    "rendering/vu1/vu1_tex_flush": (0x1DEE00, 0xDFD80, 560),  # its GS register packet
-    "ui/map/draw_map_overlay": (0x1E8068, 0xE8FE8, 24),  # no map text
-    "ui/map/update_map_icons": (0x1A08C0, 0xA1840, 41728),  # mission and map icon lists of each level
-    "ui/menus/item_preview/draw_menu_preview_objects": (0x1D5020, 0xD5FA0, 120),  # slot draw flags
-    "ui/menus/item_preview/clear_preview_resource_bindings": (0x1D59D8, 0xD6958, 456),
+    "rendering/vu1/vu1_gs_regs_alt": (0x1DE3F0, 0xDF370, 48),  # its GS register packet
+    "rendering/vu1/vu1_tex_flush": (0x1DEE00, 0xDFD80, 48),  # its GS register packet
+    "ui/map/draw_map_overlay": (0x1E8068, 0xE8FE8, 17),  # no map text
+    "ui/map/update_map_icons": (0x1A08C0, 0xA1840, 9036),  # mission and map icon lists of each level
+    "ui/menus/item_preview/draw_menu_preview_objects": (0x1D5020, 0xD5FA0, 96),  # slot draw flags
+    "ui/menus/item_preview/clear_preview_resource_bindings": (0x1D59D8, 0xD6958, 136),
     "ui/menus/system/emit_selected_graphics_dma_packets": (0x1D7D90, 0xD8D10, 192),
-    "ui/text/font/font_print": (0x1DF050, 0xDFFD0, 3936),  # glyph records of the three fonts
+    "ui/text/font/font_print": (0x1DF050, 0xDFFD0, 2784),  # glyph records of the three fonts
     "ui/vendor/render_vendor_buy_label_pass": (0x1DFFB0, 0xE0F30, 1032),  # vendor prices by item
-    "ui/map/draw_map_screen_layers": (0x1DDF68, 0xDEEE8, 80),  # map inset per level
-    "sdk/libc/locale/localeconv": (0x12F480, 0x30400, 752),
-    "sdk/libc/stdio/_vfprintf_r": (0x12F770, 0x306F0, 24),
-    "sdk/libc/malloc/free_r": (0x12F788, 0x30708, 16),
-    "sdk/libc/malloc/malloc_r": (0x12F798, 0x30718, 1024),
-    "sdk/libc/malloc/malloc_extend_top": (0x12FB98, 0x30B18, 88),
-    "sdk/kernel/clear_tty_initialized": (0x12FBF0, 0x30B70, 8),
-    "sdk/kernel/InitThread": (0x12FBF8, 0x30B78, 8),
-    "sdk/deci2/printf_impl": (0x12FC00, 0x30B80, 8),
-    "sdk/rpc/rpc/sce_sif_exit_rpc": (0x12FC08, 0x30B88, 8),
-    "sdk/storage/fileio/_sceFs_Rcv_Intr": (0x12FC10, 0x30B90, 144),
-    "sdk/storage/fileio/sce_fs_iob_sema_mk": (0x12FCA0, 0x30C20, 8),
-    "sdk/rpc/iop/sif_file_server_changed": (0x12FCA8, 0x30C28, 8),
-    "sdk/rpc/rpc/lf_bind": (0x12FCB0, 0x30C30, 8),
-    "sdk/kernel/init_tlb_functions": (0x12FCB8, 0x30C38, 1624),
-    "sdk/kernel/InitSystemCallTableAddress": (0x130310, 0x31290, 16),
-    "sdk/kernel/InitExecPS2": (0x130328, 0x312A8, 1992),
-    "sdk/kernel/init_alarm": (0x130AF0, 0x31A70, 2016),
-    "sdk/storage/cdvd/cd_check_ncmd": (0x1312D0, 0x32250, 16),
-    "sdk/storage/cdvd/sceCdInit": (0x1312E0, 0x32260, 56),
-    "sdk/storage/cdvd/handle_cd_read_callback": (0x131318, 0x32298, 168),
-    "sdk/storage/cdvd/scecdreadclock": (0x1324C0, 0x33440, 1088),
-    "sdk/storage/cdvd/scecdmmode": (0x132900, 0x33880, 1088),
-    "sdk/dma/sce_dma_get_chan": (0x132D70, 0x33CF0, 56),
-    "sdk/storage/memory_card/sce_mc_chdir": (0x132DA8, 0x33D28, 40),
-    "sdk/mpeg/ref_images/_getRef0": (0x132E30, 0x33DB0, 64),
-    "sdk/mpeg/demux/type2id": (0x132ED8, 0x33E58, 232),
-    "sdk/mpeg/headers/sequenceheader": (0x132FC0, 0x33F40, 144),
-    "sdk/ipu/sce_ipu_init": (0x133050, 0x33FD0, 128),
-    "sdk/scf/is_t10_k": (0x1330D8, 0x34058, 40),
-    "audio/rpc/snd_send_iop_command_and_wait": (0x133140, 0x340C0, 320),
-    "audio/streaming/safe_cd/snd_stream_safe_cd_get_error": (0x137B00, 0x38A80, 128),
-    "audio/music/music_preseek_track": (0x137B80, 0x38B00, 8),
-    "ui/text/font/load_debug_font": (0x137B88, 0x38B08, 8),
-    "streaming/load_and_initialize_level_chunk": (0x137B90, 0x38B10, 1256),
-    "streaming/load_level_chunk_from_disc": (0x138078, 0x38FF8, 808),
-    "ui/map/draw_map_screen": (0x1383A0, 0x39320, 3272),
-    "game/transitions/transition_load_wad": (0x139068, 0x39FE8, 56),
-    "ui/menus/widgets/enter_menu_help_text": (0x1390A0, 0x3A020, 240),
-    "ui/menus/streamed_moby/update_streamed_moby_animation": (0x139190, 0x3A110, 4792),
-    "streaming/read_file_entry_with_retry": (0x13A448, 0x3B3C8, 480),
-    "audio/music/music_start_track": (0x13A628, 0x3B5A8, 8984),
-    "game/update_mode_freeze": (0x13C940, 0x3D8C0, 256),
-    "ui/map/update_map_zoom_and_pan": (0x13CA40, 0x3D9C0, 144),
-    "input/reset_pad_history": (0x13CAD0, 0x3DA50, 16),
-    "ui/menus/widgets/render_configured_text_label": (0x13CAE0, 0x3DA60, 16),
-    "ui/map/level_selection/update_level_selection_map_screen": (0x13CAF0, 0x3DA70, 416),
-    "rendering/frame/setup_fs_aa_buffer": (0x13CC90, 0x3DC10, 640),
-    "rendering/vu1/vu1_gs_regs_font": (0x13CF10, 0x3DE90, 176),
-    "rendering/sky/sky_draw_shell_gouraud": (0x13D0F0, 0x3E070, 16),
-    "rendering/sky/sky_draw_shell_textured": (0x13D160, 0x3E0E0, 112),
-    "game/transitions/do_space_transition": (0x13E030, 0x3EFB0, 88),
-    "rendering/frame/render_level_frame": (0x13E088, 0x3F008, 1152),
-    "rendering/view/project_graphics_bounds": (0x13E508, 0x3F488, 8),
-    "rendering/effects/draw_letterbox_bars": (0x13E510, 0x3F490, 16),
-    "ui/menus/pause/draw_pause_ring": (0x13E520, 0x3F4A0, 48),
-    "audio/banks/load_audio_bank_by_location": (0x13E550, 0x3F4D0, 72),
-    "audio/voices/sound_update": (0x13E598, 0x3F518, 3288),
-    "audio/voices/sound_stop_all_sounds": (0x13F270, 0x401F0, 112),
-    "audio/voices/enqueue_voice_request": (0x13F2E0, 0x40260, 112),
-    "audio/voices/allocate_voice_slot": (0x13F350, 0x402D0, 128),
-    "camera/advance_alternate_camera_transition": (0x13F3D0, 0x40350, 24),
-    "camera/update_camera_tracking_state": (0x13F3E8, 0x40368, 168),
-    "camera/step_camera_blend": (0x13F490, 0x40410, 1056),
-    "camera/camera_activation_check_priority": (0x13F8B0, 0x40830, 6688),
-    "ui/menus/selection/update_menu_grid_selection": (0x1412D0, 0x42250, 256),
-    "camera/refresh_camera_control_flags": (0x1413D0, 0x42350, 16),
-    "ui/menus/pause/set_menu_pause_flag_state": (0x1413E0, 0x42360, 1128),
-    "audio/music/music_pause": (0x1516D0, 0x52650, 8),
-    "audio/streaming/request_audio_stream_break": (0x1516D8, 0x52658, 8),
-    "audio/streaming/start_audio_stream_read": (0x1516E0, 0x52660, 16),
-    "audio/streaming/music_callbacks/music_remaining_time_callback": (0x1516F0, 0x52670, 16),
-    "audio/music/reset_music": (0x151700, 0x52680, 16),
-    "audio/music/music_unpause": (0x151710, 0x52690, 8),
-    "audio/music/music_start_track_body": (0x151718, 0x52698, 8),
-    "audio/music/music_start_track_10000": (0x151720, 0x526A0, 32),
-    "audio/music/music_transition": (0x151740, 0x526C0, 64),
-    "rendering/effects/draw_fogged_fullscreen_sprite": (0x151780, 0x52700, 8),
-    "rendering/effects/draw_screen_effect": (0x1518D0, 0x52850, 16),
-    "rendering/frame/setup_render_target": (0x1518E0, 0x52860, 32),
-    "rendering/effects/aa_blur_pass": (0x151900, 0x52880, 608),
-    "movies/display/set_image_tag": (0x151DF0, 0x52D70, 592),
-    "rendering/packets/append_gif_transfer_packet": (0x152040, 0x52FC0, 56),
-    "rendering/frame/set_background_color": (0x152078, 0x52FF8, 392),
-    "ui/menus/item_preview/initialize_menu_preview_objects": (0x186310, 0x87290, 192),
-    "ui/menus/item_preview/update_item_preview_moby": (0x1863D0, 0x87350, 8),
-    "ui/menus/widgets/draw_menu_item_grid": (0x1863D8, 0x87358, 8),
-    "ui/menus/item_preview/update_menu_preview_class_pose": (0x1863E0, 0x87360, 2976),
-    "rendering/tfrags/draw_tfrag": (0x186F80, 0x87F00, 192),
-    "rendering/view/project_graphics_bounds_float": (0x187040, 0x87FC0, 64),
-    "audio/sound/clamp_voice_position_to_collision": (0x187080, 0x88000, 8),
-    "rendering/view/project_to_screen": (0x187088, 0x88008, 8),
-    "camera/update_camera": (0x187090, 0x88010, 8),
-    "rendering/lights/update_all_point_lights": (0x187098, 0x88018, 40),
-    "camera/apply_camera_shake": (0x1870C0, 0x88040, 16),
-    "camera/handle_camera_collision_with_hero": (0x1870D0, 0x88050, 200),
-    "camera/advance_timed_camera_control": (0x187198, 0x88118, 24),
-    "camera/save_camera_vectors": (0x1871B0, 0x88130, 16),
-    "camera/update_camera_blend": (0x1871C0, 0x88140, 64),
-    "camera/restore_camera_vectors": (0x187200, 0x88180, 32),
-    "camera/capture_camera_orientation": (0x187220, 0x881A0, 112),
-    "camera/transition_update_movie_camera": (0x187290, 0x88210, 112),
-    "camera/execute_camera_post_update_callbacks": (0x1892B0, 0x8A230, 80),
-    "rendering/debug/print_debug_text": (0x18AB00, 0x8BA80, 6168),
-    "camera/switch_active_camera_record": (0x18C318, 0x8D298, 1160),
-    "ui/menus/item_preview/update_menu_preview_pose_and_attachments": (0x18C7A0, 0x8D720, 768),
-    "audio/music/process_bgm_display_text_event": (0x18CAF8, 0x8DA78, 40),
-    "game/update_gameplay_frame": (0x18CB20, 0x8DAA0, 64),
-    "world/update_world_object_animation": (0x18CB60, 0x8DAE0, 576),
-    "rendering/view/configure_graphics_projection": (0x18CDA0, 0x8DD20, 240),
-    "ui/text/font/font_queue_vu_state": (0x18CE90, 0x8DE10, 112),
-    "rendering/view/init_view_context": (0x18CF00, 0x8DE80, 48),
-    "rendering/view/update_fog": (0x18CF30, 0x8DEB0, 80),
-    "rendering/effects/get_effect_texture": (0x18D040, 0x8DFC0, 1040),
-    "rendering/texture/setup_gif_paging": (0x18D450, 0x8E3D0, 1776),
-    "runtime/callbacks/dispatch_callback_list_2": (0x18DF40, 0x8EEC0, 512),
-    "runtime/callbacks/dispatch_callback_list_3": (0x18E140, 0x8F0C0, 1536),
-    "rendering/vu1/vu1_init_chain": (0x1940C0, 0x95040, 16),
-    "runtime/memory/init_mem_slots": (0x1940D0, 0x95050, 48),
-    "mobys/update_moby_shadow_range": (0x194100, 0x95080, 192),
-    "ui/hud/update_hud": (0x1993D8, 0x9A358, 160),
-    "ui/menus/system/update_menu_entry_actions": (0x199478, 0x9A3F8, 600),
-    "ui/text/link_localized_display_text": (0x1996D0, 0x9A650, 48),
-    "ui/help/draw_help": (0x199700, 0x9A680, 16),
-    "ui/hud/init_hud": (0x199B60, 0x9AAE0, 2200),
-    "ui/hud/banks/hud_heap_alloc": (0x19A3F8, 0x9B378, 8),
-    "ui/hud/banks/load_hud_banks": (0x19A400, 0x9B380, 64),
-    "rendering/lights/create_point_light": (0x19C3C0, 0x9D340, 8576),
-    "rendering/packets/set_up_vis_gif_viewer": (0x19E540, 0x9F4C0, 1072),
-    "ui/map/coverage/save_map_coverage": (0x1A00F0, 0xA1070, 32),
-    "ui/menus/widgets/format_menu_item_text": (0x1A0110, 0xA1090, 8),
-    "ui/map/slots/load_map_chunk": (0x1A0118, 0xA1098, 136),
-    "ui/map/draw_map_markers": (0x1A01A0, 0xA1120, 376),
-    "ui/menus/save_data/reset_pause_memory_card_state": (0x1A0318, 0xA1298, 32),
-    "ui/menus/stream_image/update_menu_stream_image": (0x1A0338, 0xA12B8, 48),
-    "ui/map/slots/find_free_map_slot": (0x1A0368, 0xA12E8, 24),
-    "ui/map/slots/promote_first_available_map_entry": (0x1A0380, 0xA1300, 16),
-    "ui/map/leave_map_screen": (0x1A0390, 0xA1310, 32),
-    "mobys/animation/update_moby_animation_state": (0x1AABC0, 0xABB40, 32768),
-    "mobys/animation/blend_moby_animation": (0x1B2C00, 0xB3B80, 640),
-    "rendering/texture/parse_particle_textures": (0x1CD980, 0xCE900, 2368),
-    "ui/menus/item_preview/load_preview_resource_bindings": (0x1D5D38, 0xD6CB8, 88),
-    "ui/menus/item_preview/update_ammo_preview_transform": (0x1D5E90, 0xD6E10, 48),
-    "rendering/shrubs/patch_shrub_gifs": (0x1D88B0, 0xD9830, 1536),
-    "rendering/shrubs/draw_shrubs": (0x1D8EB0, 0xD9E30, 2096),
-    "rendering/sky/draw_scrolling_sky_shells": (0x1D96E0, 0xDA660, 208),
-    "rendering/ties/draw_ties_1": (0x1DF030, 0xDFFB0, 32),
-    "rendering/tfrags/patch_tfrag_gifs": (0x1E0F00, 0xE1E80, 2048),
-    "rendering/frame/copy_render_buffer_pair": (0x1E2A00, 0xE3980, 2048),
-    "rendering/ties/draw_ties_2": (0x1E3200, 0xE4180, 11704),
-    "ui/vendor/render_vendor_item_icon_strip_pass": (0x1E63C0, 0xE7340, 32),
-    "ui/vendor/render_vendor_item_details_pass": (0x1E63E0, 0xE7360, 28),
-    "ui/text/set_scrolling_status_message": (0x1E6400, 0xE7380, 24),
-    "ui/vendor/render_vendor_purchase_prompt_pass": (0x1E6418, 0xE7398, 520),
-    "camera/sample_surface_height_map": (0x1E66E0, 0xE7660, 3936),
-    "mobys/assign_moby_class_data": (0x1E8B80, 0xE9B00, 128),
-    "camera/camera_exit": (0x1E8C00, 0xE9B80, 128),
-    "audio/banks/snd_bank_load_by_loc": (0x1E8C80, 0xE9C00, 128),
+    "ui/map/draw_map_screen_layers": (0x1DDF68, 0xDEEE8, 76),  # map inset per level
 }
 
 # Uninitialised variables a unit defines.  `.sbss` (small ones) sits in the
@@ -1507,7 +1330,7 @@ def preserved_data_sections(config_dir: Path, out_name: str, blob: str, vram: in
     pieces = cut(size, holes, blob)
     asm = config_dir / "asm" / "data" / f"{blob}.s"
     labels = [line for line in asm.read_text().splitlines() if line.startswith("glabel ")]
-    if labels and (not pieces or pieces[0][0] != 0):
+    if labels and pieces[0][0] != 0:
         # The blob's only label is its start address, which the C unit owning
         # its first bytes defines.
         if labels != [f"glabel D_{vram:08X}"]:
@@ -2562,10 +2385,6 @@ def build_overlays() -> Path:
             "the reconstructed game compiler is required: "
             f"{GAME_COMPILER} has no ee-gcc/cc1/sdk-as (see docs/build/building.md)"
         )
-    # Values of the data in C, from your own files (scripts/data_in_c.py).
-    data_in_c = ROOT / "scripts/data_in_c.py"
-    if data_in_c.is_file():
-        subprocess.run([sys.executable, str(data_in_c), "generate"], check=True)
     asm_dir = Path("config/us/overlays/asm")
     if not asm_dir.is_dir():
         raise SystemExit(

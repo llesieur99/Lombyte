@@ -231,6 +231,8 @@ approach_angle(f32 *angle, f32 target, f32 *vel, f32, f32, f32) __asm__("FUN_L00
 /* Circles its centre point on the side away from the hero (at most 45 degrees per step), faces its focus moby, moves while the hero is within 16 units and snaps to the ground. */
 void update_alien_queen_orbit_movement(struct Moby *moby) __asm__("FUN_L06_002fbc88");
 
+float alien_queen_glow_phase_speed_degrees_gp = 1.2e+02f;
+
 int activate_state_15_moby_at_position(void *m_, void *activation_position) {
     char *moby = (char *)m_;
     char *moby_data = ((char *)MOBY(moby)->pvars);

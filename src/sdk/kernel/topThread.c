@@ -42,11 +42,3 @@ void topThread(TopThreadQueue *queue) {
         }
     }
 }
-
-const u16 D_0015270A __attribute__((section(".rodata"))) = {
-#include "data_inc/D_0015270A.inc"
-};
-
-const u32 D_0015270C __attribute__((section(".rodata"))) = {
-#include "data_inc/D_0015270C.inc"
-};

@@ -936,9 +936,13 @@ void ultramech_unlimited_update(UMoby *ultramech_moby) {
 
 #include "rnc/overlay/l15/mobys/ultramech_unlimited_data/process_ultramech_hits_and_update_target.h"
 
-extern float ultramech_pre_hit_scale_multiplier_gp __asm__("D_L15_00161B2C") __attribute__((sda));
+float ultramech_knockback_gravity_gp = 5e+01f;
+float ultramech_knockback_vertical_speed_gp = 4.0f;
+float ultramech_knockback_horizontal_speed_gp = 4.0f;
 
-extern float ultramech_post_hit_scale_multiplier_gp __asm__("D_L15_00161B30") __attribute__((sda));
+float ultramech_pre_hit_scale_multiplier_gp __asm__("D_L15_00161B2C") = 1.0f;
+
+float ultramech_post_hit_scale_multiplier_gp __asm__("D_L15_00161B30") = 1.5f;
 
 extern float D_0015ED70;
 

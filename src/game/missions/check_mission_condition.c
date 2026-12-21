@@ -41,13 +41,3 @@ s32 check_mission_condition(s16 kind, s32 condition_operand) {
 }
 
 extern __typeof__(check_mission_condition) func_0020BAF0 __attribute__((alias("FUN_0020baf0")));
-
-u32 D_0015F604[2] __attribute__((section(".sdata"))) = {0};
-
-u32 D_0015F60C[2] __attribute__((section(".sdata"))) = {0};
-
-u32 D_0015F614[8] __attribute__((section(".sdata"))) = {0};
-
-u32 D_0015F634[2] __attribute__((section(".sdata"))) = {0};
-
-const u32 D_001E83B8[2] __attribute__((section(".rodata"))) = {0};

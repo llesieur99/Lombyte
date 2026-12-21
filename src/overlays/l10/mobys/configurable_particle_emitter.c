@@ -156,20 +156,28 @@ extern int fast_tween_color(int, int, float) __asm__("FUN_001fa6e0");
 #include "rnc/overlay/l10/mobys/configurable_particle_emitter_data/emit_burst_spark_particle.h"
 #include "rnc/overlay/l10/mobys/configurable_particle_emitter_globals.h"
 
-extern int   burst_spark_base_frame_count_gp __asm__("D_L10_00161F84") __attribute__((sda));
-extern int   burst_spark_base_second_frame_count_gp __asm__("D_L10_00161F88") __attribute__((sda));
-extern int   burst_spark_base_third_frame_count_gp __asm__("D_L10_00161F8C") __attribute__((sda));
-extern float burst_spark_frame_count_scale_spread_gp __asm__("D_L10_00161F90") __attribute__((sda));
-int          l10_burst_spark_initial_color_from __asm__("D_L10_00161F94") = 0x4000ff80;
-int          l10_burst_spark_initial_color_to __asm__("D_L10_00161F98") = 0x4010ffff;
-int          l10_burst_spark_second_color_from __asm__("D_L10_00161F9C") = 0x2000ff80;
-int          l10_burst_spark_second_color_to __asm__("D_L10_00161FA0") = 0x200080ff;
-extern int   burst_spark_timer_reset_min_gp __asm__("D_L10_00161FA4") __attribute__((sda));
-extern int   burst_spark_timer_reset_max_gp __asm__("D_L10_00161FA8") __attribute__((sda));
-extern int   burst_spark_active_duration_min_gp __asm__("D_L10_00161FAC") __attribute__((sda));
-extern int   burst_spark_active_duration_max_gp __asm__("D_L10_00161FB0") __attribute__((sda));
-extern int   burst_spark_pause_duration_min_gp __asm__("D_L10_00161FB4") __attribute__((sda));
-extern int   burst_spark_pause_duration_max_gp __asm__("D_L10_00161FB8") __attribute__((sda));
+float burst_spark_vertical_vector_z_scale_gp = 0.5f;
+float burst_spark_random_vector_z_bias_scale_gp = 0.333f;
+float burst_spark_random_vector_radius_scale_gp = 0.333f;
+float burst_spark_vertical_vector_fourth_component_min_gp = 0.5f;
+float burst_spark_vertical_vector_fourth_component_max_gp = 1.0f;
+float burst_spark_random_vector_fourth_component_min_gp = 1.0f;
+float burst_spark_random_vector_fourth_component_max_gp = 1.5f;
+
+int   burst_spark_base_frame_count_gp __asm__("D_L10_00161F84") = 0x1e;
+int   burst_spark_base_second_frame_count_gp __asm__("D_L10_00161F88") = 0x3c;
+int   burst_spark_base_third_frame_count_gp __asm__("D_L10_00161F8C") = 0x3c;
+float burst_spark_frame_count_scale_spread_gp __asm__("D_L10_00161F90") = 0.1f;
+int   l10_burst_spark_initial_color_from __asm__("D_L10_00161F94") = 0x4000ff80;
+int   l10_burst_spark_initial_color_to __asm__("D_L10_00161F98") = 0x4010ffff;
+int   l10_burst_spark_second_color_from __asm__("D_L10_00161F9C") = 0x2000ff80;
+int   l10_burst_spark_second_color_to __asm__("D_L10_00161FA0") = 0x200080ff;
+int   burst_spark_timer_reset_min_gp __asm__("D_L10_00161FA4") = 0xf;
+int   burst_spark_timer_reset_max_gp __asm__("D_L10_00161FA8") = 0x14;
+int   burst_spark_active_duration_min_gp __asm__("D_L10_00161FAC") = 0x64;
+int   burst_spark_active_duration_max_gp __asm__("D_L10_00161FB0") = 0x12c;
+int   burst_spark_pause_duration_min_gp __asm__("D_L10_00161FB4") = 0x64;
+int   burst_spark_pause_duration_max_gp __asm__("D_L10_00161FB8") = 0x12c;
 
 void emit_burst_spark_particle(void  *emission_position,
                                short *spark_emission_countdown,
@@ -235,30 +243,25 @@ void emit_burst_spark_particle(void  *emission_position,
 /* Emits a smoke particle from pos on its timer, when the camera is near and the spot is visible. */
 /* Ported from rac1-decomp (src/overlays/l10_orxon/vendor_002E30F8.c: func_L10_002EBB70), where it is exact; names translated to the US level program. */
 
-extern float timed_spark_vertical_vector_z_scale_gp __asm__("D_L10_00161FBC") __attribute__((sda));
+float        timed_spark_vertical_vector_z_scale_gp __asm__("D_L10_00161FBC") = 3.0f;
 extern float timed_spark_random_vector_z_bias_scale_gp __asm__("D_L10_00161FC0")
     __attribute__((sda));
-extern float timed_spark_random_vector_radius_scale_gp __asm__("D_L10_00161FC4")
-    __attribute__((sda));
-extern float timed_spark_vertical_vector_fourth_component_min_gp __asm__("D_L10_00161FC8")
-    __attribute__((sda));
-extern float timed_spark_vertical_vector_fourth_component_max_gp __asm__("D_L10_00161FCC")
-    __attribute__((sda));
-extern float timed_spark_random_vector_fourth_component_min_gp __asm__("D_L10_00161FD0")
-    __attribute__((sda));
-extern float timed_spark_random_vector_fourth_component_max_gp __asm__("D_L10_00161FD4")
-    __attribute__((sda));
-extern int   timed_spark_base_frame_count_gp __asm__("D_L10_00161FD8") __attribute__((sda));
-extern int   timed_spark_base_second_frame_count_gp __asm__("D_L10_00161FDC") __attribute__((sda));
-extern int   timed_spark_base_third_frame_count_gp __asm__("D_L10_00161FE0") __attribute__((sda));
-extern float timed_spark_frame_count_scale_spread_gp __asm__("D_L10_00161FE4") __attribute__((sda));
-extern int   timed_spark_timer_reset_min_gp __asm__("D_L10_00161FF8") __attribute__((sda));
-extern int   timed_spark_timer_reset_max_gp __asm__("D_L10_00161FFC") __attribute__((sda));
-int          l10_timed_spark_initial_color_from __asm__("D_L10_00161FE8") = 0x400080ff;
-int          l10_timed_spark_initial_color_to __asm__("D_L10_00161FEC") = 0x4010ffff;
-int          l10_timed_spark_second_color_from __asm__("D_L10_00161FF0") = 0x2000c0ff;
-int          l10_timed_spark_second_color_to __asm__("D_L10_00161FF4") = 0x200080ff;
-extern void  clear_u64_value(void *);
+float       timed_spark_random_vector_radius_scale_gp __asm__("D_L10_00161FC4") = 0.5f;
+float       timed_spark_vertical_vector_fourth_component_min_gp __asm__("D_L10_00161FC8") = 2.5f;
+float       timed_spark_vertical_vector_fourth_component_max_gp __asm__("D_L10_00161FCC") = 3.5f;
+float       timed_spark_random_vector_fourth_component_min_gp __asm__("D_L10_00161FD0") = 5.0f;
+float       timed_spark_random_vector_fourth_component_max_gp __asm__("D_L10_00161FD4") = 6.0f;
+int         timed_spark_base_frame_count_gp __asm__("D_L10_00161FD8") = 0x78;
+int         timed_spark_base_second_frame_count_gp __asm__("D_L10_00161FDC") = 0x78;
+int         timed_spark_base_third_frame_count_gp __asm__("D_L10_00161FE0") = 0x78;
+float       timed_spark_frame_count_scale_spread_gp __asm__("D_L10_00161FE4") = 0.1f;
+int         timed_spark_timer_reset_min_gp __asm__("D_L10_00161FF8") = 0x32;
+int         timed_spark_timer_reset_max_gp __asm__("D_L10_00161FFC") = 0x3c;
+int         l10_timed_spark_initial_color_from __asm__("D_L10_00161FE8") = 0x400080ff;
+int         l10_timed_spark_initial_color_to __asm__("D_L10_00161FEC") = 0x4010ffff;
+int         l10_timed_spark_second_color_from __asm__("D_L10_00161FF0") = 0x2000c0ff;
+int         l10_timed_spark_second_color_to __asm__("D_L10_00161FF4") = 0x200080ff;
+extern void clear_u64_value(void *);
 
 void emit_timed_spark_particle(void *emission_position, short *emission_countdown) {
     float visibility_sphere[4];

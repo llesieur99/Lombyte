@@ -149,48 +149,40 @@ char minibomber_empty_exit_path_diagnostic[56] __asm__("D_L14_001FBF48") =
 
 extern float D_0015ED60;
 
-extern float minibomber_bomb_gravity_gp __asm__("D_L14_00161568") __attribute__((sda));
+float minibomber_bomb_gravity_gp __asm__("D_L14_00161568") = 25.0f;
 
-extern float minibomber_intro_exit_path_step_distance_gp __asm__("D_L14_0016154C")
-    __attribute__((sda));
+float minibomber_intro_exit_path_step_distance_gp __asm__("D_L14_0016154C") = 0.15f;
 
-extern float minibomber_traversal_path_step_distance_gp __asm__("D_L14_00161550")
-    __attribute__((sda));
+float minibomber_traversal_path_step_distance_gp __asm__("D_L14_00161550") = 0.15f;
 
-extern float minibomber_retrace_path_step_distance_gp __asm__("D_L14_00161554")
-    __attribute__((sda));
+float minibomber_retrace_path_step_distance_gp __asm__("D_L14_00161554") = 0.15f;
 
-extern int minibomber_bomb_aim_duration_frames __asm__("D_L14_0016155C") __attribute__((sda));
+int minibomber_bomb_aim_duration_frames __asm__("D_L14_0016155C") = 0x1e;
 
 extern int minibomber_aim_return_duration_frames __asm__("D_L14_00161560") __attribute__((sda));
 
 extern int minibomber_bomb_flight_duration_frames __asm__("D_L14_00161564") __attribute__((sda));
 
-extern int minibomber_bomb_initial_fade_timer_frames __asm__("D_L14_0016156C") __attribute__((sda));
+int minibomber_bomb_initial_fade_timer_frames __asm__("D_L14_0016156C") = 0x78;
 
-extern float minibomber_path_traversal_trigger_distance __asm__("D_L14_00161570")
-    __attribute__((sda));
+float minibomber_path_traversal_trigger_distance __asm__("D_L14_00161570") = 1e+01f;
 
-extern float minibomber_intro_exit_position_error_gain_gp __asm__("D_L14_00161574")
-    __attribute__((sda));
+float minibomber_intro_exit_position_error_gain_gp __asm__("D_L14_00161574") = 0.005f;
 
-extern float minibomber_position_velocity_damping_gp __asm__("D_L14_00161578") __attribute__((sda));
+float minibomber_position_velocity_damping_gp __asm__("D_L14_00161578") = 0.2f;
 
 extern float minibomber_position_snap_threshold_scale_gp __asm__("D_L14_0016157C")
     __attribute__((sda));
 
-extern float minibomber_intro_exit_heading_error_gain_gp __asm__("D_L14_00161580")
-    __attribute__((sda));
+float minibomber_intro_exit_heading_error_gain_gp __asm__("D_L14_00161580") = 0.004f;
 
-extern float minibomber_heading_velocity_damping_gp __asm__("D_L14_00161584") __attribute__((sda));
+float minibomber_heading_velocity_damping_gp __asm__("D_L14_00161584") = 0.2f;
 
 extern float minibomber_heading_velocity_limit_gp __asm__("D_L14_00161588") __attribute__((sda));
 
-extern float minibomber_retrace_and_traversal_position_error_gain_gp __asm__("D_L14_0016158C")
-    __attribute__((sda));
+float minibomber_retrace_and_traversal_position_error_gain_gp __asm__("D_L14_0016158C") = 0.0075f;
 
-extern float minibomber_retrace_and_traversal_heading_error_gain_gp __asm__("D_L14_00161590")
-    __attribute__((sda));
+float minibomber_retrace_and_traversal_heading_error_gain_gp __asm__("D_L14_00161590") = 0.006f;
 
 extern int allocate_voice_for_target_entry(int, int, int) __asm__("FUN_0022da68");
 

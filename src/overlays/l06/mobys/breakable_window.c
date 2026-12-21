@@ -40,15 +40,14 @@ extern void  effect_quad_draw_single(void) __asm__("FUN_L06_00300720");
 extern void  FUN_L06_00300588(void);
 extern void  draw_backdrop_mesh(void) __asm__("FUN_L06_003003f0");
 extern int   D_L06_0015F408;
-extern float camera_sequence_moby_scale_multiplier_gp __asm__("D_L06_00162048")
-    __attribute__((sda));
+float        camera_sequence_moby_scale_multiplier_gp __asm__("D_L06_00162048") = 0.7f;
 
 #include "rnc/overlay/l06/mobys/breakable_window_data/breakable_window_update.h"
 
-extern float camera_sequence_rotation_x_degrees_gp __asm__("D_L06_00162050") __attribute__((sda));
-void         breakable_window_update(char *moby) __asm__("FUN_L06_002ffcb0");
-extern void  update_entity(char *) __asm__("FUN_L00_00250df8");
-extern float moby_breakup_z_offset_gp __asm__("D_L06_0016204C") __attribute__((sda));
+float       camera_sequence_rotation_x_degrees_gp __asm__("D_L06_00162050") = -1e+01f;
+void        breakable_window_update(char *moby) __asm__("FUN_L06_002ffcb0");
+extern void update_entity(char *) __asm__("FUN_L00_00250df8");
+float       moby_breakup_z_offset_gp __asm__("D_L06_0016204C") = 2.8f;
 
 typedef struct {
     float f[4];
@@ -3592,6 +3591,13 @@ FRow_l06 l06_second_backdrop_mesh_copy_quad_centres[96] __asm__("D_L06_001FE1F0"
 };
 
 extern char D_0013F3D0[] NOT_SDA;
+
+int   camera_sequence_scalar_ramp_duration_frames_gp = 0xa;
+int   backdrop_mesh_blend_color_b_selector_gp = 1;
+int   backdrop_mesh_blend_color_d_selector_gp = 1;
+int   backdrop_mesh_effect_texture_index_gp = 0x15;
+int   backdrop_mesh_blend_fixed_alpha_gp = 0x80;
+float backdrop_mesh_vertex_position_scale_gp = 0.01f;
 
 /* Moby class 1083 */
 void breakable_window_update(char *moby) {

@@ -137,22 +137,17 @@ resolve_point_path_segment_xy_clearance(int, float, void *, void *) __asm__("FUN
 
 void         horny_toad_update(Moby *moby) __asm__("FUN_L00_002d4610");
 extern float D_L00_0016196C __attribute__((sda));
-extern float horny_toad_target_approach_distance_threshold_gp __asm__("D_L00_00161980")
-    __attribute__((sda));
-extern float horny_toad_target_animation_start_index_gp __asm__("D_L00_00161984")
-    __attribute__((sda));
+float        horny_toad_target_approach_distance_threshold_gp __asm__("D_L00_00161980") = 2.0f;
+float        horny_toad_target_animation_start_index_gp __asm__("D_L00_00161984") = 7.0f;
 extern short D_L00_00161960 __attribute__((sda));
 
 extern s32 D_L00_0015F5C4_2d5160 __asm__("D_L00_0015F5C4");
-extern f32 l00_horny_toad_knockback_gravity __asm__("D_L00_00161970") __attribute__((sda));
-extern f32 l00_horny_toad_knockback_horizontal_deceleration __asm__("D_L00_00161974")
-    __attribute__((sda));
-extern f32 l00_horny_toad_knockback_horizontal_speed __asm__("D_L00_00161978") __attribute__((sda));
-extern f32 l00_horny_toad_knockback_vertical_speed __asm__("D_L00_0016197C") __attribute__((sda));
-extern f32 l00_horny_toad_knockback_landing_animation_frame __asm__("D_L00_00161988")
-    __attribute__((sda));
-extern f32 l00_horny_toad_knockback_apex_animation_frame __asm__("D_L00_0016198C")
-    __attribute__((sda));
+f32        l00_horny_toad_knockback_gravity __asm__("D_L00_00161970") = 4e+01f;
+f32        l00_horny_toad_knockback_horizontal_deceleration __asm__("D_L00_00161974") = 14.0f;
+f32        l00_horny_toad_knockback_horizontal_speed __asm__("D_L00_00161978") = 13.0f;
+f32        l00_horny_toad_knockback_vertical_speed __asm__("D_L00_0016197C") = 14.0f;
+f32        l00_horny_toad_knockback_landing_animation_frame __asm__("D_L00_00161988") = 25.0f;
+f32        l00_horny_toad_knockback_apex_animation_frame __asm__("D_L00_0016198C") = 14.0f;
 extern unsigned char *D_L00_001B04B0_2d5160[] __asm__("D_L00_001B04B0");
 extern void
 hit_reaction(void *, void *, void *, s32, s32 *, f32 *, s32, s32) __asm__("FUN_L00_0025a478");

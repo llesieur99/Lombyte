@@ -59,6 +59,3 @@ s32 _decPicture(struct MpegDecoderState *decoder) {
     }
     return decode_succeeded;
 }
-
-const u8  D_0015397B __attribute__((section(".rodata"))) = 0;
-const u32 D_0015397C __attribute__((section(".rodata"))) = 0;

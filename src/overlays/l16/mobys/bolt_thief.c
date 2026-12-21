@@ -343,7 +343,7 @@ void bolt_thief_update(L16CrateMoby *moby) {
 
 #include "rnc/overlay/l16/mobys/bolt_thief_globals.h"
 
-extern float bolt_thief_path_speed_gp __asm__("D_L16_00161D90") __attribute__((sda));
+float        bolt_thief_path_speed_gp __asm__("D_L16_00161D90") = 25.0f;
 extern float D_L16_00161D94_gp __asm__("D_L16_00161D94") __attribute__((sda));
 extern float D_L16_00161D98_gp __asm__("D_L16_00161D98") __attribute__((sda));
 extern int

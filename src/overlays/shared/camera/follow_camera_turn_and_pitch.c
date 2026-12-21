@@ -88,6 +88,10 @@ void follow_camera_turn_and_pitch(unsigned char *o, float k, float in) __asm__("
 #include "rnc/overlay/shared/camera/follow_camera_turn_and_pitch_globals.h"
 #include "rnc/math/asm_helpers.h"
 
+float follow_camera_pitch_input_tracking_step_limit = 0.02f;
+float follow_camera_pitch_input_return_step_limit = 0.01f;
+float follow_camera_pitch_angle_step_limit = 0.030543262f;
+
 float follow_camera_input_stiffness_gp __asm__("D_L00_00161CAC") = 1.0f;
 float follow_camera_input_damping_gp __asm__("D_L00_00161CB0") = 1.0f;
 

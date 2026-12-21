@@ -3,7 +3,6 @@
 #include "rnc/rendering/screen.h"
 #include "rnc/rendering/view.h"
 #include "rnc/camera/camera_globals.h"
-#include "sda.h"
 
 extern void fast_vec_sub(void *, void *, void *) __asm__("func_001F9A28");
 extern void fast_vec_scale(void *, void *, f32) __asm__("func_001F9A68");
@@ -60,5 +59,3 @@ void project_graphics_bounds(
 }
 
 extern __typeof__(project_graphics_bounds) func_00237A78 __attribute__((alias("FUN_00237a78")));
-
-u32 D_0013E508[2] NOT_SDA = {0};

@@ -48,7 +48,7 @@ typedef struct {
 } TurretVoiceSlot;
 
 extern float D_0015ED6C MACRO_ADDR;
-extern f32 rocket_launcher_projectile_speed_gp __asm__("D_L02_00161C6C") __attribute__((sda));
+f32                     rocket_launcher_projectile_speed_gp __asm__("D_L02_00161C6C") = 1e+02f;
 
 #include "rnc/overlay/l02/mobys/rocket_launcher_data/rocket_launcher_update_2.h"
 
@@ -86,6 +86,10 @@ extern s32  turret_lerp_colour(f32, s32, s32) __asm__("FUN_001fa6e0");
 extern f32 frame_time_sq_macro __asm__("D_0015ED70") MACRO_ADDR;
 /* Swivel turret update: waits a random time, turns to a random heading with a loop sound, then fires one shot with debris and fades its colour while the recoil animation plays. */
 void rocket_launcher_update(struct Moby *m) __asm__("FUN_L02_002df3d8");
+
+f32 rocket_launcher_yaw_acceleration_gp = 5.0f;
+f32 rocket_launcher_max_yaw_speed_gp = 1e+01f;
+f32 rocket_launcher_shot_sound_initial_distance_gp = 1e+02f;
 
 /* Moby class 733 */
 void rocket_launcher_update(struct Moby *moby) {

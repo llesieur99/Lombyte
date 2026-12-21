@@ -40,8 +40,3 @@ void update_visible_mobys(void) {
 }
 
 extern __typeof__(update_visible_mobys) func_00212E28 __attribute__((alias("FUN_00212e28")));
-
-u32 D_0015FF28 __attribute__((section(".sdata"))) = 0;
-u32 D_0015FF2C[4] __attribute__((section(".sdata"))) = {0};
-
-u32 D_0015FF3C[2] __attribute__((section(".sdata"))) = {0};

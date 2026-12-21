@@ -223,13 +223,16 @@ typedef struct {
 extern float  D_L17_00161B80_gp __asm__("D_L17_00161B80") __attribute__((sda));
 extern RingUV l17_fleet_radial_quad_base_uvs[4] __asm__("D_L17_001D3F70");
 
-extern float fleet_radial_uv_scroll_rate_gp __asm__("D_L17_00161BBC") __attribute__((sda));
+float        fleet_radial_uv_scroll_rate_gp __asm__("D_L17_00161BBC") = 0.125f;
 extern float FUN_L00_00200260(float, float);
 extern int   fleet_radial_alpha_base_value_gp __asm__("D_L17_00161B98") __attribute__((sda));
 
 #include "rnc/overlay/l17/mobys/fleet_rotating_radial_effect_data/draw_fleet_scrolling_radial_quads.h"
 
-extern int fleet_radial_quad_rgba_gp __asm__("D_L17_00161BB8") __attribute__((sda));
+int fleet_radial_blend_subtract_color_selector = 2;
+int fleet_radial_blend_add_color_selector = 1;
+
+int                            fleet_radial_quad_rgba_gp __asm__("D_L17_00161BB8") = 0x2f7fff00;
 extern RingStep D_L17_00161BC0 NOT_SDA;
 extern RingStep D_L17_00161BC8 NOT_SDA;
 extern void                    draw_geometry_quad(void *, void *, int);

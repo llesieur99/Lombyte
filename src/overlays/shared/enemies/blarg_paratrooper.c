@@ -128,14 +128,12 @@ extern void spawn_randomized_bolt_drop(void *, int, int, int, int) __asm__("FUN_
 extern void start_hit_color_flash(void *, void *) __asm__("FUN_L00_0025d458");
 extern void update_hit_color_flash(void *, void *) __asm__("FUN_L00_0025d538");
 extern int
-activate_effect_l08(void *, void *, float, int, int, void *, int) __asm__("FUN_L00_0025ff38");
-extern float l08_paratrooper_model_scale_multiplier __asm__("D_L08_00162180") __attribute__((sda));
+      activate_effect_l08(void *, void *, float, int, int, void *, int) __asm__("FUN_L00_0025ff38");
+float l08_paratrooper_model_scale_multiplier __asm__("D_L08_00162180") = 1.0f;
 extern float D_L08_00162184 __attribute__((sda));
-extern float l08_paratrooper_recovery_knockback_xy_speed __asm__("D_L08_0016218C")
-    __attribute__((sda));
-extern float l08_paratrooper_death_knockback_z_speed __asm__("D_L08_00162190") __attribute__((sda));
-extern float l08_paratrooper_death_knockback_xy_speed __asm__("D_L08_00162194")
-    __attribute__((sda));
+float        l08_paratrooper_recovery_knockback_xy_speed __asm__("D_L08_0016218C") = 1e+01f;
+float        l08_paratrooper_death_knockback_z_speed __asm__("D_L08_00162190") = 11.0f;
+float        l08_paratrooper_death_knockback_xy_speed __asm__("D_L08_00162194") = 15.0f;
 extern float D_L08_001621B0 __attribute__((sda));
 
 /* Paratrooper: initializes its path and steering, patrols, attacks its target,

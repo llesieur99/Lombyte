@@ -1,5 +1,4 @@
 #include "types.h"
-#include "sda.h"
 
 extern void *help_msgs __asm__("D_0015F6A0");
 extern char  s_paradox_this_message_does_not[] __asm__("D_00199968");
@@ -21,10 +20,3 @@ char s_paradox_this_message_does_not[] __asm__("D_00199968") =
     "Paradox: This message does not exist";
 
 extern s32 func_001FDD10(void) __attribute__((alias("FUN_001fdd10")));
-
-u8 D_0019998D  NOT_SDA = 0;
-u16 D_0019998E NOT_SDA = 0;
-
-u32 D_00199990[116] = {
-#include "data_inc/D_00199990.inc"
-};

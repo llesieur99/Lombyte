@@ -2,7 +2,6 @@
 #include "rnc/math/vector.h"
 #include "rnc/data_labels.h"
 #include "rnc/rendering/render_globals.h"
-#include "sda.h"
 
 struct CameraEnvironmentRegion {
     Vec4f world_to_region[4]; /* 0x00: transform before the clip test */
@@ -89,25 +88,3 @@ void update_camera_environment_from_regions(void *position) {
 
 extern __typeof__(update_camera_environment_from_regions) func_001EE4B0
     __attribute__((alias("FUN_001ee4b0")));
-
-u32 D_0019BDC0[208] = {0};
-
-u32 D_0019C100[2] NOT_SDA = {0};
-
-u32 D_0019C108[2] NOT_SDA = {0};
-
-u32 D_0019C110[2] NOT_SDA = {0};
-
-u32 D_0019C118[10] = {0};
-
-u32 D_0019C140[4] = {0};
-
-u32 D_0019C150[4] = {0};
-
-u32 D_0019C160[4] = {0};
-
-u32 D_0019C170[20] = {0};
-
-u32 D_0019C1C0[4] = {0};
-
-u32 D_0019C1D0[124] = {0};

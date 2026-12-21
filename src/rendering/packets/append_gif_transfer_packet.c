@@ -1,7 +1,6 @@
 #include "types.h"
 
 #include "rnc/rendering/fs_aa_packets.h"
-#include "sda.h"
 
 extern u8 *volatile D_00160F00;
 
@@ -21,17 +20,3 @@ void append_gif_transfer_packet(void) {
 }
 
 extern __typeof__(append_gif_transfer_packet) func_001FB368 __attribute__((alias("FUN_001fb368")));
-
-u32 D_00152040_lui[2] __asm__("D_00152040") NOT_SDA = {0};
-
-u32 D_00152048[2] NOT_SDA = {0};
-
-u32 D_00152050[2] NOT_SDA = {0};
-
-u32 D_00152058[2] NOT_SDA = {0};
-
-u32 D_00152060[2] NOT_SDA = {0};
-
-u32 D_00152068[2] NOT_SDA = {0};
-
-u32 D_00152070[2] NOT_SDA = {0};

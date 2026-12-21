@@ -4,7 +4,6 @@
 #include "rnc/rendering/render_globals.h"
 #include "rnc/rendering/lights/create_point_light.h"
 #include "rnc/rendering/lights/point_light.h"
-#include "sda.h"
 
 /* One directional light (0x40 bytes); levels load up to 12 from their
    header. */
@@ -64,9 +63,3 @@ void update_all_point_lights(void) {
 }
 
 extern __typeof__(update_all_point_lights) func_00201A28 __attribute__((alias("FUN_00201a28")));
-
-u32 D_00187098_lui[2] __asm__("D_00187098") NOT_SDA = {0};
-
-u32 D_001870A0[4] = {0};
-
-u32 D_001870B0[4] = {0};

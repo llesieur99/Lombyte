@@ -31,13 +31,11 @@ extern int scale_game_frames(int);
 
 extern void build_look_at_matrix(void *, void *, void *, float);
 
-extern f32 flying_debris_gravity_gp __asm__("D_L14_001615D0") __attribute__((sda));
+f32 flying_debris_gravity_gp __asm__("D_L14_001615D0") = 0.003f;
 
-extern f32 flying_debris_velocity_retention_factor_gp __asm__("D_L14_001615D4")
-    __attribute__((sda));
+f32 flying_debris_velocity_retention_factor_gp __asm__("D_L14_001615D4") = 0.97f;
 
-extern f32 flying_debris_horizontal_drag_speed_threshold_gp __asm__("D_L14_001615D8")
-    __attribute__((sda));
+f32 flying_debris_horizontal_drag_speed_threshold_gp __asm__("D_L14_001615D8") = 0.05f;
 
 extern char D_L14_001809C0[];
 

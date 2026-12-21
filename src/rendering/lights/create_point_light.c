@@ -127,9 +127,3 @@ void create_point_light(s32 i) {
 }
 
 extern __typeof__(create_point_light) func_00201BA8 __attribute__((alias("FUN_00201ba8")));
-
-u32 D_0019C3C0_lui[4] __asm__("D_0019C3C0") NOT_SDA = {0};
-
-u32 D_0019C3D0[4] = {0};
-
-u32 D_0019C3E0[2136] = {0};

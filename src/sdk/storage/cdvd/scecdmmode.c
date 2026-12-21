@@ -2,7 +2,6 @@
 #include "rnc/data_labels.h"
 #include "rnc/sdk/libcdvd.h"
 #include "rnc/sdk/rpc/rpc.h"
-#include "sda.h"
 
 extern u8   cd_media_mode_request[] __asm__("D_00132900");
 extern s32  SignalSema();
@@ -29,9 +28,3 @@ s32 sceCdMmode(s32 media_mode) {
     SignalSema(cd_scmd_sema);
     return media_mode_response;
 }
-
-u32 D_00132900_lui[258] __asm__("D_00132900") NOT_SDA = {0};
-
-u32 D_00132D08_lui[14] __asm__("D_00132D08") NOT_SDA = {
-#include "data_inc/D_00132D08.inc"
-};

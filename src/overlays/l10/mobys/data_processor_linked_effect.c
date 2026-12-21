@@ -43,9 +43,8 @@ extern unsigned char
 extern unsigned char D_001413F4[];
 void                 render_data_processor_linked_effect(u8 *moby) __asm__("FUN_L10_002da690");
 
-extern float data_processor_linked_effect_fade_duration_seconds_gp __asm__("D_L10_00161C98")
-    __attribute__((sda));
-void data_processor_linked_effect_update(struct Moby *moby) __asm__("FUN_L10_002da2c8");
+float data_processor_linked_effect_fade_duration_seconds_gp __asm__("D_L10_00161C98") = 0.45f;
+void  data_processor_linked_effect_update(struct Moby *moby) __asm__("FUN_L10_002da2c8");
 
 typedef struct DataProcessorLinkedEffectVars {
     u8  pad_0[0x4];
@@ -174,10 +173,11 @@ extern s32 fast_tween_color(s32, s32, f32) __asm__("FUN_001fa6e0");
 
 #include "rnc/overlay/l10/mobys/data_processor_linked_effect_data/render_data_processor_linked_effect.h"
 
-extern int data_processor_linked_effect_color_at_zero_progress_gp __asm__("D_L10_00161C90")
-    __attribute__((sda));
-extern int data_processor_linked_effect_color_at_full_progress_gp __asm__("D_L10_00161C94")
-    __attribute__((sda));
+int data_processor_linked_effect_blend_subtrahend_selector_gp = 2;
+int data_processor_linked_effect_blend_addend_selector_gp = 1;
+
+int data_processor_linked_effect_color_at_zero_progress_gp __asm__("D_L10_00161C90") = 0x7fc04070;
+int data_processor_linked_effect_color_at_full_progress_gp __asm__("D_L10_00161C94") = 0xff0000;
 
 extern void rotation_matrix(void *, void *) __asm__("FUN_001fa050");
 extern f32  scale_time(f32) __asm__("FUN_001f96b0");
@@ -340,3 +340,5 @@ int D_L10_00161D68 = 0;
 
 unsigned char l10_data_processor_linked_effect_initial_strip_order[10] __asm__("D_L10_00161CA8") = {
     0, 1, 2, 3, 4, 5, 6, 7, 8, 9};
+
+f32 data_processor_linked_effect_row_uv_phase_step = 0.25f;

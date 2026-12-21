@@ -126,8 +126,8 @@ extern int D_L06_0015F5C4_macro __asm__("D_L06_0015F5C4") MACRO_ADDR;
 
 /* no foreign declaration */
 extern float D_L06_00161F60 __attribute__((sda));
-extern float height_cycle_max_speed_gp __asm__("D_L06_00161F64") __attribute__((sda));
-extern float height_cycle_acceleration_gp __asm__("D_L06_00161F68") __attribute__((sda));
+float        height_cycle_max_speed_gp __asm__("D_L06_00161F64") = 2.0f;
+float        height_cycle_acceleration_gp __asm__("D_L06_00161F68") = 1.0f;
 
 int l06_elevator_pulse_dim_color __asm__("D_L06_00161F6C") = 0x80202020;
 

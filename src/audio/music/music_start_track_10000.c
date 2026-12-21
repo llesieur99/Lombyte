@@ -2,7 +2,6 @@
 #include "rnc/audio/music/music_stream_state.h"
 #include "rnc/streaming/disc_table.h"
 #include "rnc/audio/streaming/music_callbacks.h"
-#include "sda.h"
 
 extern s32 snd_play_vag_stream_by_loc_ex_cb() __asm__("func_0012EC08");
 
@@ -39,11 +38,3 @@ void music_start_track_10000(s32 track, s32 flags, s32 volume) {
 }
 
 extern __typeof__(music_start_track_10000) func_002158A0 __attribute__((alias("FUN_002158a0")));
-
-u32 D_00151720[2] NOT_SDA = {0};
-
-u32 D_00151728[2] NOT_SDA = {0};
-
-u32 D_00151730[2] NOT_SDA = {0};
-
-u32 D_00151738[2] NOT_SDA = {0};

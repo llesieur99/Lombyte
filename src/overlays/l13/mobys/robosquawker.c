@@ -364,16 +364,15 @@ extern char *level13_moby_list_head __asm__("D_L13_0015FFE4");
 
 extern char *FUN_L00_0025a420(void *, int, int);
 
-extern float robosquawker_damage_knockback_vertical_speed_gp __asm__("D_L13_00161390")
-    __attribute__((sda));
+float robosquawker_damage_knockback_vertical_speed_gp __asm__("D_L13_00161390") = 7.0f;
 
-extern float robosquawker_damage_knockback_horizontal_speed_gp __asm__("D_L13_00161394")
-    __attribute__((sda));
+float robosquawker_damage_knockback_horizontal_speed_gp __asm__("D_L13_00161394") = 3.0f;
 
-extern float robosquawker_home_hop_horizontal_speed_gp __asm__("D_L13_00161398")
-    __attribute__((sda));
+float robosquawker_home_hop_horizontal_speed_gp __asm__("D_L13_00161398") = 7.0f;
 
 #include "rnc/overlay/l13/mobys/robosquawker_data/robosquawker_update.h"
+
+float robosquawker_home_hop_gravity_gp = 0.008f;
 
 extern float FUN_L04_001f1978(float);
 

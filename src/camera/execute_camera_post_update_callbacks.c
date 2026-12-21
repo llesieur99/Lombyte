@@ -19,8 +19,3 @@ extern __typeof__(execute_camera_post_update_callbacks) func_001EBCF0
 
 /* Defined below their only users, so retail reaches them with lui. */
 s32 cam_post_upd_routine_cnt __asm__("D_0015EF8C") MACRO_ADDR = 0;
-
-u32 D_001892B0_lui[20] __asm__("D_001892B0") NOT_SDA = {0};
-
-u32 D_0015EF90 __attribute__((section(".sdata"))) = 0;
-u32 D_0015EF94[1] __attribute__((section(".sdata"))) = {0};

@@ -33,27 +33,27 @@ spawn_spark(void *, void *, void *, int, int, int, int, int, int) __asm__("FUN_0
 
 extern float scale_time(float) __asm__("FUN_001f96b0");
 
-extern s32 spark_emitter_default_initial_spark_word_gp __asm__("D_L08_00161F74")
-    __attribute__((sda));
-extern s32 spark_emitter_default_second_spark_word_gp __asm__("D_L08_00161F78")
-    __attribute__((sda));
-extern f32 spark_emitter_default_primary_z_increment_base_gp __asm__("D_L08_00161F7C")
-    __attribute__((sda));
+s32        spark_emitter_default_initial_spark_word_gp __asm__("D_L08_00161F74") = 0x20706060;
+s32        spark_emitter_default_second_spark_word_gp __asm__("D_L08_00161F78") = 0x20f0d0d0;
+f32        spark_emitter_default_primary_z_increment_base_gp __asm__("D_L08_00161F7C") = 0.4f;
 extern f32 spark_emitter_default_primary_magnitude_base_gp __asm__("D_L08_00161F80")
     __attribute__((sda));
-extern f32 spark_emitter_default_secondary_z_increment_base_gp __asm__("D_L08_00161F84")
-    __attribute__((sda));
-extern f32 spark_emitter_default_secondary_magnitude_base_gp __asm__("D_L08_00161F88")
-    __attribute__((sda));
+f32 spark_emitter_default_secondary_z_increment_base_gp __asm__("D_L08_00161F84") = 0.4f;
+f32 spark_emitter_default_secondary_magnitude_base_gp __asm__("D_L08_00161F88") = 0.3f;
 
 extern s32 spark_emitter_default_timer_reset_gp __asm__("D_L08_00161F98") __attribute__((sda));
 
 extern f32 spark_emitter_default_primary_spread_limit_gp __asm__("D_L08_00161FA4")
     __attribute__((sda));
-extern f32 spark_emitter_default_secondary_spread_limit_gp __asm__("D_L08_00161FA8")
-    __attribute__((sda));
+f32 spark_emitter_default_secondary_spread_limit_gp __asm__("D_L08_00161FA8") = 0.3f;
 
 void directional_spark_emitter_update(char *moby) __asm__("FUN_L08_002f5830");
+
+s32 spark_emitter_default_frame_count_base_gp = 0x3c;
+s32 spark_emitter_default_second_frame_count_base_gp = 0x78;
+s32 spark_emitter_default_third_frame_count_base_gp = 0x78;
+f32 spark_emitter_default_primary_motion_w_gp = 45.0f;
+f32 spark_emitter_default_secondary_motion_w_gp = 12.0f;
 
 /* Moby class 648 */
 void directional_spark_emitter_update(char *moby) {

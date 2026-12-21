@@ -36,10 +36,9 @@ extern float fast_sin(float);
 extern float probe_ground_height(void *, int, float);
 extern int trooper_play_sound(int i, int voice_flags, int moby, int k) __asm__("FUN_L00_0028dc90");
 extern short D_L18_00161BFC __attribute__((sda));
-extern int   ballistic_ring_glow_color_end_gp __asm__("D_L18_00161C00") __attribute__((sda));
-extern float ballistic_ring_trail_spark_gravity_gp __asm__("D_L18_00161C04") __attribute__((sda));
-extern float ballistic_ring_trail_movement_step_scale_gp __asm__("D_L18_00161C08")
-    __attribute__((sda));
+int          ballistic_ring_glow_color_end_gp __asm__("D_L18_00161C00") = 0x802020c0;
+float        ballistic_ring_trail_spark_gravity_gp __asm__("D_L18_00161C04") = 4.0f;
+float        ballistic_ring_trail_movement_step_scale_gp __asm__("D_L18_00161C08") = 0.5f;
 
 #include "rnc/overlay/l18/mobys/drek_boss_ring_projectile_data/update_drek_boss_ring_projectile_4.h"
 
@@ -51,12 +50,10 @@ extern int D_L18_00161C18 __attribute__((sda));
 
 #include "rnc/overlay/l18/mobys/drek_boss_ring_projectile_data/update_drek_boss_ring_projectile_2.h"
 
-extern int ballistic_ring_trail_initial_color_start_gp __asm__("D_L18_00161C30")
-    __attribute__((sda));
-extern int ballistic_ring_trail_second_color_start_gp __asm__("D_L18_00161C38")
-    __attribute__((sda));
-extern int ballistic_ring_trail_second_color_end_gp __asm__("D_L18_00161C3C") __attribute__((sda));
-extern int ballistic_ring_trail_sparks_per_update_gp __asm__("D_L18_00161C40") __attribute__((sda));
+int ballistic_ring_trail_initial_color_start_gp __asm__("D_L18_00161C30") = 0x804080ff;
+int ballistic_ring_trail_second_color_start_gp __asm__("D_L18_00161C38") = 0x80104040;
+int ballistic_ring_trail_second_color_end_gp __asm__("D_L18_00161C3C") = 0x80002080;
+int ballistic_ring_trail_sparks_per_update_gp __asm__("D_L18_00161C40") = 1;
 
 #include "rnc/overlay/l18/mobys/drek_boss_ring_projectile_data/drek_boss_ring_projectile_update.h"
 
@@ -67,6 +64,14 @@ void        process_expanding_ring_collisions(struct Moby *moby) __asm__("FUN_L1
 extern void mark_moby_for_removal(void *) __asm__("FUN_0020c828");
 
 void drek_boss_ring_projectile_update(struct Moby *moby) __asm__("FUN_L18_002db460");
+
+float ballistic_ring_trail_vector_offset_rate_gp = 1.0f;
+int   ballistic_ring_trail_spark_gravity_multiplier_base_gp = 0x1e;
+float ballistic_ring_trail_spark_relative_variation_limit_gp = 0.5f;
+float ballistic_ring_trail_first_spark_w_range_start_gp = 0.75f;
+float ballistic_ring_trail_second_spark_w_range_start_gp = 0.333f;
+float ballistic_ring_trail_second_spark_w_range_end_gp = 0.25f;
+int   ballistic_ring_trail_spark_resource_selector_gp = 0x10019;
 
 /* Moby class 624 */
 void drek_boss_ring_projectile_update(struct Moby *moby) {
@@ -295,19 +300,21 @@ float expanding_projectile_ring_quad_uvs[8] __asm__("D_L18_001D4310") = {
 
 #include "rnc/overlay/l18/mobys/drek_boss_ring_projectile_data/draw_expanding_projectile_ring_2.h"
 
-extern int expanding_projectile_ring_color_start_gp __asm__("D_L18_00161C5C") __attribute__((sda));
-extern int expanding_projectile_ring_color_end_gp __asm__("D_L18_00161C60") __attribute__((sda));
-extern float expanding_projectile_ring_segment_angle_degrees_gp __asm__("D_L18_00161C64")
-    __attribute__((sda));
-extern float expanding_projectile_ring_draw_height_offset_gp __asm__("D_L18_00161C68")
-    __attribute__((sda));
+int expanding_projectile_ring_blend_subtrahend_selector_gp = 2;
+int expanding_projectile_ring_blend_addend_selector_gp = 1;
+
+int          expanding_projectile_ring_color_start_gp __asm__("D_L18_00161C5C") = 0x800060ff;
+int          expanding_projectile_ring_color_end_gp __asm__("D_L18_00161C60") = 0xff;
+float        expanding_projectile_ring_segment_angle_degrees_gp __asm__("D_L18_00161C64") = 1e+01f;
+float        expanding_projectile_ring_draw_height_offset_gp __asm__("D_L18_00161C68") = 0.25f;
 extern float D_L18_00161C6C __attribute__((sda));
-extern float expanding_projectile_ring_layer_radius_offset_gp __asm__("D_L18_00161C70")
-    __attribute__((sda));
+float        expanding_projectile_ring_layer_radius_offset_gp __asm__("D_L18_00161C70") = 0.1f;
 extern float D_L18_00161C74 __attribute__((sda));
 extern float D_L18_00161C78 __attribute__((sda));
 
 #include "rnc/overlay/l18/mobys/drek_boss_ring_projectile_data/draw_expanding_projectile_ring.h"
+
+float expanding_projectile_ring_fade_duration_input_gp = 2e+01f;
 
 void draw_expanding_projectile_ring(M_dba20 *moby) {
     Q_dba20  quad_packets[4];
@@ -439,20 +446,16 @@ extern s32  random_integer_below(s32) __asm__("FUN_00213260");
 extern void spawn_moving_hero_relative_alpha_fade_particle(
     void *, void *, int, int, int, int, float) __asm__("FUN_L00_002730e0");
 
-extern float ring_segment_particle_cull_depth_limit_gp __asm__("D_L18_00161BF4")
-    __attribute__((sda));
-extern int   ring_segment_particle_color_start_gp __asm__("D_L18_00161C80") __attribute__((sda));
-extern int   ring_segment_particle_color_end_gp __asm__("D_L18_00161C84") __attribute__((sda));
-extern float ring_segment_particle_scale_gp __asm__("D_L18_00161C88") __attribute__((sda));
-extern int   ring_segment_radial_particle_lifetime_frames_gp __asm__("D_L18_00161C8C")
-    __attribute__((sda));
-extern int ring_segment_horizontal_particle_lifetime_frames_gp __asm__("D_L18_00161C90")
-    __attribute__((sda));
-extern float ring_segment_particle_spawn_probability_gp __asm__("D_L18_00161C98")
-    __attribute__((sda));
-void spawn_expanding_ring_segment_particles(struct Moby *moby,
-                                            void        *segment_start,
-                                            void        *segment_end) __asm__("FUN_L18_002dc0c8");
+float ring_segment_particle_cull_depth_limit_gp __asm__("D_L18_00161BF4") = 48.0f;
+int   ring_segment_particle_color_start_gp __asm__("D_L18_00161C80") = 0x80100080;
+int   ring_segment_particle_color_end_gp __asm__("D_L18_00161C84") = 0x80108080;
+float ring_segment_particle_scale_gp __asm__("D_L18_00161C88") = 2.0f;
+int   ring_segment_radial_particle_lifetime_frames_gp __asm__("D_L18_00161C8C") = 0x2d;
+int   ring_segment_horizontal_particle_lifetime_frames_gp __asm__("D_L18_00161C90") = 0x78;
+float ring_segment_particle_spawn_probability_gp __asm__("D_L18_00161C98") = 0.25f;
+void  spawn_expanding_ring_segment_particles(struct Moby *moby,
+                                             void        *segment_start,
+                                             void        *segment_end) __asm__("FUN_L18_002dc0c8");
 
 void spawn_expanding_ring_segment_particles(struct Moby *moby,
                                             void        *segment_start,
@@ -499,3 +502,7 @@ void spawn_expanding_ring_segment_particles(struct Moby *moby,
 }
 
 short D_L18_00161BFC_gp __asm__("D_L18_00161BFC") = -16192;
+
+float ballistic_ring_trail_first_spark_w_range_end = 0.5f;
+
+int ballistic_ring_trail_initial_color_end = 0x8040ffff;

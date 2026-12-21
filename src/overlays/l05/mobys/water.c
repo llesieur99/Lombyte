@@ -105,11 +105,11 @@ extern unsigned short l05_water_grid_override_visible_subtiles __asm__("D_L05_00
     __attribute__((sda));
 int                       hero_hits __asm__("D_L05_00161D1C") = 0;
 int                       rise_step __asm__("D_L05_00161D20") = 0;
-extern float              rise_checkpoint __asm__("D_L05_00161D24") __attribute__((sda));
+float                     rise_checkpoint __asm__("D_L05_00161D24") = 32.0f;
 float                     water __asm__("D_L05_00161D28") = 0;
 int                       rise_checkpoint_hit __asm__("D_L05_00161D2C") = 0;
-extern float              move_speed __asm__("D_L05_00161D30") __attribute__((sda));
-extern float              move_accel __asm__("D_L05_00161D34") __attribute__((sda));
+float                     move_speed __asm__("D_L05_00161D30") = 2.0f;
+float                     move_accel __asm__("D_L05_00161D34") = 2.0f;
 extern s32 D_L05_001612D8 MACRO_ADDR;
 /* Update of the level 05 water mobys: sets up the 48-record water chain, moves the surface by state and keeps its record in step. */
 void water_update(struct Moby *moby) __asm__("FUN_L05_0030ca80");

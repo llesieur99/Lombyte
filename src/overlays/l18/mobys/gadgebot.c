@@ -278,15 +278,19 @@ typedef struct {
 } SentryVars_c100;
 
 extern int gadgebot_joint_glows_last_queued_frame_gp __asm__("D_L18_00162604") __attribute__((sda));
-extern int gadgebot_glow_tint_start_gp __asm__("D_L18_0016260C") __attribute__((sda));
-extern int gadgebot_glow_tint_end_gp __asm__("D_L18_00162610") __attribute__((sda));
+int        gadgebot_glow_tint_start_gp __asm__("D_L18_0016260C") = 0x80000080;
+int        gadgebot_glow_tint_end_gp __asm__("D_L18_00162610") = 0x80005080;
 extern float D_L18_001625FC __attribute__((sda));
-extern float gadgebot_glow_default_phase_speed_degrees_per_second_gp __asm__("D_L18_00162614")
-    __attribute__((sda));
-extern float gadgebot_glow_state_4_or_5_phase_speed_degrees_per_second_gp __asm__("D_L18_00162618")
-    __attribute__((sda));
+float gadgebot_glow_default_phase_speed_degrees_per_second_gp __asm__("D_L18_00162614") = 4e+02f;
+float
+    gadgebot_glow_state_4_or_5_phase_speed_degrees_per_second_gp __asm__("D_L18_00162618") = 8e+02f;
 
 #include "rnc/overlay/l18/mobys/gadgebot_data/update_gadgebot_damage_target_and_glow.h"
+
+float gadgebot_death_fall_gravity_gp = 1e+01f;
+float gadgebot_death_fall_horizontal_speed_approach_rate_gp = 2e+01f;
+float gadgebot_death_fall_base_horizontal_speed_gp = 15.0f;
+float gadgebot_death_fall_base_vertical_speed_gp = 3.0f;
 
 /* Sentry update: spins and tints the moby, takes hits (knockback, then a fall), and follows its path toward the hero. */
 void update_gadgebot_damage_target_and_glow(struct Moby *moby) {
@@ -536,20 +540,16 @@ extern char D_L18_001677C0_g[] __asm__("D_L18_001677C0");
 
 extern int gadgebot_launch_glow_blend_minuend_selector_gp __asm__("D_L18_0016262C")
     __attribute__((sda));
-extern int gadgebot_launch_glow_blend_subtrahend_selector_gp __asm__("D_L18_00162630")
-    __attribute__((sda));
+int        gadgebot_launch_glow_blend_subtrahend_selector_gp __asm__("D_L18_00162630") = 2;
 extern int gadgebot_launch_glow_blend_alpha_factor_selector_gp __asm__("D_L18_00162634")
     __attribute__((sda));
-extern int gadgebot_launch_glow_blend_addend_selector_gp __asm__("D_L18_00162638")
-    __attribute__((sda));
-extern int   gadgebot_launch_glow_tint_start_gp __asm__("D_L18_0016263C") __attribute__((sda));
+int          gadgebot_launch_glow_blend_addend_selector_gp __asm__("D_L18_00162638") = 1;
+int          gadgebot_launch_glow_tint_start_gp __asm__("D_L18_0016263C") = 0xff;
 extern int   gadgebot_launch_glow_tint_end_gp __asm__("D_L18_00162640") __attribute__((sda));
 extern int   gadgebot_launch_glow_texture_index_gp __asm__("D_L18_00162644") __attribute__((sda));
-extern float gadgebot_launch_glow_z_offset_gp __asm__("D_L18_00162648") __attribute__((sda));
-extern float gadgebot_launch_glow_vertical_scale_adjustment_gp __asm__("D_L18_0016264C")
-    __attribute__((sda));
-extern float gadgebot_launch_glow_horizontal_scale_adjustment_gp __asm__("D_L18_00162650")
-    __attribute__((sda));
+float        gadgebot_launch_glow_z_offset_gp __asm__("D_L18_00162648") = 0.5f;
+float        gadgebot_launch_glow_vertical_scale_adjustment_gp __asm__("D_L18_0016264C") = 1.0f;
+float        gadgebot_launch_glow_horizontal_scale_adjustment_gp __asm__("D_L18_00162650") = 0.3f;
 extern float gadgebot_launch_glow_quad_uvs[4][2] __asm__("D_L18_001EFCD0");
 
 void draw_gadgebot_launch_glow_quad(struct Moby *m) {

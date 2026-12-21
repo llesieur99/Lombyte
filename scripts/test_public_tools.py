@@ -1813,59 +1813,6 @@ class NoGameDataTests(unittest.TestCase):
         self.assertEqual(bad, [])
 
 
-class DataInCTests(unittest.TestCase):
-    """scripts/data_in_c.py: the values of data in C come from your own files."""
-
-    def setUp(self):
-        self.dic = load_module("data_in_c", ROOT / "scripts/data_in_c.py")
-
-    def test_values_read_back_to_the_bytes(self):
-        dic = self.dic
-        self.assertEqual(dic.render([("u32", 8)], bytes.fromhex("0500000010000000")), "5, 0x10\n")
-        self.assertEqual(dic.render([("f32", 8)], struct.pack("<2f", 0.5, -3.0)), "0.5f, -3.0f\n")
-        self.assertEqual(dic.render([("char", 8)], b'a"b??c\0\0'), '"a\\"b\\??c"\n')
-        self.assertEqual(dic.render(dic.parse_type("{u8[2] u16[1] u32[1]}"), b"\x01\x02\0\0\xff\0\0\0"),
-                         "{1, 2},\n{0},\n{0xff}\n")
-        self.assertEqual(dic.parse_type("u32"), [("u32", 4)])
-        # int and short values print signed, as the code reads them
-        self.assertEqual(dic.render(dic.parse_type("{s32[1] s16[2]}"), b"\xff\xff\xff\xff\x10\0\xfe\xff"),
-                         "{-1},\n{0x10, -2}\n")
-        self.assertEqual(dic.include_path("D_L05_00160000"), "data_inc/l05/D_L05_00160000.inc")
-
-    def test_generates_each_block_from_your_executable(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            tmp = Path(tmp)
-            table = tmp / "data_in_c.tsv"
-            table.write_text(self.dic.HEADER + "D_000FF084\t{u16[1] u8[2]}\tsrc/x.c\n")
-            exe = tmp / "exe"
-            exe.write_bytes(b"\0\0\0\0\x34\x12\x07\x08")
-            with mock.patch.object(self.dic, "EXE", exe):
-                self.assertEqual(self.dic.generate(table=table, out=tmp / "inc"), (1, 4, 1))
-                self.assertEqual((tmp / "inc/D_000FF084.inc").read_text(), "{0x1234},\n{7, 8}\n")
-                # unchanged values are not written again
-                self.assertEqual(self.dic.generate(table=table, out=tmp / "inc"), (1, 4, 0))
-
-    def test_refuses_a_struct_member_without_its_count(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            table = Path(tmp) / "data_in_c.tsv"
-            table.write_text("D_000FF084\t{u32 u8[2]}\tsrc/x.c\n")
-            with self.assertRaises(SystemExit):
-                self.dic.read_table(table)
-
-    def test_check_finds_a_row_its_source_does_not_include(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            tmp = Path(tmp)
-            (tmp / "src").mkdir()
-            (tmp / "src/a.c").write_text('u32 D_000FF084[1] = {\n#include "data_inc/D_000FF084.inc"\n};\n')
-            table = tmp / "data_in_c.tsv"
-            table.write_text("D_000FF084\tu32[1]\tsrc/a.c\n")
-            self.assertEqual(self.dic.check(table, tmp), [])
-            table.write_text("D_000FF084\tu32[1]\tsrc/b.c\n")
-            self.assertEqual(len(self.dic.check(table, tmp)), 1)
-
-    def test_every_block_is_included_by_its_source(self):
-        self.assertEqual(self.dic.check(), [])
-
 class OverlayStageTests(unittest.TestCase):
     def setUp(self):
         sys.path.insert(0, str(ROOT / "scripts" / "lib"))

@@ -148,6 +148,18 @@ extern float D_0015ED6C_gp __asm__("D_0015ED6C") MACRO_ADDR;
 
 #include "rnc/overlay/l12/mobys/hoven_turret_data/hoven_turret_update.h"
 
+float hoven_turret_destruction_view_offset_distance_min = 0.7f;
+float hoven_turret_destruction_view_offset_distance_max = 1.2f;
+float hoven_turret_pitch_min = -0.7853982f;
+float hoven_turret_pitch_max = 0.61086524f;
+float hoven_turret_yaw_input_rate = 1.5e+02f;
+float hoven_turret_pitch_input_rate = 7e+01f;
+float hoven_turret_yaw_acceleration_rate = 2.4e+02f;
+float hoven_turret_pitch_acceleration_rate = 1.8e+02f;
+float hoven_turret_yaw_braking_rate = 3.6e+02f;
+float hoven_turret_pitch_braking_rate = 7.2e+02f;
+float hoven_turret_firing_offset_rate = 5e+01f;
+
 extern float              randf_sym(float, float) __asm__("FUN_L00_00257c48");
 extern float              approach_value(float *, float, float);
 extern float              D_L12_0015F580_macro[] __asm__("D_L12_0015F580") MACRO_ADDR;
@@ -582,12 +594,27 @@ extern short hoven_turret_hud_health_dial_radius_y __asm__("D_L12_00161E28") __a
 
 #include "rnc/overlay/l12/mobys/hoven_turret_data/draw_hoven_turret_hud_2.h"
 
+int hoven_turret_hud_health_dial_vertex_0_uv = 0x1600160;
+int hoven_turret_hud_health_dial_vertex_1_uv = 0xa000a0;
+int hoven_turret_hud_health_dial_vertex_2_uv = 0x1600160;
+int hoven_turret_hud_yaw_indicator_texture_index = 0x11;
+int hoven_turret_hud_pitch_indicator_texture_index = 0x12;
+
 extern short hoven_turret_hud_orientation_indicator_radius_x __asm__("D_L12_00161E44")
     __attribute__((sda));
 extern short hoven_turret_hud_orientation_indicator_radius_y __asm__("D_L12_00161E48")
     __attribute__((sda));
 
 #include "rnc/overlay/l12/mobys/hoven_turret_data/draw_hoven_turret_hud.h"
+
+int hoven_turret_hud_orientation_indicator_vertex_1_uv = 0x4000000;
+int hoven_turret_hud_orientation_indicator_vertex_2_uv = 0x400;
+int hoven_turret_hud_orientation_indicator_vertex_3_uv = 0x4000400;
+int hoven_turret_hud_frame_texture_index_offset = 6;
+int hoven_turret_hud_frame_color = 0x60808080;
+int hoven_turret_hud_frame_vertex_1_uv = 0x8000000;
+int hoven_turret_hud_frame_vertex_2_uv = 0x800;
+int hoven_turret_hud_frame_vertex_3_uv = 0x8000800;
 
 extern void vu1_add_g_sregister(s32, u64) __asm__("func_00233980");
 void        FUN_L02_0020bc88(long *m, int *b, int *a, long c, int flag);

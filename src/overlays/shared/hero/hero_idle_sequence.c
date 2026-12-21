@@ -434,8 +434,7 @@ extern f32 D_0015EE18 __asm__("D_0015EE18");
 
 #include "rnc/overlay/shared/hero/hero_idle_sequence_globals.h"
 
-extern s32 hero_extra_manipulator_attachment_indices_gp __asm__("D_L00_0015F6F8")
-    __attribute__((sda));
+s32         hero_extra_manipulator_attachment_indices_gp __asm__("D_L00_0015F6F8") = 2;
 extern u128 hero_extra_manipulator_initial_quaternions[] __asm__("D_L00_0017C1E0");
 extern u128 hero_extra_manipulator_initial_scales[] __asm__("D_L00_0017C220");
 extern u128 hero_extra_manipulator_initial_translations[] __asm__("D_L00_0017C260");
@@ -1590,10 +1589,10 @@ void apply_hero_and_item_scale_sequence(void) {
     }
 }
 
-extern int   hero_scalar_pulse_active_gp __asm__("D_L00_0015F680") __attribute__((sda));
-extern int   hero_scalar_pulse_phase_gp __asm__("D_L00_0015F684") __attribute__((sda));
-extern float hero_scalar_pulse_step_gp __asm__("D_L00_0015F67C") __attribute__((sda));
-float        FUN_00213ed8(float *, float, float);
+extern int hero_scalar_pulse_active_gp __asm__("D_L00_0015F680") __attribute__((sda));
+extern int hero_scalar_pulse_phase_gp __asm__("D_L00_0015F684") __attribute__((sda));
+float      hero_scalar_pulse_step_gp __asm__("D_L00_0015F67C") = 0.1f;
+float      FUN_00213ed8(float *, float, float);
 
 void update_hero_scalar_pulse(void) {
     if (hero_scalar_pulse_active_gp == 0)

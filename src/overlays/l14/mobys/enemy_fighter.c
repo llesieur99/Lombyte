@@ -147,6 +147,12 @@ void enemy_fighter_update(struct Moby *moby) {
 
 #include "rnc/overlay/l14/mobys/enemy_fighter_data/spawn_enemy_fighter_exhaust.h"
 
+f32 enemy_fighter_exhaust_base_row0_offset_gp = -3.75f;
+f32 enemy_fighter_exhaust_paired_emitter_offset_gp = 0.35f;
+f32 enemy_fighter_exhaust_base_row2_offset_gp = 1.05f;
+f32 enemy_fighter_exhaust_ring_row0_offset_gp = 0.25f;
+s32 enemy_fighter_exhaust_paired_puff_color_gp = 0x7f204080;
+
 extern char D_L14_0015F580[] MACRO_ADDR;
 
 extern int exhaust_ftoi(float) __asm__("FUN_001fa6d0");

@@ -63,6 +63,3 @@ void _sequenceExtension(SeqExtContext *ctx) {
     ctx->bit_rate += bit_rate_extension << 18;
     ctx->vbv_buffer_size = ctx->vbv_buffer_size + (vbv_buffer_size_extension << 10);
 }
-
-const u16 D_00153B42 __attribute__((section(".rodata"))) = 0;
-const u32 D_00153B44 __attribute__((section(".rodata"))) = 0;

@@ -90,9 +90,8 @@ extern int allocate_voice_for_target_entry(int, int, void *) __asm__("FUN_0022da
 
 extern float D_0015ED6C;
 
-extern int metal_detector_trail_initial_quad_color_gp __asm__("D_L00_00161914")
-    __attribute__((sda));
-extern int  metal_detector_trail_texture_selector_gp __asm__("D_L00_00161918") __attribute__((sda));
+int         metal_detector_trail_initial_quad_color_gp __asm__("D_L00_00161914") = 0xffffff;
+int         metal_detector_trail_texture_selector_gp __asm__("D_L00_00161918") = 8;
 extern int  get_effect_texture(int) __asm__("FUN_001f44b8");
 extern void func_L00_001FF4B0_2D3F40(void *, void *, float) __asm__("FUN_001f9bf8");
 extern void func_L00_001FD1D8_2D3F40(void *, void *, int) __asm__("FUN_001f7d30");
@@ -116,6 +115,16 @@ extern void FUN_L00_002d2a90_u(void) __asm__("FUN_L00_002d2a90");
 /* Draws the trail of fading ring sprites for a moby. */
 
 void draw_metal_detector_trail(Moby_2D3F40 *moby) __asm__("FUN_L00_002d2a90");
+
+int metal_detector_trail_blend_subtrahend_selector_gp = 2;
+int metal_detector_trail_blend_addend_selector_gp = 1;
+int metal_detector_trail_blend_fixed_alpha_gp = 0x80;
+s32 metal_detector_aim_perpendicular_cross_direction_row_index_gp = 2;
+s32 metal_detector_aim_perpendicular_row_index_gp = 1;
+s32 metal_detector_aim_direction_normalization_length_gp = 1;
+s32 metal_detector_aim_perpendicular_normalization_length_gp = -1;
+f32 metal_detector_aim_yaw_limit_degrees_gp = 7e+01f;
+f32 metal_detector_aim_pitch_limit_degrees_gp = 8e+01f;
 
 void draw_metal_detector_trail(Moby_2D3F40 *moby) {
     Quad  q;

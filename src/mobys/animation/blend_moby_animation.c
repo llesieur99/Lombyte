@@ -7,7 +7,6 @@
 extern int find_or_allocate_moby_render_slot(int v) __asm__("func_0020CC18");
 
 #include "rnc/mobys/animation/moby_anim.h"
-#include "sda.h"
 
 extern void update_moby_animation_state(void *) __asm__("func_0020C880");
 extern void FUN_0020ede8(void *, int);
@@ -54,13 +53,3 @@ void blend_moby_animation(MobyAnim *moby, int new_seq, int frame_index, int blen
 }
 
 extern __typeof__(blend_moby_animation) func_00212F90 __attribute__((alias("FUN_00212f90")));
-
-u32 D_001B2C00_lui[64] __asm__("D_001B2C00") NOT_SDA = {0};
-
-u32 D_001B2D00[64] = {0};
-
-u32 D_001B2E00[4] = {0};
-
-u32 D_001B2E10[4] = {0};
-
-u32 D_001B2E20[24] = {0};

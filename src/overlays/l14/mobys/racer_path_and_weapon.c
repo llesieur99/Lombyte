@@ -276,6 +276,14 @@ int l14_racer_weapon_aim_duration_frames __asm__("D_L14_00161A3C") = 0x8c;
 
 #include "rnc/overlay/l14/mobys/racer_path_and_weapon_data/update_racer_path_and_weapon.h"
 
+float weapon_aim_final_path_step = 14.0f;
+float muzzle_flash_joint_axis_offset = 0.3f;
+float muzzle_flash_particle_full_blend_endpoint = 1.2e+05f;
+float muzzle_light_full_blend_position_w = 5.0f;
+float muzzle_light_color_component_x = 1.0f;
+float muzzle_light_color_component_y = 1.0f;
+float muzzle_light_color_component_z = 2.0f;
+
 extern char D_L14_001809C0[];
 extern char D_L14_0015F580_macro[] __asm__("D_L14_0015F580") MACRO_ADDR;
 extern void vendor_spring(void *, void *, float, float, float, float) __asm__("FUN_L00_0025b8c0");
@@ -548,8 +556,8 @@ void update_racer_path_and_weapon(struct Moby *racer_moby) {
 }
 /* Ported from rac1-decomp (src/overlays/l14_oltanis/vendor_002ACCC0.c: func_L14_002D84A8), where it is exact; names translated to the US level program. */
 
-extern float l14_racer_path_follow_speed __asm__("D_L14_00161A30") __attribute__((sda));
-void         advance_moby_along_path(struct Moby *moby) __asm__("FUN_L14_002d7198");
+float l14_racer_path_follow_speed __asm__("D_L14_00161A30") = 12.0f;
+void  advance_moby_along_path(struct Moby *moby) __asm__("FUN_L14_002d7198");
 
 void advance_moby_along_path(struct Moby *moby) {
     RacerVars *path_tracking_state = (RacerVars *)moby->pvars;

@@ -38,11 +38,11 @@ int        D_L11_00161F54 = 0;
 
 #include "rnc/overlay/l11/mobys/child_grid_controller_globals.h"
 
-extern float child_grid_pose_blend_acceleration_gp __asm__("D_L11_00161F58") __attribute__((sda));
-extern float child_grid_pose_blend_deceleration_gp __asm__("D_L11_00161F5C") __attribute__((sda));
-extern float child_grid_pose_blend_max_speed_gp __asm__("D_L11_00161F60") __attribute__((sda));
-extern void  allocate_voice_for_target_entry(int, int, struct Moby *) __asm__("FUN_0022da68");
-void         update_child_grid_poses(struct Moby *grid_controller) __asm__("FUN_L11_0030dd18");
+float       child_grid_pose_blend_acceleration_gp __asm__("D_L11_00161F58") = 0.2f;
+float       child_grid_pose_blend_deceleration_gp __asm__("D_L11_00161F5C") = 0.2f;
+float       child_grid_pose_blend_max_speed_gp __asm__("D_L11_00161F60") = 0.2f;
+extern void allocate_voice_for_target_entry(int, int, struct Moby *) __asm__("FUN_0022da68");
+void        update_child_grid_poses(struct Moby *grid_controller) __asm__("FUN_L11_0030dd18");
 
 void update_child_grid_poses(struct Moby *m) __asm__("FUN_L11_0030dd18");
 
@@ -169,11 +169,9 @@ void child_grid_controller_update(struct Moby *grid_controller) {
     update_child_grid_poses(grid_controller);
 }
 
-extern float child_grid_parent_axis0_offset_length_gp __asm__("D_L11_00161F40")
-    __attribute__((sda));
-extern float child_grid_parent_axis1_offset_length_gp __asm__("D_L11_00161F44")
-    __attribute__((sda));
-extern float child_grid_child_axis1_offset_length_gp __asm__("D_L11_00161F48") __attribute__((sda));
+float child_grid_parent_axis0_offset_length_gp __asm__("D_L11_00161F40") = 7.0f;
+float child_grid_parent_axis1_offset_length_gp __asm__("D_L11_00161F44") = 7.0f;
+float child_grid_child_axis1_offset_length_gp __asm__("D_L11_00161F48") = 1e+01f;
 
 /* Lays out the 4x6 grid of child mobys around this one, fanned by the progress value at pvars+0x6C. */
 void update_child_grid_poses(struct Moby *grid_controller) {

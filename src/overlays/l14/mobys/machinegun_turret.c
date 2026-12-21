@@ -45,33 +45,27 @@ extern void update_hit_color_flash(void *, void *) __asm__("FUN_L00_0025d538");
 
 extern int D_L14_0015F5CC MACRO_ADDR;
 
-extern float machinegun_turret_retraction_depth_gp __asm__("D_L14_00161508") __attribute__((sda));
+float machinegun_turret_retraction_depth_gp __asm__("D_L14_00161508") = 0.7f;
 
 extern int D_L14_0016150C __attribute__((sda));
 
 extern float D_L14_00161510 __attribute__((sda));
 
-extern float machinegun_turret_aiming_phase_increment_gp __asm__("D_L14_00161514")
-    __attribute__((sda));
+float machinegun_turret_aiming_phase_increment_gp __asm__("D_L14_00161514") = 0.017453292f;
 
-extern float machinegun_turret_bolt_launch_vector_magnitude_gp __asm__("D_L14_0016151C")
-    __attribute__((sda));
+float machinegun_turret_bolt_launch_vector_magnitude_gp __asm__("D_L14_0016151C") = 4e+01f;
 
-extern float machinegun_turret_center_bolt_spawn_base_offset_magnitude_gp __asm__("D_L14_00161520")
-    __attribute__((sda));
+float
+    machinegun_turret_center_bolt_spawn_base_offset_magnitude_gp __asm__("D_L14_00161520") = 0.55f;
 
-extern float
-    machinegun_turret_off_center_bolt_spawn_base_offset_magnitude_gp __asm__("D_L14_00161524")
-        __attribute__((sda));
+float machinegun_turret_off_center_bolt_spawn_base_offset_magnitude_gp __asm__("D_L14_00161524") =
+    0.525f;
 
-extern float machinegun_turret_bolt_spawn_launch_axis_offset_magnitude_gp __asm__("D_L14_00161528")
-    __attribute__((sda));
+float machinegun_turret_bolt_spawn_launch_axis_offset_magnitude_gp __asm__("D_L14_00161528") = 2.0f;
 
-extern float machinegun_turret_bolt_spawn_symmetric_offset_magnitude_gp __asm__("D_L14_0016152C")
-    __attribute__((sda));
+float machinegun_turret_bolt_spawn_symmetric_offset_magnitude_gp __asm__("D_L14_0016152C") = 0.1f;
 
-extern int machinegun_turret_firing_cadence_divisor_gp __asm__("D_L14_00161530")
-    __attribute__((sda));
+int machinegun_turret_firing_cadence_divisor_gp __asm__("D_L14_00161530") = 4;
 
 extern int machinegun_turret_target_wait_timeout_frames_gp __asm__("D_L14_00161534")
     __attribute__((sda));

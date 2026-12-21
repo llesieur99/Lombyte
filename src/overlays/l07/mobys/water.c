@@ -84,7 +84,7 @@ extern void      *l07_water_grid_geometry_descriptor_base __asm__("D_L07_001612D
 extern int        D_L07_001612D8;
 
 /* no foreign declaration */
-extern int water_grid_override_index __asm__("D_L07_00161B30") __attribute__((sda));
+int water_grid_override_index __asm__("D_L07_00161B30") = -1;
 
 /* no foreign declaration */
 extern unsigned short l07_water_grid_override_visible_subtiles __asm__("D_L07_00161B34")

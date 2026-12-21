@@ -134,13 +134,14 @@ extern float D_0015ED70;
 
 #include "rnc/overlay/l05/mobys/scenery_ship_data/scenery_ship_update.h"
 
+float scenery_ship_initialization_scale_multiplier_gp = 0.5f;
+
 int          l05_scenery_ship_glow_pulse_start_color __asm__("D_L05_001613D8") = 0x80000080;
 int          l05_scenery_ship_glow_pulse_end_color __asm__("D_L05_001613DC") = 0x80202020;
 float        l05_scenery_ship_trail_segment_limit __asm__("D_L05_001613E0") = 5.0f;
 int          l05_scenery_ship_glow_update_enabled __asm__("D_L05_001613E4") = 1;
-extern float scenery_ship_removal_effect_basis_scale_gp __asm__("D_L05_001613E8")
-    __attribute__((sda));
-extern float scenery_ship_removal_effect_z_addend_gp __asm__("D_L05_001613EC") __attribute__((sda));
+float        scenery_ship_removal_effect_basis_scale_gp __asm__("D_L05_001613E8") = 0.15f;
+float        scenery_ship_removal_effect_z_addend_gp __asm__("D_L05_001613EC") = 0.08f;
 void         draw_group_scenery_ship_trails(struct Moby *moby) __asm__("FUN_L05_002d7920");
 extern float func_001F9B88_2D8388(float input) __asm__("FUN_001f99c0");
 extern float func_001F9FA8_2D8388(float) __asm__("FUN_001f9de0");
@@ -370,8 +371,8 @@ void scenery_ship_update(char *moby) {
 }
 /* Ported from rac1-decomp (src/overlays/l05_rilgar/vendor_002D28D0.c: func_L05_002D8AD8), where it is exact; names translated to the US level program. */
 
-extern float scenery_ship_path_advance_scale_gp __asm__("D_L05_001613D0") __attribute__((sda));
-void         advance_scenery_ship_along_path(char *moby, int *path) __asm__("FUN_L05_002d7890");
+float scenery_ship_path_advance_scale_gp __asm__("D_L05_001613D0") = 3e+01f;
+void  advance_scenery_ship_along_path(char *moby, int *path) __asm__("FUN_L05_002d7890");
 
 void advance_scenery_ship_along_path(char *moby, int *path) {
     float *moby_data = ((float *)MOBY(moby)->pvars);

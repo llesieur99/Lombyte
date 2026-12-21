@@ -98,16 +98,14 @@ extern Vec4 zero_vector __asm__("D_L00_0015F580") MACRO_ADDR;
 extern f32  pyrocitor_light_color_start_x_gp __asm__("D_L00_001614F0") __attribute__((sda));
 extern f32  pyrocitor_light_color_end_x_gp __asm__("D_L00_00161500") __attribute__((sda));
 extern f32  D_L00_00161510 __attribute__((sda));
-extern f32  pyrocitor_flame_maximum_speed_gp __asm__("D_L00_00161514") __attribute__((sda));
-extern s32 pyrocitor_flame_primary_particle_count_gp __asm__("D_L00_00161518") __attribute__((sda));
-extern s32 pyrocitor_flame_extra_particle_count_gp __asm__("D_L00_0016151C") __attribute__((sda));
-extern f32 pyrocitor_flame_base_range_gp __asm__("D_L00_00161520") __attribute__((sda));
-extern f32 pyrocitor_flame_full_length_random_range_gp __asm__("D_L00_00161524")
-    __attribute__((sda));
-extern f32 pyrocitor_flame_zero_length_random_range_gp __asm__("D_L00_00161528")
-    __attribute__((sda));
-extern s32 pyrocitor_ammo_use_interval_frames_gp __asm__("D_L00_00161530") __attribute__((sda));
-extern f32 D_L00_001601E8;
+f32         pyrocitor_flame_maximum_speed_gp __asm__("D_L00_00161514") = 16.0f;
+s32         pyrocitor_flame_primary_particle_count_gp __asm__("D_L00_00161518") = 2;
+s32         pyrocitor_flame_extra_particle_count_gp __asm__("D_L00_0016151C") = 2;
+f32         pyrocitor_flame_base_range_gp __asm__("D_L00_00161520") = 12.0f;
+f32         pyrocitor_flame_full_length_random_range_gp __asm__("D_L00_00161524") = 1.0f;
+f32         pyrocitor_flame_zero_length_random_range_gp __asm__("D_L00_00161528") = 3.0f;
+s32         pyrocitor_ammo_use_interval_frames_gp __asm__("D_L00_00161530") = 0xa;
+extern f32  D_L00_001601E8;
 extern unsigned short D_00141BD8 NOT_SDA;
 extern short                     pyrocitor_spark_lookup_index_and_flags_gp __asm__("D_L00_0016152C")
     __attribute__((sda));

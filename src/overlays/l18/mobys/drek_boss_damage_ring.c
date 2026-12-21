@@ -133,6 +133,9 @@ float class_274_ring_quad_uvs[8] __asm__("D_L18_001D4330") = {
 
 #include "rnc/overlay/l18/mobys/drek_boss_damage_ring_data/draw_class_274_ring_effect.h"
 
+int class_274_ring_blend_subtrahend_selector_gp = 2;
+int class_274_ring_blend_addend_selector_gp = 1;
+
 int   class_274_ring_color_start_gp __asm__("D_L18_00161CB8") = 0x800060ff; /* RGBA, 0xAABBGGRR */
 int   class_274_ring_color_end_gp __asm__("D_L18_00161CBC") = 0xff;
 float class_274_ring_segment_angle_degrees_gp __asm__("D_L18_00161CC0") = 3e+01f;

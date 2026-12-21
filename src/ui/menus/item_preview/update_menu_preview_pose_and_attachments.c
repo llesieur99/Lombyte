@@ -87,7 +87,3 @@ void update_menu_preview_pose_and_attachments(void *preview) {
 
 extern __typeof__(update_menu_preview_pose_and_attachments) func_00224E18
     __attribute__((alias("FUN_00224e18")));
-
-u32 D_0018C7A0[192] = {
-#include "data_inc/D_0018C7A0.inc"
-};

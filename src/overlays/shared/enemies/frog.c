@@ -198,29 +198,28 @@ extern int   l06_frog_frame_slot_assignment_count __asm__("D_L06_00161C14") __at
 extern short D_L06_00161BF0[1] __attribute__((sda));
 extern char  D_0013F3D0[];
 extern f32   D_L06_0015F580[] MACRO_ADDR;
-extern struct Moby *D_L06_0015FFD8_e94f0 __asm__("D_L06_0015FFD8");
-extern u8           D_001413F4_e94f0[] __asm__("D_001413F4");
-extern struct Moby *D_001413D0_lui __asm__("D_001413D0") NOT_SDA;
-extern float frog_facing_rotation_blend_factor_gp __asm__("D_L06_00161C00") __attribute__((sda));
-extern f32   D_0015ED6C;
+extern struct Moby        *D_L06_0015FFD8_e94f0 __asm__("D_L06_0015FFD8");
+extern u8                  D_001413F4_e94f0[] __asm__("D_001413F4");
+extern struct Moby        *D_001413D0_lui __asm__("D_001413D0") NOT_SDA;
+float                      frog_facing_rotation_blend_factor_gp __asm__("D_L06_00161C00") = 0.1f;
+extern f32                 D_0015ED6C;
 extern u128 D_L06_001745E0 NOT_SDA;
 extern OvlVec4             coll_hit_pos __asm__("D_L06_001745F0") NOT_SDA; /* position after push-out of the last collision query */
-extern s32 moby_spark_burst_count_gp __asm__("D_L06_00161C18") __attribute__((sda));
-extern s32 moby_sparks_per_burst_gp __asm__("D_L06_00161C1C") __attribute__((sda));
-extern f32 moby_spark_burst_position_jitter_bound_gp __asm__("D_L06_00161C20") __attribute__((sda));
-extern f32 moby_spark_position_jitter_bound_gp __asm__("D_L06_00161C24") __attribute__((sda));
-extern f32 moby_spark_velocity_jitter_bound_gp __asm__("D_L06_00161C28") __attribute__((sda));
-extern f32 moby_spark_horizontal_speed_range_start_gp __asm__("D_L06_00161C2C")
-    __attribute__((sda));
-extern f32 moby_spark_horizontal_speed_range_end_gp __asm__("D_L06_00161C30") __attribute__((sda));
-extern f32 moby_spark_vertical_speed_range_start_gp __asm__("D_L06_00161C34") __attribute__((sda));
-extern f32 moby_spark_vertical_speed_range_end_gp __asm__("D_L06_00161C38") __attribute__((sda));
-extern f32 D_L06_00161C40 __attribute__((sda));
-extern f32 D_L06_00161C44 __attribute__((sda));
-extern f32 moby_spark_push_scale_range_end_gp __asm__("D_L06_00161C64") __attribute__((sda));
+s32          moby_spark_burst_count_gp __asm__("D_L06_00161C18") = 0x14;
+s32          moby_sparks_per_burst_gp __asm__("D_L06_00161C1C") = 0xa;
+f32          moby_spark_burst_position_jitter_bound_gp __asm__("D_L06_00161C20") = 0.25f;
+f32          moby_spark_position_jitter_bound_gp __asm__("D_L06_00161C24") = 0.125f;
+f32          moby_spark_velocity_jitter_bound_gp __asm__("D_L06_00161C28") = 0.5f;
+f32          moby_spark_horizontal_speed_range_start_gp __asm__("D_L06_00161C2C") = 1.0f;
+f32          moby_spark_horizontal_speed_range_end_gp __asm__("D_L06_00161C30") = 8.0f;
+f32          moby_spark_vertical_speed_range_start_gp __asm__("D_L06_00161C34") = 2.0f;
+f32          moby_spark_vertical_speed_range_end_gp __asm__("D_L06_00161C38") = 6.0f;
+extern f32   D_L06_00161C40 __attribute__((sda));
+extern f32   D_L06_00161C44 __attribute__((sda));
+f32          moby_spark_push_scale_range_end_gp __asm__("D_L06_00161C64") = 0;
 extern float D_0015ED70;
 extern char *D_L06_001AC180_2f34d8[] __asm__("D_L06_001AC180");
-extern s32   gadgebot_target_cache_frame_gp __asm__("D_L06_00161CE8") __attribute__((sda));
+s32          gadgebot_target_cache_frame_gp __asm__("D_L06_00161CE8") = -1;
 extern s32   cached_gadgebot_target_count_gp __asm__("D_L06_00161CE4") __attribute__((sda));
 extern char *cached_gadgebot_target_mobies[] __asm__("D_L06_001DAE60");
 
@@ -251,6 +250,18 @@ s32                D_L10_00161BD4 = 0;
 /* Frog (class 827) update: hops along a path, wanders near home, and chases or flees its target. */
 /* Ported from rac1-decomp (src/overlays/shared/vendor_002D9548.c: func_L06_002E9AA8), where it is exact; names translated to the US level program. */
 void frog_update(unsigned char *moby) __asm__("FUN_L06_002e8678");
+
+f32 frog_glow_phase_rate_degrees_gp = 3.6e+02f;
+int frog_glow_color_start_gp = 0x80808080;
+int frog_glow_color_end_gp = 0x80202020;
+f32 moby_spark_vertical_velocity_correction_scale_gp = 2e+01f;
+s32 moby_spark_first_color_range_start_gp = 0x8000eeee;
+s32 moby_spark_second_color_range_start_gp = 0xffee;
+s32 moby_spark_first_color_range_end_gp = 0x8000ff90;
+s32 moby_spark_second_color_range_end_gp = 0xffee;
+s32 moby_spark_first_frame_count_base_gp = 0xa;
+s32 moby_spark_second_frame_count_base_gp = 0x1e;
+s32 moby_spark_third_frame_count_base_gp = 0xa;
 
 /* Moby class 827 */
 void frog_update(unsigned char *moby) {

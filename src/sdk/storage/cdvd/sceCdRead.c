@@ -3,7 +3,6 @@
 #include "rnc/sdk/deci2.h"
 #include "rnc/sdk/rpc/rpc.h"
 #include "rnc/sdk/storage/cdvd.h"
-#include "sda.h"
 
 struct CdReadCommand {
     u32               sector;
@@ -95,15 +94,3 @@ s32 sceCdRead(u32 sector, u32 count, void *buffer, struct sceCdRMode *mode) {
 
 /* The read request sceCdRead sends to the CD server (sizeof above is its size). */
 struct CdReadCommand native_cd_read_request __asm__("D_001313C0") = {0};
-
-u32 D_001313D8[1018] = {0};
-
-u32 D_001323C0_lui[48] __asm__("D_001323C0") NOT_SDA = {0};
-
-u32 D_00132480_lui[4] __asm__("D_00132480") NOT_SDA = {0};
-
-u32 D_00132490_lui[12] __asm__("D_00132490") NOT_SDA = {0};
-
-const u32 D_00152FEC __attribute__((section(".rodata"))) = {
-#include "data_inc/D_00152FEC.inc"
-};

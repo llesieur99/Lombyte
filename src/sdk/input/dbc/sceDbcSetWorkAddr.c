@@ -30,5 +30,3 @@ s32 sceDbcSetWorkAddr(s32 work_address) {
     }
     return RpcReceiveData.unk0;
 }
-
-const u16 D_00153576 __attribute__((section(".rodata"))) = 0;

@@ -115,23 +115,17 @@ play_entity_sound(int, float, void *, int, float, float, int, int, int) __asm__(
 extern void
 advance_accelerated_scalar(float, float, float, float, void *, void *) __asm__("FUN_00213f38");
 extern void
-spawn_nearby_effect(void *, int, int, void *, void *, float) __asm__("FUN_L00_00259bc8");
-extern float l05_drain_cover_gravity __asm__("D_L05_00161DAC") __attribute__((sda));
-extern float l05_drain_cover_hover_acceleration __asm__("D_L05_00161DB0") __attribute__((sda));
-extern int   D_L05_00161DB8 __asm__("D_L05_00161DB8") __attribute__((sda));
-extern float l05_drain_cover_pre_rise_particle_height_span __asm__("D_L05_00161DE8")
-    __attribute__((sda));
-extern float l05_drain_cover_pre_rise_particle_radial_speed_lower_bound __asm__("D_L05_00161DEC")
-    __attribute__((sda));
-extern float l05_drain_cover_pre_rise_particle_radial_speed_upper_bound __asm__("D_L05_00161DF0")
-    __attribute__((sda));
-extern int l05_drain_cover_pre_rise_particle_configuration __asm__("D_L05_00161DF4")
-    __attribute__((sda));
-extern int   D_L05_00161DF8 __asm__("D_L05_00161DF8") __attribute__((sda));
-extern float l05_drain_cover_pre_rise_particle_vertical_speed_upper_bound __asm__("D_L05_00161DFC")
-    __attribute__((sda));
-extern float l05_drain_cover_nearby_effect_distance_limit __asm__("D_L05_00161E00")
-    __attribute__((sda));
+           spawn_nearby_effect(void *, int, int, void *, void *, float) __asm__("FUN_L00_00259bc8");
+float      l05_drain_cover_gravity __asm__("D_L05_00161DAC") = 1e+01f;
+float      l05_drain_cover_hover_acceleration __asm__("D_L05_00161DB0") = 5.0f;
+extern int D_L05_00161DB8 __asm__("D_L05_00161DB8") __attribute__((sda));
+float      l05_drain_cover_pre_rise_particle_height_span __asm__("D_L05_00161DE8") = 3.0f;
+float l05_drain_cover_pre_rise_particle_radial_speed_lower_bound __asm__("D_L05_00161DEC") = 1.5f;
+float l05_drain_cover_pre_rise_particle_radial_speed_upper_bound __asm__("D_L05_00161DF0") = 4.0f;
+int   l05_drain_cover_pre_rise_particle_configuration __asm__("D_L05_00161DF4") = 0x40ff7874;
+extern int D_L05_00161DF8 __asm__("D_L05_00161DF8") __attribute__((sda));
+float l05_drain_cover_pre_rise_particle_vertical_speed_upper_bound __asm__("D_L05_00161DFC") = 3.0f;
+float l05_drain_cover_nearby_effect_distance_limit __asm__("D_L05_00161E00") = 1.4f;
 extern float D_L05_00161DD4 __asm__("D_L05_00161DD4") __attribute__((sda));
 extern float D_0013F3D0[];
 extern int   D_L05_0015F5C4;
@@ -465,9 +459,9 @@ void emit_drain_cover_particles(char *particle_source_moby,
 
 extern float D_L05_00161DD8 __attribute__((sda));
 
-extern float drain_cover_tilt_acceleration_gp __asm__("D_L05_00161DDC") __attribute__((sda));
-extern float drain_cover_tilt_deceleration_gp __asm__("D_L05_00161DE0") __attribute__((sda));
-extern float drain_cover_tilt_max_speed_gp __asm__("D_L05_00161DE4") __attribute__((sda));
+float drain_cover_tilt_acceleration_gp __asm__("D_L05_00161DDC") = 3.6e+02f;
+float drain_cover_tilt_deceleration_gp __asm__("D_L05_00161DE0") = 1.2e+02f;
+float drain_cover_tilt_max_speed_gp __asm__("D_L05_00161DE4") = 3.6e+02f;
 extern float
 approach_angle(float *, float, float *, float, float, float) __asm__("FUN_L00_0025be00");
 extern float fast_add_rotations(float, float);

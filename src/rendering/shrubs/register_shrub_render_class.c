@@ -7,7 +7,6 @@ extern s32 registered_shrub_render_class_count __asm__("D_001603CC");
 
 #include "rnc/rendering/render_globals.h"
 #include "rnc/rendering/material_templates.h"
-#include "sda.h"
 
 extern s32 truncate_float_to_s32(f32) __asm__("func_001FA6D0");
 extern s32 log2dim(s32) __asm__("func_001F97A0");
@@ -234,5 +233,3 @@ ShrubRenderClass *shrub_render_classes[64] = {0};
 s16 shrub_render_class_ids[64] = {0};
 
 u8 shrub_render_class_slot_by_id[0x400] = {0};
-
-u32 D_001D84B0_lui[256] __asm__("D_001D84B0") NOT_SDA = {0};

@@ -23,5 +23,3 @@ extern __typeof__(update_resident_packed_direction) func_0020CFD0
     __attribute__((alias("FUN_0020cfd0")));
 
 Vec4f resident_packed_direction = {0};
-
-u32 D_001CAA90[12] = {0};

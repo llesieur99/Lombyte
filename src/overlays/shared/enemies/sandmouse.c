@@ -155,15 +155,11 @@ struct Moby *select_sandmouse_projectile_target(struct Moby *moby,
 extern void
 FUN_L01_0030c898_c(void *, void *, float, float, float, float) __asm__("FUN_L01_0030c898");
 
-extern float sandmouse_projectile_target_range_gp __asm__("D_L01_00162084") __attribute__((sda));
-extern float sandmouse_projectile_target_yaw_limit_degrees_gp __asm__("D_L01_00162088")
-    __attribute__((sda));
-extern float sandmouse_projectile_target_pitch_limit_degrees_gp __asm__("D_L01_0016208C")
-    __attribute__((sda));
-extern float sandmouse_projectile_spawn_offset_distance_gp __asm__("D_L01_00162090")
-    __attribute__((sda));
-extern float sandmouse_projectile_fallback_aim_height_gp __asm__("D_L01_00162094")
-    __attribute__((sda));
+float      sandmouse_projectile_target_range_gp __asm__("D_L01_00162084") = 2e+01f;
+float      sandmouse_projectile_target_yaw_limit_degrees_gp __asm__("D_L01_00162088") = 1.8e+02f;
+float      sandmouse_projectile_target_pitch_limit_degrees_gp __asm__("D_L01_0016208C") = 9e+01f;
+float      sandmouse_projectile_spawn_offset_distance_gp __asm__("D_L01_00162090") = 0.3f;
+float      sandmouse_projectile_fallback_aim_height_gp __asm__("D_L01_00162094") = 0.3f;
 extern int D_L01_00162080_gp __asm__("D_L01_00162080") __attribute__((sda));
 
 typedef union {
@@ -266,18 +262,13 @@ struct SandmouseMoveControl {
 };
 
 extern struct SandmouseMoveControl D_L01_001DEB38;
-extern f32 sandmouse_target_yaw_spring_strength_degrees_gp __asm__("D_L01_001620C4")
-    __attribute__((sda));
-extern f32 sandmouse_target_yaw_damping_degrees_gp __asm__("D_L01_001620C8") __attribute__((sda));
-extern f32 sandmouse_target_yaw_turn_limit_degrees_gp __asm__("D_L01_001620CC")
-    __attribute__((sda));
-extern f32 D_L01_001620D0 __attribute__((sda));
-extern f32 sandmouse_hover_velocity_to_rotation_y_scale_gp __asm__("D_L01_001620D4")
-    __attribute__((sda));
-extern f32 sandmouse_hover_rotation_x_blend_factor_gp __asm__("D_L01_001620D8")
-    __attribute__((sda));
-extern f32 sandmouse_hover_rotation_y_blend_factor_gp __asm__("D_L01_001620DC")
-    __attribute__((sda));
+f32         sandmouse_target_yaw_spring_strength_degrees_gp __asm__("D_L01_001620C4") = 1.22e+03f;
+f32         sandmouse_target_yaw_damping_degrees_gp __asm__("D_L01_001620C8") = 9e+01f;
+f32         sandmouse_target_yaw_turn_limit_degrees_gp __asm__("D_L01_001620CC") = 1.22e+03f;
+extern f32  D_L01_001620D0 __attribute__((sda));
+f32         sandmouse_hover_velocity_to_rotation_y_scale_gp __asm__("D_L01_001620D4") = 2.0f;
+f32         sandmouse_hover_rotation_x_blend_factor_gp __asm__("D_L01_001620D8") = 0.1f;
+f32         sandmouse_hover_rotation_y_blend_factor_gp __asm__("D_L01_001620DC") = 0.05f;
 extern void FUN_L00_00258278(struct Moby *, f32 *, f32, f32, f32, f32);
 extern s32  move_moby_with_collision_integer_radius(
      struct Moby *, Vec4 *, f32, f32, s32, s32) __asm__("FUN_L00_00258ad0");

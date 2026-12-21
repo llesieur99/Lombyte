@@ -1,6 +1,5 @@
 #include "types.h"
 #include "rnc/rendering/texture/patch_tie_texture_fields.h"
-#include "sda.h"
 
 extern u8  D_001E2A00[];
 extern s32 D_001E3000[];
@@ -15,9 +14,3 @@ void copy_render_buffer_pair(void) {
     fast_mem_copy(D_001E2A00, D_001E3E00, 0x400);
     patch_tie_texture_fields();
 }
-
-u32 D_001E2A00_lui[256] __asm__("D_001E2A00") NOT_SDA = {0};
-
-u32 D_001E2E00[128] = {0};
-
-u32 D_001E3000_lui[128] __asm__("D_001E3000") NOT_SDA = {0};

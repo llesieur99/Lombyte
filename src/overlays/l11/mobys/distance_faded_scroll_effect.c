@@ -5913,13 +5913,13 @@ void emit_oil_tanker_render_batches_with_pair_offset(int pair_index) {
 
 /* Ported from rac1-decomp (src/overlays/l11_pokitaru/vendor_0031EFC0.c: func_L11_0031FDA0), where it is exact; names translated to the US level program. */
 
-extern int  D_L11_00162610; /* no foreign declaration */
-extern char distance_faded_effect_texture_2c_fixed_alpha_gp[4] __asm__("D_L11_001625C8")
-    __attribute__((sda));
-extern char distance_faded_effect_texture_2a_pair_zero_fixed_alpha_gp[4] __asm__("D_L11_001625E8")
-    __attribute__((sda));
-extern char distance_faded_effect_texture_2b_fixed_alpha_gp[4] __asm__("D_L11_001625F8")
-    __attribute__((sda));
+extern int D_L11_00162610; /* no foreign declaration */
+char distance_faded_effect_texture_2c_fixed_alpha_gp[4] __asm__("D_L11_001625C8") = {0x40, 0, 0, 0};
+
+char distance_faded_effect_texture_2a_pair_zero_fixed_alpha_gp[4] __asm__("D_L11_001625E8") = {
+    0x20, 0, 0, 0};
+
+char distance_faded_effect_texture_2b_fixed_alpha_gp[4] __asm__("D_L11_001625F8") = {0x30, 0, 0, 0};
 
 void draw_level11_distance_faded_effect_batches(struct Moby *moby) __asm__("FUN_L11_0031e930");
 
@@ -5993,7 +5993,7 @@ extern FlB   D_L11_0016261C[] MACRO_ADDR;
 extern FlB   D_L11_0016262C[] MACRO_ADDR;
 extern PairB D_L11_00162628[] MACRO_ADDR;
 extern char  distance_faded_effect_sine_output_pair[] __asm__("D_L11_00217760");
-extern float distance_faded_effect_position_x_gp __asm__("D_L11_001625B8") __attribute__((sda));
+float        distance_faded_effect_position_x_gp __asm__("D_L11_001625B8") = 421.0f;
 
 #include "rnc/overlay/l11/mobys/distance_faded_scroll_effect_data/distance_faded_effect_update.h"
 
@@ -6105,3 +6105,13 @@ void distance_faded_effect_update(struct Moby *moby) {
 }
 
 int distance_faded_effect_sine_phases[2] __asm__("D_L11_00162630") = {0};
+
+float distance_faded_effect_position_y = 557.0f;
+
+float distance_faded_effect_position_z = 237.0f;
+
+float distance_faded_effect_bounds_radius = 94.0f;
+
+int distance_faded_effect_texture_29_fixed_alpha_scale = 0xa;
+
+int distance_faded_effect_texture_2a_pair_one_fixed_alpha = 0x22;

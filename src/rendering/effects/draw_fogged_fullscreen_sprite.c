@@ -1,7 +1,6 @@
 #include "types.h"
 #include "rnc/rendering/fs_aa_buffer.h"
 #include "rnc/globals.h"
-#include "sda.h"
 
 struct Fog {
     u8  pad0[4];
@@ -30,5 +29,3 @@ void draw_fogged_fullscreen_sprite(struct Fog *fog) {
 
 extern __typeof__(draw_fogged_fullscreen_sprite) func_001F5138
     __attribute__((alias("FUN_001f5138")));
-
-u32 D_00151780_lui[2] __asm__("D_00151780") NOT_SDA = {0};

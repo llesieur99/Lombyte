@@ -142,13 +142,10 @@ extern short follow_camera_ground_focus_angle_lower_bound_gp __asm__("D_L00_0016
     __attribute__((sda));
 extern short follow_camera_projected_focus_blend_fraction_gp __asm__("D_L00_00161D80")
     __attribute__((sda));
-extern f32 follow_camera_position_default_stiffness_gp __asm__("D_L00_00161D28")
-    __attribute__((sda));
-extern f32 follow_camera_position_default_damping_gp __asm__("D_L00_00161D2C") __attribute__((sda));
-extern f32 follow_camera_position_transition_end_stiffness_gp __asm__("D_L00_00161D30")
-    __attribute__((sda));
-extern f32 follow_camera_position_transition_end_damping_gp __asm__("D_L00_00161D34")
-    __attribute__((sda));
+f32 follow_camera_position_default_stiffness_gp __asm__("D_L00_00161D28") = 0.01f;
+f32 follow_camera_position_default_damping_gp __asm__("D_L00_00161D2C") = 0.2f;
+f32 follow_camera_position_transition_end_stiffness_gp __asm__("D_L00_00161D30") = 0.06f;
+f32 follow_camera_position_transition_end_damping_gp __asm__("D_L00_00161D34") = 0.4f;
 /* The camera view: +0x20 its forward axis, +0x30 its up axis. */
 extern u8  camera_view[] __asm__("D_L00_00166E10");
 extern f32 follow_cam_min_distance_gp __asm__("D_L00_00161CD8") __attribute__((sda));

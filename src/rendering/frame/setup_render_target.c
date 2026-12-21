@@ -81,9 +81,3 @@ void setup_render_target(int width_log2, int height_log2, int framebuffer_addres
 }
 
 extern __typeof__(setup_render_target) func_001FB440 __attribute__((alias("FUN_001fb440")));
-
-u32 D_001518E0[2] NOT_SDA = {0};
-
-u32 D_001518E8[2] NOT_SDA = {0};
-
-u32 D_001518F0[4] = {0};
