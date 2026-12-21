@@ -1024,10 +1024,10 @@ const char memcard_delete_entry_path_format[] __asm__("D_0015FE98") = "%s/%s";
 const char memcard_deleting_entry_message[] __asm__("D_0015FEA0")
     __attribute__((section(".sdata"))) = "deleting %s\n";
 
-u8  D_0015FEAD __attribute__((section(".sdata"))) = 0;
-u16 D_0015FEAE __attribute__((section(".sdata"))) = 0;
+const u8  D_0015FEAD __attribute__((section(".sdata"))) = 0;
+const u16 D_0015FEAE __attribute__((section(".sdata"))) = 0;
 
-u32 D_0015FEB0[4] __attribute__((section(".sdata"))) = {
+const u32 D_0015FEB0[4] __attribute__((section(".sdata"))) = {
 #include "data_inc/D_0015FEB0.inc"
 };
 

@@ -191,13 +191,13 @@ u32 D_001951C0[3200] = {0};
 
 u32 D_001983C0[1024] = {0};
 
-u16 D_0015FA96 __attribute__((section(".sdata"))) = 0;
+const u16 D_0015FA96 __attribute__((section(".sdata"))) = 0;
 
-u32 D_0015FA98[10] __attribute__((section(".sdata"))) = {
+const u32 D_0015FA98[10] __attribute__((section(".sdata"))) = {
 #include "data_inc/D_0015FA98.inc"
 };
 
-u32 D_0015FAC0[60] __attribute__((section(".sdata"))) = {
+const u32 D_0015FAC0[60] __attribute__((section(".sdata"))) = {
 #include "data_inc/D_0015FAC0.inc"
 };
 
