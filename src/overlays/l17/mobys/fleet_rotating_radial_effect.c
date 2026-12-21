@@ -225,9 +225,11 @@ extern RingUV l17_fleet_radial_quad_base_uvs[4] __asm__("D_L17_001D3F70");
 
 float        fleet_radial_uv_scroll_rate_gp __asm__("D_L17_00161BBC") = 0.125f;
 extern float FUN_L00_00200260(float, float);
-extern int   fleet_radial_alpha_base_value_gp __asm__("D_L17_00161B98") __attribute__((sda));
+int          fleet_radial_alpha_base_value_gp __asm__("D_L17_00161B98") = 0;
 
 #include "rnc/overlay/l17/mobys/fleet_rotating_radial_effect_data/draw_fleet_scrolling_radial_quads.h"
+
+int fleet_radial_blend_alpha_factor_selector = 0;
 
 int fleet_radial_blend_subtract_color_selector = 2;
 int fleet_radial_blend_add_color_selector = 1;

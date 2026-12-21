@@ -171,14 +171,13 @@ float minibomber_intro_exit_position_error_gain_gp __asm__("D_L14_00161574") = 0
 
 float minibomber_position_velocity_damping_gp __asm__("D_L14_00161578") = 0.2f;
 
-extern float minibomber_position_snap_threshold_scale_gp __asm__("D_L14_0016157C")
-    __attribute__((sda));
+float minibomber_position_snap_threshold_scale_gp __asm__("D_L14_0016157C") = 0;
 
 float minibomber_intro_exit_heading_error_gain_gp __asm__("D_L14_00161580") = 0.004f;
 
 float minibomber_heading_velocity_damping_gp __asm__("D_L14_00161584") = 0.2f;
 
-extern float minibomber_heading_velocity_limit_gp __asm__("D_L14_00161588") __attribute__((sda));
+float minibomber_heading_velocity_limit_gp __asm__("D_L14_00161588") = 0;
 
 float minibomber_retrace_and_traversal_position_error_gain_gp __asm__("D_L14_0016158C") = 0.0075f;
 

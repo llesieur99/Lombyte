@@ -568,8 +568,7 @@ int  FUN_001f96f8_0026a6f0(int) __asm__("FUN_001f96f8");
 
 #include "rnc/overlay/shared/rendering/effects/update_three_phase_effect_particle_globals.h"
 
-extern int rotating_grayscale_particle_fade_reference_duration_gp __asm__("D_L00_001601A4")
-    __attribute__((sda));
+int  rotating_grayscale_particle_fade_reference_duration_gp __asm__("D_L00_001601A4") = 0x258;
 void update_rotating_grayscale_effect_particle(struct EffectParticle *) __asm__("FUN_L00_0026a6f0");
 
 void update_rotating_grayscale_effect_particle(struct EffectParticle *particle) {
@@ -836,36 +835,28 @@ extern unsigned char *create_part2(int, int) __asm__("FUN_L00_002678c0");
 extern float          scale_time(float) __asm__("FUN_001f96b0");
 extern int            FUN_001fa6e0_26b230(int, int, float) __asm__("FUN_001fa6e0");
 extern unsigned       swap_packed_color_channels(unsigned, int) __asm__("FUN_L00_0025c0e8");
-extern unsigned char *effect_texture_ids __asm__("D_L00_001B20B0") NOT_SDA;
+unsigned char        *effect_texture_ids __asm__("D_L00_001B20B0") NOT_SDA = 0;
 
 extern unsigned char item_text_variant[] __asm__("D_0013E520");
 
-extern int spinning_particle_default_initial_color_blend_source_gp __asm__("D_L00_001601A8")
-    __attribute__((sda));
+int spinning_particle_default_initial_color_blend_source_gp __asm__("D_L00_001601A8") = 0x20202080;
 extern int spinning_particle_default_initial_color_blend_target_gp __asm__("D_L00_001601AC")
     __attribute__((sda));
-extern int spinning_particle_default_final_color_blend_source_gp __asm__("D_L00_001601B0")
-    __attribute__((sda));
+int spinning_particle_default_final_color_blend_source_gp __asm__("D_L00_001601B0") = 0x1820c0c0;
 extern int spinning_particle_default_final_color_blend_target_gp __asm__("D_L00_001601B4")
     __attribute__((sda));
 extern float D_L00_001601B8_gp __asm__("D_L00_001601B8") __attribute__((sda));
-extern int   spinning_particle_default_lifetime_lower_bound_gp __asm__("D_L00_001601C0")
-    __attribute__((sda));
-extern int spinning_particle_default_lifetime_upper_bound_gp __asm__("D_L00_001601C4")
-    __attribute__((sda));
-extern int spinning_particle_alternate_initial_color_blend_source_gp __asm__("D_L00_001601C8")
-    __attribute__((sda));
+int          spinning_particle_default_lifetime_lower_bound_gp __asm__("D_L00_001601C0") = 0x14;
+int          spinning_particle_default_lifetime_upper_bound_gp __asm__("D_L00_001601C4") = 0x1e;
+int spinning_particle_alternate_initial_color_blend_source_gp __asm__("D_L00_001601C8") = 0x8002040;
 extern int spinning_particle_alternate_initial_color_blend_target_gp __asm__("D_L00_001601CC")
     __attribute__((sda));
-extern int spinning_particle_alternate_final_color_blend_source_gp __asm__("D_L00_001601D0")
-    __attribute__((sda));
+int spinning_particle_alternate_final_color_blend_source_gp __asm__("D_L00_001601D0") = 0x10004040;
 extern int spinning_particle_alternate_final_color_blend_target_gp __asm__("D_L00_001601D4")
     __attribute__((sda));
 extern float D_L00_001601D8_gp __asm__("D_L00_001601D8") __attribute__((sda));
-extern int   spinning_particle_alternate_lifetime_lower_bound_gp __asm__("D_L00_001601E0")
-    __attribute__((sda));
-extern int spinning_particle_alternate_lifetime_upper_bound_gp __asm__("D_L00_001601E4")
-    __attribute__((sda));
+int          spinning_particle_alternate_lifetime_lower_bound_gp __asm__("D_L00_001601E0") = 0x19;
+int          spinning_particle_alternate_lifetime_upper_bound_gp __asm__("D_L00_001601E4") = 0x23;
 extern unsigned char *D_L00_001B20E0 NOT_SDA;
 unsigned char                       *spawn_spinning_and_fading_effect_particle(void         *spawn_position,
                                                                                void         *initial_velocity,
@@ -957,13 +948,11 @@ extern f32   advance_accelerated_scalar(f32 *, f32 *, f32, f32, f32, f32) __asm_
 extern float D_0015ED6C;
 extern float D_0015ED70;
 extern float D_L00_001601B8 __attribute__((sda));
-extern float spinning_particle_default_final_size_gp __asm__("D_L00_001601BC") __attribute__((sda));
+float        spinning_particle_default_final_size_gp __asm__("D_L00_001601BC") = 1.25f;
 extern float D_L00_001601D8 __attribute__((sda));
-extern float spinning_particle_alternate_final_size_gp __asm__("D_L00_001601DC")
-    __attribute__((sda));
+float        spinning_particle_alternate_final_size_gp __asm__("D_L00_001601DC") = 3.0f;
 extern float D_L00_001601E8 __attribute__((sda));
-extern float spinning_particle_vertical_step_scale_gp __asm__("D_L00_001601EC")
-    __attribute__((sda));
+float        spinning_particle_vertical_step_scale_gp __asm__("D_L00_001601EC") = 1.0f;
 extern unsigned char D_0013E05A[];
 
 void update_spinning_and_fading_effect_particle(struct EffectParticle *) __asm__("FUN_L00_0026b500");
@@ -2649,11 +2638,9 @@ void update_linked_effect_particle_with_collision_and_fade(O_26e670_26e670 *part
 
 extern float D_0015ED60_26eb88 __asm__("D_0015ED60");
 extern void  kill_26eb88(void *) __asm__("FUN_L00_00267a08");
-extern float two_point_particle_first_point_target_offset_scale_gp __asm__("D_L00_001601F4")
-    __attribute__((sda));
-extern float two_point_particle_second_point_target_offset_scale_gp __asm__("D_L00_001601F8")
-    __attribute__((sda));
-void update_target_relative_two_point_effect_particle(struct EffectParticle *) __asm__("FUN_L00_0026eb88");
+float two_point_particle_first_point_target_offset_scale_gp __asm__("D_L00_001601F4") = 0.93f;
+float two_point_particle_second_point_target_offset_scale_gp __asm__("D_L00_001601F8") = 0.929f;
+void  update_target_relative_two_point_effect_particle(struct EffectParticle *) __asm__("FUN_L00_0026eb88");
 
 void update_target_relative_two_point_effect_particle(struct EffectParticle *particle) {
     OvlQuad        position_scratch;
@@ -3180,13 +3167,12 @@ typedef struct {
     S0026fc38 s;
 } O0026fc38;
 
-extern u8  D_L00_00166DC0_0026fc38[] __asm__("D_L00_00166DC0");
-void       FUN_L00_00267a08_0026fc38(void *) __asm__("FUN_L00_00267a08");
-extern f32 animated_offset_particle_scalar_gp __asm__("D_L00_00160200") __attribute__((sda));
-extern s32 animated_offset_particle_packed_color_gp __asm__("D_L00_00160204") __attribute__((sda));
-extern f32 animated_offset_particle_offset_distance_gp __asm__("D_L00_00160208")
-    __attribute__((sda));
-extern u8 animated_offset_particle_rotation_step_gp __asm__("D_L00_0016020C") __attribute__((sda));
+extern u8 D_L00_00166DC0_0026fc38[] __asm__("D_L00_00166DC0");
+void      FUN_L00_00267a08_0026fc38(void *) __asm__("FUN_L00_00267a08");
+f32       animated_offset_particle_scalar_gp __asm__("D_L00_00160200") = 1.4e+05f;
+s32       animated_offset_particle_packed_color_gp __asm__("D_L00_00160204") = 0x20ffff20;
+f32       animated_offset_particle_offset_distance_gp __asm__("D_L00_00160208") = 0;
+u8        animated_offset_particle_rotation_step_gp __asm__("D_L00_0016020C") = 1;
 extern u8 *D_L00_001B211C NOT_SDA;
 void update_animated_offset_effect_particle(O0026fc38 *particle) __asm__("FUN_L00_0026fc38");
 

@@ -100,8 +100,7 @@ float               walloper_quad_corner_scale_gp __asm__("D_L00_001616B8") = 0.
 extern int          walloper_quad_texture_index_gp __asm__("D_L00_001616C8") __attribute__((sda));
 extern unsigned int l00_walloper_quad_common_base_vertex_color __asm__("D_L00_001616C0")
     __attribute__((sda));
-extern unsigned int l00_walloper_quad_rare_base_vertex_color __asm__("D_L00_001616C4")
-    __attribute__((sda));
+unsigned int    l00_walloper_quad_rare_base_vertex_color __asm__("D_L00_001616C4") = 0x7f7f4040;
 extern V_2bc1a0 D_L00_001DBB60[] NOT_SDA;
 
 SparkleArc l00_walloper_arcs[10] __asm__("D_L00_001DBBA0") = {0};
@@ -1092,3 +1091,7 @@ float D_L00_0017AEBC NOT_SDA = 1.0f;
 int                  D_L00_001616CC = 0;
 int                  walloper_quad_texture_index_gp __asm__("D_L00_001616C8") = 8;
 unsigned int l00_walloper_quad_common_base_vertex_color __asm__("D_L00_001616C0") = 0x307f4040;
+
+int walloper_effect_fade_out_countdown = 0;
+
+float walloper_effect_alpha_scale = 0;

@@ -111,22 +111,19 @@ extern float D_L00_00166EEC NOT_SDA;
 extern s32                  D_L00_00161D24_gp __asm__("D_L00_00161D24") __attribute__((sda));
 extern short follow_camera_ground_aware_focus_transition_frames_gp __asm__("D_L00_00161D38")
     __attribute__((sda));
-extern short l00_follow_camera_ground_focus_exit_transition_frames_gp __asm__("D_L00_00161D3C")
-    __attribute__((sda));
+short l00_follow_camera_ground_focus_exit_transition_frames_gp __asm__("D_L00_00161D3C") = 0xa;
 extern short D_L00_00161D40_gp __asm__("D_L00_00161D40") __attribute__((sda));
 extern short follow_camera_blend_out_focus_offset_gp __asm__("D_L00_00161D48") __attribute__((sda));
 extern short follow_camera_project_hero_focus_blend_base_frames_gp __asm__("D_L00_00161D4C")
     __attribute__((sda));
-extern short follow_camera_focus_blend_transition_frames_gp __asm__("D_L00_00161D50")
-    __attribute__((sda));
+short        follow_camera_focus_blend_transition_frames_gp __asm__("D_L00_00161D50") = 0x1e;
 extern short l00_follow_camera_post_blend_focus_transition_frames_gp __asm__("D_L00_00161D54")
     __attribute__((sda));
 extern short follow_camera_project_hero_focus_offset_gp __asm__("D_L00_00161D58")
     __attribute__((sda));
 extern short follow_camera_hold_focus_blend_base_frames_gp __asm__("D_L00_00161D5C")
     __attribute__((sda));
-extern short follow_camera_hold_focus_transition_frames_gp __asm__("D_L00_00161D60")
-    __attribute__((sda));
+short        follow_camera_hold_focus_transition_frames_gp __asm__("D_L00_00161D60") = 0x1e;
 extern short follow_camera_hold_focus_exit_base_frames_gp __asm__("D_L00_00161D64")
     __attribute__((sda));
 extern short follow_camera_hold_focus_blend_offset_gp __asm__("D_L00_00161D68")

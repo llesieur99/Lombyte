@@ -3346,6 +3346,8 @@ extern int  f_fun_001f9740_227fa0(int *) __asm__("FUN_001f9740");
 
 #include "rnc/overlay/shared/hero/hero_set_state_data/process_hero_equipped_item_input.h"
 
+int hero_repeat_press_window_frames = 0;
+
 extern s32 D_00141660 NOT_SDA;
 int                   process_hero_equipped_item_input(void) __asm__("FUN_L00_00227fa0");
 

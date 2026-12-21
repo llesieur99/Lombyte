@@ -356,8 +356,8 @@ extern unsigned char *l00_height_culled_particle_texture_refs[] __asm__("D_L00_0
 
 #include "rnc/overlay/shared/rendering/effects/particles_globals.h"
 
-extern float height_culled_particle_size_rate_gp __asm__("D_L00_00160210") __attribute__((sda));
-void update_moving_height_culled_particle(struct EffectParticle *) __asm__("FUN_L00_00271df8");
+float height_culled_particle_size_rate_gp __asm__("D_L00_00160210") = 0.25f;
+void  update_moving_height_culled_particle(struct EffectParticle *) __asm__("FUN_L00_00271df8");
 
 void update_moving_height_culled_particle(struct EffectParticle *particle) {
     unsigned char *particle_data = particle->data;
@@ -1320,8 +1320,7 @@ struct EmberParticle {
 };
 
 extern int FUN_L00_002371e0(int, int, float);
-extern u32 large_floor_burst_random_limit_plus_one_gp __asm__("D_L00_00160228")
-    __attribute__((sda));
+u32        large_floor_burst_random_limit_plus_one_gp __asm__("D_L00_00160228") = 0xf;
 
 void update_gravity_floor_burst_particle(struct EmberParticle *ember_particle) __asm__("FUN_L00_00273a68");
 
@@ -2169,8 +2168,8 @@ void update_gravity_damped_resizing_particle(struct EffectParticle *particle) {
     }
 }
 
-extern int timed_particle_alpha_decrement_gp __asm__("D_L00_00160240") __attribute__((sda));
-void       free_effect_particle() __asm__("FUN_L00_00267a08");
+int  timed_particle_alpha_decrement_gp __asm__("D_L00_00160240") = 0x13;
+void free_effect_particle() __asm__("FUN_L00_00267a08");
 /* Lowers the top byte at p+4 by D_L00_00160240; calls 00267a08 once fast_dec_timer_s16(p+0xA) is set. */
 void update_timed_alpha_fade_particle(struct EffectParticle *) __asm__("FUN_L00_00275810");
 

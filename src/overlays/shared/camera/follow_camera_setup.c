@@ -230,6 +230,8 @@ extern f32      D_L00_0015EF40;
 
 #include "rnc/overlay/shared/camera/follow_camera_setup_data/follow_camera_apply_overrides_2.h"
 
+s32 follow_camera_rotation_slide_enabled_gp = 0;
+
 f32 follow_camera_rotation_slide_trigger_threshold_gp = 0.3f;
 f32 follow_camera_rotation_slide_lateral_spring_target_gp = 0.04f;
 

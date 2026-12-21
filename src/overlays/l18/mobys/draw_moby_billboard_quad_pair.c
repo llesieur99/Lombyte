@@ -34,8 +34,7 @@ typedef struct {
     long         clamp, tex, tex1, alpha; /* GS CLAMP_1, TEX0_1, TEX1_1 and ALPHA_1 values */
 } Qec130;
 
-extern unsigned int l18_billboard_quad_pair_first_color __asm__("D_L18_001620A0")
-    __attribute__((sda));
+unsigned int  l18_billboard_quad_pair_first_color __asm__("D_L18_001620A0") = 0x307f7f7f;
 extern int    D_L18_00162054 __asm__("D_L18_00162054") __attribute__((sda));
 float         l18_billboard_quad_pair_first_corner_scale_base __asm__("D_L18_001620A8") = 0.1f;
 float         l18_billboard_quad_pair_second_corner_scale_base __asm__("D_L18_001620AC") = 0.35f;

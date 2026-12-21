@@ -108,6 +108,10 @@ void            FUN_L00_002a5040_2a57a8(void) __asm__("FUN_L00_002a5040");
 
 void draw_vendor_effects(char *m) __asm__("FUN_L00_002a5040");
 
+f32 vendor_manipulator_rotation_phase = 0;
+f32 vendor_manipulator_counter_rotation_phase = 0;
+f32 vendor_color_pulse_phase = 0;
+
 void draw_vendor_effects(char *vendor_effect_moby) {
     char    *vendor_effect_vars = *(char **)(vendor_effect_moby + 0x78);
     Quad     qd;

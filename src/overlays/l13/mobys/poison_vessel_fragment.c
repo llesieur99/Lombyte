@@ -79,12 +79,16 @@ spawn_spark(void *, void *, void *, int, int, int, int, int, int) __asm__("FUN_0
 
 #include "rnc/overlay/l13/mobys/poison_vessel_fragment_data/update_poison_vessel_fragment_4.h"
 
+float moby_spark_first_batch_frame_count_base_gp = 0;
+
 float moby_spark_first_batch_second_frame_count_base_gp = 15.0f;
 float moby_spark_first_batch_third_frame_count_base_gp = 4e+01f;
 float moby_spark_first_batch_horizontal_acceleration_gp = 2.0f;
 float moby_spark_first_batch_vertical_acceleration_base_gp = 2.0f;
 
 #include "rnc/overlay/l13/mobys/poison_vessel_fragment_data/update_poison_vessel_fragment_3.h"
+
+float moby_spark_second_batch_frame_count_base_gp = 0;
 
 float moby_spark_first_batch_vertical_velocity_base_gp = 2.0f;
 float moby_spark_second_batch_second_frame_count_base_gp = 15.0f;

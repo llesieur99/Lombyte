@@ -594,6 +594,8 @@ extern short hoven_turret_hud_health_dial_radius_y __asm__("D_L12_00161E28") __a
 
 #include "rnc/overlay/l12/mobys/hoven_turret_data/draw_hoven_turret_hud_2.h"
 
+int hoven_turret_hud_health_dial_vertex_3_uv = 0;
+
 int hoven_turret_hud_health_dial_vertex_0_uv = 0x1600160;
 int hoven_turret_hud_health_dial_vertex_1_uv = 0xa000a0;
 int hoven_turret_hud_health_dial_vertex_2_uv = 0x1600160;
@@ -606,6 +608,9 @@ extern short hoven_turret_hud_orientation_indicator_radius_y __asm__("D_L12_0016
     __attribute__((sda));
 
 #include "rnc/overlay/l12/mobys/hoven_turret_data/draw_hoven_turret_hud.h"
+
+int hoven_turret_hud_orientation_indicator_vertex_0_uv = 0;
+int hoven_turret_hud_frame_vertex_0_uv = 0;
 
 int hoven_turret_hud_orientation_indicator_vertex_1_uv = 0x4000000;
 int hoven_turret_hud_orientation_indicator_vertex_2_uv = 0x400;

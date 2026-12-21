@@ -80,7 +80,7 @@ char        *spawn_bomb_with_velocity(int arg, char *pos, char *vec) __asm__("FU
 char        *FUN_L08_002daa10_c(struct Moby *moby) __asm__("FUN_L08_002daa10");
 extern float D_L08_00161978_gp __asm__("D_L08_00161978") __attribute__((sda));
 float        l08_bombthrower_throw_timing_speed_gp __asm__("D_L08_0016197C") = 9e+01f;
-extern float l08_bombthrower_aim_shortening_rate_gp __asm__("D_L08_00161988") __attribute__((sda));
+float        l08_bombthrower_aim_shortening_rate_gp __asm__("D_L08_00161988") = 0;
 float        l08_bombthrower_death_horizontal_knockback_speed_gp __asm__("D_L08_0016198C") = 8.0f;
 float        l08_bombthrower_death_vertical_knockback_speed_gp __asm__("D_L08_00161990") = 1e+01f;
 extern float D_L08_001675C0[];

@@ -31,6 +31,7 @@ extern void initialize_level_12_slot_grid_neighbors(int) __asm__("FUN_L12_002bf7
 extern int   next_water_tile_index_gp __asm__("D_L12_00151388") __attribute__((sda));
 extern void  debug_print(int) __asm__("FUN_001e93b0");
 extern float water_tile_direction_inputs[8] __asm__("D_L12_00180340");
+
 extern int   D_L12_001612D0;
 extern void *l12_water_tile_position_records __asm__("D_L12_001612D4");
 extern int   D_L12_001612D8;

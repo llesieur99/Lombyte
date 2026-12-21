@@ -4600,3 +4600,5 @@ u8 D_L18_0017B008 NOT_SDA = 7;
 u8 D_L18_0017D080 NOT_SDA = 0;
 u8                D_L18_0015F6A8 = 7;
 s32               D_L18_0015F690 = 1;
+
+s32 level_15_class_4d_respawn_flag = 0;

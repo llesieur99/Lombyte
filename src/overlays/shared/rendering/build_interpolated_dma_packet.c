@@ -58,7 +58,7 @@ struct QuadTextureState {
 
 extern u8 scaled_table_output[] __asm__("D_L02_001CB9C0");
 
-extern s32 scaled_table_header_leading_word_gp __asm__("D_L02_001612A0") __attribute__((sda));
+s32 scaled_table_header_leading_word_gp __asm__("D_L02_001612A0") = 0x20000000;
 
 /* Four header words, then the 248 values the packet scales. Each level that
    holds this code has its own copy (D_LNN_ below). */
@@ -683,3 +683,11 @@ char *D_L14_0015F420 = 0;
 
 int *D_L14_001611C0 = 0;
 int *D_L18_001611C0 = 0;
+
+s32 scaled_table_header_second_word = 0xa0a0a0a0;
+
+s32 scaled_table_header_third_word = 0;
+
+s32 scaled_table_header_final_word = 0x747cc001;
+
+float textured_grid_saved_fog_far_intensity = 0;

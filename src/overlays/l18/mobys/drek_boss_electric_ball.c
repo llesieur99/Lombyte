@@ -203,12 +203,11 @@ float homing_spark_quad_vertices[4][4][4] __asm__("D_L18_001D9B70") = {
      {0.0f, -3.0f, 3.0f, 1.0f}},
 };
 
-extern s32 fast_tween_color_c(s32, s32, f32) __asm__("func_001FA6E0");
-extern s64 get_effect_texture_c(s32) __asm__("func_001F44B8");
-extern int l18_homing_spark_blend_minuend_selector __asm__("D_L18_00161EE4") __attribute__((sda));
-int        l18_homing_spark_blend_subtrahend_selector __asm__("D_L18_00161EE8") = 2;
-extern int l18_homing_spark_blend_alpha_factor_selector __asm__("D_L18_00161EEC")
-    __attribute__((sda));
+extern s32  fast_tween_color_c(s32, s32, f32) __asm__("func_001FA6E0");
+extern s64  get_effect_texture_c(s32) __asm__("func_001F44B8");
+int         l18_homing_spark_blend_minuend_selector __asm__("D_L18_00161EE4") = 0;
+int         l18_homing_spark_blend_subtrahend_selector __asm__("D_L18_00161EE8") = 2;
+int         l18_homing_spark_blend_alpha_factor_selector __asm__("D_L18_00161EEC") = 0;
 int         l18_homing_spark_blend_addend_selector __asm__("D_L18_00161EF0") = 1;
 extern int  l18_homing_spark_quad_colors __asm__("D_L18_00161EF8") __attribute__((sda));
 extern int  l18_homing_spark_quad_texture_ids __asm__("D_L18_00161F08") __attribute__((sda));
@@ -477,12 +476,9 @@ int explosion_burst_particle_first_color_choices[6] __asm__("D_L18_001D9C70") = 
 int explosion_burst_particle_second_color_choices[6] __asm__("D_L18_001D9C88") = {
     0x2f7f5f00, 0x2f7f4f00, 0x2f7f3f00, 0x2f4f4f4f, 0x2fc0c0c0, 0x3fc0c0c0};
 
-extern unsigned char l18_explosion_burst_first_glow_color_channel __asm__("D_L18_00161FC8")
-    __attribute__((sda));
-extern unsigned char l18_explosion_burst_second_glow_color_channel __asm__("D_L18_00161FD4")
-    __attribute__((sda));
-extern unsigned char l18_explosion_burst_third_glow_color_channel __asm__("D_L18_00161FE0")
-    __attribute__((sda));
+unsigned char        l18_explosion_burst_first_glow_color_channel __asm__("D_L18_00161FC8") = 0x10;
+unsigned char        l18_explosion_burst_second_glow_color_channel __asm__("D_L18_00161FD4") = 0x10;
+unsigned char        l18_explosion_burst_third_glow_color_channel __asm__("D_L18_00161FE0") = 0x10;
 extern unsigned char D_L18_00161FC9[3] MACRO_ADDR;
 extern unsigned char D_L18_00161FD5[3] MACRO_ADDR;
 extern unsigned char D_L18_00161FE1[3] MACRO_ADDR;
@@ -736,6 +732,8 @@ float          secondary_bolt_z_phase_increment_gp __asm__("D_L18_00162028") = 0
 float          secondary_bolt_z_phase_step_gp __asm__("D_L18_0016202C") = 0.20943952f;
 
 #include "rnc/overlay/l18/mobys/drek_boss_electric_ball_data/update_electric_bolt_geometry_and_particles_2.h"
+
+float primary_bolt_z_jitter_range_start_gp = 0;
 
 float primary_bolt_z_jitter_range_end_gp = 0.1f;
 
@@ -1013,3 +1011,5 @@ short electric_bolt_side_arc_reset_frames[4] __asm__("D_L18_001620C8") = {0};
 short electric_bolt_side_arc_timer_distance_references[4] __asm__("D_L18_001620D0") = {0};
 
 int D_L18_001620DC = 0;
+
+int electric_bolt_scaled_initial_frame_count = 0;

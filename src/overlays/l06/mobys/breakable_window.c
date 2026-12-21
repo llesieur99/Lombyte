@@ -76,7 +76,7 @@ typedef struct {
 
 #include "rnc/overlay/l06/mobys/breakable_window_data/draw_backdrop_mesh_2.h"
 
-extern unsigned int l06_backdrop_mesh_vertex_color __asm__("D_L06_0016206C") __attribute__((sda));
+unsigned int l06_backdrop_mesh_vertex_color __asm__("D_L06_0016206C") = 0x20202020;
 
 #include "rnc/overlay/l06/mobys/breakable_window_data/draw_backdrop_mesh.h"
 
@@ -3598,6 +3598,9 @@ int   backdrop_mesh_blend_color_d_selector_gp = 1;
 int   backdrop_mesh_effect_texture_index_gp = 0x15;
 int   backdrop_mesh_blend_fixed_alpha_gp = 0x80;
 float backdrop_mesh_vertex_position_scale_gp = 0.01f;
+
+int backdrop_mesh_blend_color_a_selector_gp = 0;
+int backdrop_mesh_blend_alpha_c_selector_gp = 0;
 
 /* Moby class 1083 */
 void breakable_window_update(char *moby) {

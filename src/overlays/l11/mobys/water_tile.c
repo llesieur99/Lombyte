@@ -48,8 +48,9 @@ typedef struct {
 } WaterGridRenderParams; /* ripple constants (ReRAC water.rs RippleConsts) */
 
 extern WaterGridRenderParams l11_water_tile_light __asm__("D_L11_001CB280");
-int                          l11_water_tile_allocation_count __asm__("D_L11_00161F64") = 0;
-char                         D_L11_0021B4C0[] =
+
+int  l11_water_tile_allocation_count __asm__("D_L11_00161F64") = 0;
+char D_L11_0021B4C0[] =
     "I'm really sorry, but you can't have more than 128 water tiles in this level";
 /* One fixed-point bounds record (pool_bind_tile: x, y, z, two scale shorts) per water grid;
    the pool reads 20 of them (D_L11_001612D8 = 20 next to their base). */

@@ -45,6 +45,8 @@ float rotation_group_angular_velocity_adjustment_degrees_gp = 2.7e+02f;
 float rotation_group_angular_deceleration_degrees_gp = 3.6e+02f;
 float rotation_group_max_angular_speed_degrees_gp = 1.8e+02f;
 
+float rotation_group_fallback_proximity_trigger_inhibit_gp = 0;
+
 /* Moby class 1021 */
 void moby_rotation_group_update(Moby *moby) {
     enum {

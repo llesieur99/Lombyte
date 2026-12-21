@@ -78,6 +78,8 @@ float spark_spray_rotation_vector_w_range_end = 0.2f;
 float spark_spray_z_adjusted_vector_w_range_start = 0.2f;
 float spark_spray_z_adjusted_vector_w_range_end = 0.1f;
 
+int spark_spray_emission_random_span = 0;
+
 /* Moby class 1512 */
 void spark_emitter_update(struct Moby *emitter) {
     enum {

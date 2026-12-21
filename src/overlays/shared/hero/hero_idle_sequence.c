@@ -1590,10 +1590,10 @@ void apply_hero_and_item_scale_sequence(void) {
     }
 }
 
-extern int hero_scalar_pulse_active_gp __asm__("D_L00_0015F680") __attribute__((sda));
-extern int hero_scalar_pulse_phase_gp __asm__("D_L00_0015F684") __attribute__((sda));
-float      hero_scalar_pulse_step_gp __asm__("D_L00_0015F67C") = 0.1f;
-float      FUN_00213ed8(float *, float, float);
+int   hero_scalar_pulse_active_gp __asm__("D_L00_0015F680") = 0;
+int   hero_scalar_pulse_phase_gp __asm__("D_L00_0015F684") = 0;
+float hero_scalar_pulse_step_gp __asm__("D_L00_0015F67C") = 0.1f;
+float FUN_00213ed8(float *, float, float);
 
 void update_hero_scalar_pulse(void) {
     if (hero_scalar_pulse_active_gp == 0)

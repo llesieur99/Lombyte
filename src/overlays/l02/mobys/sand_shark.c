@@ -1028,12 +1028,11 @@ spawn_spark(void *, void *, void *, int, int, int, int, int, int) __asm__("FUN_0
 
 #include "rnc/overlay/l02/mobys/sand_shark_data/emit_sand_shark_radial_particles.h"
 
-float        sand_shark_vertical_motion_z_range_start_gp __asm__("D_L02_00161920") = 1.0f;
-float        sand_shark_vertical_motion_z_range_end_gp __asm__("D_L02_00161924") = 1e+01f;
-float        sand_shark_radial_motion_z_range_start_gp __asm__("D_L02_00161928") = -0.1f;
-float        sand_shark_radial_motion_z_range_end_gp __asm__("D_L02_0016192C") = -1.0f;
-extern float sand_shark_radial_motion_xy_range_start_gp __asm__("D_L02_00161930")
-    __attribute__((sda));
+float sand_shark_vertical_motion_z_range_start_gp __asm__("D_L02_00161920") = 1.0f;
+float sand_shark_vertical_motion_z_range_end_gp __asm__("D_L02_00161924") = 1e+01f;
+float sand_shark_radial_motion_z_range_start_gp __asm__("D_L02_00161928") = -0.1f;
+float sand_shark_radial_motion_z_range_end_gp __asm__("D_L02_0016192C") = -1.0f;
+float sand_shark_radial_motion_xy_range_start_gp __asm__("D_L02_00161930") = 0;
 float sand_shark_radial_motion_xy_range_end_gp __asm__("D_L02_00161934") = 4.0f;
 float sand_shark_vertical_motion_w_gp __asm__("D_L02_00161938") = 0.28f;
 float sand_shark_radial_motion_w_gp __asm__("D_L02_0016193C") = 1.0f;

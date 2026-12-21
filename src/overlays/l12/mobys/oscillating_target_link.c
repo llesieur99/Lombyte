@@ -46,7 +46,7 @@ extern float oscillating_link_strip_transform_rotations[][4] __asm__("D_L12_001F
 #include "rnc/overlay/shared/world/level_path.h"
 
 float        oscillating_link_strip_segment_u_step_gp __asm__("D_L12_00161DF4") = 0.25f;
-extern float oscillating_link_strip_scroll_phase_gp __asm__("D_L12_00161DF8") __attribute__((sda));
+float        oscillating_link_strip_scroll_phase_gp __asm__("D_L12_00161DF8") = 0;
 extern int   fast_tween_color(int, int, float) __asm__("FUN_001fa6e0");
 extern s64   get_effect_texture(s32) __asm__("func_001F44B8");
 extern void  draw_geometry_quad(void *, int, int) __asm__("func_001F7D30");
@@ -59,6 +59,9 @@ int oscillating_link_strip_blend_subtrahend_color_selector = 2;
 int oscillating_link_strip_blend_addend_color_selector = 1;
 int oscillating_link_strip_fade_source_color = 0x80c04070;
 int oscillating_link_strip_fade_target_color = 0xff0000;
+
+int oscillating_link_strip_blend_minuend_color_selector = 0;
+int oscillating_link_strip_blend_alpha_factor_selector = 0;
 
 void draw_oscillating_target_link_strips(Moby *moby) {
     Quad         quad[2];
@@ -362,3 +365,5 @@ void oscillating_target_link_update(Moby *moby) {
 }
 
 int oscillating_link_strip_fade_pivot_ticks = 0;
+
+int oscillating_link_strip_reset_ticks = 0;

@@ -35,8 +35,7 @@ int   energy_sphere_destruction_zero_branch_color_start_gp __asm__("D_L06_00161E
 int   energy_sphere_destruction_zero_branch_color_end_gp __asm__("D_L06_00161EA4") = 0x40c02020;
 float energy_sphere_destruction_scale_range_start_gp __asm__("D_L06_00161EA8") = 0.5f;
 float energy_sphere_destruction_scale_range_end_gp __asm__("D_L06_00161EAC") = 0.3f;
-extern unsigned char l06_energy_sphere_destruction_particle_lifetime __asm__("D_L06_00161E94")
-    __attribute__((sda));
+unsigned char l06_energy_sphere_destruction_particle_lifetime __asm__("D_L06_00161E94") = 0x14;
 
 float         D_L10_00161C30 = 5.8e+02f;
 float         D_L10_00161C34 = 1.8e+02f;

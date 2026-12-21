@@ -159,8 +159,7 @@ float        l06_alien_snapper_max_home_distance __asm__("D_L06_00161EC8") = 3e+
 float        l06_alien_snapper_base_targeting_radius __asm__("D_L06_00161ED0") = 3e+01f;
 float        l06_alien_snapper_retreat_distance_limit __asm__("D_L06_00161ED4") = 5.0f;
 int          l06_alien_snapper_retreat_bite_override_enabled __asm__("D_L06_00161EDC") = 1;
-extern int   l06_alien_snapper_retreat_bite_start_frame __asm__("D_L06_00161EE0")
-    __attribute__((sda));
+int          l06_alien_snapper_retreat_bite_start_frame __asm__("D_L06_00161EE0") = 0;
 void        update_alien_snapper_hit_response_and_targeting(Moby *moby) __asm__("FUN_L06_002f91e8");
 extern char D_0013F3D0[];
 extern void update_alien_snapper_hit_response_and_targeting(Moby *) __asm__("FUN_L06_002f91e8");

@@ -231,8 +231,8 @@ extern float frame_time_sq __asm__("D_0015ED70");
 extern char  g_debug_camera[] __asm__("D_L00_00166DC0");
 float        nanotech_ball_collection_gravity_scale_range_start_gp __asm__("D_L00_00161A60") = 1.0f;
 float        nanotech_ball_collection_gravity_scale_range_end_gp __asm__("D_L00_00161A64") = 2.0f;
-extern unsigned char l00_nanotech_ball_collection_particle_lifetime_frames __asm__("D_L00_00161A68")
-    __attribute__((sda));
+unsigned char
+      l00_nanotech_ball_collection_particle_lifetime_frames __asm__("D_L00_00161A68") = 0x3c;
 float nanotech_ball_collection_first_particle_scale_factor_gp __asm__("D_L00_00161A74") = 0.4f;
 float nanotech_ball_collection_second_particle_scale_factor_gp __asm__("D_L00_00161A78") = 0.2f;
 extern char     g_debug_camera[] __asm__("D_L00_00166DC0") NOT_SDA;
@@ -271,10 +271,9 @@ extern volatile unsigned char nanotech_ball_invulnerability_pickup_enabled __asm
 extern V_2D9EA0               D_L00_001E4070_2D9EA0[] __asm__("D_L00_001E3D20");
 extern float                  D_L00_001E17F0_2D9EA0[] __asm__("D_L00_001E14A0");
 extern int                    D_L00_00161B10_macro __asm__("D_L00_00161B10") MACRO_ADDR;
-extern int l00_nanotech_ball_blend_minuend_color_selector __asm__("D_L00_00161AC0")
-    __attribute__((sda));
+int          l00_nanotech_ball_blend_minuend_color_selector __asm__("D_L00_00161AC0") = 0;
 int          l00_nanotech_ball_blend_subtrahend_color_selector __asm__("D_L00_00161AC4") = 1;
-extern int   l00_nanotech_ball_blend_alpha_selector __asm__("D_L00_00161AC8") __attribute__((sda));
+int          l00_nanotech_ball_blend_alpha_selector __asm__("D_L00_00161AC8") = 0;
 int          l00_nanotech_ball_blend_addend_color_selector __asm__("D_L00_00161ACC") = 1;
 int          l00_nanotech_ball_blend_fixed_alpha __asm__("D_L00_00161AD0") = 0x10;
 int          l00_nanotech_ball_mesh_texture_index __asm__("D_L00_00161AD4") = 0x15;
@@ -1008,6 +1007,8 @@ float nanotech_ball_collection_target_gravity_offset_gp = 0.75f;
 int   nanotech_ball_collection_first_particle_color = 0x50804040;
 int   nanotech_ball_collection_second_particle_color = 0x407f7f7f;
 s32   nanotech_ball_collection_particle_byte_source_index = 0x35;
+
+s32 nanotech_ball_collection_second_particle_mode_selector = 0;
 
 int is_moby_in_state_one(unsigned char *moby) {
     return MOBY(moby)->state == NANOTECH_BALL_STATE_FOLLOW_OWNER;

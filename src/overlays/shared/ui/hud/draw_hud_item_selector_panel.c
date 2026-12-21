@@ -214,8 +214,8 @@ typedef struct {
 
 extern int D_L00_0017E504 NOT_SDA;
 extern int                D_L00_0015FA90;
-extern int l00_hud_selector_fade_counter_limit_gp __asm__("D_L00_0015F780") __attribute__((sda));
-extern int saved_hud_selector_slot_index_gp __asm__("D_L00_0015FA9C") __attribute__((sda));
+int                       l00_hud_selector_fade_counter_limit_gp __asm__("D_L00_0015F780") = 8;
+int                       saved_hud_selector_slot_index_gp __asm__("D_L00_0015FA9C") = 0;
 extern HudSelectorSlot  **D_L00_0015FAC0_c __asm__("D_L00_0015FAC0");
 extern int D_L00_0017DC38 NOT_SDA;
 extern int D_L00_0017DC3C NOT_SDA;
@@ -235,10 +235,9 @@ typedef struct {
     int w20B8;
 } Progress;
 
-extern u8    D_00141622[] NOT_SDA;
-extern float hud_item_selector_even_slot_edge_fraction_gp __asm__("D_L00_0015F788")
-    __attribute__((sda));
-extern float hud_item_selector_slot_angle_offset_gp __asm__("D_L00_0015F784") __attribute__((sda));
+extern u8 D_00141622[] NOT_SDA;
+float     hud_item_selector_even_slot_edge_fraction_gp __asm__("D_L00_0015F788") = 0.2f;
+float     hud_item_selector_slot_angle_offset_gp __asm__("D_L00_0015F784") = 0;
 extern int D_L00_0017DC18 NOT_SDA;
 extern int D_L00_0017DC1C NOT_SDA;
 extern int D_L00_0017DC20 NOT_SDA;
@@ -414,19 +413,14 @@ extern int   D_L00_0015F720_gp __asm__("D_L00_0015F720") __attribute__((sda));
 extern int   D_L00_0015F724_gp __asm__("D_L00_0015F724") __attribute__((sda));
 extern int   D_L00_0015F72C_gp __asm__("D_L00_0015F72C") __attribute__((sda));
 extern float D_L00_0015F78C_gp __asm__("D_L00_0015F78C") __attribute__((sda));
-extern int   l00_hud_item_selector_title_color_from __asm__("D_L00_0015F790") __attribute__((sda));
-extern int   l00_hud_item_selector_title_color_to __asm__("D_L00_0015F794") __attribute__((sda));
-extern int   l00_hud_item_selector_text_shadow_color_from __asm__("D_L00_0015F798")
-    __attribute__((sda));
-extern int l00_hud_item_selector_zero_ammo_text_color_from __asm__("D_L00_0015F7A0")
-    __attribute__((sda));
-extern int l00_hud_item_selector_zero_ammo_text_color_to __asm__("D_L00_0015F7A4")
-    __attribute__((sda));
-extern int l00_hud_item_selector_nonzero_ammo_text_color_from __asm__("D_L00_0015F7A8")
-    __attribute__((sda));
+int          l00_hud_item_selector_title_color_from __asm__("D_L00_0015F790") = 0xff8080;
+int          l00_hud_item_selector_title_color_to __asm__("D_L00_0015F794") = 0x80ff8080;
+int          l00_hud_item_selector_text_shadow_color_from __asm__("D_L00_0015F798") = 0;
+int          l00_hud_item_selector_zero_ammo_text_color_from __asm__("D_L00_0015F7A0") = 0x4040ff;
+int          l00_hud_item_selector_zero_ammo_text_color_to __asm__("D_L00_0015F7A4") = 0x804040ff;
+int        l00_hud_item_selector_nonzero_ammo_text_color_from __asm__("D_L00_0015F7A8") = 0x40e020;
 extern int D_L00_0015F7B0_gp __asm__("D_L00_0015F7B0") __attribute__((sda));
-extern int l00_hud_item_selector_single_line_title_without_ammo_y_offset __asm__("D_L00_0015F7BC")
-    __attribute__((sda));
+int l00_hud_item_selector_single_line_title_without_ammo_y_offset __asm__("D_L00_0015F7BC") = 0;
 extern float D_L00_0015F7C0;
 extern float D_L00_0015F7C4_gp __asm__("D_L00_0015F7C4") __attribute__((sda));
 extern u32   strlen(const char *);
@@ -770,19 +764,16 @@ typedef struct {
     int           sel;
 } Elem;
 
-extern int   D_L00_0015F5CC;
-extern int   D_L00_0015F720 __attribute__((sda)); /* no foreign declaration */
-extern int   D_L00_0015F724 __attribute__((sda)); /* no foreign declaration */
-extern float D_L00_0015F78C __attribute__((sda));
-extern int   D_L00_0015F7B0 __attribute__((sda)); /* no foreign declaration */
-extern float D_L00_0015F7C0 __attribute__((sda));
-extern float D_L00_0015F7C4 __attribute__((sda));
-extern int   radial_selector_label_color_from __asm__("D_L00_0015F7D4")
-    __attribute__((sda)); /* no foreign declaration */
-extern int radial_selector_label_color_to __asm__("D_L00_0015F7D8")
-    __attribute__((sda)); /* no foreign declaration */
-extern int radial_selector_label_y_offset __asm__("D_L00_0015F7DC")
-    __attribute__((sda)); /* no foreign declaration */
+extern int          D_L00_0015F5CC;
+extern int          D_L00_0015F720 __attribute__((sda)); /* no foreign declaration */
+extern int          D_L00_0015F724 __attribute__((sda)); /* no foreign declaration */
+extern float        D_L00_0015F78C __attribute__((sda));
+extern int          D_L00_0015F7B0 __attribute__((sda)); /* no foreign declaration */
+extern float        D_L00_0015F7C0 __attribute__((sda));
+extern float        D_L00_0015F7C4 __attribute__((sda));
+int                 radial_selector_label_color_from __asm__("D_L00_0015F7D4") = 0xe0c0a0;
+int                 radial_selector_label_color_to __asm__("D_L00_0015F7D8") = 0x80e0c0a0;
+int                 radial_selector_label_y_offset __asm__("D_L00_0015F7DC") = -8;
 extern Ent_239918 **D_L00_0015FAC0_c2 __asm__("D_L00_0015FAC0");
 extern int          fast_tween_color(int, int, f32) __asm__("FUN_001fa6e0");
 extern Ids          D_L00_0015F8C0_239918 __asm__("D_L00_0015F7E0");
@@ -907,6 +898,7 @@ typedef struct {
 } Q2395b0;
 
 extern Q2395b0 l00_hud_element_counter_state __asm__("D_L00_0015FAB0");
+
 /* Sets 0x7C, 0x58/0x5C = 64, 0x48 = 32, calls 00235c80 and links D_L00_0015FAB0. */
 void initialize_hud_element_with_counters(char *hud_element) __asm__("FUN_L00_002395b0");
 
@@ -936,7 +928,7 @@ typedef struct {
     short acceleration; /* +1 or -1, flips at the middle of the swing */
 } HudCounter;
 
-extern s32 l00_hud_panel_visibility_counter_limit_gp __asm__("D_L00_0015F7F0") __attribute__((sda));
+s32 l00_hud_panel_visibility_counter_limit_gp __asm__("D_L00_0015F7F0") = 8;
 
 void update_health_hud_animation_and_visibility(HudElem *hud_element) __asm__("FUN_L00_00239630");
 
@@ -1023,6 +1015,12 @@ typedef struct {
 
 #include "rnc/overlay/shared/ui/hud/draw_hud_item_selector_panel_data/draw_health_hud_panel_2.h"
 #include "rnc/overlay/shared/ui/hud/draw_hud_item_selector_panel_data/draw_health_hud_panel.h"
+
+s32 health_hud_base_y_offset = 0xe;
+s32 health_hud_panel_row_y_step = 0x10;
+s32 health_hud_panel_y_offset = -16;
+s32 health_hud_panel_cap_size = 0x20;
+s32 health_hud_panel_max_alpha = 0x14;
 
 extern s32 health_hud_default_icon_offsets[1] __asm__("D_L00_0015F7F8") __attribute__((sda));
 extern Pt  l00_health_hud_eight_capacity_icon_offsets[] __asm__("D_L00_0017E478");
@@ -1176,6 +1174,7 @@ out:
 /* Ported from rac1-decomp (src/overlays/shared/hud_00235960.c: func_L00_0023A658), where it is exact; names translated to the US level program. */
 
 extern HudCounter l00_bolt_hud_icon_animation_counters __asm__("D_L00_0015FAB8");
+
 extern void initialize_numeric_hud_timer_and_base_dimensions(HudElem *) __asm__("FUN_L00_0023a760");
 
 /* Runs FUN_L00_0023a760 on e, points its animation_counters (+0x80) at D_L00_0015FAB8 and clears its frame. */
@@ -1199,9 +1198,9 @@ typedef struct T00239d00 {
     s16 *ctr;
 } T00239d00;
 
-extern s32 bolt_panel_open_steps_gp __asm__("D_L00_0015F824") __attribute__((sda));
-extern s32 bolt_text_fade_steps_gp __asm__("D_L00_0015F828") __attribute__((sda));
-void       update_bolt_counter_hud_animation_and_visibility(T00239d00 *hud_element) __asm__("FUN_L00_00239d00");
+s32  bolt_panel_open_steps_gp __asm__("D_L00_0015F824") = 8;
+s32  bolt_text_fade_steps_gp __asm__("D_L00_0015F828") = 8;
+void update_bolt_counter_hud_animation_and_visibility(T00239d00 *hud_element) __asm__("FUN_L00_00239d00");
 
 void update_bolt_counter_hud_animation_and_visibility(T00239d00 *hud_element) {
     enum {
@@ -1243,10 +1242,10 @@ void update_bolt_counter_hud_animation_and_visibility(T00239d00 *hud_element) {
 
 extern s32 camera_secondary_mode_lui[] __asm__("D_001413D4") NOT_SDA;
 /* read through a volatile one-element array: retail reloads it */
-extern s32 bolt_text_color_clear __asm__("D_L00_0015F82C") __attribute__((sda));
-extern s32 bolt_text_color_opaque __asm__("D_L00_0015F830") __attribute__((sda));
+s32 bolt_text_color_clear __asm__("D_L00_0015F82C") = 0xe08060;
+s32 bolt_text_color_opaque __asm__("D_L00_0015F830") = 0x80e08060;
 /* separator offsets: apostrophe, then dot */
-extern s32 digit_width __asm__("D_L00_0015F84C") __attribute__((sda));
+s32 digit_width __asm__("D_L00_0015F84C") = 0xd;
 /* "%d" */
 extern char bolt_count_format[] __asm__("D_L00_0015F850") NOT_SDA;
 
@@ -1254,12 +1253,12 @@ extern char bolt_count_format[] __asm__("D_L00_0015F850") NOT_SDA;
 extern int  sprintf_alt() __asm__("FUN_00116248");
 extern void font_print_right(int, int, int, char *, int) __asm__("FUN_001f6940");
 
-extern s32  bolt_count_text_x_offset_gp __asm__("D_L00_0015F834") __attribute__((sda));
-extern s32  bolt_count_text_y_offset_gp __asm__("D_L00_0015F838") __attribute__((sda));
+s32         bolt_count_text_x_offset_gp __asm__("D_L00_0015F834") = -32;
+s32         bolt_count_text_y_offset_gp __asm__("D_L00_0015F838") = 8;
 extern s32  D_L00_0015F83C __attribute__((sda));
 extern s32  D_L00_0015F840 __attribute__((sda));
-extern s32  bolt_dot_separator_x_offset_gp __asm__("D_L00_0015F844") __attribute__((sda));
-extern s32  bolt_dot_separator_y_offset_gp __asm__("D_L00_0015F848") __attribute__((sda));
+s32         bolt_dot_separator_x_offset_gp __asm__("D_L00_0015F844") = -29;
+s32         bolt_dot_separator_y_offset_gp __asm__("D_L00_0015F848") = 0xa;
 extern char D_L00_0015F858[] NOT_SDA;
 extern char D_L00_0015F860[] NOT_SDA;
 int         draw_bolt_counter_hud_panel(HudElem *hud_element) __asm__("FUN_L00_00239df8");
@@ -1374,16 +1373,14 @@ void update_hud_panel_visibility(u8 *hud_element) {
 extern s32  frame_size __asm__("D_0013E504") NOT_SDA;
 extern s32  D_L00_0015F5CC;
 extern char bolt_exclamation_label_format[] __asm__("D_L00_0015F918");
-extern s32  bolt_exclamation_panel_max_alpha_gp __asm__("D_L00_0015F8F8") __attribute__((sda));
-extern s32  bolt_exclamation_panel_open_slide_distance_gp __asm__("D_L00_0015F8FC")
-    __attribute__((sda));
-extern s32 bolt_exclamation_panel_right_x_offset_gp __asm__("D_L00_0015F900") __attribute__((sda));
-extern s32 bolt_exclamation_label_x_offset_gp __asm__("D_L00_0015F904") __attribute__((sda));
-extern s32 bolt_exclamation_label_y_offset_gp __asm__("D_L00_0015F908") __attribute__((sda));
-extern s32 bolt_exclamation_label_color_from_gp __asm__("D_L00_0015F90C") __attribute__((sda));
-extern s32 bolt_exclamation_label_color_to_gp __asm__("D_L00_0015F910") __attribute__((sda));
-extern s32 bolt_exclamation_label_pulse_base_period_frames_gp __asm__("D_L00_0015F914")
-    __attribute__((sda));
+s32         bolt_exclamation_panel_max_alpha_gp __asm__("D_L00_0015F8F8") = 0x50;
+s32         bolt_exclamation_panel_open_slide_distance_gp __asm__("D_L00_0015F8FC") = 0x10;
+s32         bolt_exclamation_panel_right_x_offset_gp __asm__("D_L00_0015F900") = -28;
+s32         bolt_exclamation_label_x_offset_gp __asm__("D_L00_0015F904") = -44;
+s32         bolt_exclamation_label_y_offset_gp __asm__("D_L00_0015F908") = 6;
+s32         bolt_exclamation_label_color_from_gp __asm__("D_L00_0015F90C") = 0xff;
+s32         bolt_exclamation_label_color_to_gp __asm__("D_L00_0015F910") = 0x800000ff;
+s32         bolt_exclamation_label_pulse_base_period_frames_gp __asm__("D_L00_0015F914") = 0x2d;
 
 /* Draws the short counter panel, its spinning icon, and a pulsing label. */
 s32 draw_hud_bolt_exclamation_panel(Hud *hud_element) __asm__("FUN_L00_0023a2d0");
@@ -2668,3 +2665,15 @@ s32  D_L18_0015F908 = 6;
 s32  D_L18_0015F90C = 0xff;
 s32  D_L18_0015F910 = 0x800000ff;
 s32  D_L18_0015F914 = 0x2d;
+
+int hud_item_selector_text_shadow_color_to = 0x80000000;
+
+int hud_item_selector_nonzero_ammo_text_color_to = 0x8040e020;
+
+int hud_item_selector_title_with_ammo_y_offset = -25;
+
+int hud_item_selector_split_title_without_ammo_y_offset = -15;
+
+Q2395b0 l00_hud_element_counter_state __asm__("D_L00_0015FAB0") = {0};
+
+HudCounter l00_bolt_hud_icon_animation_counters __asm__("D_L00_0015FAB8") = {0};

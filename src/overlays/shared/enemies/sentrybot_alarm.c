@@ -36,7 +36,7 @@ extern int D_0015ED84;
 
 extern int interpolate_color_2a3138(float, int, int) __asm__("FUN_001fa6e0");
 
-extern int   l15_sentrybot_alarm_effect_update_stamp __asm__("D_L15_00161AB4") __attribute__((sda));
+int          l15_sentrybot_alarm_effect_update_stamp __asm__("D_L15_00161AB4") = 0;
 extern int   D_L15_00161AB8 __attribute__((sda));
 extern short D_L15_00161ABC_gp __asm__("D_L15_00161ABC") __attribute__((sda));
 void         update_sentrybot_alarm_effect(void *moby) __asm__("FUN_L15_002cbc30");

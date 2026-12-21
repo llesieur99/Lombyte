@@ -113,10 +113,9 @@ extern float FUN_L04_001f1978(float);
 extern float step_angle_toward_target(float *, float, float, int) __asm__("FUN_L00_0025bc00");
 int          l08_bolt_pickup_collection_scale_fade_enabled __asm__("D_L08_00161CC4") = 1;
 int          l08_bolt_pickup_initial_rotating_quad_color __asm__("D_L08_00161CCC") = 0x808080;
-extern int   l08_bolt_pickup_last_collection_sound_frame __asm__("D_L08_00161CD4")
-    __attribute__((sda));
-extern int collision_line(void *, void *, int, int, int) __asm__("FUN_001efa68");
-extern int coll_sphere(float, void *, int, void *) __asm__("FUN_L00_001f0d60");
+int          l08_bolt_pickup_last_collection_sound_frame __asm__("D_L08_00161CD4") = 0;
+extern int   collision_line(void *, void *, int, int, int) __asm__("FUN_001efa68");
+extern int   coll_sphere(float, void *, int, void *) __asm__("FUN_L00_001f0d60");
 extern int
 transform_attachment_pose(void *, int, void *, void *, void *, void *) __asm__("FUN_L00_002604f0");
 extern int
@@ -870,3 +869,5 @@ float five_bolt_pickup_surface_roll_speed_degrees = -1e+02f;
 float ten_bolt_pickup_surface_roll_speed_degrees = -5e+01f;
 
 int bolt_pickup_rotating_quad_enabled = 1;
+
+int bolt_pickup_collection_alpha_fade_enabled = 0;

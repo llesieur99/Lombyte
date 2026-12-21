@@ -69,6 +69,30 @@ extern void draw_rotated_sprite(
 
 void level_draw_dialog_text(void) __asm__("FUN_L00_002018c8");
 
+s32 default_dialog_line1_y = 0x73;
+s32 default_dialog_line2_y = 0x82;
+s32 dialog_text_tween_start_color = 0xffa888;
+s32 dialog_text_tween_end_color = 0x80ffa888;
+s32 results_fixed_labels_frame_center_x = 0x100;
+s32 results_fixed_labels_frame_center_y = 0xb9;
+s32 results_fixed_labels_frame_half_width = 0x64;
+s32 results_fixed_labels_frame_half_height = 0x32;
+s32 results_fixed_labels_base_y = 0x96;
+s32 results_rank_and_records_frame_center_x = 0x100;
+s32 results_rank_and_records_frame_center_y = 0xcd;
+s32 results_rank_and_records_frame_half_width = 0x64;
+s32 results_rank_and_records_frame_half_height = 0x78;
+s32 results_rank_and_records_base_y = 0x6e;
+s32 dialog_frame_pulse_period = 0xb4;
+s32 dialog_frame_pulse_start_color = 0x80e08060;
+s32 dialog_frame_pulse_end_color = 0x80d06050;
+s32 results_label_tween_start_color = 0xffc0c0;
+s32 results_label_tween_end_color = 0x80ffc0c0;
+s32 first_place_or_record_tween_start_color = 0x60ef60;
+s32 first_place_or_record_tween_end_color = 0x8060ef60;
+s32 other_place_or_no_record_tween_start_color = 0x6060ef;
+s32 other_place_or_no_record_tween_end_color = 0x806060ef;
+
 void level_draw_dialog_text(void) {
     enum {
         MESSAGE_BOX_RESULTS_PANEL = 0,

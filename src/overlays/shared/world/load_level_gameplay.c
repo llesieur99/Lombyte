@@ -1726,8 +1726,10 @@ extern s32       sound_bank_handle __asm__("D_0015ED5C");
 
 #include "rnc/overlay/shared/world/load_level_gameplay_globals.h"
 
-extern u64          level_texture_128x128_descriptor[3] __asm__("D_L00_001827C0");
-extern u64          level_texture_64x64_descriptor[3] __asm__("D_L00_001827D8");
+extern u64 level_texture_128x128_descriptor[3] __asm__("D_L00_001827C0");
+
+extern u64 level_texture_64x64_descriptor[3] __asm__("D_L00_001827D8");
+
 extern u64          D_L00_001827F0[3];
 extern s32          tfrag_packed_texture_refs[] __asm__("D_L00_001C4A00");
 extern s32          texture_count __asm__("D_L00_0015FFC8");

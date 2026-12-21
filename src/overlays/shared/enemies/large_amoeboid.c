@@ -201,8 +201,8 @@ extern f32 D_L01_00161A18 __attribute__((sda));
 
 s32 amoeboid_burst_spark_header_frame_count_gp __asm__("D_L01_00161A2C") = 0xa;
 
-s32        amoeboid_burst_spark_duration_base_gp __asm__("D_L01_00161A34") = 0xa;
-extern f32 amoeboid_burst_input_motion_scale_max_gp __asm__("D_L01_00161A38") __attribute__((sda));
+s32 amoeboid_burst_spark_duration_base_gp __asm__("D_L01_00161A34") = 0xa;
+f32 amoeboid_burst_input_motion_scale_max_gp __asm__("D_L01_00161A38") = 0;
 
 extern f32  D_0015ED70;
 extern void add_random_offset_to_vector_xyz(void *, f32) __asm__("FUN_L00_0025f8e0");

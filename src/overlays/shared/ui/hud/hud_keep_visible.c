@@ -318,9 +318,9 @@ void update_numeric_hud_element_direct_value(HudElem *hud_element) {
     update_hud_animation_frame((char *)hud_element + 0x40);
 }
 
-extern float star_init_limit0_gp __asm__("D_L00_0015F750") __attribute__((sda));
-extern float star_init_limit1_gp __asm__("D_L00_0015F754") __attribute__((sda));
-extern float star_init_limit2_gp __asm__("D_L00_0015F758") __attribute__((sda));
+float star_init_limit0_gp __asm__("D_L00_0015F750") = 6.0f;
+float star_init_limit1_gp __asm__("D_L00_0015F754") = 4.5f;
+float star_init_limit2_gp __asm__("D_L00_0015F758") = 3.0f;
 /* Fills the 100 hud stars with random positions and drift. */
 /* Ported from rac1-decomp (src/overlays/shared/hud_00235960.c: func_L00_00236BF8), where it is exact; names translated to the US level program. */
 
@@ -632,7 +632,7 @@ void hud_counter_update(void) {
 #include "rnc/game/game_globals.h"
 #include "rnc/globals.h"
 
-extern s32  l00_hud_text_panel_base_y __asm__("D_L00_0015F770") __attribute__((sda));
+s32         l00_hud_text_panel_base_y __asm__("D_L00_0015F770") = 0x20;
 extern s32  D_L00_0015F648_macro __asm__("D_L00_0015F648") MACRO_ADDR;
 extern u8   D_L00_0017E530[] NOT_SDA;
 extern char D_0013F3D0[];

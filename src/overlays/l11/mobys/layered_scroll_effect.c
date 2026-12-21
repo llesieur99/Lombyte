@@ -950,8 +950,7 @@ float       layered_effect_position_x_gp __asm__("D_L11_001624E8") = 454.0f;
 
 #include "rnc/overlay/l11/mobys/layered_scroll_effect_data/layered_scroll_effect_update.h"
 
-extern int layered_effect_color_tables_initialized_gp __asm__("D_L11_0016252C")
-    __attribute__((sda));
+int layered_effect_color_tables_initialized_gp __asm__("D_L11_0016252C") = 0;
 extern void
 scale_rgba_tables(void *, int, void *, float, float, float, float, int) __asm__("FUN_L08_002f0f68");
 extern void

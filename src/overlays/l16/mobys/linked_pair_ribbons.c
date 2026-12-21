@@ -187,16 +187,14 @@ typedef struct {
 extern float linked_pair_ribbon_vertex_positions[][4] __asm__("D_L16_001D3170");
 extern float linked_pair_ribbon_uvs[][2] __asm__("D_L16_001D31B0");
 int          linked_pair_ribbon_alpha_blend_b_selector __asm__("D_L16_001619EC") = 2;
-extern int   linked_pair_ribbon_alpha_blend_c_selector __asm__("D_L16_001619F0")
-    __attribute__((sda)); /* no foreign declaration */
-extern int linked_pair_ribbon_alpha_blend_a_selector __asm__("D_L16_001619E8")
-    __attribute__((sda)); /* no foreign declaration */
-int         linked_pair_ribbon_alpha_blend_d_selector __asm__("D_L16_001619F4") = 1;
-float       linked_pair_ribbon_origin_z_offset __asm__("D_L16_001619F8") = 0.25f;
-float       linked_pair_ribbon_pass_z_step __asm__("D_L16_001619FC") = 0.666f;
-int         linked_pair_ribbon_texture_id __asm__("D_L16_00161A00") = 0x13;
-int         linked_pair_ribbon_vertex_color __asm__("D_L16_00161A04") = 0x60d02020;
-extern void draw_geometry_quad(void *, int, int) __asm__("func_001F7D30");
+int          linked_pair_ribbon_alpha_blend_c_selector __asm__("D_L16_001619F0") = 0;
+int          linked_pair_ribbon_alpha_blend_a_selector __asm__("D_L16_001619E8") = 0;
+int          linked_pair_ribbon_alpha_blend_d_selector __asm__("D_L16_001619F4") = 1;
+float        linked_pair_ribbon_origin_z_offset __asm__("D_L16_001619F8") = 0.25f;
+float        linked_pair_ribbon_pass_z_step __asm__("D_L16_001619FC") = 0.666f;
+int          linked_pair_ribbon_texture_id __asm__("D_L16_00161A00") = 0x13;
+int          linked_pair_ribbon_vertex_color __asm__("D_L16_00161A04") = 0x60d02020;
+extern void  draw_geometry_quad(void *, int, int) __asm__("func_001F7D30");
 
 /* Draws a four-pass textured ribbon quad from the moby toward its partner moby. */
 void draw_linked_pair_ribbons(char *moby, char *partner) {

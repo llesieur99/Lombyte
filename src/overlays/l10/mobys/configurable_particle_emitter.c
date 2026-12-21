@@ -243,9 +243,8 @@ void emit_burst_spark_particle(void  *emission_position,
 /* Emits a smoke particle from pos on its timer, when the camera is near and the spot is visible. */
 /* Ported from rac1-decomp (src/overlays/l10_orxon/vendor_002E30F8.c: func_L10_002EBB70), where it is exact; names translated to the US level program. */
 
-float        timed_spark_vertical_vector_z_scale_gp __asm__("D_L10_00161FBC") = 3.0f;
-extern float timed_spark_random_vector_z_bias_scale_gp __asm__("D_L10_00161FC0")
-    __attribute__((sda));
+float       timed_spark_vertical_vector_z_scale_gp __asm__("D_L10_00161FBC") = 3.0f;
+float       timed_spark_random_vector_z_bias_scale_gp __asm__("D_L10_00161FC0") = 0;
 float       timed_spark_random_vector_radius_scale_gp __asm__("D_L10_00161FC4") = 0.5f;
 float       timed_spark_vertical_vector_fourth_component_min_gp __asm__("D_L10_00161FC8") = 2.5f;
 float       timed_spark_vertical_vector_fourth_component_max_gp __asm__("D_L10_00161FCC") = 3.5f;

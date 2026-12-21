@@ -125,6 +125,8 @@ float homing_shot_trail_initial_size_min = 3e+04f;
 float homing_shot_trail_initial_size_max = 5e+04f;
 float homing_shot_trail_size_blend_target = 1.6e+04f;
 
+float homing_shot_attached_particle_size = 2e+05f;
+
 char *spawn_homing_shot(
 
     char *firing_moby, char *spawn_pos, char *target, float vx, float vy, float yaw, float pitch) {

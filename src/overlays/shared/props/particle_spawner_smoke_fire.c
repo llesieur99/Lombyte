@@ -144,6 +144,8 @@ int   smoke_fire_emitted_particle_sign_randomized_sample_max_gp = 2;
 int   smoke_fire_emitted_particle_base_color_gp = 0x606060;
 float smoke_fire_far_culling_distance_gp = 255.0f;
 
+int smoke_fire_emitted_particle_sign_randomized_sample_min_gp = 0;
+
 /* Moby class 760 */
 void particle_spawner_smoke_fire_update(P *spawner) {
     enum {

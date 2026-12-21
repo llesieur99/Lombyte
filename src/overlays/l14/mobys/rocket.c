@@ -153,9 +153,9 @@ extern float D_L14_0015F580;
 
 float rocket_puff_initial_right_offset_gp __asm__("D_L14_00161F90") = -0.3f;
 
-extern float rocket_puff_forward_offset_gp __asm__("D_L14_00161F94") __attribute__((sda));
+float rocket_puff_forward_offset_gp __asm__("D_L14_00161F94") = 0;
 
-extern float rocket_puff_up_offset_gp __asm__("D_L14_00161F98") __attribute__((sda));
+float rocket_puff_up_offset_gp __asm__("D_L14_00161F98") = 0;
 
 float rocket_puff_middle_right_offset_delta_gp __asm__("D_L14_00161F9C") = 0.25f;
 

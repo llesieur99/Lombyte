@@ -74,8 +74,8 @@ extern int          current_level_index_gp __asm__("D_0015ED84") __attribute__((
 
 #include "rnc/overlay/shared/props/electric_water_globals.h"
 
-float        electric_water_on_duration_seconds_gp __asm__("D_L15_00161BC8") = 2.0f;
-extern float electric_water_off_duration_seconds_gp __asm__("D_L15_00161BCC") __attribute__((sda));
+float                electric_water_on_duration_seconds_gp __asm__("D_L15_00161BC8") = 2.0f;
+float                electric_water_off_duration_seconds_gp __asm__("D_L15_00161BCC") = 0;
 extern unsigned char D_L15_001BB024[];
 extern unsigned char D_L15_001BBC84[];
 extern int           D_L15_001BAAD0[];
@@ -113,6 +113,8 @@ extern int   test_linked_moby_turn_trigger(void *) __asm__("FUN_L11_0030f270");
 extern int   hero_is_in_special_state(void) __asm__("FUN_L00_0020d568");
 
 void electric_water_update(struct Moby *moby) __asm__("FUN_L15_002d6810");
+
+float electric_water_path_arc_inhibit_gp = 0;
 
 /* Moby class 655 */
 void electric_water_update(struct Moby *moby) {
@@ -1115,11 +1117,10 @@ typedef struct {
     long         clamp, tex, tex1, alpha; /* GS CLAMP_1, TEX0_1, TEX1_1 and ALPHA_1 values */
 } Q2d8e48;
 
-extern unsigned int l15_electric_water_bolt_start_first_quad_color __asm__("D_L15_00161CAC")
-    __attribute__((sda));
-extern int D_L15_00161C60 __asm__("D_L15_00161C60") __attribute__((sda));
-float      l15_electric_water_bolt_start_first_quad_base_scale __asm__("D_L15_00161CB4") = 0.1f;
-float      l15_electric_water_bolt_start_second_quad_base_scale __asm__("D_L15_00161CB8") = 0.35f;
+unsigned int l15_electric_water_bolt_start_first_quad_color __asm__("D_L15_00161CAC") = 0x307f7f7f;
+extern int   D_L15_00161C60 __asm__("D_L15_00161C60") __attribute__((sda));
+float        l15_electric_water_bolt_start_first_quad_base_scale __asm__("D_L15_00161CB4") = 0.1f;
+float        l15_electric_water_bolt_start_second_quad_base_scale __asm__("D_L15_00161CB8") = 0.35f;
 extern V2d8e48  D_L15_001673C0 __asm__("D_L15_001673C0") NOT_SDA;
 extern V2d8e48  D_L15_001D36F0[] __asm__("D_L15_001D36F0") NOT_SDA;
 extern UV2d8e48 D_L15_001D3730[] __asm__("D_L15_001D3730") NOT_SDA;
@@ -1293,3 +1294,17 @@ short D_L18_00162064 = 0x20;
 short D_L18_00162068 = -13107;
 short D_L18_0016206C = -26214;
 short D_L18_00162094 = -13107;
+
+int electric_water_bolt_initial_scaled_frame_count = 0;
+
+short second_side_arc_reset_frame_count __asm__("D_L15_00161CD2") = 0;
+
+short third_side_arc_reset_frame_count __asm__("D_L15_00161CD4") = 0;
+
+short fourth_side_arc_reset_frame_count __asm__("D_L15_00161CD6") = 0;
+
+short second_side_arc_fade_peak_timer_value __asm__("D_L15_00161CDA") = 0;
+
+short third_side_arc_fade_peak_timer_value __asm__("D_L15_00161CDC") = 0;
+
+short fourth_side_arc_fade_peak_timer_value __asm__("D_L15_00161CDE") = 0;

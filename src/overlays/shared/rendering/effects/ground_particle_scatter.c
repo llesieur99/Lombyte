@@ -391,3 +391,7 @@ float ground_particle_scatter_xy_offset_random_range_gp __asm__("D_L08_00162348"
 float ground_particle_scatter_minimum_z_scale_override_gp __asm__("D_L08_00162354") = -1.0f;
 
 float ground_particle_scatter_ground_height_floor_offset_gp __asm__("D_L08_0016235C") = 5.0f;
+
+float ground_particle_scatter_refresh_countdown = 0;
+
+int ground_particle_scatter_base_attempt_count = 0;

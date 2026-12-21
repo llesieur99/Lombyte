@@ -84,6 +84,8 @@ extern void func_L00_0025F4A8_alt(void *,
 
 void gadgebot_update(unsigned char *m) __asm__("FUN_L18_002fbb98");
 
+float gadgebot_sequence_2_start_frame_gp = 0;
+
 /* Moby class 1906 */
 void gadgebot_update(unsigned char *moby) {
     char           position_scratch[16];
@@ -277,9 +279,9 @@ typedef struct {
     float                  spin; /* 0x1F8 */
 } SentryVars_c100;
 
-extern int gadgebot_joint_glows_last_queued_frame_gp __asm__("D_L18_00162604") __attribute__((sda));
-int        gadgebot_glow_tint_start_gp __asm__("D_L18_0016260C") = 0x80000080;
-int        gadgebot_glow_tint_end_gp __asm__("D_L18_00162610") = 0x80005080;
+int          gadgebot_joint_glows_last_queued_frame_gp __asm__("D_L18_00162604") = 0;
+int          gadgebot_glow_tint_start_gp __asm__("D_L18_0016260C") = 0x80000080;
+int          gadgebot_glow_tint_end_gp __asm__("D_L18_00162610") = 0x80005080;
 extern float D_L18_001625FC __attribute__((sda));
 float gadgebot_glow_default_phase_speed_degrees_per_second_gp __asm__("D_L18_00162614") = 4e+02f;
 float
@@ -538,11 +540,9 @@ typedef struct {
 
 extern char D_L18_001677C0_g[] __asm__("D_L18_001677C0");
 
-extern int gadgebot_launch_glow_blend_minuend_selector_gp __asm__("D_L18_0016262C")
-    __attribute__((sda));
-int        gadgebot_launch_glow_blend_subtrahend_selector_gp __asm__("D_L18_00162630") = 2;
-extern int gadgebot_launch_glow_blend_alpha_factor_selector_gp __asm__("D_L18_00162634")
-    __attribute__((sda));
+int          gadgebot_launch_glow_blend_minuend_selector_gp __asm__("D_L18_0016262C") = 0;
+int          gadgebot_launch_glow_blend_subtrahend_selector_gp __asm__("D_L18_00162630") = 2;
+int          gadgebot_launch_glow_blend_alpha_factor_selector_gp __asm__("D_L18_00162634") = 0;
 int          gadgebot_launch_glow_blend_addend_selector_gp __asm__("D_L18_00162638") = 1;
 int          gadgebot_launch_glow_tint_start_gp __asm__("D_L18_0016263C") = 0xff;
 extern int   gadgebot_launch_glow_tint_end_gp __asm__("D_L18_00162640") __attribute__((sda));

@@ -85,8 +85,9 @@ extern Ldg252dd0 D_0015EE48;
 
 #include "rnc/overlay/l06/load_level_archive_resources_globals.h"
 
-extern u64          D_L06_00182F40[3];
-extern u64          level_06_texture_64x64_gs_state[3] __asm__("D_L06_00182F58");
+extern u64 D_L06_00182F40[3];
+extern u64 level_06_texture_64x64_gs_state[3] __asm__("D_L06_00182F58");
+
 extern u64          D_L06_00182F70[3];
 extern s32          level_06_tfrag_texture_references[] __asm__("D_L06_001C5180");
 extern s32          level_06_moby_texture_references[] __asm__("D_L06_0019A200");

@@ -123,8 +123,7 @@ float        secondary_beam_vertical_wave_envelope_amplitude __asm__("D_L00_0016
 float        secondary_beam_horizontal_wave_amplitude __asm__("D_L00_001615C4") = 0.5f;
 float        secondary_beam_vertical_envelope_phase_advance __asm__("D_L00_001615CC") = 0.05236f;
 extern float D_L00_001615D0 __attribute__((sda));
-extern float primary_beam_vertical_jitter_range_start __asm__("D_L00_001615E4")
-    __attribute__((sda));
+float        primary_beam_vertical_jitter_range_start __asm__("D_L00_001615E4") = 0;
 float        primary_beam_vertical_jitter_range_end __asm__("D_L00_001615E8") = 0.1f;
 extern int   D_L00_001615F8 __attribute__((sda));
 float        beam_origin_particle_direction_scale __asm__("D_L00_00161628") = 0.09f;
@@ -135,7 +134,7 @@ extern short D_L00_00161670[] MACRO_ADDR;
 extern s16   D_L00_00161660;
 extern Vec4  arc_points[4][5] __asm__("D_L00_001DBA20");
 extern Vec4  zero_vector_macro __asm__("D_L00_0015F580") MACRO_ADDR;
-extern f32   beam_first_pass_texture_u_offset_gp __asm__("D_L00_001615EC") __attribute__((sda));
+f32          beam_first_pass_texture_u_offset_gp __asm__("D_L00_001615EC") = 0;
 f32          beam_first_pass_texture_u_scroll_speed_gp __asm__("D_L00_001615F0") = 0.3f;
 s32          primary_beam_first_pass_alpha_gp __asm__("D_L00_001615D4") = 0x80;
 s32          primary_beam_second_pass_alpha_gp __asm__("D_L00_001615DC") = 0x40;
@@ -149,14 +148,13 @@ f32          secondary_beam_and_arc_second_pass_half_width_gp __asm__("D_L00_001
 f32 secondary_beam_second_pass_segment_extension_factor_gp __asm__("D_L00_00161634") = 0.1f;
 extern unsigned int D_L00_001615F8_gp __asm__("D_L00_001615F8") __attribute__((sda));
 extern char         D_0013F5E0[];
-extern unsigned int l00_beam_anchor_first_pass_vertex_color __asm__("D_L00_00161640")
-    __attribute__((sda));
-float           beam_anchor_first_pass_base_corner_scale_gp __asm__("D_L00_00161648") = 0.1f;
-float           beam_anchor_second_pass_base_corner_scale_gp __asm__("D_L00_0016164C") = 0.35f;
-extern V_2bb0b0 D_L00_001DB560[] NOT_SDA;
-extern UV       D_L00_001DB5A0[] NOT_SDA;
-extern float    frame_scale_macro __asm__("D_0015ED60") MACRO_ADDR;
-extern char     D_0013F3D0[] NOT_SDA;
+unsigned int        l00_beam_anchor_first_pass_vertex_color __asm__("D_L00_00161640") = 0x307f7f7f;
+float               beam_anchor_first_pass_base_corner_scale_gp __asm__("D_L00_00161648") = 0.1f;
+float               beam_anchor_second_pass_base_corner_scale_gp __asm__("D_L00_0016164C") = 0.35f;
+extern V_2bb0b0     D_L00_001DB560[] NOT_SDA;
+extern UV           D_L00_001DB5A0[] NOT_SDA;
+extern float        frame_scale_macro __asm__("D_0015ED60") MACRO_ADDR;
+extern char         D_0013F3D0[] NOT_SDA;
 
 float D_L01_001615C8 = 0.7853982f;
 float D_L01_001615CC = 0.55850536f;
@@ -1632,3 +1630,9 @@ void draw_beam_anchor_camera_facing_quads(void *mv) {
     }
     draw_geometry_quad(&quad, 0, 0);
 }
+
+s16 beam_arc_second_row_alpha = 0;
+
+s16 beam_arc_third_row_alpha = 0;
+
+s16 beam_arc_fourth_row_alpha = 0;

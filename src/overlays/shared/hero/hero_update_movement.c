@@ -217,6 +217,8 @@ extern s32  test_hero_animation_frame_window(f32) __asm__("FUN_L00_00211870");
 
 void hero_update_movement(void) __asm__("FUN_L00_00217970");
 
+s32 look_usage_stat_update_count = 0;
+
 void hero_update_movement(void) {
     enum {
         HERO_ATTACK_RECORD_POINT_3_STRIKE = 0,

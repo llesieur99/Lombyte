@@ -80,3 +80,5 @@ float D_L14_00161384 = 0;
 float D_L14_0016138C = 0;
 
 int configured_unscaled_frame_count_gp __asm__("D_L00_00161368") = 0x3c;
+
+int fetch_add_accumulator = 0;

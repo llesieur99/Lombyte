@@ -72,7 +72,8 @@ extern void synchronize_group_water_heights(char *) __asm__("FUN_L05_0030d5c0");
 extern void pool_splash(void *, int, int, float, float, float, float) __asm__("FUN_L00_002a3ec8");
 extern int  check_scaled_vector_bsphere(char *, float) __asm__("FUN_L01_00275690");
 
-extern Cam   l05_water_light_heading_source __asm__("D_L05_00180340");
+extern Cam l05_water_light_heading_source __asm__("D_L05_00180340");
+
 extern Light light __asm__("D_L05_001CAD00");
 int          water_grid_fixed_point_bounds[48][4] __asm__("D_L05_0020B440") = {0};
 
@@ -100,16 +101,15 @@ extern float D_L05_0016120C MACRO_ADDR;
 extern float D_L05_00161210 MACRO_ADDR;
 extern float D_L05_00161214 MACRO_ADDR;
 /* The grid whose mask is replaced by l05_water_grid_override_visible_subtiles; -1: none. */
-int                   l05_water_grid_override_index __asm__("D_L05_00161D10") = -1;
-extern unsigned short l05_water_grid_override_visible_subtiles __asm__("D_L05_00161D14")
-    __attribute__((sda));
-int                       hero_hits __asm__("D_L05_00161D1C") = 0;
-int                       rise_step __asm__("D_L05_00161D20") = 0;
-float                     rise_checkpoint __asm__("D_L05_00161D24") = 32.0f;
-float                     water __asm__("D_L05_00161D28") = 0;
-int                       rise_checkpoint_hit __asm__("D_L05_00161D2C") = 0;
-float                     move_speed __asm__("D_L05_00161D30") = 2.0f;
-float                     move_accel __asm__("D_L05_00161D34") = 2.0f;
+int            l05_water_grid_override_index __asm__("D_L05_00161D10") = -1;
+unsigned short l05_water_grid_override_visible_subtiles __asm__("D_L05_00161D14") = 0xffff;
+int            hero_hits __asm__("D_L05_00161D1C") = 0;
+int            rise_step __asm__("D_L05_00161D20") = 0;
+float          rise_checkpoint __asm__("D_L05_00161D24") = 32.0f;
+float          water __asm__("D_L05_00161D28") = 0;
+int            rise_checkpoint_hit __asm__("D_L05_00161D2C") = 0;
+float          move_speed __asm__("D_L05_00161D30") = 2.0f;
+float          move_accel __asm__("D_L05_00161D34") = 2.0f;
 extern s32 D_L05_001612D8 MACRO_ADDR;
 /* Update of the level 05 water mobys: sets up the 48-record water chain, moves the surface by state and keeps its record in step. */
 void water_update(struct Moby *moby) __asm__("FUN_L05_0030ca80");

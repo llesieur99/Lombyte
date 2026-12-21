@@ -1261,6 +1261,8 @@ extern int  D_L11_0015F608;
 
 #include "rnc/overlay/l11/mobys/jet_fighter_data/jet_fighter_update_2.h"
 
+float jet_fighter_boarding_distance_gp = 0;
+
 float jet_fighter_initial_flight_speed_gp = 0.1f;
 float jet_fighter_initial_health_gp = 255.0f;
 

@@ -68,8 +68,7 @@ extern char *D_L08_0015FFD8;
 
 #include "rnc/overlay/l08/mobys/bolt_pickup_data/bolt_pickup_update.h"
 
-extern float bolt_pickup_collision_stop_speed_threshold_gp __asm__("D_L08_00161458")
-    __attribute__((sda));
+float        bolt_pickup_collision_stop_speed_threshold_gp __asm__("D_L08_00161458") = 0;
 float        bolt_pickup_collision_speed_reduction_gp __asm__("D_L08_0016145C") = 0.05f;
 int          bolt_pickup_bob_period_ticks_gp __asm__("D_L08_00161460") = 0xb4;
 float        bolt_pickup_bob_amplitude_gp __asm__("D_L08_00161464") = 0.1f;

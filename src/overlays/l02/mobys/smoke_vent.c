@@ -125,6 +125,8 @@ f32 alternating_smoke_burst_jitter_magnitude_max_gp = 4.0f;
 s32 alternating_smoke_burst_timing_random_span_gp = 0xa;
 f32 alternating_smoke_burst_timing_variation_fraction_gp = 0.333f;
 
+s32 view_gated_smoke_burst_timing_random_span_gp = 0;
+
 /* Moby class 1479 */
 void smoke_vent_update(struct Moby *moby) {
     enum {

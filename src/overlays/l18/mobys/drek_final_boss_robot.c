@@ -1879,6 +1879,8 @@ extern short l18_drek_boss_class_scale_multiplier_gp __asm__("D_L18_00162330") _
 
 #include "rnc/overlay/l18/mobys/drek_final_boss_robot_data/update_drek_boss_damage_and_phase_transitions.h"
 
+int drek_boss_arena_phase_reset_requested_gp = 0;
+
 int drek_boss_arena_transition_frame_count_gp = 0x3c;
 
 /* Ported from rac1-decomp src/overlays/l18_veldin2/vendor_002F2AE0.c (func_L18_002F72E0) */

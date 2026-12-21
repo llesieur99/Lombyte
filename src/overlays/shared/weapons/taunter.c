@@ -692,3 +692,7 @@ void draw_taunter_effect_quads(u8 *source_moby) {
         draw_geometry_quad(&quad, 0, 0);
     }
 }
+
+s32 taunter_effect_reset_pending = 0;
+
+s32 taunter_effect_emission_disabled = 0;

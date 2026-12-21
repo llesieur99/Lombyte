@@ -324,6 +324,9 @@ extern void         draw_geometry_quad(void *, int, int) __asm__("FUN_001f7d30")
 
 #include "rnc/overlay/l18/mobys/rocket_data/draw_rocket_target_pulse_quad.h"
 
+int rocket_target_pulse_blend_minuend_selector_gp = 0;
+int rocket_target_pulse_blend_alpha_factor_selector_gp = 0;
+
 int rocket_target_pulse_blend_subtrahend_selector_gp = 1;
 int rocket_target_pulse_blend_addend_selector_gp = 1;
 

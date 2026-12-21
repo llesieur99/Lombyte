@@ -64,6 +64,8 @@ int   falling_debris_burst_tertiary_frame_count_random_min = 0x1e;
 float falling_debris_burst_primary_vector_w = 3.0f;
 float falling_debris_burst_secondary_vector_w = 6.0f;
 
+float falling_debris_burst_primary_planar_scale = 0;
+
 /* Moby classes 441-443, 445, 448-451, 464, 465 */
 void falling_debris_update(Moby_2E2A38 *debris_moby) {
     enum {

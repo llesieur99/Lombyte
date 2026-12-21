@@ -2555,8 +2555,8 @@ extern int hoven_scrolling_color_tables_initialized_gp __asm__("D_L12_001620F0")
 /* The ready flag is followed, 8 bytes on, by two pairs of phases. */
 float hoven_scrolling_layer_phase_rates[1] __asm__("D_L12_001620E0") = {0.02f};
 
-extern float hoven_scrolling_clipped_uv_scroll_rates[2] __asm__("D_L12_001620D8")
-    __attribute__((sda));
+float hoven_scrolling_clipped_uv_scroll_rates[2] __asm__("D_L12_001620D8") = {0.0f, 0.15f};
+
 extern float frame_delta_time __asm__("D_0015ED7C") MACRO_ADDR;
 
 int hoven_scrolling_colors_0[12] __asm__("D_L12_00208548") = {0x7f7f7f7f,

@@ -279,6 +279,8 @@ s32 blarg_heavy_interceptor_patrol_glow_blue_gp = 0xaa;
 s32 blarg_heavy_interceptor_tracking_and_group_wait_glow_red_gp = 0xff;
 s32 blarg_heavy_interceptor_tracking_and_group_wait_glow_green_gp = 0xff;
 
+s32 blarg_heavy_interceptor_tracking_and_group_wait_glow_blue_gp = 0;
+
 /* Moby class 8 */
 void blarg_heavy_interceptor_update(struct Moby *moby) {
     enum {
@@ -1225,8 +1227,7 @@ int blarg_heavy_interceptor_spinning_beam_initial_blue_gp __asm__("D_L14_0016144
 extern int blarg_heavy_interceptor_spinning_beam_initial_alpha_gp __asm__("D_L14_00161450")
     __attribute__((sda));
 
-extern int blarg_heavy_interceptor_spinning_beam_red_decrement_per_pair_gp __asm__("D_L14_00161454")
-    __attribute__((sda));
+int blarg_heavy_interceptor_spinning_beam_red_decrement_per_pair_gp __asm__("D_L14_00161454") = 0;
 
 int blarg_heavy_interceptor_spinning_beam_green_decrement_per_pair_gp __asm__("D_L14_00161458") =
     0x10;

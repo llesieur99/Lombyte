@@ -300,6 +300,9 @@ float expanding_projectile_ring_quad_uvs[8] __asm__("D_L18_001D4310") = {
 
 #include "rnc/overlay/l18/mobys/drek_boss_ring_projectile_data/draw_expanding_projectile_ring_2.h"
 
+int expanding_projectile_ring_blend_minuend_selector_gp = 0;
+int expanding_projectile_ring_blend_alpha_factor_selector_gp = 0;
+
 int expanding_projectile_ring_blend_subtrahend_selector_gp = 2;
 int expanding_projectile_ring_blend_addend_selector_gp = 1;
 

@@ -101,8 +101,7 @@ int          gold_bolt_glow_ring_particle_use_flags_44_gp __asm__("D_L01_00161F4
 int          gold_bolt_glow_ring_particle_texture_index_gp __asm__("D_L01_00161F4C") = 0x35;
 float        gold_bolt_particle_initial_speed_min_gp __asm__("D_L01_00161F54") = 1.0f;
 float        gold_bolt_particle_initial_speed_max_gp __asm__("D_L01_00161F58") = 2.0f;
-extern float gold_bolt_particle_velocity_jitter_speed_min_gp __asm__("D_L01_00161F5C")
-    __attribute__((sda));
+float        gold_bolt_particle_velocity_jitter_speed_min_gp __asm__("D_L01_00161F5C") = 0;
 float        gold_bolt_particle_velocity_jitter_speed_max_gp __asm__("D_L01_00161F60") = 0.333f;
 extern short gold_bolt_particle_lifetime_gp __asm__("D_L01_00161F64") __attribute__((sda));
 int          gold_bolt_particle_initial_color_gp __asm__("D_L01_00161F68") = 0x50408080;

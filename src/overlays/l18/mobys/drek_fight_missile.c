@@ -383,16 +383,14 @@ void select_drek_fight_missile_wander_target(struct Moby *moby,
     *(int *)(missile_private_vars + 0x160) = scale_game_frames(180);
 }
 
-extern int l18_drek_missile_group_effects_disabled __asm__("D_L18_00162238") __attribute__((sda));
+int l18_drek_missile_group_effects_disabled __asm__("D_L18_00162238") = 0;
 
 #include "rnc/overlay/l18/mobys/drek_fight_missile_globals.h"
 
-extern int drek_missile_trail_draw_disabled_gp __asm__("D_L18_0016223C") __attribute__((sda));
-extern int drek_missile_trail_blend_minuend_selector_gp __asm__("D_L18_00162240")
-    __attribute__((sda));
-int        drek_missile_trail_blend_subtrahend_selector_gp __asm__("D_L18_00162244") = 2;
-extern int drek_missile_trail_blend_factor_selector_gp __asm__("D_L18_00162248")
-    __attribute__((sda));
+int          drek_missile_trail_draw_disabled_gp __asm__("D_L18_0016223C") = 0;
+int          drek_missile_trail_blend_minuend_selector_gp __asm__("D_L18_00162240") = 0;
+int          drek_missile_trail_blend_subtrahend_selector_gp __asm__("D_L18_00162244") = 2;
+int          drek_missile_trail_blend_factor_selector_gp __asm__("D_L18_00162248") = 0;
 int          drek_missile_trail_blend_addend_selector_gp __asm__("D_L18_0016224C") = 1;
 int          drek_missile_trail_blend_start_color_gp __asm__("D_L18_00162250") = 0x4000ff00;
 int          drek_missile_trail_blend_end_color_gp __asm__("D_L18_00162254") = 0xff80;

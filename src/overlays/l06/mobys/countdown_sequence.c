@@ -441,3 +441,7 @@ s32 get_red_button_sequence_status(const u8 *moby) {
 }
 
 float l06_linked_sequence_post_path_countdown_duration __asm__("D_L06_001620C4") = 2.7e+03f;
+
+s32 chatter_second_variant_used = 0;
+
+s32 chatter_third_variant_used = 0;

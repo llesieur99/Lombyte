@@ -82,6 +82,9 @@ int grindrail_barrier_ring_texture_id = 0x10;
 int grindrail_barrier_accent_texture_id = 0x14;
 int grindrail_barrier_ring_quad_count = 0x1e;
 
+int grindrail_barrier_blend_minuend_selector = 0;
+int grindrail_barrier_blend_multiplier_selector = 0;
+
 /* Moby classes 1443, 1890 */
 void grindrail_barrier_update(struct Moby *barrier_moby) {
     enum {

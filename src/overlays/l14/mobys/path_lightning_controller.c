@@ -130,13 +130,15 @@ void path_lightning_controller_update(struct Moby *moby) {
 
 f32 lightning_arc_alpha_pulse_angle_step_gp __asm__("D_L14_00161C68") = 0.31415927f;
 
-extern f32 lightning_arc_alpha_pulse_sweep_gp __asm__("D_L14_00161C6C") __attribute__((sda));
+f32 lightning_arc_alpha_pulse_sweep_gp __asm__("D_L14_00161C6C") = 0;
 
 extern s32 D_L14_00161C70_gp __asm__("D_L14_00161C70") __attribute__((sda));
 
 f32 lightning_main_arc_point_spacing_gp __asm__("D_L14_00161C74") = 0.625f;
 
 #include "rnc/overlay/l14/mobys/path_lightning_controller_data/update_branched_lightning_arc.h"
+
+f32 lightning_main_arc_z_step_range_start_gp = 0;
 
 f32 lightning_main_arc_z_step_range_end_gp = 3.0f;
 
@@ -678,3 +680,19 @@ s32 lightning_arc_lifetime_range_start_gp __asm__("D_L14_00161C98") = 0x38;
 u8 lightning_arc_alpha_fade __asm__("D_L14_00161CE0") = 0;
 
 char *lightning_arc_owner_moby __asm__("D_L14_00161CE8") = 0;
+
+int lightning_arc_remaining_frames = 0;
+
+float lightning_path_endpoint_w = 0;
+
+float lightning_displaced_endpoint_y = 0;
+
+float lightning_displaced_endpoint_z = 0;
+
+f32 lightning_arc_alpha_pulse_phase = 0;
+
+s32 lightning_arc_initial_lifetime_frames = 0;
+
+f32 lightning_arc_inverse_fade_duration = 0;
+
+s32 lightning_arc_sound_pending = 0;

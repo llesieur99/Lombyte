@@ -32,9 +32,8 @@ spawn_spark(void *, void *, void *, int, int, int, int, int, int) __asm__("FUN_0
 int   rocket_trail_spark_initial_configuration_word_gp __asm__("D_L15_00161418") = 0x8000c070;
 float rocket_trail_spark_frame_count_range_start_gp __asm__("D_L15_00161428") = 2.0f;
 float rocket_trail_spark_third_frame_count_range_start_gp __asm__("D_L15_00161438") = 5.0f;
-extern float rocket_trail_spark_first_velocity_scale_gp __asm__("D_L15_00161448")
-    __attribute__((sda));
-int rocket_trail_spark_second_configuration_word_gp __asm__("D_L15_0016141C") = 0x4000c0c0;
+float rocket_trail_spark_first_velocity_scale_gp __asm__("D_L15_00161448") = 0;
+int   rocket_trail_spark_second_configuration_word_gp __asm__("D_L15_0016141C") = 0x4000c0c0;
 
 float       rocket_trail_spark_frame_count_range_end_gp __asm__("D_L15_0016142C") = 2.0f;
 float       rocket_trail_spark_second_frame_count_range_start_gp __asm__("D_L15_00161430") = 5.0f;
@@ -53,10 +52,9 @@ float                rocket_detonation_glow_scale_gp __asm__("D_L15_00161458") =
 int                  rocket_detonation_glow_lifetime_frames_gp __asm__("D_L15_0016145C") = 0xf;
 extern unsigned char l15_rocket_detonation_glow_alpha __asm__("D_L15_00161460")
     __attribute__((sda));
-extern unsigned char l15_rocket_detonation_glow_red __asm__("D_L15_00161464") __attribute__((sda));
-extern unsigned char l15_rocket_detonation_glow_green __asm__("D_L15_00161468")
-    __attribute__((sda));
-extern unsigned char l15_rocket_detonation_glow_blue __asm__("D_L15_0016146C") __attribute__((sda));
+unsigned char l15_rocket_detonation_glow_red __asm__("D_L15_00161464") = 0x90;
+unsigned char l15_rocket_detonation_glow_green __asm__("D_L15_00161468") = 0xc0;
+unsigned char l15_rocket_detonation_glow_blue __asm__("D_L15_0016146C") = 0;
 
 /* Flies the moby along its velocity, spinning; it dies with a sound when it hits something or times out. */
 

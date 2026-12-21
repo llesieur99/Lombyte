@@ -43,14 +43,14 @@ extern void draw_electric_beam(char *) __asm__("FUN_L14_00301fa8");
 void        apply_electric_beam_damage(char *self) __asm__("FUN_L14_00302538");
 
 extern void apply_electric_beam_damage(char *) __asm__("FUN_L14_00302538");
-extern int  l14_electric_beam_update_disabled __asm__("D_L14_001620CC") __attribute__((sda));
-extern int  l14_electric_beam_pending_pulse_count __asm__("D_L14_001620B8") __attribute__((sda));
+int         l14_electric_beam_update_disabled __asm__("D_L14_001620CC") = 0;
+int         l14_electric_beam_pending_pulse_count __asm__("D_L14_001620B8") = 0;
 extern int  D_L14_001620D0_gp __asm__("D_L14_001620D0") __attribute__((sda));
 extern s32  D_L14_001620C8_gp __asm__("D_L14_001620C8") __attribute__((sda));
 extern int  D_L14_001620D4_gp __asm__("D_L14_001620D4") __attribute__((sda));
 
-extern int electric_beam_damage_disabled_gp __asm__("D_L14_001620D8") __attribute__((sda));
-void       electric_beam_update(unsigned char *moby) __asm__("FUN_L14_003015d0");
+int  electric_beam_damage_disabled_gp __asm__("D_L14_001620D8") = 0;
+void electric_beam_update(unsigned char *moby) __asm__("FUN_L14_003015d0");
 
 /* Moby class 1224 */
 void electric_beam_update(unsigned char *moby) {
@@ -367,6 +367,9 @@ extern void draw_geometry_quad(void *, void *, int) __asm__("FUN_001f7d30");
 extern int electric_beam_effect_texture_index_gp __asm__("D_L14_001620DC") __attribute__((sda));
 
 #include "rnc/overlay/shared/props/electric_beam_data/draw_electric_beam.h"
+
+int electric_beam_blend_minuend_selector_gp = 0;
+int electric_beam_blend_alpha_factor_selector_gp = 0;
 
 int electric_beam_blend_subtrahend_selector_gp = 2;
 int electric_beam_blend_addend_selector_gp = 1;

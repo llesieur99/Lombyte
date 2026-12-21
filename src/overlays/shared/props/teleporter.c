@@ -113,15 +113,13 @@ extern short level_16_teleporter_help_message_ids __asm__("D_L01_00161FA8") __at
 extern short level_18_teleporter_help_message_ids __asm__("D_L01_00161FB0") __attribute__((sda));
 extern float moby_radius_ring_quad_uvs[] __asm__("D_L01_00201630");
 extern char  D_001413F5_lui __asm__("D_001413F5") NOT_SDA;
-extern int   moby_radius_ring_blend_minuend_selector_gp __asm__("D_L01_00161FB8")
-    __attribute__((sda));
-int        moby_radius_ring_blend_subtrahend_selector_gp __asm__("D_L01_00161FBC") = 2;
-extern int moby_radius_ring_blend_alpha_factor_selector_gp __asm__("D_L01_00161FC0")
-    __attribute__((sda));
-int   moby_radius_ring_blend_addend_selector_gp __asm__("D_L01_00161FC4") = 1;
-int   moby_radius_ring_texture_index_gp __asm__("D_L01_00161FC8") = 0x13;
-int   moby_radius_ring_vertex_color_gp __asm__("D_L01_00161FCC") = 0x60408080;
-float moby_radius_ring_center_z_gp __asm__("D_L01_00161FD0") = 1.0f;
+int          moby_radius_ring_blend_minuend_selector_gp __asm__("D_L01_00161FB8") = 0;
+int          moby_radius_ring_blend_subtrahend_selector_gp __asm__("D_L01_00161FBC") = 2;
+int          moby_radius_ring_blend_alpha_factor_selector_gp __asm__("D_L01_00161FC0") = 0;
+int          moby_radius_ring_blend_addend_selector_gp __asm__("D_L01_00161FC4") = 1;
+int          moby_radius_ring_texture_index_gp __asm__("D_L01_00161FC8") = 0x13;
+int          moby_radius_ring_vertex_color_gp __asm__("D_L01_00161FCC") = 0x60408080;
+float        moby_radius_ring_center_z_gp __asm__("D_L01_00161FD0") = 1.0f;
 
 float D_L07_00161C38 = 12.0f;
 float D_L07_00161C3C = 12.0f;

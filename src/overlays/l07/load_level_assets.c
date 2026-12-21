@@ -85,8 +85,9 @@ extern Ldg26b768 D_0015EE48;
 #include "rnc/math/fast_math.h"
 #include "rnc/math/asm_helpers.h"
 
-extern u64          D_L07_00182840[3];
-extern u64          l07_64x64_texture_state[3] __asm__("D_L07_00182858");
+extern u64 D_L07_00182840[3];
+extern u64 l07_64x64_texture_state[3] __asm__("D_L07_00182858");
+
 extern u64          D_L07_00182870[3];
 extern s32          l07_tfrag_texture_address_words[] __asm__("D_L07_001C4A80");
 extern s32          l07_moby_texture_address_words[] __asm__("D_L07_00199B00");

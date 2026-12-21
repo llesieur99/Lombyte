@@ -132,7 +132,8 @@ typedef struct {
 } HeightGridLayout;
 
 extern HeightGridLayout l00_pool_height_grid_layout __asm__("D_L00_001CA880");
-extern s32 l00_pool_height_write_bank_index __asm__("D_L00_00161218") __attribute__((sda));
+
+s32        l00_pool_height_write_bank_index __asm__("D_L00_00161218") = 0;
 extern s32 l00_pool_height_additive_read_bank_index __asm__("D_L00_00161220") __attribute__((sda));
 
 /* Splash on the pool height tiles: raises the heights around (x, z) and copies the edges into the neighbour tiles. */

@@ -126,6 +126,10 @@ s32 metal_detector_aim_perpendicular_normalization_length_gp = -1;
 f32 metal_detector_aim_yaw_limit_degrees_gp = 7e+01f;
 f32 metal_detector_aim_pitch_limit_degrees_gp = 8e+01f;
 
+int metal_detector_trail_blend_minuend_selector_gp = 0;
+int metal_detector_trail_blend_alpha_factor_selector_gp = 0;
+s32 metal_detector_aim_direction_row_index_gp = 0;
+
 void draw_metal_detector_trail(Moby_2D3F40 *moby) {
     Quad  q;
     Vu    tt[6];

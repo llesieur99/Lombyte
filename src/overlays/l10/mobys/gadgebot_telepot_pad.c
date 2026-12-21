@@ -210,3 +210,5 @@ void gadgebot_telepot_pad_update(char *moby) {
         func_L00_002E9A18_2BFBB8(0);
     }
 }
+
+int gadgebot_telepot_camera_effect_remaining_frames = 0;

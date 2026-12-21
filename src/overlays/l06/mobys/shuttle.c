@@ -192,13 +192,11 @@ Colors D_L06_00201948 = {
     {0x4f008fff, 0x4f008fff, 0x4f007fff, 0x4f006fff, 0x2fffffff, 0x2fffffff}
 };
 
-extern float l06_shuttle_explosion_spark_velocity_scale_random_bound_a __asm__("D_L06_00162114")
-    __attribute__((sda));
+float l06_shuttle_explosion_spark_velocity_scale_random_bound_a __asm__("D_L06_00162114") = 0;
 float l06_shuttle_explosion_spark_velocity_scale_random_bound_b __asm__("D_L06_00162118") = 3e+01f;
 float l06_shuttle_explosion_spark_velocity_w_random_bound_a __asm__("D_L06_0016211C") = 0.05f;
 float l06_shuttle_explosion_spark_velocity_w_random_bound_b __asm__("D_L06_00162120") = 0.1f;
-extern float l06_shuttle_explosion_spark_acceleration_scale_random_bound_a __asm__("D_L06_00162124")
-    __attribute__((sda));
+float l06_shuttle_explosion_spark_acceleration_scale_random_bound_a __asm__("D_L06_00162124") = 0;
 float l06_shuttle_explosion_spark_acceleration_scale_random_bound_b __asm__("D_L06_00162128") =
     1e+01f;
 float l06_shuttle_explosion_spark_acceleration_w_random_bound_a __asm__("D_L06_0016212C") = 0.025f;
@@ -248,6 +246,8 @@ int   shuttle_breakup_particle_first_color_blend_b_gp = 0x8040ffff;
 int   shuttle_breakup_particle_second_color_blend_a_gp = 0x804080ff;
 int   shuttle_breakup_particle_second_color_blend_b_gp = 0x8040ffff;
 int   shuttle_breakup_particle_table_index_and_flags_gp = 0x10019;
+
+int class_076a_moby_spawn_requested_gp = 0;
 
 void begin_moby_linear_and_angular_motion(char *moby,
                                           void *linear_velocity,

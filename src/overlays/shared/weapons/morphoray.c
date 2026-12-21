@@ -1392,6 +1392,8 @@ float beam_rail_first_pass_texture_u_scroll_speed_gp = 0.3f;
 int   beam_ring_default_vertex_color_gp = 0x407f207f;
 int   beam_ring_texture_index_gp = 0xd;
 
+float beam_rail_first_pass_texture_u_offset_gp = 0;
+
 char *
 
 select_morphoray_target_and_adjust_aim(char  *morphoray_moby,
@@ -2450,3 +2452,7 @@ float D_L00_00161808_macro[3] __asm__("D_L00_00161808") = {0};
 int D_L00_00161818_macro[3] __asm__("D_L00_00161818") = {0};
 
 Vec_2BE3A8 beam_nodes[1] __asm__("D_L00_001DBF60") = {0};
+
+int morphoray_point_light_slot = 0;
+
+int morphoray_light_fade_countdown = 0;

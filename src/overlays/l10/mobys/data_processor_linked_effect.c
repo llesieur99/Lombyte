@@ -173,6 +173,9 @@ extern s32 fast_tween_color(s32, s32, f32) __asm__("FUN_001fa6e0");
 
 #include "rnc/overlay/l10/mobys/data_processor_linked_effect_data/render_data_processor_linked_effect.h"
 
+int data_processor_linked_effect_blend_minuend_selector_gp = 0;
+int data_processor_linked_effect_blend_alpha_factor_selector_gp = 0;
+
 int data_processor_linked_effect_blend_subtrahend_selector_gp = 2;
 int data_processor_linked_effect_blend_addend_selector_gp = 1;
 

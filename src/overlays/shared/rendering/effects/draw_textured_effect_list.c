@@ -20,8 +20,9 @@ struct Pkt611c0 {
 };
 
 extern struct Pkt611c0 l12_render_packet_cursor __asm__("D_L12_001611C0");
-extern void            FUN_L01_0021fa98(int, int, int, int, int, int);
-extern void            FUN_L12_002667fc(int, int, int, int);
+
+extern void FUN_L01_0021fa98(int, int, int, int, int, int);
+extern void FUN_L12_002667fc(int, int, int, int);
 
 void draw_textured_effect_list(void *list_,
                                int   count,

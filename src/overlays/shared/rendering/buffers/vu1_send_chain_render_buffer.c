@@ -104,3 +104,5 @@ int D_L17_001611A0 = 0;
 u32 D_L17_001611B8 = 0;
 int D_L18_001611A0 = 0;
 u32 D_L18_001611B8 = 0;
+
+int render_buffer_high_water_bytes = 0;

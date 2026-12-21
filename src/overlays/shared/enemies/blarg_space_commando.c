@@ -146,6 +146,9 @@ int   beam_spark_initial_word_gp = 0x800040ff;
 int   beam_spark_second_word_gp = 0x4000cc80;
 int   beam_spark_lookup_index_and_flags_gp = 0x18;
 
+s32 beam_blend_minuend_selector_gp = 0;
+s32 beam_blend_alpha_multiplier_selector_gp = 0;
+
 /* Moby class 1068 */
 void blarg_space_commando_update(struct Moby *moby) {
     Moby1068Vars *blarg_commando_state = (Moby1068Vars *)moby->pvars;

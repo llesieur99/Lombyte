@@ -259,9 +259,10 @@ extern void draw_offset_textured_effect_quad(void *, int, float, float) __asm__(
 
 extern KillFlags D_L15_001BABD0 NOT_SDA;
 extern u8                       secondary_kill_record_gate_by_mission[8] __asm__("D_L15_0015FC88");
-extern u8                       D_0014C050[][16] NOT_SDA;
-extern u8                       D_0013E550[] NOT_SDA;
-extern short                    D_L15_00161ABC_gp __asm__("D_L15_00161ABC") __attribute__((sda));
+
+extern u8    D_0014C050[][16] NOT_SDA;
+extern u8    D_0013E550[] NOT_SDA;
+extern short D_L15_00161ABC_gp __asm__("D_L15_00161ABC") __attribute__((sda));
 
 extern int D_L15_001ABE40_lui[] __asm__("D_L15_001ABE40") NOT_SDA;
 
@@ -278,6 +279,9 @@ float sentrybot_death_knockback_vertical_speed_gp = 8.0f;
 float sentrybot_death_knockback_horizontal_speed_gp = 8.0f;
 float sentrybot_death_knockback_horizontal_speed_approach_rate_gp = 0.03f;
 float sentrybot_emission_vector_speed_gp = 8.0f;
+
+int sentrybot_alert_level_frame_stamp_gp = 0;
+int sentrybot_update_disabled_gp = 0;
 
 /* Moby class 44 */
 void sentrybot_update(unsigned char *moby) {

@@ -79,8 +79,9 @@ extern Ldg2463f8 D_0015EE48;
 
 #include "rnc/overlay/l18/load_level_core_data_globals.h"
 
-extern u64          D_L18_001831C0[3];
-extern u64          level_texture_state_64x64[3] __asm__("D_L18_001831D8");
+extern u64 D_L18_001831C0[3];
+extern u64 level_texture_state_64x64[3] __asm__("D_L18_001831D8");
+
 extern u64          D_L18_001831F0[3];
 extern s32          level_tfrag_encoded_texture_refs[] __asm__("D_L18_001C5400");
 extern s32          level_moby_encoded_texture_refs[] __asm__("D_L18_0019A480");

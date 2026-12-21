@@ -112,6 +112,8 @@ int   deplanetizer_state_7_camera_quad_scale_ramp_end_frame_gp = 0x5a;
 float deplanetizer_burst_velocity_scale_gp = 0.0025f;
 float deplanetizer_burst_particle_size_gp = 2e+04f;
 
+float deplanetizer_joint_trail_base_size_gp = 1.5e+04f;
+
 /* Moby class 1563 */
 void deplanetizer_effects_update(struct Moby *moby) {
     enum {
@@ -968,3 +970,9 @@ float deplanetizer_three_quad_local_vertices[4][4] __asm__("D_L18_001DFBD0") = {
 };
 
 int deplanetizer_camera_quad_end_frame_gp __asm__("D_L18_001624A0") = 0x17c;
+
+float deplanetizer_camera_quad_base_scale = 0;
+
+int deplanetizer_glow_quad_alpha = 0;
+
+float deplanetizer_three_quad_local_x_scale = 0;

@@ -5995,8 +5995,7 @@ float        distance_faded_effect_position_x_gp __asm__("D_L11_001625B8") = 421
 
 #include "rnc/overlay/l11/mobys/distance_faded_scroll_effect_data/distance_faded_effect_update.h"
 
-extern int distance_faded_effect_color_tables_initialized_gp __asm__("D_L11_001625FC")
-    __attribute__((sda));
+int distance_faded_effect_color_tables_initialized_gp __asm__("D_L11_001625FC") = 0;
 extern unsigned char D_L11_00162610_c __asm__("D_L11_00162610");
 
 void distance_faded_effect_update(struct Moby *moby) __asm__("FUN_L11_0031f150");

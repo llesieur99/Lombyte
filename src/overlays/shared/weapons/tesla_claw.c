@@ -812,3 +812,5 @@ void initialize_tesla_claw_beam(struct Moby *moby) {
     D_L00_001615B4_gp = 0.0f;
     D_L00_001615C8_gp = 0.0f;
 }
+
+int tesla_beam_scaled_initial_frame_count = 0;

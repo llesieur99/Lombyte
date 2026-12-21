@@ -70,8 +70,9 @@ typedef struct {
     unsigned char  sub; /* 0xBC */
 } Moby_30D8E8;
 
-extern Cab        l07_water_grid_parameters __asm__("D_L07_001CA900");
-extern Dir        l07_water_direction_source __asm__("D_L07_0017FF40");
+extern Cab l07_water_grid_parameters __asm__("D_L07_001CA900");
+extern Dir l07_water_direction_source __asm__("D_L07_0017FF40");
+
 extern WaterGrid *D_L07_001612D0;
 extern char       D_0013D4EC[];
 extern float      D_0015ED6C;
@@ -87,8 +88,7 @@ extern int        D_L07_001612D8;
 int water_grid_override_index __asm__("D_L07_00161B30") = -1;
 
 /* no foreign declaration */
-extern unsigned short l07_water_grid_override_visible_subtiles __asm__("D_L07_00161B34")
-    __attribute__((sda));
+unsigned short l07_water_grid_override_visible_subtiles __asm__("D_L07_00161B34") = 0xffff;
 
 /* no foreign declaration */
 extern int water_shared_byte_clear_enabled __asm__("D_L07_00161B38") __attribute__((sda));

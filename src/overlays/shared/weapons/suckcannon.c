@@ -613,7 +613,7 @@ extern float D_L00_00161B80 MACRO_ADDR;
 extern float D_L00_00161B84 MACRO_ADDR;
 extern int                  suck_beam_reset_pending __asm__("D_L00_00161B40") __attribute__((sda));
 extern int   suck_beam_particles_reset_pending __asm__("D_L00_00161B44") __attribute__((sda));
-extern int   l00_suck_beam_step_blend_elapsed_frames __asm__("D_L00_00161B54") __attribute__((sda));
+int          l00_suck_beam_step_blend_elapsed_frames __asm__("D_L00_00161B54") = 0;
 extern int   suck_beam_wave_phase __asm__("D_L00_00161B58") __attribute__((sda));
 extern V41   l00_suck_beam_ring_source_offsets[] __asm__("D_L00_001E4B40");
 extern E04   D_L00_001E4C80_lui[] __asm__("D_L00_001E4C80");
@@ -1120,6 +1120,9 @@ int                 D_L18_00161E98 = 0;
 
 /* False in modes 0, 1, 5, 12, and in modes 2 and 4 unless the state is 0x3C. */
 int is_suck_cannon_suction_blocked_by_hero_state(void) __asm__("FUN_L00_002d9f78");
+
+float suction_effect_texture_u_offset = 0;
+float suction_effect_texture_v_offset = 0;
 
 int is_suck_cannon_suction_blocked_by_hero_state(void) {
     int suction_blocked = 1;

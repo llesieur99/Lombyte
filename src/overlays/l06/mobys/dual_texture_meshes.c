@@ -21,9 +21,8 @@ typedef struct {
 
 #include "rnc/overlay/l06/mobys/dual_texture_meshes_data/draw_dual_texture_50_quad_mesh.h"
 
-int                 dual_texture_mesh_first_pass_texture_index_gp __asm__("D_L06_00161F90") = 0x15;
-extern unsigned int l06_dual_texture_mesh_first_pass_vertex_color __asm__("D_L06_00161F94")
-    __attribute__((sda));
+int          dual_texture_mesh_first_pass_texture_index_gp __asm__("D_L06_00161F90") = 0x15;
+unsigned int l06_dual_texture_mesh_first_pass_vertex_color __asm__("D_L06_00161F94") = 0x20202020;
 int          dual_texture_mesh_second_pass_vertex_color_gp __asm__("D_L06_00161F98") = 0x60ffffff;
 float        dual_texture_mesh_position_scale_gp __asm__("D_L06_00161F9C") = 0.01f;
 float        dual_texture_mesh_first_pass_u_offset_multiplier_gp __asm__("D_L06_00161FA0") = 0.5f;
@@ -5387,6 +5386,9 @@ void dual_texture_mesh_update(char *moby) __asm__("FUN_L06_002fd088");
 int dual_texture_mesh_blend_color_b_selector_gp = 1;
 int dual_texture_mesh_blend_color_d_selector_gp = 1;
 int dual_texture_mesh_blend_fixed_alpha_gp = 0x80;
+
+int dual_texture_mesh_blend_color_a_selector_gp = 0;
+int dual_texture_mesh_blend_alpha_c_selector_gp = 0;
 
 /* Moby class 1062 */
 void dual_texture_mesh_update(char *moby) {

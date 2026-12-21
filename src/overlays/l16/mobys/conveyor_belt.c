@@ -195,6 +195,9 @@ int          conveyor_belt_scrolling_texture_id_gp __asm__("D_L16_00161994") = 1
 
 #include "rnc/overlay/l16/mobys/conveyor_belt_data/draw_conveyor_belt_strips.h"
 
+int conveyor_belt_alpha_blend_a_selector = 0;
+int conveyor_belt_alpha_blend_c_selector = 0;
+
 int conveyor_belt_alpha_blend_b_selector = 1;
 int conveyor_belt_alpha_blend_d_selector = 1;
 

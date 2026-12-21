@@ -271,8 +271,8 @@ void test_moby_vector_stream_collision_lines(char *moby) {
 /* Ported from rac1-decomp (src/overlays/l06_blarg/vendor_002FE5D0.c: func_L06_003065B0), where it is exact; names translated to the US level program. */
 extern int  get_effect_texture(int) __asm__("FUN_001f44b8");
 int         vector_stream_blend_color_b_selector_gp __asm__("D_L06_001621C4") = 2;
-extern int  vector_stream_blend_alpha_c_selector_gp __asm__("D_L06_001621C8") __attribute__((sda));
-extern int  vector_stream_blend_color_a_selector_gp __asm__("D_L06_001621C0") __attribute__((sda));
+int         vector_stream_blend_alpha_c_selector_gp __asm__("D_L06_001621C8") = 0;
+int         vector_stream_blend_color_a_selector_gp __asm__("D_L06_001621C0") = 0;
 int         vector_stream_blend_color_d_selector_gp __asm__("D_L06_001621CC") = 1;
 int         vector_stream_timer_threshold_color_gp __asm__("D_L06_001621E0") = 0x80c04070;
 int         vector_stream_cycle_boundary_color_gp __asm__("D_L06_001621E4") = 0xff0000;
