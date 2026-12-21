@@ -1098,7 +1098,7 @@ SDATA_OVERLAYS = {
     "game/transitions/tick_space_transition": (0x15F5EC, 0x6056C, 4),
     "rendering/frame/initialize_level_render_state": (0x1603D0, 0x61350, 8),
     "camera/resolve_camera_surface_height": (0x1611A0, 0x62120, 4),
-    "rendering/view/update_fog": (0x1610C4, 0x62044, 3),
+    "rendering/view/update_fog": (0x1610C4, 0x62044, 20),
     "rendering/texture/dma_shrub_textures": (0x1603F8, 0x61378, 4),
     "rendering/texture/dma_tfrag_textures": (0x160EC4, 0x61E44, 4),
     "rendering/frame/swap_render_buffer_chain": (0x160F04, 0x61E84, 4),
@@ -1145,6 +1145,8 @@ SDATA_OVERLAYS = {
     "world/update_world_object_animation": (0x160488, 0x61408, 12),  # cutscene moby class per content variant
     "ui/hud/init_hud": (0x15F6D8, 0x60658, 8),  # allocation tag
     "ui/menus/widgets/format_scaled_display_value": (0x161078, 0x61FF8, 11),  # display value formats
+    "rendering/occlusion/build_occlusion_visibility": (0x15F64C, 0x605CC, 8),
+    "rendering/texture/parse_particle_textures": (0x1600C0, 0x61040, 4),
 }
 
 # The same for a unit's `.data`: data only that unit reads, defined in it.
@@ -1261,6 +1263,8 @@ DATA_OVERLAYS = {
     "ui/text/font/font_print": (0x1DF050, 0xDFFD0, 2784),  # glyph records of the three fonts
     "ui/vendor/render_vendor_buy_label_pass": (0x1DFFB0, 0xE0F30, 1032),  # vendor prices by item
     "ui/map/draw_map_screen_layers": (0x1DDF68, 0xDEEE8, 76),  # map inset per level
+    "sdk/storage/cdvd/cd_check_ncmd": (0x1312DC, 0x3225C, 4),
+    "sdk/storage/cdvd/cd_check_scmd": (0x1312D8, 0x32258, 4),
 }
 
 # Uninitialised variables a unit defines.  `.sbss` (small ones) sits in the

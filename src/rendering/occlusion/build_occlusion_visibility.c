@@ -122,3 +122,7 @@ extern __typeof__(build_occlusion_visibility) func_001F2820 __attribute__((alias
 u8 occl_visibility[128] = {0};
 
 u8 occl_visibility_merged[128] = {0};
+
+s32 occl_invalid_grid __asm__("D_0015F64C") = 0;
+
+u8 *occl_previous_grid __asm__("D_0015F650") = 0;

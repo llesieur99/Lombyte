@@ -53,3 +53,11 @@ u8 water_fog_color_red = 0x18;
 u8 water_fog_color_green = 0x30;
 
 u8 water_fog_color_blue = 0x90;
+
+f32 water_fog_near_dist __asm__("D_001610C8") = 0;
+
+f32 water_fog_far_dist __asm__("D_001610CC") = 32768.0f;
+
+f32 water_fog_near_intensity __asm__("D_001610D0") = 255.0f;
+
+f32 water_fog_far_intensity __asm__("D_001610D4") = 48.0f;

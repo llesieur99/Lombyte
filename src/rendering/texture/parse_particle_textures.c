@@ -70,3 +70,5 @@ void parse_particle_textures(struct ParticleHdr *hdr,
 }
 
 extern __typeof__(parse_particle_textures) func_002026C8 __attribute__((alias("FUN_002026c8")));
+
+s32 particle_texture_range_count = 0;

@@ -58,3 +58,5 @@ s32 cd_check_scmd(s32 cmd) {
 extern __typeof__(cd_check_scmd) func_00120D40 __attribute__((alias("FUN_00120d40")));
 
 const char cd_s_command_bind_error_message[] __asm__("D_00152F38") = "Libcdvd bind err S cmd\n";
+
+s32 cd_scmd_keep_cmd NOT_SDA = 0;
